@@ -2419,10 +2419,6 @@
      ======================================================================== */
   function flipCard() {
     if (session.isAnimating || session.queue.length === 0) return;
-    if (session.pendingAdvance) {
-      commitPendingAdvance();
-      return;
-    }
     session.isFlipped = !session.isFlipped;
     dom.flashcard.classList.toggle("is-flipped", session.isFlipped);
     dom.flashcard.setAttribute("aria-pressed", String(session.isFlipped));
@@ -2500,31 +2496,46 @@
     }, FLY_OUT_DURATION_MS);
   }
 
-  function commitPendingAdvance() {
-    if (!session.pendingAdvance || session.isAnimating) return;
-    const { wordId, rating, flyDirection } = session.pendingAdvance;
-    clearPendingAdvance();
-    advanceAfterRating(wordId, rating, flyDirection);
-  }
-
   function rateCurrentCard(ratingLevel, options = {}) {
-    if (session.isAnimating || session.pendingAdvance) return;
+    if (session.isAnimating) return;
     const word = getCurrentWord();
     if (!word) return;
 
     const rating = Number(ratingLevel);
     if (![1, 2, 3].includes(rating)) return;
 
+    // 이미 모름/애매함으로 표시해 뒷면 확인 중이면 알겠음(3)은 차단
+    if (session.pendingAdvance && rating === 3) return;
+
+    // 앞면에서 처음 모름(1) 또는 애매함(2) 선택 시: 뒷면(뜻·예문)을 먼저 보여주고 알겠음 차단
+    if ((rating === 1 || rating === 2) && !session.pendingAdvance && !session.isFlipped) {
+      clearSwipeClasses();
+      session.isFlipped = true;
+      dom.flashcard.classList.add("is-flipped");
+      dom.flashcard.setAttribute("aria-pressed", "true");
+
+      session.pendingAdvance = {
+        wordId: word.id,
+        initialRating: rating,
+      };
+      dom.flashcard.classList.add(
+        "is-awaiting-next",
+        rating === 1 ? "awaiting-again" : "awaiting-hard",
+      );
+      if (dom.controlBar) {
+        dom.controlBar.classList.add("is-awaiting-next");
+      }
+      return;
+    }
+
+    clearPendingAdvance();
+
     const progress = getWordProgress(word.id);
     const now = Date.now();
     const prevLevel = progress.level;
-    const prevWrongCount = progress.wrongCount;
 
     const currentDeckStep = incrementDeckStep(word.deckKey);
     progress.lastStudied = now;
-
-    let toastMsg = "";
-    let toastVariant = "default";
 
     if (rating === 1) {
       // 1: 모름 -> Lv.0 초기화, 5~12장 뒤 재출제 (누적 오답 3회 이상은 집중 암기 배지만 표시, 알고리즘 동일)
@@ -2536,15 +2547,6 @@
       progress.sessionWrongStreak = 0;
       progress.leechUntil = null;
       progress.isLeech = isFocusMemorizeProgress(progress);
-
-      if (progress.isLeech && prevWrongCount < FOCUS_WRONG_THRESHOLD) {
-        toastMsg = `"${word.word}" 집중 암기 지정 · ${WRONG_REINSERT_MIN}~${WRONG_REINSERT_MAX}장 뒤`;
-      } else if (progress.isLeech) {
-        toastMsg = `"${word.word}" 집중 암기 (${progress.wrongCount}회) · ${WRONG_REINSERT_MIN}~${WRONG_REINSERT_MAX}장 뒤`;
-      } else {
-        toastMsg = `"${word.word}" 모름 (${progress.wrongCount}회) · ${WRONG_REINSERT_MIN}~${WRONG_REINSERT_MAX}장 뒤`;
-      }
-      toastVariant = "error";
     } else if (rating === 2) {
       // 2: 애매함 -> 단계적 강등 (Lv.2->1, Lv.1->0, Lv.0->0), 20~30장 뒤 재출제
       session.passedInStream.delete(word.id);
@@ -2554,20 +2556,8 @@
       progress.status = "hard";
       progress.leechUntil = null;
       progress.isLeech = isFocusMemorizeProgress(progress);
-
-      if (progress.isLeech && prevWrongCount < FOCUS_WRONG_THRESHOLD) {
-        toastMsg =
-          prevLevel > progress.level
-            ? `"${word.word}" 집중 암기 지정 (Lv.${prevLevel}→${progress.level})`
-            : `"${word.word}" 집중 암기 지정 · ${HARD_REINSERT_MIN}~${HARD_REINSERT_MAX}장 뒤`;
-      } else if (prevLevel > progress.level) {
-        toastMsg = `"${word.word}" 애매함 (Lv.${prevLevel}→${progress.level}) · ${HARD_REINSERT_MIN}~${HARD_REINSERT_MAX}장 뒤`;
-      } else {
-        toastMsg = `"${word.word}" 애매함 (${progress.wrongCount}회) · ${HARD_REINSERT_MIN}~${HARD_REINSERT_MAX}장 뒤`;
-      }
     } else if (rating === 3) {
       // 3: 알겠음 -> 단계별 승급 + 단기 검증(Lv.0->1) / 미래 예약(Lv.1->2) / 졸업(Lv.2->3) (집중 암기도 동일 알고리즘)
-      const wasFocus = isFocusMemorizeProgress(progress);
       progress.sessionWrongStreak = 0;
       progress.leechUntil = null;
 
@@ -2586,28 +2576,21 @@
         // Lv.2 -> Lv.3 마스터 졸업
         progress.dueStep = null;
         session.passedInStream.add(word.id);
-        toastMsg = wasFocus
-          ? `"${word.word}" 집중 암기 해제 · 마스터 달성! (Lv.3)`
-          : `"${word.word}" 마스터 달성! (Lv.3)`;
-        toastVariant = "success";
       } else if (prevLevel === 1 && progress.level === 2) {
         // 2회 통과 (Lv.1 -> Lv.2): 미래 100~220장 뒤 예약 (잔여 220 미만 시 35~100% 동적 축소)
         const remainingUnmastered = getDeckRemainingUnmasteredCount(word.deckKey);
         const futureDelay = computeLv2FutureDelay(remainingUnmastered);
         progress.dueStep = currentDeckStep + futureDelay;
         session.passedInStream.add(word.id);
-        toastMsg = `"${word.word}" Lv.2 승급 · 약 ${futureDelay}장 뒤 졸업 심사`;
       } else if (prevLevel === 0 && progress.level === 1) {
         // 1회 통과 (Lv.0 -> Lv.1): 미래 40~80장 뒤 예약 (잔여 80 미만 시 25~60% 동적 축소)
         const remainingUnmastered = getDeckRemainingUnmasteredCount(word.deckKey);
         const futureDelay = computeLv1FutureDelay(remainingUnmastered);
         progress.dueStep = currentDeckStep + futureDelay;
         session.passedInStream.add(word.id);
-        toastMsg = `"${word.word}" Lv.1 승급 · 약 ${futureDelay}장 뒤 1차 복습`;
       } else {
         progress.dueStep = null;
         session.passedInStream.add(word.id);
-        toastMsg = `"${word.word}" 통과! 숙련도 Lv.${progress.level}/${MAX_LEVEL}`;
       }
     }
 
@@ -2616,72 +2599,18 @@
     if (rating === 3) {
       triggerPaceBump();
     }
-    if (toastMsg) {
-      showToast(toastMsg, toastVariant);
-    }
 
     const flyDirection =
       options.flyDirection ||
       (rating === 1 ? "down" : rating === 2 ? "left" : "right");
 
-    // 모름(1) · 애매함(2) 선택 시 바로 넘어가지 않고 카드 뒷면(뜻·예문)을 보여준 뒤 터치하면 이동
-    if (rating === 1 || rating === 2) {
-      const isFocusWord = isFocusMemorizeProgress(progress);
-      if (dom.cardLeechBadge) {
-        dom.cardLeechBadge.hidden = !isFocusWord;
-      }
-      if (dom.cardBackLeechBadge) {
-        dom.cardBackLeechBadge.hidden = !isFocusWord;
-      }
-      if (dom.cardWrongBadge) {
-        dom.cardWrongBadge.textContent = `오답 ${progress.wrongCount}회`;
-        dom.cardWrongBadge.classList.toggle(
-          "has-wrong",
-          progress.wrongCount > 0,
-        );
-      }
-      renderLevelDots(dom.cardLevelDots, progress.level);
-      if (dom.cardLastStudied) {
-        dom.cardLastStudied.textContent = formatLastStudied(
-          progress.lastStudied,
-        );
-      }
-
-      clearSwipeClasses();
-      session.isFlipped = true;
-      dom.flashcard.classList.add("is-flipped");
-      dom.flashcard.setAttribute("aria-pressed", "true");
-
-      session.pendingAdvance = {
-        wordId: word.id,
-        rating,
-        flyDirection,
-        createdAt: performance.now(),
-      };
-      dom.flashcard.classList.add(
-        "is-awaiting-next",
-        rating === 1 ? "awaiting-again" : "awaiting-hard",
-      );
-      if (dom.controlBar) {
-        dom.controlBar.classList.add("is-awaiting-next");
-      }
-      return;
-    }
-
-    // 알겠음(3)은 즉시 오른쪽으로 넘기며 다음 카드로 진행
     advanceAfterRating(word.id, rating, flyDirection);
   }
 
   function navigateCard(delta) {
     if (session.isAnimating || session.queue.length === 0) return;
 
-    if (session.pendingAdvance) {
-      if (delta > 0) {
-        commitPendingAdvance();
-        return;
-      }
-      clearPendingAdvance();
-    }
+    clearPendingAdvance();
 
     const len = session.queue.length;
     session.currentIndex = (session.currentIndex + delta + len) % len;
@@ -3922,6 +3851,21 @@
       return;
     }
 
+    // 모름/애매함 뒷면 확인 중에는 오른쪽 스와이프(알겠음)를 저항감 있게 차단
+    if (session.pendingAdvance && dx > 0) {
+      const resistedX = clamp(dx * 0.14, 0, 18);
+      dom.flashcard.style.setProperty("--swipe-x", `${resistedX.toFixed(1)}px`);
+      dom.flashcard.style.setProperty("--swipe-y", "0px");
+      dom.flashcard.style.setProperty("--swipe-rot", "0deg");
+      dom.flashcard.style.setProperty("--swipe-tint", "0");
+      dom.flashcard.classList.remove(
+        "swiping-left",
+        "swiping-right",
+        "swiping-down",
+      );
+      return;
+    }
+
     const threshold = getSwipeThreshold();
     const progress = clamp(Math.abs(dx) / threshold, 0, 1);
     const rotation = clamp(dx * 0.055, -16, 16);
@@ -3972,9 +3916,6 @@
 
   function onCardPointerMove(e) {
     if (!swipe.isDown || e.pointerId !== swipe.pointerId) return;
-
-    // 모름/애매함 뒷면 확인 대기 중에는 스와이프 드래그 대신 터치로 다음 카드 이동
-    if (session.pendingAdvance) return;
 
     swipe.lastX = e.clientX;
     swipe.lastY = e.clientY;
@@ -4055,15 +3996,8 @@
     swipe.isDragging = false;
     swipe.axis = null;
 
-    if (session.pendingAdvance) {
-      if (performance.now() - session.pendingAdvance.createdAt >= 180) {
-        commitPendingAdvance();
-      }
-      return;
-    }
-
     if (!wasDragging) {
-      // Short tap -> flip card
+      // Short tap -> flip card (뒷면 확인 중에도 계속 앞/뒤 뒤집기 가능)
       flipCard();
       return;
     }
@@ -4074,7 +4008,7 @@
       const velocityY = downY / elapsed;
       const isFlick = downY >= 42 && velocityY >= 0.5;
       if (downY >= threshold || isFlick) {
-        // Swipe Down -> 1: 모름 (뒷면 확인 후 터치로 이동)
+        // Swipe Down -> 1: 모름
         rateCurrentCard(1, { flyDirection: "down" });
       } else {
         clearSwipeClasses();
@@ -4089,11 +4023,13 @@
 
     if (passed) {
       if (dx < 0) {
-        // Swipe Left -> 2: 애매함 (뒷면 확인 후 터치로 이동)
+        // Swipe Left -> 2: 애매함
         rateCurrentCard(2, { flyDirection: "left" });
-      } else {
-        // Swipe Right -> 3: 알겠음
+      } else if (!session.pendingAdvance) {
+        // Swipe Right -> 3: 알겠음 (모름/애매함 확인 중에는 차단)
         rateCurrentCard(3, { flyDirection: "right" });
+      } else {
+        clearSwipeClasses();
       }
     } else {
       // Spring back cleanly to center
@@ -4146,17 +4082,13 @@
 
     if (e.code === "Space" || key === " ") {
       e.preventDefault();
-      if (session.pendingAdvance) {
-        commitPendingAdvance();
-      } else {
-        flipCard();
-      }
+      flipCard();
       return;
     }
 
     if (key === "1" || key === "2" || key === "3") {
       e.preventDefault();
-      if (session.pendingAdvance) return;
+      if (session.pendingAdvance && key === "3") return;
       const targetBtn = dom.ratingButtons.find(
         (btn) => btn.dataset.rating === key,
       );

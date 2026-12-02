@@ -2096,10 +2096,10 @@ kbd {
   display: inline-flex;
 }
 
-.control-bar.is-awaiting-next .rating-grid {
-  opacity: 0.42;
+.control-bar.is-awaiting-next .rating-good {
+  opacity: 0.34;
   pointer-events: none;
-  transition: opacity var(--duration-fast) var(--ease-standard);
+  filter: grayscale(0.35);
 }
 
 @media (max-width: 720px), (hover: none) and (pointer: coarse) {
