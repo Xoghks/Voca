@@ -589,6 +589,7 @@
     passedInStream: new Set(),
     isFlipped: false,
     isAnimating: false,
+    pendingAdvance: null, // { wordId, rating, flyDirection, createdAt } (모름/애매함 후 뒷면 확인 대기)
     isMobileLayout: false,
     isMenuOpen: false,
     menuView: "main", // 'main' | 'cloud' (모바일 메뉴 하위 페이지)
@@ -1351,11 +1352,26 @@
     }
   }
 
+  function clearPendingAdvance() {
+    session.pendingAdvance = null;
+    if (dom.flashcard) {
+      dom.flashcard.classList.remove(
+        "is-awaiting-next",
+        "awaiting-again",
+        "awaiting-hard",
+      );
+    }
+    if (dom.controlBar) {
+      dom.controlBar.classList.remove("is-awaiting-next");
+    }
+  }
+
   function cancelPendingFlyOut() {
     if (session.flyOutTimer) {
       clearTimeout(session.flyOutTimer);
       session.flyOutTimer = null;
     }
+    clearPendingAdvance();
     session.isAnimating = false;
   }
 
@@ -1517,6 +1533,7 @@
 
     session.queue = shuffled;
     session.currentIndex = 0;
+    clearPendingAdvance();
     resetCardFlipInstant();
     renderCurrentCard({ animateEnter: true });
     closeMobileMenu();
@@ -2016,8 +2033,10 @@
       "is-dragging",
       "swiping-left",
       "swiping-right",
+      "swiping-down",
       "fly-out-left",
       "fly-out-right",
+      "fly-out-down",
     );
     dom.flashcard.style.removeProperty("--swipe-x");
     dom.flashcard.style.removeProperty("--swipe-y");
@@ -2400,20 +2419,102 @@
      ======================================================================== */
   function flipCard() {
     if (session.isAnimating || session.queue.length === 0) return;
+    if (session.pendingAdvance) {
+      commitPendingAdvance();
+      return;
+    }
     session.isFlipped = !session.isFlipped;
     dom.flashcard.classList.toggle("is-flipped", session.isFlipped);
     dom.flashcard.setAttribute("aria-pressed", String(session.isFlipped));
   }
 
+  function advanceAfterRating(wordId, rating, flyDirection) {
+    session.isAnimating = true;
+    dom.flashcard.classList.remove(
+      "is-dragging",
+      "swiping-left",
+      "swiping-right",
+      "swiping-down",
+    );
+    const flyClass =
+      flyDirection === "down"
+        ? "fly-out-down"
+        : flyDirection === "left"
+          ? "fly-out-left"
+          : "fly-out-right";
+    dom.flashcard.classList.add(flyClass);
+
+    session.flyOutTimer = setTimeout(() => {
+      session.flyOutTimer = null;
+      const idx = session.currentIndex;
+      const [ratedId] = session.queue.splice(idx, 1);
+      const targetId = ratedId !== undefined ? ratedId : wordId;
+
+      if (targetId !== undefined) {
+        if (rating === 1) {
+          // 모름: 횟수 제한 없이 5~12장 뒤로 계속 재삽입
+          const wrongOffset =
+            WRONG_REINSERT_MIN +
+            Math.floor(
+              Math.random() * (WRONG_REINSERT_MAX - WRONG_REINSERT_MIN + 1),
+            );
+          refillStreamIfNeeded(targetId, true, idx + wrongOffset);
+          const insertIdx = Math.min(idx + wrongOffset, session.queue.length);
+          session.queue.splice(insertIdx, 0, targetId);
+          if (session.queue.length > 1 && session.queue[idx] === targetId) {
+            session.currentIndex = 0;
+          } else {
+            session.currentIndex = idx >= session.queue.length ? 0 : idx;
+          }
+        } else if (rating === 2) {
+          // 애매함: 단계적 강등 후 20~30장 뒤로 재삽입
+          const hardOffset =
+            HARD_REINSERT_MIN +
+            Math.floor(
+              Math.random() * (HARD_REINSERT_MAX - HARD_REINSERT_MIN + 1),
+            );
+          refillStreamIfNeeded(targetId, true, idx + hardOffset);
+          const insertIdx = Math.min(idx + hardOffset, session.queue.length);
+          session.queue.splice(insertIdx, 0, targetId);
+          if (session.queue.length > 1 && session.queue[idx] === targetId) {
+            session.currentIndex = 0;
+          } else {
+            session.currentIndex = idx >= session.queue.length ? 0 : idx;
+          }
+        } else if (rating === 3) {
+          // Lv.1(40~80장 뒤) / Lv.2(100~220장 뒤) 미래 예약 또는 Lv.3 졸업: 큐에서 소거 후 잔여 5장 이하 시 보충
+          refillStreamIfNeeded(targetId, false);
+          session.currentIndex =
+            session.queue.length === 0
+              ? 0
+              : idx >= session.queue.length
+                ? 0
+                : idx;
+        }
+      }
+
+      clearSwipeClasses();
+      resetCardFlipInstant();
+      session.isAnimating = false;
+      renderAll({ animateEnter: true });
+    }, FLY_OUT_DURATION_MS);
+  }
+
+  function commitPendingAdvance() {
+    if (!session.pendingAdvance || session.isAnimating) return;
+    const { wordId, rating, flyDirection } = session.pendingAdvance;
+    clearPendingAdvance();
+    advanceAfterRating(wordId, rating, flyDirection);
+  }
+
   function rateCurrentCard(ratingLevel, options = {}) {
-    if (session.isAnimating) return;
+    if (session.isAnimating || session.pendingAdvance) return;
     const word = getCurrentWord();
     if (!word) return;
 
     const rating = Number(ratingLevel);
     if (![1, 2, 3].includes(rating)) return;
 
-    session.isAnimating = true;
     const progress = getWordProgress(word.id);
     const now = Date.now();
     const prevLevel = progress.level;
@@ -2519,75 +2620,68 @@
       showToast(toastMsg, toastVariant);
     }
 
-    // Trigger directional fly-out animation
     const flyDirection =
-      options.flyDirection || (rating <= 2 ? "left" : "right");
-    dom.flashcard.classList.remove(
-      "is-dragging",
-      "swiping-left",
-      "swiping-right",
-    );
-    dom.flashcard.classList.add(
-      flyDirection === "left" ? "fly-out-left" : "fly-out-right",
-    );
+      options.flyDirection ||
+      (rating === 1 ? "down" : rating === 2 ? "left" : "right");
 
-    session.flyOutTimer = setTimeout(() => {
-      session.flyOutTimer = null;
-      const idx = session.currentIndex;
-      const [ratedId] = session.queue.splice(idx, 1);
-
-      if (ratedId !== undefined) {
-        if (rating === 1) {
-          // 모름: 횟수 제한 없이 5~12장 뒤로 계속 재삽입
-          const wrongOffset =
-            WRONG_REINSERT_MIN +
-            Math.floor(
-              Math.random() * (WRONG_REINSERT_MAX - WRONG_REINSERT_MIN + 1),
-            );
-          refillStreamIfNeeded(ratedId, true, idx + wrongOffset);
-          const insertIdx = Math.min(idx + wrongOffset, session.queue.length);
-          session.queue.splice(insertIdx, 0, ratedId);
-          if (session.queue.length > 1 && session.queue[idx] === ratedId) {
-            session.currentIndex = 0;
-          } else {
-            session.currentIndex = idx >= session.queue.length ? 0 : idx;
-          }
-        } else if (rating === 2) {
-          // 애매함: 단계적 강등 후 20~30장 뒤로 재삽입
-          const hardOffset =
-            HARD_REINSERT_MIN +
-            Math.floor(
-              Math.random() * (HARD_REINSERT_MAX - HARD_REINSERT_MIN + 1),
-            );
-          refillStreamIfNeeded(ratedId, true, idx + hardOffset);
-          const insertIdx = Math.min(idx + hardOffset, session.queue.length);
-          session.queue.splice(insertIdx, 0, ratedId);
-          if (session.queue.length > 1 && session.queue[idx] === ratedId) {
-            session.currentIndex = 0;
-          } else {
-            session.currentIndex = idx >= session.queue.length ? 0 : idx;
-          }
-        } else if (rating === 3) {
-          // Lv.1(40~80장 뒤) / Lv.2(100~220장 뒤) 미래 예약 또는 Lv.3 졸업: 큐에서 소거 후 잔여 5장 이하 시 보충
-          refillStreamIfNeeded(ratedId, false);
-          session.currentIndex =
-            session.queue.length === 0
-              ? 0
-              : idx >= session.queue.length
-                ? 0
-                : idx;
-        }
+    // 모름(1) · 애매함(2) 선택 시 바로 넘어가지 않고 카드 뒷면(뜻·예문)을 보여준 뒤 터치하면 이동
+    if (rating === 1 || rating === 2) {
+      const isFocusWord = isFocusMemorizeProgress(progress);
+      if (dom.cardLeechBadge) {
+        dom.cardLeechBadge.hidden = !isFocusWord;
+      }
+      if (dom.cardBackLeechBadge) {
+        dom.cardBackLeechBadge.hidden = !isFocusWord;
+      }
+      if (dom.cardWrongBadge) {
+        dom.cardWrongBadge.textContent = `오답 ${progress.wrongCount}회`;
+        dom.cardWrongBadge.classList.toggle(
+          "has-wrong",
+          progress.wrongCount > 0,
+        );
+      }
+      renderLevelDots(dom.cardLevelDots, progress.level);
+      if (dom.cardLastStudied) {
+        dom.cardLastStudied.textContent = formatLastStudied(
+          progress.lastStudied,
+        );
       }
 
       clearSwipeClasses();
-      resetCardFlipInstant();
-      session.isAnimating = false;
-      renderAll({ animateEnter: true });
-    }, FLY_OUT_DURATION_MS);
+      session.isFlipped = true;
+      dom.flashcard.classList.add("is-flipped");
+      dom.flashcard.setAttribute("aria-pressed", "true");
+
+      session.pendingAdvance = {
+        wordId: word.id,
+        rating,
+        flyDirection,
+        createdAt: performance.now(),
+      };
+      dom.flashcard.classList.add(
+        "is-awaiting-next",
+        rating === 1 ? "awaiting-again" : "awaiting-hard",
+      );
+      if (dom.controlBar) {
+        dom.controlBar.classList.add("is-awaiting-next");
+      }
+      return;
+    }
+
+    // 알겠음(3)은 즉시 오른쪽으로 넘기며 다음 카드로 진행
+    advanceAfterRating(word.id, rating, flyDirection);
   }
 
   function navigateCard(delta) {
     if (session.isAnimating || session.queue.length === 0) return;
+
+    if (session.pendingAdvance) {
+      if (delta > 0) {
+        commitPendingAdvance();
+        return;
+      }
+      clearPendingAdvance();
+    }
 
     const len = session.queue.length;
     session.currentIndex = (session.currentIndex + delta + len) % len;
@@ -2607,6 +2701,7 @@
 
     // If user unbookmarks while inside the bookmarked-only stream, refresh queue
     if (session.streamFilter === "bookmarked" && !progress.bookmarked) {
+      clearPendingAdvance();
       session.queue = session.queue.filter((id) => id !== word.id);
       refillStreamIfNeeded(word.id, true);
       if (session.queue.length === 0) {
@@ -3769,6 +3864,7 @@
     isDown: false,
     isDragging: false,
     wasDragged: false,
+    axis: null, // 'x' | 'y'
     startX: 0,
     startY: 0,
     lastX: 0,
@@ -3786,12 +3882,46 @@
     return clamp(width * 0.26, 85, 130);
   }
 
+  function getVerticalSwipeThreshold() {
+    const height = dom.flashcard ? dom.flashcard.offsetHeight : 410;
+    return clamp(height * 0.22, 72, 115);
+  }
+
   function applySwipeFrame() {
     swipe.rafId = null;
     if (!swipe.isDragging) return;
 
     const dx = swipe.lastX - swipe.startX;
     const dy = swipe.lastY - swipe.startY;
+
+    if (swipe.axis === "y") {
+      const downY = Math.max(0, dy);
+      const threshold = getVerticalSwipeThreshold();
+      const progress = clamp(downY / threshold, 0, 1);
+      const dampedX = clamp(dx * 0.16, -24, 24);
+      const rotation = clamp(dx * 0.02, -5, 5);
+
+      dom.flashcard.style.setProperty("--swipe-x", `${dampedX.toFixed(1)}px`);
+      dom.flashcard.style.setProperty("--swipe-y", `${downY.toFixed(1)}px`);
+      dom.flashcard.style.setProperty(
+        "--swipe-rot",
+        `${rotation.toFixed(2)}deg`,
+      );
+      dom.flashcard.style.setProperty("--swipe-tint", progress.toFixed(3));
+
+      if (downY > 8) {
+        dom.flashcard.classList.add("swiping-down");
+        dom.flashcard.classList.remove("swiping-left", "swiping-right");
+      } else {
+        dom.flashcard.classList.remove(
+          "swiping-left",
+          "swiping-right",
+          "swiping-down",
+        );
+      }
+      return;
+    }
+
     const threshold = getSwipeThreshold();
     const progress = clamp(Math.abs(dx) / threshold, 0, 1);
     const rotation = clamp(dx * 0.055, -16, 16);
@@ -3804,12 +3934,16 @@
 
     if (dx < -8) {
       dom.flashcard.classList.add("swiping-left");
-      dom.flashcard.classList.remove("swiping-right");
+      dom.flashcard.classList.remove("swiping-right", "swiping-down");
     } else if (dx > 8) {
       dom.flashcard.classList.add("swiping-right");
-      dom.flashcard.classList.remove("swiping-left");
+      dom.flashcard.classList.remove("swiping-left", "swiping-down");
     } else {
-      dom.flashcard.classList.remove("swiping-left", "swiping-right");
+      dom.flashcard.classList.remove(
+        "swiping-left",
+        "swiping-right",
+        "swiping-down",
+      );
     }
   }
 
@@ -3822,6 +3956,7 @@
     swipe.isDown = true;
     swipe.isDragging = false;
     swipe.wasDragged = false;
+    swipe.axis = null;
     swipe.startX = e.clientX;
     swipe.startY = e.clientY;
     swipe.lastX = e.clientX;
@@ -3838,22 +3973,28 @@
   function onCardPointerMove(e) {
     if (!swipe.isDown || e.pointerId !== swipe.pointerId) return;
 
+    // 모름/애매함 뒷면 확인 대기 중에는 스와이프 드래그 대신 터치로 다음 카드 이동
+    if (session.pendingAdvance) return;
+
     swipe.lastX = e.clientX;
     swipe.lastY = e.clientY;
     const dx = swipe.lastX - swipe.startX;
     const dy = swipe.lastY - swipe.startY;
 
     if (!swipe.isDragging) {
-      // Allow vertical scroll on touch if vertical movement clearly dominates
-      if (Math.abs(dy) > 14 && Math.abs(dy) > Math.abs(dx) * 1.25) {
-        cancelSwipeTracking();
-        return;
-      }
-
       if (Math.abs(dx) > 8 && Math.abs(dx) >= Math.abs(dy)) {
+        swipe.axis = "x";
         swipe.isDragging = true;
         swipe.wasDragged = true;
         dom.flashcard.classList.add("is-dragging");
+      } else if (dy > 10 && dy > Math.abs(dx) * 1.15) {
+        swipe.axis = "y";
+        swipe.isDragging = true;
+        swipe.wasDragged = true;
+        dom.flashcard.classList.add("is-dragging");
+      } else if (dy < -16 && Math.abs(dy) > Math.abs(dx) * 1.25) {
+        cancelSwipeTracking();
+        return;
       } else {
         return;
       }
@@ -3883,6 +4024,7 @@
     swipe.pointerId = null;
     swipe.isDown = false;
     swipe.isDragging = false;
+    swipe.axis = null;
     clearSwipeClasses();
   }
 
@@ -3890,9 +4032,10 @@
     if (!swipe.isDown || e.pointerId !== swipe.pointerId) return;
 
     const dx = e.clientX - swipe.startX;
+    const dy = e.clientY - swipe.startY;
     const elapsed = Math.max(1, performance.now() - swipe.startTime);
-    const velocity = Math.abs(dx) / elapsed; // px per ms
     const wasDragging = swipe.isDragging;
+    const lockedAxis = swipe.axis;
 
     if (swipe.rafId) {
       cancelAnimationFrame(swipe.rafId);
@@ -3910,6 +4053,14 @@
     swipe.pointerId = null;
     swipe.isDown = false;
     swipe.isDragging = false;
+    swipe.axis = null;
+
+    if (session.pendingAdvance) {
+      if (performance.now() - session.pendingAdvance.createdAt >= 180) {
+        commitPendingAdvance();
+      }
+      return;
+    }
 
     if (!wasDragging) {
       // Short tap -> flip card
@@ -3917,14 +4068,29 @@
       return;
     }
 
+    if (lockedAxis === "y") {
+      const downY = Math.max(0, dy);
+      const threshold = getVerticalSwipeThreshold();
+      const velocityY = downY / elapsed;
+      const isFlick = downY >= 42 && velocityY >= 0.5;
+      if (downY >= threshold || isFlick) {
+        // Swipe Down -> 1: 모름 (뒷면 확인 후 터치로 이동)
+        rateCurrentCard(1, { flyDirection: "down" });
+      } else {
+        clearSwipeClasses();
+      }
+      return;
+    }
+
+    const velocityX = Math.abs(dx) / elapsed; // px per ms
     const threshold = getSwipeThreshold();
-    const isFlick = Math.abs(dx) >= 48 && velocity >= 0.55;
+    const isFlick = Math.abs(dx) >= 48 && velocityX >= 0.55;
     const passed = Math.abs(dx) >= threshold || isFlick;
 
     if (passed) {
       if (dx < 0) {
-        // Swipe Left -> 1: 모름
-        rateCurrentCard(1, { flyDirection: "left" });
+        // Swipe Left -> 2: 애매함 (뒷면 확인 후 터치로 이동)
+        rateCurrentCard(2, { flyDirection: "left" });
       } else {
         // Swipe Right -> 3: 알겠음
         rateCurrentCard(3, { flyDirection: "right" });
@@ -3980,12 +4146,17 @@
 
     if (e.code === "Space" || key === " ") {
       e.preventDefault();
-      flipCard();
+      if (session.pendingAdvance) {
+        commitPendingAdvance();
+      } else {
+        flipCard();
+      }
       return;
     }
 
     if (key === "1" || key === "2" || key === "3") {
       e.preventDefault();
+      if (session.pendingAdvance) return;
       const targetBtn = dom.ratingButtons.find(
         (btn) => btn.dataset.rating === key,
       );

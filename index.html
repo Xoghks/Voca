@@ -23,7 +23,7 @@
     <link rel="icon" type="image/png" sizes="512x512" href="./icon-512.png" />
     <link rel="apple-touch-icon" sizes="192x192" href="./icon-192.png" />
     <link rel="apple-touch-icon" sizes="512x512" href="./icon-512.png" />
-    <link rel="stylesheet" href="style.css?v=19" />
+    <link rel="stylesheet" href="style.css?v=20" />
     <link rel="manifest" href="./manifest.json" />
   </head>
   <body>
@@ -618,7 +618,8 @@
         </div>
 
         <p class="menu-gesture-tip">
-          스와이프: 왼쪽 <strong>모름</strong> · 오른쪽 <strong>알겠음</strong>
+          스와이프: 왼쪽 <strong>애매함</strong> · 아래 <strong>모름</strong> ·
+          오른쪽 <strong>알겠음</strong>
         </p>
       </div>
     </aside>
@@ -955,7 +956,7 @@
                     >카드를 탭하거나 <kbd>Space</kbd> 로 뜻 확인</span
                   >
                   <span class="hint-mobile"
-                    >탭해서 뜻 확인 · 좌우 스와이프</span
+                    >탭해서 뜻 확인 · 좌/하/우 스와이프</span
                   >
                 </div>
               </div>
@@ -1034,8 +1035,9 @@
                     평가</span
                   >
                   <span class="hint-mobile"
-                    >아래 버튼 또는 좌우 스와이프 평가</span
+                    >아래 버튼 또는 좌/하/우 스와이프 평가</span
                   >
+                  <span class="hint-next">터치하여 다음 단어로 넘어가기</span>
                 </div>
               </div>
             </div>
@@ -1220,15 +1222,15 @@
       아래에 <script src="./data/새파일.js" defer></script> 한 줄만 추가하세요.
       ========================================================================
     -->
-    <script src="./data/toeic.js?v=19" defer></script>
-    <script src="./data/toefl.js?v=19" defer></script>
-    <script src="./data/verbs.js?v=19" defer></script>
-    <script src="./data/suneung.js?v=19" defer></script>
+    <script src="./data/toeic.js?v=20" defer></script>
+    <script src="./data/toefl.js?v=20" defer></script>
+    <script src="./data/verbs.js?v=20" defer></script>
+    <script src="./data/suneung.js?v=20" defer></script>
 
     <!-- Supabase JS v2 SDK (클라우드 실시간 동기화 — 오프라인 시에도 안전하게 무시됨) -->
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
 
     <!-- 메인 앱 컨트롤러 (window.VOCAB_DECKS 를 자동 인식) -->
-    <script src="app.js?v=19" defer></script>
+    <script src="app.js?v=20" defer></script>
   </body>
 </html>

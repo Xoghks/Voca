@@ -1556,7 +1556,7 @@ kbd {
     transform 0.48s var(--ease-apple),
     opacity 0.32s var(--ease-standard);
   will-change: transform, opacity;
-  touch-action: pan-y;
+  touch-action: none;
   user-select: none;
   -webkit-user-select: none;
 }
@@ -1620,7 +1620,7 @@ kbd {
     border-color var(--duration-base) var(--ease-standard);
 }
 
-/* Red / Green Swipe Tint Overlay on both card faces */
+/* Orange (Left: 애매함) / Red (Down: 모름) / Green (Right: 알겠음) Swipe Tint */
 .flashcard-face::after {
   content: "";
   position: absolute;
@@ -1642,11 +1642,27 @@ kbd {
 .flashcard.swiping-left .flashcard-face::after {
   background: radial-gradient(
     circle at 20% 50%,
+    rgba(255, 149, 0, 0.24) 0%,
+    rgba(255, 149, 0, 0.08) 65%,
+    transparent 100%
+  );
+  box-shadow: inset 0 0 0 2px rgba(255, 149, 0, 0.56);
+  opacity: var(--swipe-tint, 0.85);
+}
+
+.flashcard.swiping-down {
+  transform: translate3d(var(--swipe-x, 0px), var(--swipe-y, 38px), 0)
+    rotate(var(--swipe-rot, 0deg));
+}
+
+.flashcard.swiping-down .flashcard-face::after {
+  background: radial-gradient(
+    circle at 50% 82%,
     rgba(255, 59, 48, 0.24) 0%,
     rgba(255, 59, 48, 0.08) 65%,
     transparent 100%
   );
-  box-shadow: inset 0 0 0 2px rgba(255, 59, 48, 0.52);
+  box-shadow: inset 0 0 0 2px rgba(255, 59, 48, 0.54);
   opacity: var(--swipe-tint, 0.85);
 }
 
@@ -1676,6 +1692,21 @@ kbd {
 }
 
 .flashcard.fly-out-left .flashcard-face::after {
+  background: rgba(255, 149, 0, 0.22);
+  box-shadow: inset 0 0 0 2px rgba(255, 149, 0, 0.65);
+  opacity: 1;
+}
+
+.flashcard.fly-out-down {
+  transform: translate3d(0, 120%, 0) scale(0.92) !important;
+  opacity: 0;
+  transition:
+    transform 0.4s var(--ease-apple),
+    opacity 0.28s ease;
+  pointer-events: none;
+}
+
+.flashcard.fly-out-down .flashcard-face::after {
   background: rgba(255, 59, 48, 0.22);
   box-shadow: inset 0 0 0 2px rgba(255, 59, 48, 0.65);
   opacity: 1;
@@ -1694,6 +1725,15 @@ kbd {
   background: rgba(52, 199, 89, 0.22);
   box-shadow: inset 0 0 0 2px rgba(52, 199, 89, 0.65);
   opacity: 1;
+}
+
+/* Review-after-wrong state (show back face, tap to advance) */
+.flashcard.is-awaiting-next.awaiting-again .flashcard-back {
+  border-color: rgba(255, 59, 48, 0.36);
+}
+
+.flashcard.is-awaiting-next.awaiting-hard .flashcard-back {
+  border-color: rgba(255, 149, 0, 0.38);
 }
 
 .flashcard-front {
@@ -2021,6 +2061,45 @@ kbd {
   justify-content: center;
   gap: 5px;
   white-space: nowrap;
+}
+
+.card-bottom-hint .hint-next {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 14px;
+  border-radius: var(--radius-pill);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  background: var(--accent-blue-soft);
+  color: var(--accent-blue);
+  white-space: nowrap;
+}
+
+.flashcard.is-awaiting-next.awaiting-again .card-bottom-hint .hint-next {
+  background: var(--accent-red-soft);
+  color: var(--accent-red);
+}
+
+.flashcard.is-awaiting-next.awaiting-hard .card-bottom-hint .hint-next {
+  background: var(--accent-orange-soft);
+  color: var(--accent-orange);
+}
+
+.flashcard.is-awaiting-next .card-bottom-hint .hint-desktop,
+.flashcard.is-awaiting-next .card-bottom-hint .hint-mobile {
+  display: none !important;
+}
+
+.flashcard.is-awaiting-next .card-bottom-hint .hint-next {
+  display: inline-flex;
+}
+
+.control-bar.is-awaiting-next .rating-grid {
+  opacity: 0.42;
+  pointer-events: none;
+  transition: opacity var(--duration-fast) var(--ease-standard);
 }
 
 @media (max-width: 720px), (hover: none) and (pointer: coarse) {
@@ -3435,6 +3514,10 @@ kbd {
 
   .card-bottom-hint {
     display: none;
+  }
+
+  .flashcard.is-awaiting-next .card-bottom-hint {
+    display: flex;
   }
 
   .control-bar {
