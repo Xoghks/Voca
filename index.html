@@ -1,0 +1,1238 @@
+<!doctype html>
+<!--
+  ==========================================================================
+  [새 단어장 추가 가이드 — 2단계]
+  1. data/toeic.js 파일을 복사해 data/새파일.js (예: data/gre.js) 를 만들고,
+     key / title / words 내용을 수정합니다. (id 는 1, 2, 3... 부터 자유롭게 작성)
+  2. 이 파일 맨 아래 [단어장 데이터 플러그인] 영역에 <script> 한 줄만 추가합니다.
+     예) <script src="./data/gre.js" defer></script>
+     → app.js 수정 없이 단어장 메뉴·통계·학습 스트림·오답노트에 자동 연동됩니다.
+  ==========================================================================
+-->
+<html lang="ko" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#F2F2F7" />
+    <title>Lexicon — 영단어 암기</title>
+    <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="./icon-512.png" />
+    <link rel="apple-touch-icon" sizes="192x192" href="./icon-192.png" />
+    <link rel="apple-touch-icon" sizes="512x512" href="./icon-512.png" />
+    <link rel="stylesheet" href="style.css?v=21" />
+    <link rel="manifest" href="./manifest.json" />
+  </head>
+  <body>
+    <script>
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.register("./sw.js", {
+          updateViaCache: "none",
+        });
+      }
+    </script>
+    <!-- 1. 상단 글래스모피즘 헤더 -->
+    <header class="app-header" role="banner">
+      <div class="header-inner">
+        <div class="brand">
+          <span class="brand-icon" aria-hidden="true">
+            <svg
+              viewBox="0 0 64 64"
+              width="36"
+              height="36"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <defs>
+                <radialGradient
+                  id="lexiconBgGlow"
+                  cx="50%"
+                  cy="40%"
+                  r="56%"
+                >
+                  <stop offset="0%" stop-color="#192234" />
+                  <stop offset="55%" stop-color="#131b2b" />
+                  <stop offset="100%" stop-color="#111827" />
+                </radialGradient>
+                <linearGradient
+                  id="lexiconSilverGrad"
+                  x1="18%"
+                  y1="14%"
+                  x2="84%"
+                  y2="86%"
+                >
+                  <stop offset="0%" stop-color="#FFFFFF" />
+                  <stop offset="25%" stop-color="#EAEEF3" />
+                  <stop offset="52%" stop-color="#C0C7D1" />
+                  <stop offset="78%" stop-color="#E6EAF0" />
+                  <stop offset="100%" stop-color="#98A1AE" />
+                </linearGradient>
+                <linearGradient
+                  id="lexiconRimGrad"
+                  x1="15%"
+                  y1="10%"
+                  x2="85%"
+                  y2="90%"
+                >
+                  <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.6" />
+                  <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.08" />
+                </linearGradient>
+              </defs>
+              <rect width="64" height="64" fill="#111827" />
+              <rect width="64" height="64" fill="url(#lexiconBgGlow)" />
+              <path
+                d="M15.36 51.01 L15.36 50.33 C17.26 50.33 18.72 49.8 19.75 48.73 C20.33 48.13 20.73 47.36 20.95 46.44 C21.16 45.51 21.27 44.09 21.27 42.17 L21.27 21.44 C21.27 19.45 21.15 17.99 20.92 17.04 C20.68 16.09 20.25 15.32 19.61 14.72 C19.08 14.23 18.5 13.87 17.85 13.65 C17.2 13.42 16.37 13.29 15.36 13.26 L15.36 12.61 L33.34 12.61 L33.34 13.26 C32.31 13.31 31.46 13.45 30.81 13.68 C30.15 13.9 29.57 14.26 29.06 14.75 C28.42 15.36 27.99 16.14 27.77 17.08 C27.54 18.02 27.43 19.47 27.43 21.44 L27.43 37.67 C27.43 40.17 27.5 42.02 27.63 43.24 C27.76 44.46 28.01 45.46 28.39 46.23 C29.04 47.58 30.02 48.57 31.31 49.19 C32.61 49.82 34.32 50.14 36.46 50.14 C38.69 50.14 40.57 49.84 42.1 49.25 C43.63 48.66 44.88 47.74 45.86 46.51 C46.51 45.66 47.05 44.71 47.47 43.64 C47.9 42.57 48.29 41.16 48.64 39.42 L49.32 39.47 L48.95 51.01 Z"
+                transform="translate(0 1.2)"
+                fill="#04070F"
+                fill-opacity="0.42"
+              />
+              <path
+                d="M15.36 51.01 L15.36 50.33 C17.26 50.33 18.72 49.8 19.75 48.73 C20.33 48.13 20.73 47.36 20.95 46.44 C21.16 45.51 21.27 44.09 21.27 42.17 L21.27 21.44 C21.27 19.45 21.15 17.99 20.92 17.04 C20.68 16.09 20.25 15.32 19.61 14.72 C19.08 14.23 18.5 13.87 17.85 13.65 C17.2 13.42 16.37 13.29 15.36 13.26 L15.36 12.61 L33.34 12.61 L33.34 13.26 C32.31 13.31 31.46 13.45 30.81 13.68 C30.15 13.9 29.57 14.26 29.06 14.75 C28.42 15.36 27.99 16.14 27.77 17.08 C27.54 18.02 27.43 19.47 27.43 21.44 L27.43 37.67 C27.43 40.17 27.5 42.02 27.63 43.24 C27.76 44.46 28.01 45.46 28.39 46.23 C29.04 47.58 30.02 48.57 31.31 49.19 C32.61 49.82 34.32 50.14 36.46 50.14 C38.69 50.14 40.57 49.84 42.1 49.25 C43.63 48.66 44.88 47.74 45.86 46.51 C46.51 45.66 47.05 44.71 47.47 43.64 C47.9 42.57 48.29 41.16 48.64 39.42 L49.32 39.47 L48.95 51.01 Z"
+                fill="url(#lexiconSilverGrad)"
+                stroke="url(#lexiconRimGrad)"
+                stroke-width="0.35"
+              />
+            </svg>
+          </span>
+          <div class="brand-text">
+            <h1 class="app-title">Lexicon</h1>
+            <span class="app-subtitle">Bridge Vocabulary</span>
+          </div>
+        </div>
+
+        <div class="header-actions" id="headerActions">
+          <button
+            type="button"
+            id="cloudMenuBtn"
+            class="icon-btn cloud-header-btn"
+            title="클라우드 계정 동기화"
+            aria-label="클라우드 계정 동기화 열기"
+            aria-expanded="false"
+            aria-controls="mobileMenu"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="17"
+              height="17"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" />
+            </svg>
+            <span
+              id="cloudHeaderStatusDot"
+              class="cloud-status-dot"
+              hidden
+              aria-hidden="true"
+            ></span>
+            <span id="cloudHeaderLabel" class="cloud-header-label"
+              >클라우드</span
+            >
+          </button>
+
+          <button
+            type="button"
+            id="exportBtn"
+            class="icon-btn"
+            title="학습 데이터 백업 (JSON 내보내기)"
+            aria-label="학습 데이터 백업"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="17 8 12 3 7 8" />
+              <line x1="12" y1="3" x2="12" y2="15" />
+            </svg>
+            <span class="header-action-label">백업</span>
+          </button>
+
+          <button
+            type="button"
+            id="importBtn"
+            class="icon-btn"
+            title="학습 데이터 복원 (JSON 불러오기)"
+            aria-label="학습 데이터 복원"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            <span class="header-action-label">복원</span>
+          </button>
+
+          <button
+            type="button"
+            id="themeToggleBtn"
+            class="icon-btn"
+            title="다크모드 전환"
+            aria-label="다크모드 전환"
+            aria-pressed="false"
+          >
+            <svg
+              class="icon-sun"
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <line x1="12" y1="2" x2="12" y2="4" />
+              <line x1="12" y1="20" x2="12" y2="22" />
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34" />
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07" />
+              <line x1="2" y1="12" x2="4" y2="12" />
+              <line x1="20" y1="12" x2="22" y2="12" />
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66" />
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93" />
+            </svg>
+            <svg
+              class="icon-moon"
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <span id="themeToggleLabel" class="header-action-label"
+              >다크 모드</span
+            >
+          </button>
+
+          <button
+            type="button"
+            id="resetAllDataBtn"
+            class="icon-btn icon-btn-danger"
+            title="전체 학습 데이터 초기화 (JSON 저장 기록 삭제)"
+            aria-label="전체 학습 데이터 초기화"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <polyline points="3 6 5 6 21 6" />
+              <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6" />
+              <path d="M10 11v6" />
+              <path d="M14 11v6" />
+              <path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2" />
+            </svg>
+            <span class="header-action-label">초기화</span>
+          </button>
+        </div>
+
+        <input
+          type="file"
+          id="importFileInput"
+          accept="application/json,.json"
+          hidden
+          aria-hidden="true"
+        />
+
+        <!-- 모바일 전용 컴팩트 상태 + 메뉴 트리거 -->
+        <div class="mobile-header-controls">
+          <button
+            type="button"
+            id="mobileStatusPill"
+            class="mobile-status-pill"
+            aria-label="현재 학습 진행률 및 필터 메뉴 열기"
+          >
+            <span
+              id="mobileFilterTag"
+              class="mobile-filter-tag"
+              hidden
+            ></span>
+            <span id="mobileProgressText" class="mobile-progress-text"
+              >오늘 +0</span
+            >
+          </button>
+
+          <button
+            type="button"
+            id="mobileMenuBtn"
+            class="mobile-menu-btn"
+            aria-expanded="false"
+            aria-controls="mobileMenu"
+            aria-label="통계 및 설정 메뉴 열기"
+          >
+            <svg
+              class="icon-menu"
+              viewBox="0 0 24 24"
+              width="16"
+              height="16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+            <svg
+              class="icon-close"
+              viewBox="0 0 24 24"
+              width="16"
+              height="16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.1"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+            <span id="mobileMenuBtnText" class="mobile-menu-btn-text"
+              >메뉴</span
+            >
+            <span
+              id="mobileMenuDot"
+              class="mobile-menu-dot"
+              hidden
+              aria-hidden="true"
+            ></span>
+          </button>
+        </div>
+      </div>
+      <!-- 모바일 전용 상단 초슬림 마스터 진행률 헤어라인 -->
+      <div class="header-mastery-track" aria-hidden="true">
+        <div id="headerMasteryBar" class="header-mastery-fill"></div>
+      </div>
+    </header>
+
+    <!-- 모바일 전용 펼침 메뉴 (통계 · 필터 · 설정) -->
+    <div
+      id="mobileMenuBackdrop"
+      class="mobile-menu-backdrop"
+      hidden
+      aria-hidden="true"
+    ></div>
+    <aside
+      id="mobileMenu"
+      class="mobile-menu"
+      role="dialog"
+      aria-modal="true"
+      aria-label="학습 현황 및 설정 메뉴"
+      hidden
+      aria-hidden="true"
+    >
+      <div class="mobile-menu-header">
+        <div class="mobile-menu-header-left">
+          <button
+            type="button"
+            id="mobileMenuBackBtn"
+            class="mobile-menu-back"
+            aria-label="이전 메뉴로 돌아가기"
+            hidden
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="16"
+              height="16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.3"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+            <span>뒤로</span>
+          </button>
+          <span id="mobileMenuTitle" class="mobile-menu-title"
+            >학습 현황 · 설정</span
+          >
+        </div>
+        <button
+          type="button"
+          id="mobileMenuCloseBtn"
+          class="mobile-menu-close"
+          aria-label="메뉴 닫기"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="mobile-menu-body">
+        <div class="menu-section menu-section-mobile-only">
+          <span class="menu-section-label">단어장 선택</span>
+          <div id="menuSlotDecks" class="menu-slot"></div>
+        </div>
+
+        <div class="menu-section menu-section-mobile-only">
+          <span class="menu-section-label">실시간 통계</span>
+          <div id="menuSlotStats" class="menu-slot"></div>
+        </div>
+
+        <div class="menu-section menu-section-mobile-only">
+          <span class="menu-section-label">학습 필터 · 덱</span>
+          <div id="menuSlotStudyControls" class="menu-slot menu-slot-controls"></div>
+          <div id="menuSlotStudyOrder" class="menu-slot"></div>
+        </div>
+
+        <div
+          id="mobileCloudEntrySection"
+          class="menu-section menu-section-mobile-only"
+        >
+          <span class="menu-section-label">계정 · 동기화</span>
+          <button
+            type="button"
+            id="mobileCloudEntryBtn"
+            class="cloud-entry-btn"
+            aria-label="클라우드 계정 동기화 열기"
+          >
+            <span class="cloud-entry-icon" aria-hidden="true">
+              <svg
+                viewBox="0 0 24 24"
+                width="17"
+                height="17"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" />
+              </svg>
+            </span>
+            <span class="cloud-entry-text">
+              <span class="cloud-entry-title">클라우드 동기화</span>
+              <span id="mobileCloudEntrySub" class="cloud-entry-sub"
+                >로그인 · 기기 간 동기화</span
+              >
+            </span>
+            <span id="mobileCloudEntryBadge" class="cloud-sync-badge">
+              <span class="cloud-badge-dot" aria-hidden="true"></span>
+              <span id="mobileCloudEntryBadgeText">로컬 저장</span>
+            </span>
+            <svg
+              class="cloud-entry-chevron"
+              viewBox="0 0 24 24"
+              width="15"
+              height="15"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </button>
+        </div>
+
+        <div id="cloudSyncSection" class="menu-section menu-section-cloud">
+          <div class="menu-section-head">
+            <span class="menu-section-label">동기화 상태</span>
+            <span id="cloudSyncBadge" class="cloud-sync-badge">
+              <span class="cloud-badge-dot" aria-hidden="true"></span>
+              <span id="cloudSyncBadgeText">로컬 저장</span>
+            </span>
+          </div>
+
+          <div class="cloud-sync-card">
+            <!-- 비로그인 상태: ID/PW 즉시 회원가입 · 로그인 -->
+            <form
+              id="cloudAuthLoggedOut"
+              class="cloud-auth-form"
+              novalidate
+            >
+              <div class="cloud-input-row">
+                <div class="cloud-input-wrap">
+                  <input
+                    type="text"
+                    id="cloudUsernameInput"
+                    class="cloud-input"
+                    placeholder="아이디"
+                    autocomplete="username"
+                    autocapitalize="none"
+                    autocorrect="off"
+                    spellcheck="false"
+                    maxlength="32"
+                    aria-label="클라우드 아이디"
+                  />
+                </div>
+                <div class="cloud-input-wrap">
+                  <input
+                    type="password"
+                    id="cloudPasswordInput"
+                    class="cloud-input"
+                    placeholder="비밀번호 (6자 이상)"
+                    autocomplete="current-password"
+                    minlength="6"
+                    aria-label="클라우드 비밀번호"
+                  />
+                </div>
+              </div>
+
+              <div class="cloud-btn-row">
+                <button
+                  type="submit"
+                  id="cloudLoginBtn"
+                  class="cloud-btn cloud-btn-primary"
+                >
+                  로그인
+                </button>
+                <button
+                  type="button"
+                  id="cloudSignupBtn"
+                  class="cloud-btn cloud-btn-secondary"
+                >
+                  회원가입
+                </button>
+              </div>
+
+              <p
+                id="cloudAuthMessage"
+                class="cloud-auth-message"
+                hidden
+                role="alert"
+              ></p>
+            </form>
+
+            <!-- 로그인 완료 상태: 계정 · 마지막 동기화 · 지금 동기화 · 로그아웃 -->
+            <div id="cloudAuthLoggedIn" class="cloud-account-box" hidden>
+              <div class="cloud-account-row">
+                <span id="cloudAvatar" class="cloud-avatar" aria-hidden="true"
+                  >L</span
+                >
+                <div class="cloud-account-meta">
+                  <strong id="cloudAccountName" class="cloud-account-name"
+                    >-</strong
+                  >
+                  <span id="cloudLastSyncText" class="cloud-last-sync"
+                    >마지막 동기화: 대기 중</span
+                  >
+                </div>
+              </div>
+
+              <div class="cloud-btn-row">
+                <button
+                  type="button"
+                  id="cloudSyncNowBtn"
+                  class="cloud-btn cloud-btn-primary"
+                >
+                  <svg
+                    class="cloud-sync-icon"
+                    viewBox="0 0 24 24"
+                    width="14"
+                    height="14"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.1"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <polyline points="23 4 23 10 17 10" />
+                    <polyline points="1 20 1 14 7 14" />
+                    <path
+                      d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"
+                    />
+                  </svg>
+                  <span>지금 동기화</span>
+                </button>
+                <button
+                  type="button"
+                  id="cloudLogoutBtn"
+                  class="cloud-btn cloud-btn-ghost"
+                >
+                  로그아웃
+                </button>
+              </div>
+
+              <p
+                id="cloudSyncedMessage"
+                class="cloud-auth-message"
+                hidden
+                role="status"
+              ></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-section menu-section-mobile-only">
+          <span class="menu-section-label">화면 · 데이터</span>
+          <div id="menuSlotAppActions" class="menu-slot menu-slot-actions"></div>
+        </div>
+
+        <p class="menu-gesture-tip">
+          스와이프: 왼쪽 <strong>애매함</strong> · 아래 <strong>모름</strong> ·
+          오른쪽 <strong>알겠음</strong>
+        </p>
+      </div>
+    </aside>
+
+    <main class="app-container">
+      <!-- 동적 단어장(Deck) 선택 바 (app.js 가 window.VOCAB_DECKS 로 자동 렌더링, 모바일에서는 메뉴 시트로 이동) -->
+      <nav
+        id="deckSelector"
+        class="deck-selector"
+        aria-label="단어장 선택"
+      ></nav>
+
+      <!-- 2. 실시간 미니 통계 위젯 -->
+      <section
+        id="statsWidget"
+        class="stats-widget"
+        aria-label="실시간 학습 통계"
+      >
+        <div class="stat-card">
+          <span class="stat-label">오늘 통과</span>
+          <div class="stat-value-row">
+            <strong id="statTodayCount" class="stat-value">+0</strong>
+            <span class="stat-unit">단어</span>
+          </div>
+        </div>
+
+        <div class="stat-card stat-card-progress">
+          <div class="stat-progress-header">
+            <span id="statMasteryLabel" class="stat-label">전체 마스터</span>
+            <strong id="statMasteryText" class="stat-progress-percent"
+              >0% (0/20)</strong
+            >
+          </div>
+          <div
+            class="progress-track"
+            role="progressbar"
+            aria-label="전체 마스터 진행률"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="0"
+            id="statMasteryTrack"
+          >
+            <div id="statMasteryBar" class="progress-fill"></div>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <span class="stat-label">오답노트 누적</span>
+          <div class="stat-value-row">
+            <strong id="statWrongCount" class="stat-value stat-value-accent"
+              >0</strong
+            >
+            <span class="stat-unit">단어</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. iOS 스타일 세그먼티드 컨트롤 탭 + 상태별 학습 스트림 필터 -->
+      <section class="navigation-bar" aria-label="학습 모드 및 스트림 필터">
+        <div class="segmented-control" role="tablist" aria-label="학습 탭 선택">
+          <div
+            class="segmented-indicator"
+            id="segmentedIndicator"
+            aria-hidden="true"
+          ></div>
+          <button
+            type="button"
+            role="tab"
+            id="tabAll"
+            class="segmented-btn is-active"
+            data-tab="all"
+            aria-selected="true"
+            aria-controls="studyView"
+          >
+            전체 학습
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tabWrongStudy"
+            class="segmented-btn"
+            data-tab="wrong-study"
+            aria-selected="false"
+            aria-controls="studyView"
+          >
+            오답 집중 공략
+            <span id="tabWrongStudyCount" class="tab-badge" hidden>0</span>
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tabArchive"
+            class="segmented-btn"
+            data-tab="wrong-archive"
+            aria-selected="false"
+            aria-controls="archiveView"
+          >
+            오답노트 보관함
+            <span id="tabArchiveCount" class="tab-badge" hidden>0</span>
+          </button>
+        </div>
+
+        <div class="filter-wrapper" id="filterWrapper">
+          <label for="streamFilter" class="sr-only">학습 스트림 모드 선택</label>
+          <select
+            id="streamFilter"
+            class="ios-select"
+            aria-label="학습 스트림 필터"
+          >
+            <option value="smart-mix" selected>스마트 믹스 (기본)</option>
+            <option value="new-only">신규 단어 집중</option>
+            <option value="review-only">복습(레벨 1~2) 집중</option>
+            <option value="bookmarked">북마크 단어</option>
+          </select>
+          <span class="select-chevron" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              width="14"
+              height="14"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </span>
+        </div>
+      </section>
+
+      <!-- 4. 플래시카드 학습 뷰 (전체 학습 / 오답 집중 공략) -->
+      <section
+        id="studyView"
+        class="study-view"
+        role="tabpanel"
+        aria-labelledby="tabAll"
+      >
+        <!-- 오답 집중 공략 하위 필터 메뉴 (전체 오답 / 집중 암기 3회+) -->
+        <div
+          id="wrongStudySubnav"
+          class="wrong-study-subnav"
+          role="group"
+          aria-label="오답 집중 공략 필터"
+          hidden
+        >
+          <button
+            type="button"
+            class="wrong-scope-btn is-active"
+            data-wrong-scope="all"
+            aria-pressed="true"
+          >
+            <span class="wrong-scope-label">전체 오답</span>
+            <span id="wrongScopeAllCount" class="wrong-scope-count">0</span>
+          </button>
+          <button
+            type="button"
+            class="wrong-scope-btn is-focus-scope"
+            data-wrong-scope="focus"
+            aria-pressed="false"
+            title="3회 이상 틀린 미마스터 단어만 모아보기"
+          >
+            <span class="wrong-scope-dot" aria-hidden="true"></span>
+            <span class="wrong-scope-label">집중 암기</span>
+            <span class="wrong-scope-hint">3회+</span>
+            <span id="wrongScopeFocusCount" class="wrong-scope-count">0</span>
+          </button>
+        </div>
+
+        <div class="deck-meta">
+          <div class="deck-meta-left">
+            <span id="deckModeBadge" class="meta-pill">스마트 믹스</span>
+            <span id="paceChip" class="pace-pill" aria-live="polite"
+              >오늘 +0</span
+            >
+            <span id="cardProgressText" class="meta-counter">대기 20단어</span>
+          </div>
+          <div id="deckMetaRight" class="deck-meta-right">
+            <label
+              id="randomOrderControl"
+              class="order-toggle-control"
+              title="OFF: 등록 순서대로 · ON: 테마 전체 1:1 무작위 순서"
+            >
+              <span class="order-toggle-text">
+                <span class="order-toggle-title">랜덤 순서</span>
+                <span id="randomOrderHint" class="order-toggle-hint"
+                  >등록 순서대로</span
+                >
+              </span>
+              <input
+                type="checkbox"
+                id="randomOrderToggle"
+                class="ios-toggle-input"
+                aria-label="단어 출제 순서 랜덤 전환"
+              />
+              <span class="ios-toggle-slider" aria-hidden="true"></span>
+            </label>
+            <button
+              type="button"
+              id="shuffleBtn"
+              class="ghost-btn"
+              title="카드 순서 섞기"
+              aria-label="카드 순서 섞기"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                width="15"
+                height="15"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <polyline points="16 3 21 3 21 8" />
+                <line x1="4" y1="20" x2="21" y2="3" />
+                <polyline points="21 16 21 21 16 21" />
+                <line x1="15" y1="15" x2="21" y2="21" />
+                <line x1="4" y1="4" x2="9" y2="9" />
+              </svg>
+              <span id="shuffleBtnText">셔플</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 플래시카드 영역 -->
+        <div id="flashcardStage" class="flashcard-stage">
+          <div
+            id="flashcard"
+            class="flashcard"
+            role="button"
+            tabindex="0"
+            aria-label="플래시카드 뒤집기"
+            aria-pressed="false"
+          >
+            <div class="flashcard-inner">
+              <!-- 카드 앞면 -->
+              <div class="flashcard-face flashcard-front">
+                <div class="card-top-bar">
+                  <div class="card-top-left">
+                    <div class="card-tags">
+                      <span id="cardDeckBadge" class="deck-pill">토익</span>
+                      <span id="cardPos" class="pos-pill">adj.</span>
+                      <span
+                        id="cardLeechBadge"
+                        class="leech-badge"
+                        hidden
+                        title="오답 3회 이상 · 집중 암기"
+                        >집중 암기</span
+                      >
+                    </div>
+                    <div
+                      id="cardMasteryMeta"
+                      class="card-mastery-meta"
+                      aria-label="숙련도 0단계 / 3단계"
+                    >
+                      <span
+                        id="cardLevelDots"
+                        class="level-dots"
+                        aria-hidden="true"
+                      >
+                        <span class="level-dot"></span>
+                        <span class="level-dot"></span>
+                        <span class="level-dot"></span>
+                      </span>
+                      <span id="cardLastStudied" class="last-studied-text"
+                        >신규</span
+                      >
+                    </div>
+                  </div>
+
+                  <div class="card-actions">
+                    <button
+                      type="button"
+                      id="pronounceBtn"
+                      class="card-action-btn"
+                      title="발음 듣기 (R)"
+                      aria-label="영어 발음 재생"
+                    >
+                      <svg
+                        viewBox="0 0 24 24"
+                        width="19"
+                        height="19"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                        <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+                        <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+                      </svg>
+                    </button>
+
+                    <button
+                      type="button"
+                      id="bookmarkBtn"
+                      class="card-action-btn bookmark-btn"
+                      title="북마크 토글 (B)"
+                      aria-label="별표 북마크"
+                      aria-pressed="false"
+                    >
+                      <svg
+                        viewBox="0 0 24 24"
+                        width="19"
+                        height="19"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <polygon
+                          points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                        />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="card-front-body">
+                  <h2 id="cardWord" class="card-word">ubiquitous</h2>
+                  <p id="cardPhonetic" class="card-phonetic">
+                    /juːˈbɪk.wɪ.təs/
+                  </p>
+                </div>
+
+                <div class="card-bottom-hint">
+                  <span class="hint-desktop"
+                    >카드를 탭하거나 <kbd>Space</kbd> 로 뜻 확인</span
+                  >
+                  <span class="hint-mobile"
+                    >탭해서 뜻 확인 · 좌/하/우 스와이프</span
+                  >
+                </div>
+              </div>
+
+              <!-- 카드 뒷면 -->
+              <div class="flashcard-face flashcard-back">
+                <div class="card-top-bar">
+                  <div class="card-tags">
+                    <span id="cardBackWord" class="back-word-ref"
+                      >ubiquitous</span
+                    >
+                    <span id="cardBackPos" class="pos-pill">adj.</span>
+                    <span
+                      id="cardBackLeechBadge"
+                      class="leech-badge"
+                      hidden
+                      title="오답 3회 이상 · 집중 암기"
+                      >집중 암기</span
+                    >
+                  </div>
+
+                  <span
+                    id="cardWrongBadge"
+                    class="wrong-count-badge"
+                    aria-label="누적 오답 횟수"
+                  >
+                    오답 0회
+                  </span>
+                </div>
+
+                <div class="card-back-body">
+                  <p id="cardMeaning" class="card-meaning">
+                    어디에나 있는, 아주 흔한
+                  </p>
+
+                  <div class="example-block">
+                    <div class="example-header">
+                      <span class="example-label">Example</span>
+                      <button
+                        type="button"
+                        id="pronounceExampleBtn"
+                        class="mini-audio-btn"
+                        title="예문 발음 듣기"
+                        aria-label="예문 발음 재생"
+                      >
+                        <svg
+                          viewBox="0 0 24 24"
+                          width="14"
+                          height="14"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                        >
+                          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                          <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+                        </svg>
+                      </button>
+                    </div>
+                    <p id="cardExample" class="card-example">
+                      Smartphones have become ubiquitous in modern classrooms
+                      and workplaces.
+                    </p>
+                    <p id="cardExampleKo" class="card-example-ko">
+                      스마트폰은 현대의 교실과 직장에서 어디에나 있는 존재가
+                      되었다.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="card-bottom-hint">
+                  <span class="hint-desktop"
+                    >아래 버튼 또는 <kbd>1</kbd>–<kbd>3</kbd> 로 기억 정도
+                    평가</span
+                  >
+                  <span class="hint-mobile"
+                    >아래 버튼 또는 좌/하/우 스와이프 평가</span
+                  >
+                  <span class="hint-next"
+                    >왼쪽(애매함) · 아래(모름)로 밀어 넘기기</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 빈 상태 / 세션 완료 UI -->
+        <div id="studyEmptyState" class="empty-state" hidden>
+          <div class="empty-icon" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              width="32"
+              height="32"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+              <polyline points="22 4 12 14.01 9 11.01" />
+            </svg>
+          </div>
+          <h3 id="studyEmptyTitle" class="empty-title">
+            학습할 단어가 없습니다
+          </h3>
+          <p id="studyEmptyDesc" class="empty-desc">
+            현재 선택한 필터에 해당하는 단어가 없습니다. 스마트 믹스로 돌아가
+            단어를 암기해 보세요.
+          </p>
+          <div class="empty-actions">
+            <button
+              type="button"
+              id="restartSessionBtn"
+              class="primary-pill-btn"
+              hidden
+            >
+              다시 학습하기
+            </button>
+            <button type="button" id="returnToAllBtn" class="primary-pill-btn">
+              스마트 믹스로 이동
+            </button>
+          </div>
+        </div>
+
+        <!-- 5. 하단 컨트롤 바 (초고속 3단계 소거법 평가 + 키보드 단축키 힌트) -->
+        <section
+          id="controlBar"
+          class="control-bar"
+          aria-label="기억 정도 평가"
+        >
+          <div class="rating-grid">
+            <button
+              type="button"
+              class="rating-btn rating-again"
+              data-rating="1"
+            >
+              <span class="rating-key">1</span>
+              <span class="rating-label">모름</span>
+              <span class="rating-sub">5~12장 뒤 재출제</span>
+            </button>
+            <button
+              type="button"
+              class="rating-btn rating-hard"
+              data-rating="2"
+            >
+              <span class="rating-key">2</span>
+              <span class="rating-label">애매함</span>
+              <span class="rating-sub">Lv -1 · 20~30장 뒤</span>
+            </button>
+            <button
+              type="button"
+              class="rating-btn rating-good"
+              data-rating="3"
+            >
+              <span class="rating-key">3</span>
+              <span class="rating-label">알겠음</span>
+              <span class="rating-sub">숙련도 +1</span>
+            </button>
+          </div>
+
+          <div class="shortcut-hint-bar" aria-label="키보드 단축키 안내">
+            <span class="shortcut-item"><kbd>Space</kbd> 뒤집기</span>
+            <span class="shortcut-divider" aria-hidden="true">·</span>
+            <span class="shortcut-item"
+              ><kbd>1</kbd>–<kbd>3</kbd> 기억 평가</span
+            >
+            <span class="shortcut-divider" aria-hidden="true">·</span>
+            <span class="shortcut-item"><kbd>R</kbd> 발음 듣기</span>
+            <span class="shortcut-divider" aria-hidden="true">·</span>
+            <span class="shortcut-item"><kbd>B</kbd> 북마크</span>
+          </div>
+        </section>
+      </section>
+
+      <!-- 6. 오답노트 보관함 뷰 -->
+      <section
+        id="archiveView"
+        class="archive-view"
+        role="tabpanel"
+        aria-labelledby="tabArchive"
+        hidden
+      >
+        <div class="archive-toolbar">
+          <div class="archive-heading">
+            <h2 class="archive-title">오답노트 보관함</h2>
+            <span id="archiveSummaryText" class="archive-summary"
+              >오답 횟수 높은 순 · 총 0단어</span
+            >
+          </div>
+
+          <div class="archive-controls">
+            <label class="ios-toggle" for="hideMeaningToggle">
+              <span class="ios-toggle-label">뜻 가리기</span>
+              <input
+                type="checkbox"
+                id="hideMeaningToggle"
+                class="ios-toggle-input"
+              />
+              <span class="ios-toggle-slider" aria-hidden="true"></span>
+            </label>
+
+            <button
+              type="button"
+              id="resetWrongBtn"
+              class="danger-ghost-btn"
+              title="모든 오답 기록 초기화"
+            >
+              오답 초기화
+            </button>
+          </div>
+        </div>
+
+        <!-- 오답 횟수순 정렬 리스트 (app.js 에서 동적 렌더링) -->
+        <ul
+          id="archiveList"
+          class="archive-list"
+          aria-label="오답 단어 목록"
+        ></ul>
+
+        <!-- 오답노트 빈 상태 -->
+        <div id="archiveEmptyState" class="empty-state" hidden>
+          <div class="empty-icon" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              width="32"
+              height="32"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="10" />
+              <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+              <line x1="9" y1="9" x2="9.01" y2="9" />
+              <line x1="15" y1="9" x2="15.01" y2="9" />
+            </svg>
+          </div>
+          <h3 class="empty-title">누적된 오답 단어가 없습니다</h3>
+          <p class="empty-desc">
+            학습 중 <strong>모름</strong> 또는 <strong>애매함</strong> 으로
+            평가한 단어가 이곳에 오답 횟수순으로 자동 정리됩니다.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- 피드백 토스트 알림 -->
+    <div
+      id="toast"
+      class="toast"
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+    ></div>
+
+    <!--
+      ========================================================================
+      [단어장 데이터 플러그인]
+      새 단어장을 추가하려면 data/toeic.js 를 복사해 data/새파일.js 를 만든 뒤
+      아래에 <script src="./data/새파일.js" defer></script> 한 줄만 추가하세요.
+      ========================================================================
+    -->
+    <script src="./data/toeic.js?v=21" defer></script>
+    <script src="./data/toefl.js?v=21" defer></script>
+    <script src="./data/verbs.js?v=21" defer></script>
+    <script src="./data/suneung.js?v=21" defer></script>
+
+    <!-- Supabase JS v2 SDK (클라우드 실시간 동기화 — 오프라인 시에도 안전하게 무시됨) -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+
+    <!-- 메인 앱 컨트롤러 (window.VOCAB_DECKS 를 자동 인식) -->
+    <script src="app.js?v=21" defer></script>
+  </body>
+</html>
