@@ -1,0 +1,1174 @@
+﻿Rank,Word,Count,DocFreq,POS,Forms
+1,make,18,1,WORD,"made, make, makes, making"
+2,learn,16,1,WORD,"learn, learned, learning, learns"
+3,time,14,1,WORD,"time, times"
+4,control,13,1,WORD,control
+5,good,13,1,WORD,"best, better, good"
+6,increase,12,1,WORD,"increase, increased, increases, increasing"
+7,way,12,1,WORD,"way, ways"
+8,plant,11,1,WORD,"plant, plants"
+9,sleep,11,1,WORD,sleep
+10,get,10,1,WORD,"get, gets, getting, got"
+11,individual,10,1,WORD,"individual, individuals"
+12,know,9,1,WORD,"know, known, knows"
+13,advertise,8,1,WORD,advertising
+14,company,8,1,WORD,"companies, company"
+15,day,8,1,WORD,days
+16,game,8,1,WORD,"game, games, gaming"
+17,one,8,1,WORD,one
+18,point,8,1,WORD,"point, pointing, points"
+19,see,8,1,WORD,"see, seeing, seen"
+20,social,8,1,WORD,social
+21,teammate,8,1,WORD,"teammate, teammates"
+22,world,8,1,WORD,"world, worlds"
+23,become,7,1,WORD,"become, becomes, becoming"
+24,belief,7,1,WORD,"belief, beliefs"
+25,body,7,1,WORD,body
+26,city,7,1,WORD,"cities, city"
+27,consumer,7,1,WORD,"consumer, consumers"
+28,environment,7,1,WORD,environment
+29,go,7,1,WORD,"go, going, went"
+30,great,7,1,WORD,"great, greater, greatest"
+31,human,7,1,WORD,"human, humans"
+32,insect,7,1,WORD,"insect, insects"
+33,say,7,1,WORD,say
+34,show,7,1,WORD,"show, showed, shows"
+35,among,6,1,WORD,among
+36,animal,6,1,WORD,"animal, animals"
+37,brand,6,1,WORD,"brand, brands"
+38,datum,6,1,WORD,data
+39,example,6,1,WORD,example
+40,exist,6,1,WORD,"exist, existing, exists"
+41,experience,6,1,WORD,"experience, experienced, experiences"
+42,find,6,1,WORD,"find, finds"
+43,hot,6,1,WORD,hot
+44,long,6,1,WORD,"long, longer"
+45,look,6,1,WORD,"look, looking"
+46,provide,6,1,WORD,"provide, provides"
+47,sale,6,1,WORD,"sale, sales"
+48,thing,6,1,WORD,"thing, things"
+49,think,6,1,WORD,"think, thinking, thought"
+50,viewer,6,1,WORD,"viewer, viewers"
+51,want,6,1,WORD,"want, wanted"
+52,add,5,1,WORD,"added, adding, adds"
+53,collection,5,1,WORD,"collection, collections"
+54,collective,5,1,WORD,"collective, collectives"
+55,competition,5,1,WORD,competition
+56,composition,5,1,WORD,composition
+57,degree,5,1,WORD,"degree, degrees"
+58,different,5,1,WORD,different
+59,face,5,1,WORD,"face, facing"
+60,field,5,1,WORD,field
+61,hold,5,1,WORD,"held, holding, holds"
+62,home,5,1,WORD,home
+63,idea,5,1,WORD,"idea, ideas"
+64,include,5,1,WORD,"include, included, including"
+65,information,5,1,WORD,information
+66,item,5,1,WORD,items
+67,need,5,1,WORD,"need, needs"
+68,number,5,1,WORD,number
+69,operator,5,1,WORD,operator
+70,order,5,1,WORD,order
+71,person,5,1,WORD,"people, person"
+72,plan,5,1,WORD,"plan, planned, plans"
+73,read,5,1,WORD,reading
+74,right,5,1,WORD,"right, rights"
+75,said,5,1,WORD,said
+76,survive,5,1,WORD,"survive, survives, surviving"
+77,three,5,1,WORD,three
+78,today,5,1,WORD,today
+79,try,5,1,WORD,"tried, try, trying"
+80,well,5,1,WORD,well
+81,within,5,1,WORD,within
+82,access,4,1,WORD,access
+83,action,4,1,WORD,"action, actions"
+84,art,4,1,WORD,"art, arts"
+85,ask,4,1,WORD,"ask, asked, asking"
+86,author,4,1,WORD,"author, authors"
+87,behavior,4,1,WORD,behavior
+88,believe,4,1,WORD,"believe, believed"
+89,box,4,1,WORD,box
+90,certainly,4,1,WORD,certainly
+91,change,4,1,WORD,"changed, changes"
+92,cheney,4,1,WORD,cheney
+93,condition,4,1,WORD,conditions
+94,cost,4,1,WORD,"cost, costs"
+95,cultural,4,1,WORD,cultural
+96,display,4,1,WORD,"display, displayed"
+97,fact,4,1,WORD,fact
+98,father,4,1,WORD,father
+99,function,4,1,WORD,"function, functions"
+100,help,4,1,WORD,"help, helped, helps"
+101,hotel,4,1,WORD,hotel
+102,hour,4,1,WORD,"hour, hours"
+103,join,4,1,WORD,"join, joined"
+104,knowledge,4,1,WORD,knowledge
+105,medium,4,1,WORD,"media, medium"
+106,minute,4,1,WORD,"minute, minutes"
+107,mixture,4,1,WORD,mixture
+108,move,4,1,WORD,"move, moving"
+109,object,4,1,WORD,objects
+110,observation,4,1,WORD,"observation, observations"
+111,pillow,4,1,WORD,"pillow, pillows"
+112,place,4,1,WORD,"place, placed"
+113,press,4,1,WORD,"press, pressing"
+114,product,4,1,WORD,"product, products"
+115,reader,4,1,WORD,"reader, readers"
+116,real,4,1,WORD,real
+117,reflect,4,1,WORD,"reflect, reflecting"
+118,require,4,1,WORD,"required, requires"
+119,rhythm,4,1,WORD,rhythm
+120,score,4,1,WORD,"score, scored, scores"
+121,status,4,1,WORD,status
+122,story,4,1,WORD,story
+123,system,4,1,WORD,systems
+124,take,4,1,WORD,"take, taken, taking"
+125,team,4,1,WORD,team
+126,two,4,1,WORD,two
+127,work,4,1,WORD,"work, working, works"
+128,write,4,1,WORD,"write, writing, wrote"
+129,activate,3,1,WORD,activate
+130,advantage,3,1,WORD,"advantage, advantages"
+131,advice,3,1,WORD,advice
+132,allow,3,1,WORD,"allow, allowed"
+133,alternative,3,1,WORD,alternative
+134,assume,3,1,WORD,"assume, assumes"
+135,attention,3,1,WORD,attention
+136,away,3,1,WORD,away
+137,blame,3,1,WORD,"blame, blaming"
+138,bread,3,1,WORD,bread
+139,call,3,1,WORD,"call, called, calls"
+140,cannot,3,1,WORD,cannot
+141,care,3,1,WORD,"care, cared, cares"
+142,career,3,1,WORD,"career, careers"
+143,caterpillar,3,1,WORD,"caterpillar, caterpillars"
+144,choose,3,1,WORD,"choose, chooses"
+145,close,3,1,WORD,"close, closest"
+146,collector,3,1,WORD,collector
+147,color,3,1,WORD,colors
+148,come,3,1,WORD,"come, comes"
+149,community,3,1,WORD,community
+150,competitive,3,1,WORD,competitive
+151,consume,3,1,WORD,"consume, consumed"
+152,consumption,3,1,WORD,consumption
+153,counselor,3,1,WORD,counselor
+154,course,3,1,WORD,course
+155,detail,3,1,WORD,detail
+156,discover,3,1,WORD,"discover, discovering"
+157,drink,3,1,WORD,"drink, drinks"
+158,economic,3,1,WORD,economic
+159,effect,3,1,WORD,"effect, effects"
+160,enable,3,1,WORD,"enable, enabled, enables"
+161,esport,3,1,WORD,esports
+162,evidence,3,1,WORD,evidence
+163,expert,3,1,WORD,"expert, experts"
+164,final,3,1,WORD,final
+165,form,3,1,WORD,"form, formed, forms"
+166,forward,3,1,WORD,forward
+167,furthermore,3,1,WORD,furthermore
+168,group,3,1,WORD,"group, groups"
+169,grow,3,1,WORD,"growing, grown"
+170,handle,3,1,WORD,"handle, handling"
+171,heart,3,1,WORD,heart
+172,however,3,1,WORD,however
+173,image,3,1,WORD,"image, images"
+174,innovation,3,1,WORD,innovation
+175,involve,3,1,WORD,"involved, involves"
+176,johnson,3,1,WORD,johnson
+177,keep,3,1,WORD,"keep, kept"
+178,kind,3,1,WORD,kind
+179,last,3,1,WORD,last
+180,lead,3,1,WORD,"leading, led"
+181,likelihood,3,1,WORD,likelihood
+182,limit,3,1,WORD,"limited, limiting, limits"
+183,little,3,1,WORD,little
+184,local,3,1,WORD,local
+185,logic,3,1,WORD,logic
+186,matter,3,1,WORD,matter
+187,means,3,1,WORD,means
+188,moment,3,1,WORD,moment
+189,movie,3,1,WORD,movie
+190,museum,3,1,WORD,"museum, museums"
+191,name,3,1,WORD,name
+192,natural,3,1,WORD,natural
+193,necessarily,3,1,WORD,necessarily
+194,notion,3,1,WORD,"notion, notions"
+195,offer,3,1,WORD,"offered, offering"
+196,offspring,3,1,WORD,offspring
+197,online,3,1,WORD,online
+198,open,3,1,WORD,opening
+199,opportunity,3,1,WORD,opportunity
+200,painter,3,1,WORD,painters
+201,parent,3,1,WORD,"parent, parents"
+202,part,3,1,WORD,"part, parts"
+203,particular,3,1,WORD,particular
+204,pattern,3,1,WORD,"pattern, patterns"
+205,player,3,1,WORD,"player, players"
+206,position,3,1,WORD,position
+207,possible,3,1,WORD,possible
+208,price,3,1,WORD,prices
+209,produce,3,1,WORD,"produce, produces"
+210,protect,3,1,WORD,"protected, protecting"
+211,question,3,1,WORD,question
+212,reason,3,1,WORD,reason
+213,regularly,3,1,WORD,regularly
+214,rely,3,1,WORD,"relied, rely"
+215,research,3,1,WORD,"research, researching"
+216,rise,3,1,WORD,rise
+217,sense,3,1,WORD,sense
+218,shape,3,1,WORD,shapes
+219,share,3,1,WORD,"share, sharing"
+220,small,3,1,WORD,"small, smaller, smallest"
+221,society,3,1,WORD,society
+222,stay,3,1,WORD,"stay, stayed"
+223,strategy,3,1,WORD,strategies
+224,supermarket,3,1,WORD,supermarket
+225,therefore,3,1,WORD,therefore
+226,train,3,1,WORD,"train, training"
+227,turn,3,1,WORD,turn
+228,used,3,1,WORD,used
+229,visit,3,1,WORD,"visit, visiting"
+230,welcome,3,1,WORD,"welcome, welcomed, welcoming"
+231,able,2,1,WORD,able
+232,absolutely,2,1,WORD,absolutely
+233,accidental,2,1,WORD,accidental
+234,across,2,1,WORD,across
+235,activation,2,1,WORD,activation
+236,adaptation,2,1,WORD,adaptation
+237,again,2,1,WORD,again
+238,already,2,1,WORD,already
+239,alway,2,1,WORD,always
+240,anchor,2,1,WORD,anchor
+241,ant,2,1,WORD,ants
+242,anthropologist,2,1,WORD,"anthropologist, anthropologists"
+243,antitrust,2,1,WORD,antitrust
+244,appear,2,1,WORD,appear
+245,around,2,1,WORD,around
+246,artist,2,1,WORD,"artist, artists"
+247,assumption,2,1,WORD,"assumption, assumptions"
+248,atmosphere,2,1,WORD,"atmosphere, atmospheres"
+249,attitude,2,1,WORD,attitude
+250,baboon,2,1,WORD,baboons
+251,baby,2,1,WORD,baby
+252,back,2,1,WORD,back
+253,bake,2,1,WORD,"bake, baking"
+254,bean,2,1,WORD,beans
+255,begin,2,1,WORD,began
+256,behind,2,1,WORD,behind
+257,biologist,2,1,WORD,biologist
+258,bowl,2,1,WORD,bowl
+259,break,2,1,WORD,broken
+260,build,2,1,WORD,building
+261,buy,2,1,WORD,"bought, buy"
+262,campaign,2,1,WORD,"campaign, campaigns"
+263,capability,2,1,WORD,"capabilities, capability"
+264,captain,2,1,WORD,captain
+265,capture,2,1,WORD,"capture, captured"
+266,carry,2,1,WORD,"carried, carry"
+267,category,2,1,WORD,"categories, category"
+268,chain,2,1,WORD,chain
+269,check,2,1,WORD,"checked, checking"
+270,chemical,2,1,WORD,chemicals
+271,collect,2,1,WORD,"collect, collected"
+272,comfort,2,1,WORD,"comfort, comforted"
+273,common,2,1,WORD,common
+274,compare,2,1,WORD,"compare, compared"
+275,compete,2,1,WORD,compete
+276,computer,2,1,WORD,computer
+277,connect,2,1,WORD,"connect, connecting"
+278,consider,2,1,WORD,consider
+279,content,2,1,WORD,content
+280,conventional,2,1,WORD,conventional
+281,corollary,2,1,WORD,corollary
+282,create,2,1,WORD,"create, created"
+283,creator,2,1,WORD,creators
+284,crowd,2,1,WORD,crowd
+285,decide,2,1,WORD,decide
+286,defensive,2,1,WORD,defensive
+287,define,2,1,WORD,"define, defined"
+288,deliver,2,1,WORD,deliver
+289,difference,2,1,WORD,differences
+290,dimensional,2,1,WORD,dimensional
+291,direct,2,1,WORD,"direct, directs"
+292,directly,2,1,WORD,directly
+293,disappoint,2,1,WORD,"disappoint, disappointing"
+294,distance,2,1,WORD,"distance, distances"
+295,diverse,2,1,WORD,diverse
+296,diversity,2,1,WORD,diversity
+297,done,2,1,WORD,done
+298,drag,2,1,WORD,dragging
+299,easy,2,1,WORD,"easier, easiest"
+300,eat,2,1,WORD,eaten
+301,economy,2,1,WORD,economy
+302,ecosystem,2,1,WORD,"ecosystem, ecosystems"
+303,effectiveness,2,1,WORD,effectiveness
+304,either,2,1,WORD,either
+305,element,2,1,WORD,elements
+306,else,2,1,WORD,else
+307,emotion,2,1,WORD,emotions
+308,encourage,2,1,WORD,"encourage, encouraging"
+309,end,2,1,WORD,"end, ends"
+310,enough,2,1,WORD,enough
+311,ensure,2,1,WORD,ensure
+312,epistemic,2,1,WORD,epistemic
+313,especially,2,1,WORD,especially
+314,establish,2,1,WORD,established
+315,event,2,1,WORD,event
+316,every,2,1,WORD,every
+317,evolution,2,1,WORD,evolution
+318,exact,2,1,WORD,exact
+319,exactly,2,1,WORD,exactly
+320,expectation,2,1,WORD,expectations
+321,external,2,1,WORD,external
+322,eye,2,1,WORD,"eye, eyes"
+323,factor,2,1,WORD,"factor, factors"
+324,famous,2,1,WORD,famous
+325,feeling,2,1,WORD,feelings
+326,fieldwork,2,1,WORD,fieldwork
+327,finally,2,1,WORD,finally
+328,follow,2,1,WORD,"follow, followed"
+329,force,2,1,WORD,"force, forced"
+330,free,2,1,WORD,free
+331,fruit,2,1,WORD,fruits
+332,fully,2,1,WORD,fully
+333,generation,2,1,WORD,generations
+334,genuine,2,1,WORD,genuine
+335,give,2,1,WORD,"gave, give"
+336,globalization,2,1,WORD,globalization
+337,graduate,2,1,WORD,"graduate, graduated"
+338,grant,2,1,WORD,"granted, grants"
+339,graph,2,1,WORD,graph
+340,happen,2,1,WORD,"happened, happens"
+341,husband,2,1,WORD,husband
+342,immerse,2,1,WORD,"immerse, immerses"
+343,impact,2,1,WORD,"impact, impacts"
+344,indeed,2,1,WORD,indeed
+345,influence,2,1,WORD,"influenced, influences"
+346,innately,2,1,WORD,innately
+347,interaction,2,1,WORD,interaction
+348,interest,2,1,WORD,"interest, interests"
+349,less,2,1,WORD,less
+350,let,2,1,WORD,let
+351,lie,2,1,WORD,lies
+352,life,2,1,WORD,lives
+353,likely,2,1,WORD,likely
+354,line,2,1,WORD,"line, lines"
+355,live,2,1,WORD,"live, lived"
+356,lose,2,1,WORD,"losing, lost"
+357,loss,2,1,WORD,loss
+358,luminosity,2,1,WORD,luminosity
+359,match,2,1,WORD,"match, matched"
+360,material,2,1,WORD,"material, materials"
+361,mean,2,1,WORD,meaning
+362,meet,2,1,WORD,"meet, meeting"
+363,miss,2,1,WORD,missed
+364,mistake,2,1,WORD,mistake
+365,modern,2,1,WORD,modern
+366,monkey,2,1,WORD,monkeys
+367,monopoly,2,1,WORD,monopoly
+368,multi,2,1,WORD,multi
+369,needful,2,1,WORD,needful
+370,next,2,1,WORD,next
+371,nice,2,1,WORD,nice
+372,night,2,1,WORD,"night, nights"
+373,non,2,1,WORD,non
+374,norm,2,1,WORD,norm
+375,objective,2,1,WORD,objective
+376,operation,2,1,WORD,operation
+377,opinion,2,1,WORD,opinions
+378,orbit,2,1,WORD,"orbit, orbits"
+379,pass,2,1,WORD,"pass, passed"
+380,perceive,2,1,WORD,"perceive, perceived"
+381,period,2,1,WORD,"period, periods"
+382,photo,2,1,WORD,photo
+383,please,2,1,WORD,"pleased, pleasing"
+384,prawn,2,1,WORD,"prawn, prawns"
+385,pre,2,1,WORD,pre
+386,precise,2,1,WORD,precise
+387,prevent,2,1,WORD,"preventing, prevents"
+388,primarily,2,1,WORD,primarily
+389,private,2,1,WORD,private
+390,problem,2,1,WORD,"problem, problems"
+391,process,2,1,WORD,process
+392,profit,2,1,WORD,"profit, profits"
+393,proportion,2,1,WORD,"proportion, proportions"
+394,prosper,2,1,WORD,prosper
+395,protective,2,1,WORD,protective
+396,purchase,2,1,WORD,purchase
+397,purpose,2,1,WORD,purpose
+398,radish,2,1,WORD,radishes
+399,rare,2,1,WORD,rare
+400,reach,2,1,WORD,"reach, reaching"
+401,reality,2,1,WORD,reality
+402,recess,2,1,WORD,recess
+403,reduce,2,1,WORD,"reduce, reducing"
+404,register,2,1,WORD,"register, registered"
+405,registration,2,1,WORD,registration
+406,relationship,2,1,WORD,"relationship, relationships"
+407,relax,2,1,WORD,"relax, relaxing"
+408,represent,2,1,WORD,"represent, represented"
+409,rest,2,1,WORD,"rested, rests"
+410,result,2,1,WORD,"result, results"
+411,roughly,2,1,WORD,roughly
+412,rule,2,1,WORD,rule
+413,seal,2,1,WORD,sealed
+414,season,2,1,WORD,season
+415,seek,2,1,WORD,"seeking, seeks"
+416,segment,2,1,WORD,"segment, segmented"
+417,sequence,2,1,WORD,sequence
+418,series,2,1,WORD,series
+419,serious,2,1,WORD,serious
+420,set,2,1,WORD,set
+421,several,2,1,WORD,several
+422,shot,2,1,WORD,"shot, shots"
+423,shown,2,1,WORD,shown
+424,sign,2,1,WORD,"sign, signs"
+425,significant,2,1,WORD,significant
+426,similar,2,1,WORD,similar
+427,simply,2,1,WORD,simply
+428,six,2,1,WORD,six
+429,skeleton,2,1,WORD,skeleton
+430,sometime,2,1,WORD,sometimes
+431,soon,2,1,WORD,soon
+432,sorry,2,1,WORD,sorry
+433,sort,2,1,WORD,sort
+434,sound,2,1,WORD,sounds
+435,specific,2,1,WORD,specific
+436,star,2,1,WORD,"star, stared"
+437,start,2,1,WORD,"start, starts"
+438,stellar,2,1,WORD,stellar
+439,stop,2,1,WORD,stop
+440,strengthen,2,1,WORD,strengthening
+441,strong,2,1,WORD,strong
+442,struggle,2,1,WORD,"struggle, struggling"
+443,sugar,2,1,WORD,sugar
+444,suggest,2,1,WORD,suggested
+445,support,2,1,WORD,support
+446,sure,2,1,WORD,sure
+447,technological,2,1,WORD,technological
+448,term,2,1,WORD,term
+449,terracentric,2,1,WORD,terracentric
+450,test,2,1,WORD,test
+451,thus,2,1,WORD,thus
+452,toward,2,1,WORD,"toward, towards"
+453,trade,2,1,WORD,trade
+454,transform,2,1,WORD,"transformed, transforming"
+455,transportation,2,1,WORD,transportation
+456,trend,2,1,WORD,trends
+457,trial,2,1,WORD,"trial, trials"
+458,use,2,1,WORD,use
+459,valuable,2,1,WORD,valuable
+460,value,2,1,WORD,value
+461,vervet,2,1,WORD,vervet
+462,view,2,1,WORD,"view, viewed"
+463,virtual,2,1,WORD,virtual
+464,watch,2,1,WORD,"watches, watching"
+465,water,2,1,WORD,water
+466,wealth,2,1,WORD,wealth
+467,widespread,2,1,WORD,widespread
+468,wildlife,2,1,WORD,wildlife
+469,wrong,2,1,WORD,wrong
+470,absolute,1,1,WORD,absolute
+471,accelerate,1,1,WORD,accelerate
+472,accept,1,1,WORD,accept
+473,acceptance,1,1,WORD,acceptance
+474,accord,1,1,WORD,according
+475,ache,1,1,WORD,ache
+476,acknowledge,1,1,WORD,acknowledged
+477,acquisition,1,1,WORD,acquisition
+478,actor,1,1,WORD,actor
+479,additive,1,1,WORD,additive
+480,address,1,1,WORD,addressing
+481,adjust,1,1,WORD,adjust
+482,adopt,1,1,WORD,adopt
+483,advance,1,1,WORD,advances
+484,afterward,1,1,WORD,afterward
+485,age,1,1,WORD,ages
+486,aggressive,1,1,WORD,aggressive
+487,agree,1,1,WORD,agreed
+488,alarm,1,1,WORD,alarm
+489,alone,1,1,WORD,alone
+490,along,1,1,WORD,along
+491,amongst,1,1,WORD,amongst
+492,ancestor,1,1,WORD,ancestors
+493,ancient,1,1,WORD,ancient
+494,angry,1,1,WORD,angry
+495,animate,1,1,WORD,animated
+496,anticipate,1,1,WORD,anticipate
+497,anxiously,1,1,WORD,anxiously
+498,apart,1,1,WORD,apart
+499,architecture,1,1,WORD,architecture
+500,area,1,1,WORD,areas
+501,argue,1,1,WORD,argued
+502,argument,1,1,WORD,arguments
+503,armor,1,1,WORD,armor
+504,arrange,1,1,WORD,arrange
+505,arrangement,1,1,WORD,arrangements
+506,arrive,1,1,WORD,arrived
+507,asleep,1,1,WORD,asleep
+508,aspect,1,1,WORD,aspects
+509,assert,1,1,WORD,assert
+510,asset,1,1,WORD,asset
+511,attack,1,1,WORD,attack
+512,attempt,1,1,WORD,attempting
+513,attraction,1,1,WORD,attractions
+514,attractive,1,1,WORD,attractive
+515,audience,1,1,WORD,audiences
+516,available,1,1,WORD,available
+517,awake,1,1,WORD,awake
+518,backpack,1,1,WORD,backpacks
+519,bad,1,1,WORD,bad
+520,bag,1,1,WORD,bags
+521,barrier,1,1,WORD,barrier
+522,base,1,1,WORD,based
+523,basis,1,1,WORD,basis
+524,basketball,1,1,WORD,basketball
+525,beach,1,1,WORD,beach
+526,beautiful,1,1,WORD,beautiful
+527,bedroom,1,1,WORD,bedroom
+528,bee,1,1,WORD,bees
+529,beetle,1,1,WORD,beetle
+530,beforehand,1,1,WORD,beforehand
+531,beij,1,1,WORD,beijing
+532,belong,1,1,WORD,belonging
+533,beneath,1,1,WORD,beneath
+534,bicycle,1,1,WORD,bicycles
+535,biologically,1,1,WORD,biologically
+536,biomass,1,1,WORD,biomass
+537,board,1,1,WORD,board
+538,born,1,1,WORD,born
+539,bother,1,1,WORD,bother
+540,bring,1,1,WORD,bring
+541,broadly,1,1,WORD,broadly
+542,brother,1,1,WORD,brother
+543,bug,1,1,WORD,bugs
+544,bury,1,1,WORD,buried
+545,caf,1,1,WORD,caf
+546,calm,1,1,WORD,calm
+547,camera,1,1,WORD,camera
+548,canva,1,1,WORD,canvas
+549,capacity,1,1,WORD,capacity
+550,careful,1,1,WORD,careful
+551,case,1,1,WORD,cases
+552,catch,1,1,WORD,catch
+553,cent,1,1,WORD,cent
+554,central,1,1,WORD,central
+555,certainty,1,1,WORD,certainty
+556,challenge,1,1,WORD,challenges
+557,character,1,1,WORD,character
+558,cheapest,1,1,WORD,cheapest
+559,child,1,1,WORD,children
+560,chocolate,1,1,WORD,chocolate
+561,choice,1,1,WORD,choice
+562,circular,1,1,WORD,circular
+563,class,1,1,WORD,class
+564,clean,1,1,WORD,clean
+565,clearly,1,1,WORD,clearly
+566,coat,1,1,WORD,coats
+567,coffee,1,1,WORD,coffee
+568,cognitive,1,1,WORD,cognitive
+569,collaboration,1,1,WORD,collaboration
+570,combination,1,1,WORD,combination
+571,combine,1,1,WORD,combine
+572,command,1,1,WORD,command
+573,compose,1,1,WORD,compose
+574,conceal,1,1,WORD,concealed
+575,concept,1,1,WORD,concept
+576,conceptually,1,1,WORD,conceptually
+577,concern,1,1,WORD,concerned
+578,conduct,1,1,WORD,conducted
+579,confidence,1,1,WORD,confidence
+580,confirm,1,1,WORD,confirmed
+581,conformity,1,1,WORD,conformity
+582,connection,1,1,WORD,connection
+583,connectivity,1,1,WORD,connectivity
+584,consequence,1,1,WORD,consequences
+585,considerable,1,1,WORD,considerable
+586,considerably,1,1,WORD,considerably
+587,consistent,1,1,WORD,consistent
+588,console,1,1,WORD,consoles
+589,contact,1,1,WORD,contact
+590,contain,1,1,WORD,contained
+591,contradict,1,1,WORD,contradicts
+592,conversation,1,1,WORD,conversation
+593,convey,1,1,WORD,conveys
+594,convince,1,1,WORD,convinced
+595,cool,1,1,WORD,cool
+596,correspond,1,1,WORD,correspond
+597,country,1,1,WORD,countries
+598,cover,1,1,WORD,cover
+599,cream,1,1,WORD,cream
+600,creation,1,1,WORD,creation
+601,creatively,1,1,WORD,creatively
+602,cricket,1,1,WORD,crickets
+603,critically,1,1,WORD,critically
+604,criticise,1,1,WORD,criticise
+605,crust,1,1,WORD,crust
+606,cultivate,1,1,WORD,cultivate
+607,culture,1,1,WORD,culture
+608,curate,1,1,WORD,curated
+609,curious,1,1,WORD,curious
+610,customer,1,1,WORD,customer
+611,cut,1,1,WORD,cutting
+612,cycle,1,1,WORD,cycles
+613,daily,1,1,WORD,daily
+614,dark,1,1,WORD,dark
+615,daytime,1,1,WORD,daytime
+616,deal,1,1,WORD,deal
+617,debt,1,1,WORD,debt
+618,decade,1,1,WORD,decades
+619,decision,1,1,WORD,decisions
+620,decrease,1,1,WORD,decreasing
+621,deep,1,1,WORD,deeper
+622,definite,1,1,WORD,definite
+623,definitely,1,1,WORD,definitely
+624,deliberate,1,1,WORD,deliberate
+625,delicate,1,1,WORD,delicate
+626,delicious,1,1,WORD,delicious
+627,demand,1,1,WORD,demand
+628,demonstrate,1,1,WORD,demonstrate
+629,depend,1,1,WORD,depend
+630,depth,1,1,WORD,depth
+631,deregulation,1,1,WORD,deregulation
+632,describe,1,1,WORD,describing
+633,designer,1,1,WORD,designers
+634,destructive,1,1,WORD,destructive
+635,determine,1,1,WORD,determining
+636,develop,1,1,WORD,develop
+637,development,1,1,WORD,development
+638,device,1,1,WORD,devices
+639,diet,1,1,WORD,diet
+640,differ,1,1,WORD,differ
+641,differently,1,1,WORD,differently
+642,difficult,1,1,WORD,difficult
+643,difficulty,1,1,WORD,difficulties
+644,digitally,1,1,WORD,digitally
+645,dimension,1,1,WORD,dimension
+646,dinner,1,1,WORD,dinner
+647,disastrous,1,1,WORD,disastrous
+648,discipline,1,1,WORD,disciplines
+649,discourage,1,1,WORD,discouraged
+650,disgust,1,1,WORD,disgusted
+651,distinguish,1,1,WORD,distinguished
+652,distribution,1,1,WORD,distributions
+653,distributor,1,1,WORD,distributors
+654,doctoral,1,1,WORD,doctoral
+655,document,1,1,WORD,document
+656,doing,1,1,WORD,doing
+657,domain,1,1,WORD,domain
+658,door,1,1,WORD,door
+659,dramatically,1,1,WORD,dramatically
+660,drive,1,1,WORD,drive
+661,due,1,1,WORD,due
+662,duration,1,1,WORD,duration
+663,dynamic,1,1,WORD,dynamic
+664,eagerly,1,1,WORD,eagerly
+665,eagerness,1,1,WORD,eagerness
+666,early,1,1,WORD,early
+667,earn,1,1,WORD,earned
+668,easily,1,1,WORD,easily
+669,edge,1,1,WORD,edge
+670,effectively,1,1,WORD,effectively
+671,efficient,1,1,WORD,efficient
+672,efficiently,1,1,WORD,efficiently
+673,elsewhere,1,1,WORD,elsewhere
+674,embarrass,1,1,WORD,embarrassed
+675,emerge,1,1,WORD,emerged
+676,emotional,1,1,WORD,emotional
+677,emphasis,1,1,WORD,emphasis
+678,enemy,1,1,WORD,enemies
+679,engage,1,1,WORD,engaging
+680,enjoyable,1,1,WORD,enjoyable
+681,enormously,1,1,WORD,enormously
+682,entertain,1,1,WORD,entertained
+683,entertainment,1,1,WORD,entertainment
+684,envious,1,1,WORD,envious
+685,environmental,1,1,WORD,environmental
+686,error,1,1,WORD,error
+687,essentially,1,1,WORD,essentially
+688,estimate,1,1,WORD,estimated
+689,eventually,1,1,WORD,eventually
+690,ever,1,1,WORD,ever
+691,evidently,1,1,WORD,evidently
+692,evolve,1,1,WORD,evolve
+693,exceed,1,1,WORD,exceed
+694,exception,1,1,WORD,exceptions
+695,excit,1,1,WORD,excited
+696,exclaim,1,1,WORD,exclaimed
+697,existence,1,1,WORD,existence
+698,exotic,1,1,WORD,exotic
+699,expect,1,1,WORD,expected
+700,explain,1,1,WORD,explain
+701,exploratory,1,1,WORD,exploratory
+702,export,1,1,WORD,exporting
+703,express,1,1,WORD,expressing
+704,expression,1,1,WORD,expression
+705,extra,1,1,WORD,extra
+706,extraordinary,1,1,WORD,extraordinary
+707,extreme,1,1,WORD,extreme
+708,facial,1,1,WORD,facial
+709,facility,1,1,WORD,facilities
+710,fall,1,1,WORD,fall
+711,false,1,1,WORD,false
+712,familiar,1,1,WORD,familiar
+713,family,1,1,WORD,family
+714,far,1,1,WORD,far
+715,farmer,1,1,WORD,farmers
+716,fashion,1,1,WORD,fashion
+717,fast,1,1,WORD,fastest
+718,fee,1,1,WORD,fees
+719,feel,1,1,WORD,feels
+720,finish,1,1,WORD,finished
+721,finite,1,1,WORD,finite
+722,first,1,1,WORD,first
+723,fit,1,1,WORD,fits
+724,focus,1,1,WORD,focus
+725,foolish,1,1,WORD,foolish
+726,foot,1,1,WORD,feet
+727,forget,1,1,WORD,forget
+728,frequently,1,1,WORD,frequently
+729,frown,1,1,WORD,frown
+730,frustrate,1,1,WORD,frustrated
+731,fuel,1,1,WORD,fuels
+732,fundamental,1,1,WORD,fundamental
+733,fundamentally,1,1,WORD,fundamentally
+734,gain,1,1,WORD,gain
+735,garden,1,1,WORD,gardening
+736,gather,1,1,WORD,gathering
+737,generalize,1,1,WORD,generalize
+738,generally,1,1,WORD,generally
+739,generate,1,1,WORD,generated
+740,genetic,1,1,WORD,genetic
+741,gently,1,1,WORD,gently
+742,geographical,1,1,WORD,geographical
+743,gift,1,1,WORD,gift
+744,glad,1,1,WORD,glad
+745,graphic,1,1,WORD,graphics
+746,grasshopper,1,1,WORD,grasshoppers
+747,grub,1,1,WORD,grubs
+748,guess,1,1,WORD,guess
+749,guilt,1,1,WORD,guilt
+750,habitable,1,1,WORD,habitable
+751,hammock,1,1,WORD,hammock
+752,hange,1,1,WORD,hanging
+753,hard,1,1,WORD,harder
+754,hardly,1,1,WORD,hardly
+755,hardware,1,1,WORD,hardware
+756,harmonious,1,1,WORD,harmonious
+757,harsh,1,1,WORD,harsh
+758,harshly,1,1,WORD,harshly
+759,hate,1,1,WORD,hate
+760,headset,1,1,WORD,headset
+761,health,1,1,WORD,health
+762,hear,1,1,WORD,hearing
+763,hero,1,1,WORD,hero
+764,hide,1,1,WORD,hidden
+765,high,1,1,WORD,highest
+766,history,1,1,WORD,histories
+767,hope,1,1,WORD,hope
+768,hopeful,1,1,WORD,hopeful
+769,hopefully,1,1,WORD,hopefully
+770,host,1,1,WORD,hosting
+771,house,1,1,WORD,house
+772,hurt,1,1,WORD,hurt
+773,ice,1,1,WORD,ice
+774,identity,1,1,WORD,identity
+775,illustrate,1,1,WORD,illustrate
+776,imbalance,1,1,WORD,imbalanced
+777,imitation,1,1,WORD,imitations
+778,imply,1,1,WORD,implies
+779,import,1,1,WORD,imports
+780,important,1,1,WORD,important
+781,importantly,1,1,WORD,importantly
+782,improperly,1,1,WORD,improperly
+783,improve,1,1,WORD,improving
+784,improvement,1,1,WORD,improvements
+785,inch,1,1,WORD,inches
+786,incredible,1,1,WORD,incredible
+787,index,1,1,WORD,indexed
+788,indifferent,1,1,WORD,indifferent
+789,industrial,1,1,WORD,industrial
+790,inferior,1,1,WORD,inferior
+791,inform,1,1,WORD,informs
+792,infrastructure,1,1,WORD,infrastructure
+793,innovative,1,1,WORD,innovative
+794,inseparable,1,1,WORD,inseparable
+795,inside,1,1,WORD,inside
+796,insight,1,1,WORD,insights
+797,inspire,1,1,WORD,inspires
+798,instead,1,1,WORD,instead
+799,instinct,1,1,WORD,instinct
+800,insufficient,1,1,WORD,insufficient
+801,intelligent,1,1,WORD,intelligent
+802,interfere,1,1,WORD,interferes
+803,internet,1,1,WORD,internet
+804,invisible,1,1,WORD,invisible
+805,ironically,1,1,WORD,ironically
+806,issue,1,1,WORD,issues
+807,journey,1,1,WORD,journey
+808,key,1,1,WORD,keys
+809,landscape,1,1,WORD,landscapes
+810,large,1,1,WORD,larger
+811,largely,1,1,WORD,largely
+812,late,1,1,WORD,late
+813,law,1,1,WORD,law
+814,leaf,1,1,WORD,leaves
+815,leave,1,1,WORD,left
+816,len,1,1,WORD,lens
+817,leopard,1,1,WORD,leopards
+818,light,1,1,WORD,lights
+819,limitation,1,1,WORD,limitations
+820,linear,1,1,WORD,linear
+821,liquid,1,1,WORD,liquid
+822,list,1,1,WORD,list
+823,listen,1,1,WORD,listening
+824,literature,1,1,WORD,literature
+825,locally,1,1,WORD,locally
+826,location,1,1,WORD,locations
+827,lock,1,1,WORD,lock
+828,loudly,1,1,WORD,loudly
+829,love,1,1,WORD,loved
+830,luck,1,1,WORD,luck
+831,luckily,1,1,WORD,luckily
+832,lucky,1,1,WORD,lucky
+833,magazine,1,1,WORD,magazines
+834,mainly,1,1,WORD,mainly
+835,maintain,1,1,WORD,maintaining
+836,majority,1,1,WORD,majority
+837,manage,1,1,WORD,manage
+838,mango,1,1,WORD,mango
+839,manipulate,1,1,WORD,manipulate
+840,mark,1,1,WORD,marked
+841,materially,1,1,WORD,materially
+842,mathematical,1,1,WORD,mathematical
+843,mechanism,1,1,WORD,mechanisms
+844,medal,1,1,WORD,medal
+845,mediat,1,1,WORD,mediated
+846,memorizer,1,1,WORD,memorizer
+847,mentore,1,1,WORD,mentored
+848,menu,1,1,WORD,menu
+849,microbial,1,1,WORD,microbial
+850,migration,1,1,WORD,migration
+851,mile,1,1,WORD,miles
+852,minimize,1,1,WORD,minimize
+853,mirror,1,1,WORD,mirrors
+854,mobile,1,1,WORD,mobile
+855,modify,1,1,WORD,modified
+856,momentous,1,1,WORD,momentous
+857,mopane,1,1,WORD,mopane
+858,moth,1,1,WORD,moth
+859,movy,1,1,WORD,movies
+860,music,1,1,WORD,music
+861,musical,1,1,WORD,musical
+862,mysterious,1,1,WORD,mysterious
+863,mystery,1,1,WORD,mystery
+864,native,1,1,WORD,native
+865,nature,1,1,WORD,nature
+866,near,1,1,WORD,near
+867,necessary,1,1,WORD,necessary
+868,neck,1,1,WORD,neck
+869,nest,1,1,WORD,nest
+870,noticeable,1,1,WORD,noticeable
+871,novel,1,1,WORD,novels
+872,nuance,1,1,WORD,nuanced
+873,objectify,1,1,WORD,objectify
+874,observe,1,1,WORD,observed
+875,obstacle,1,1,WORD,obstacle
+876,obvious,1,1,WORD,obvious
+877,obviously,1,1,WORD,obviously
+878,occur,1,1,WORD,occurs
+879,ocean,1,1,WORD,oceans
+880,odd,1,1,WORD,odd
+881,okay,1,1,WORD,okay
+882,old,1,1,WORD,older
+883,oneself,1,1,WORD,oneself
+884,openness,1,1,WORD,openness
+885,operate,1,1,WORD,operate
+886,operational,1,1,WORD,operational
+887,option,1,1,WORD,options
+888,organic,1,1,WORD,organic
+889,organism,1,1,WORD,organisms
+890,organization,1,1,WORD,organizations
+891,origin,1,1,WORD,origins
+892,originally,1,1,WORD,originally
+893,originate,1,1,WORD,originating
+894,ought,1,1,WORD,ought
+895,outside,1,1,WORD,outside
+896,outsider,1,1,WORD,outsiders
+897,oven,1,1,WORD,oven
+898,overall,1,1,WORD,overall
+899,overstep,1,1,WORD,overstep
+900,ownership,1,1,WORD,ownership
+901,paint,1,1,WORD,painting
+902,painting,1,1,WORD,paintings
+903,pairing,1,1,WORD,pairings
+904,pan,1,1,WORD,pan
+905,panel,1,1,WORD,panel
+906,participant,1,1,WORD,participant
+907,participation,1,1,WORD,participation
+908,particularly,1,1,WORD,particularly
+909,partner,1,1,WORD,partners
+910,past,1,1,WORD,past
+911,pasta,1,1,WORD,pasta
+912,patience,1,1,WORD,patience
+913,pay,1,1,WORD,paying
+914,people,1,1,WORD,peoples
+915,per,1,1,WORD,per
+916,perception,1,1,WORD,perception
+917,perfectly,1,1,WORD,perfectly
+918,performance,1,1,WORD,performance
+919,perhap,1,1,WORD,perhaps
+920,periodic,1,1,WORD,periodic
+921,perspective,1,1,WORD,perspectives
+922,philosopher,1,1,WORD,philosopher
+923,photograph,1,1,WORD,photographing
+924,pictorial,1,1,WORD,pictorial
+925,picture,1,1,WORD,picture
+926,planet,1,1,WORD,planet
+927,platform,1,1,WORD,platforms
+928,poetry,1,1,WORD,poetry
+929,policy,1,1,WORD,policies
+930,poorly,1,1,WORD,poorly
+931,popular,1,1,WORD,popular
+932,population,1,1,WORD,population
+933,possibly,1,1,WORD,possibly
+934,pound,1,1,WORD,pounding
+935,pour,1,1,WORD,poured
+936,powder,1,1,WORD,powder
+937,powerful,1,1,WORD,powerful
+938,practice,1,1,WORD,practice
+939,practitioner,1,1,WORD,practitioners
+940,precision,1,1,WORD,precision
+941,predator,1,1,WORD,predators
+942,predominantly,1,1,WORD,predominantly
+943,preferably,1,1,WORD,preferably
+944,preload,1,1,WORD,preloaded
+945,prepare,1,1,WORD,prepared
+946,preparedness,1,1,WORD,preparedness
+947,present,1,1,WORD,presented
+948,pretty,1,1,WORD,pretty
+949,primate,1,1,WORD,primates
+950,principle,1,1,WORD,principle
+951,privately,1,1,WORD,privately
+952,privileg,1,1,WORD,privileged
+953,problematic,1,1,WORD,problematic
+954,professional,1,1,WORD,professional
+955,profitable,1,1,WORD,profitable
+956,progress,1,1,WORD,progress
+957,project,1,1,WORD,project
+958,projection,1,1,WORD,projections
+959,promote,1,1,WORD,promoting
+960,proprietary,1,1,WORD,proprietary
+961,proprietor,1,1,WORD,proprietor
+962,prospect,1,1,WORD,prospect
+963,pupae,1,1,WORD,pupae
+964,push,1,1,WORD,pushed
+965,put,1,1,WORD,put
+966,quality,1,1,WORD,qualities
+967,quick,1,1,WORD,quick
+968,quite,1,1,WORD,quite
+969,raise,1,1,WORD,raise
+970,rather,1,1,WORD,rather
+971,ratio,1,1,WORD,ratio
+972,realize,1,1,WORD,realized
+973,really,1,1,WORD,really
+974,reassure,1,1,WORD,reassured
+975,receive,1,1,WORD,receive
+976,recipe,1,1,WORD,recipe
+977,recognize,1,1,WORD,recognize
+978,reconsider,1,1,WORD,reconsider
+979,recover,1,1,WORD,recover
+980,reexamine,1,1,WORD,reexamine
+981,reflectively,1,1,WORD,reflectively
+982,regard,1,1,WORD,regards
+983,region,1,1,WORD,regions
+984,regulate,1,1,WORD,regulated
+985,relation,1,1,WORD,relation
+986,release,1,1,WORD,release
+987,reliable,1,1,WORD,reliable
+988,relieve,1,1,WORD,relieved
+989,remain,1,1,WORD,remain
+990,remember,1,1,WORD,remember
+991,renown,1,1,WORD,renowned
+992,reoccur,1,1,WORD,reoccurring
+993,repetition,1,1,WORD,repetition
+994,repetitive,1,1,WORD,repetitive
+995,representative,1,1,WORD,representative
+996,researcher,1,1,WORD,researchers
+997,resemble,1,1,WORD,resemble
+998,resident,1,1,WORD,residents
+999,resist,1,1,WORD,resisting
+1000,resistance,1,1,WORD,resistance
+1001,resolution,1,1,WORD,resolution
+1002,respect,1,1,WORD,respects
+1003,respective,1,1,WORD,respective
+1004,respectively,1,1,WORD,respectively
+1005,response,1,1,WORD,response
+1006,restrict,1,1,WORD,restricted
+1007,retentive,1,1,WORD,retentive
+1008,revenue,1,1,WORD,revenues
+1009,reward,1,1,WORD,reward
+1010,rival,1,1,WORD,rivals
+1011,rocky,1,1,WORD,rocky
+1012,role,1,1,WORD,role
+1013,safeguard,1,1,WORD,safeguarding
+1014,sake,1,1,WORD,sake
+1015,santiago,1,1,WORD,santiago
+1016,scenario,1,1,WORD,scenario
+1017,science,1,1,WORD,science
+1018,scientific,1,1,WORD,scientific
+1019,scratchy,1,1,WORD,scratchy
+1020,screen,1,1,WORD,screen
+1021,sculpture,1,1,WORD,sculpture
+1022,sea,1,1,WORD,sea
+1023,seasonal,1,1,WORD,seasonal
+1024,secret,1,1,WORD,secrets
+1025,securely,1,1,WORD,securely
+1026,seem,1,1,WORD,seem
+1027,selectively,1,1,WORD,selectively
+1028,sell,1,1,WORD,sold
+1029,send,1,1,WORD,send
+1030,sensory,1,1,WORD,sensory
+1031,separate,1,1,WORD,separate
+1032,serve,1,1,WORD,serve
+1033,shade,1,1,WORD,shades
+1034,shelter,1,1,WORD,shelter
+1035,shift,1,1,WORD,shifts
+1036,shorten,1,1,WORD,shortened
+1037,shout,1,1,WORD,shouted
+1038,shrimp,1,1,WORD,shrimp
+1039,sigh,1,1,WORD,sighed
+1040,significance,1,1,WORD,significance
+1041,simulate,1,1,WORD,simulated
+1042,single,1,1,WORD,single
+1043,singly,1,1,WORD,singly
+1044,situation,1,1,WORD,situations
+1045,siz,1,1,WORD,sizes
+1046,size,1,1,WORD,sized
+1047,skill,1,1,WORD,skills
+1048,skillful,1,1,WORD,skillful
+1049,slow,1,1,WORD,slow
+1050,slowly,1,1,WORD,slowly
+1051,smart,1,1,WORD,smart
+1052,smile,1,1,WORD,smile
+1053,smooth,1,1,WORD,smooth
+1054,snake,1,1,WORD,snakes
+1055,sociocultural,1,1,WORD,sociocultural
+1056,solve,1,1,WORD,solve
+1057,sooner,1,1,WORD,sooner
+1058,spatial,1,1,WORD,spatial
+1059,speak,1,1,WORD,spoke
+1060,specialize,1,1,WORD,specialized
+1061,species,1,1,WORD,species
+1062,spectacular,1,1,WORD,spectacular
+1063,speed,1,1,WORD,speed
+1064,sponsorship,1,1,WORD,sponsorship
+1065,spoonful,1,1,WORD,spoonful
+1066,sport,1,1,WORD,sports
+1067,stable,1,1,WORD,stable
+1068,staff,1,1,WORD,staff
+1069,station,1,1,WORD,station
+1070,step,1,1,WORD,step
+1071,stink,1,1,WORD,stink
+1072,stream,1,1,WORD,streaming
+1073,structure,1,1,WORD,structure
+1074,student,1,1,WORD,students
+1075,study,1,1,WORD,study
+1076,subject,1,1,WORD,subject
+1077,subjective,1,1,WORD,subjective
+1078,subsequently,1,1,WORD,subsequently
+1079,success,1,1,WORD,success
+1080,successively,1,1,WORD,successively
+1081,sugary,1,1,WORD,sugary
+1082,sum,1,1,WORD,sum
+1083,supply,1,1,WORD,supply
+1084,surround,1,1,WORD,surrounded
+1085,sustain,1,1,WORD,sustain
+1086,sustainment,1,1,WORD,sustainment
+1087,talk,1,1,WORD,talking
+1088,teach,1,1,WORD,taught
+1089,teamwork,1,1,WORD,teamwork
+1090,tech,1,1,WORD,tech
+1091,technician,1,1,WORD,technicians
+1092,technique,1,1,WORD,techniques
+1093,tell,1,1,WORD,tell
+1094,temperature,1,1,WORD,temperature
+1095,temporal,1,1,WORD,temporal
+1096,temporarily,1,1,WORD,temporarily
+1097,tempt,1,1,WORD,tempting
+1098,tend,1,1,WORD,tend
+1099,tendency,1,1,WORD,tendency
+1100,terrific,1,1,WORD,terrific
+1101,thank,1,1,WORD,thanks
+1102,thinker,1,1,WORD,thinkers
+1103,threat,1,1,WORD,threats
+1104,thrive,1,1,WORD,thrives
+1105,throw,1,1,WORD,throws
+1106,ticket,1,1,WORD,ticket
+1107,tightly,1,1,WORD,tightly
+1108,tire,1,1,WORD,tired
+1109,tolerance,1,1,WORD,tolerance
+1110,tomato,1,1,WORD,tomato
+1111,ton,1,1,WORD,tons
+1112,top,1,1,WORD,top
+1113,tough,1,1,WORD,tough
+1114,tournament,1,1,WORD,tournament
+1115,town,1,1,WORD,town
+1116,tradition,1,1,WORD,traditions
+1117,transfer,1,1,WORD,transfer
+1118,transgenerational,1,1,WORD,transgenerational
+1119,travel,1,1,WORD,travel
+1120,treat,1,1,WORD,treated
+1121,trip,1,1,WORD,trip
+1122,tropical,1,1,WORD,tropical
+1123,true,1,1,WORD,true
+1124,trust,1,1,WORD,trust
+1125,tulip,1,1,WORD,tulips
+1126,turtle,1,1,WORD,turtles
+1127,twenty,1,1,WORD,twenty
+1128,typical,1,1,WORD,typical
+1129,ugh,1,1,WORD,ugh
+1130,unaware,1,1,WORD,unaware
+1131,unbalance,1,1,WORD,unbalanced
+1132,unbelievable,1,1,WORD,unbelievable
+1133,underlay,1,1,WORD,underlay
+1134,underly,1,1,WORD,underlying
+1135,understand,1,1,WORD,understood
+1136,understanding,1,1,WORD,understandings
+1137,unlikely,1,1,WORD,unlikely
+1138,unseen,1,1,WORD,unseen
+1139,upon,1,1,WORD,upon
+1140,user,1,1,WORD,user
+1141,using,1,1,WORD,using
+1142,usually,1,1,WORD,usually
+1143,valuation,1,1,WORD,valuations
+1144,vast,1,1,WORD,vast
+1145,vegetable,1,1,WORD,vegetables
+1146,verbalize,1,1,WORD,verbalize
+1147,version,1,1,WORD,version
+1148,viewpoint,1,1,WORD,viewpoints
+1149,visible,1,1,WORD,visible
+1150,vital,1,1,WORD,vital
+1151,wait,1,1,WORD,wait
+1152,wake,1,1,WORD,woke
+1153,warm,1,1,WORD,warm
+1154,wasp,1,1,WORD,wasps
+1155,weaken,1,1,WORD,weaken
+1156,wealthy,1,1,WORD,wealthy
+1157,wear,1,1,WORD,wears
+1158,weather,1,1,WORD,weather
+1159,website,1,1,WORD,website
+1160,whole,1,1,WORD,whole
+1161,wide,1,1,WORD,wider
+1162,widely,1,1,WORD,widely
+1163,widen,1,1,WORD,widened
+1164,wild,1,1,WORD,wild
+1165,win,1,1,WORD,won
+1166,wipe,1,1,WORD,wiped
+1167,wish,1,1,WORD,wish
+1168,wonderful,1,1,WORD,wonderful
+1169,worm,1,1,WORD,worms
+1170,year,1,1,WORD,year
+1171,young,1,1,WORD,younger
+1172,zone,1,1,WORD,zone
+1173,zoology,1,1,WORD,zoology

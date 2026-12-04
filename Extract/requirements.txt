@@ -1,0 +1,5 @@
+# PDF 텍스트 추출
+pypdf>=4.0.0
+
+# 정확한 원형 복원(Lemmatization) 및 고유명사(PROPN/NER) 제외용 (권장)
+spacy>=3.7.0
