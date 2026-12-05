@@ -316,19 +316,32 @@ kbd {
   white-space: nowrap;
 }
 
-/* Dynamic Multi-Deck Selector (Full-Width Wrapping Apple Pill Bar on Desktop) */
+/* Dynamic Multi-Deck Selector (2-Tier Hierarchical Apple Pill Bar on Desktop) */
 .deck-selector {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
+  flex-direction: column;
+  align-items: stretch;
   gap: 6px;
-  padding: 7px 8px;
+  padding: 8px 10px;
   border-radius: var(--radius-lg);
   background: var(--bg-surface);
   border: 1px solid var(--border-hairline);
   box-shadow: var(--shadow-xs);
   width: 100%;
   min-width: 0;
+}
+
+.deck-group-row,
+.deck-sub-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.deck-sub-row {
+  padding-top: 6px;
+  border-top: 1px solid var(--border-hairline);
 }
 
 .deck-pill-btn {
@@ -346,6 +359,12 @@ kbd {
   color: var(--text-secondary);
   white-space: nowrap;
   flex-shrink: 0;
+}
+
+.deck-sub-row .deck-pill-btn {
+  height: 29px;
+  padding: 0 11px;
+  font-size: 0.77rem;
 }
 
 .deck-pill-btn:hover {
@@ -2986,14 +3005,20 @@ kbd {
   /* Dynamic Multi-Deck Pill Chips inside Mobile Menu */
   .mobile-menu .deck-selector {
     display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
     padding: 0;
     background: transparent;
     border: none;
     border-radius: 0;
     box-shadow: none;
     overflow: visible;
+  }
+
+  .mobile-menu .deck-sub-row {
+    padding-top: 8px;
+    border-top: 1px solid var(--border-hairline);
   }
 
   .mobile-menu .deck-pill-btn {
@@ -3004,6 +3029,12 @@ kbd {
     box-shadow: var(--shadow-xs);
     color: var(--text-secondary);
     font-size: 0.8rem;
+  }
+
+  .mobile-menu .deck-sub-row .deck-pill-btn {
+    height: 31px;
+    padding: 0 10px;
+    font-size: 0.76rem;
   }
 
   .mobile-menu .deck-pill-btn.is-active {
