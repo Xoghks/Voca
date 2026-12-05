@@ -317,16 +317,25 @@
 
   function getDefaultDeckKey() {
     if (DECK_MAP.has("suneung_lv1")) return "suneung_lv1";
-    return DECKS[0] ? DECKS[0].key : "toeic";
+    if (DECK_MAP.has("toeic_lv1")) return "toeic_lv1";
+    return DECKS[0] ? DECKS[0].key : "toeic_lv1";
   }
 
   function isSuneungDeckKey(deckKey) {
     return typeof deckKey === "string" && deckKey.startsWith("suneung_");
   }
 
+  function isToeicDeckKey(deckKey) {
+    return typeof deckKey === "string" && deckKey.startsWith("toeic_");
+  }
+
   function resolveValidDeckKey(candidate, fallback) {
     if (typeof candidate === "string" && DECK_MAP.has(candidate)) {
       return candidate;
+    }
+    // 구버전 단일 'toeic' 덱 선택 상태는 신규 'toeic_lv1'으로 자연스럽게 마이그레이션
+    if (candidate === "toeic" && DECK_MAP.has("toeic_lv1")) {
+      return "toeic_lv1";
     }
     if (typeof fallback === "string" && DECK_MAP.has(fallback)) {
       return fallback;
@@ -594,8 +603,9 @@
 
   // Ephemeral UI / Session State
   const session = {
-    activeDeck: "suneung_lv1", // deck.key ('suneung_lv1'..'suneung_lv4', 'toeic', ...)
+    activeDeck: "suneung_lv1", // deck.key ('suneung_lv1'..'suneung_lv4', 'toeic_lv1'..'toeic_lv3', ...)
     lastSuneungDeck: "suneung_lv1",
+    lastToeicDeck: "toeic_lv1",
     activeTab: "all", // 'all' | 'wrong-study' | 'wrong-archive'
     wrongStudyScope: "all", // 'all' | 'focus' (오답 3회 이상 집중 암기)
     streamFilter: "smart-mix", // 'smart-mix' | 'new-only' | 'review-only' | 'bookmarked'
@@ -1739,12 +1749,22 @@
     suneung_lv4: "Lv.4 킬러 · 1등급",
   };
 
+  const TOEIC_SHORT_LABELS = {
+    toeic_lv1: "600점 · 입문·기본",
+    toeic_lv2: "750점 · 중급 핵심",
+    toeic_lv3: "900+ · 고득점 변별",
+  };
+
   function renderDeckSelector() {
     if (!dom.deckSelector) return;
 
     const suneungDecks = DECKS.filter((d) => isSuneungDeckKey(d.key));
-    const otherDecks = DECKS.filter((d) => !isSuneungDeckKey(d.key));
+    const toeicDecks = DECKS.filter((d) => isToeicDeckKey(d.key));
+    const otherDecks = DECKS.filter(
+      (d) => !isSuneungDeckKey(d.key) && !isToeicDeckKey(d.key),
+    );
     const isSuneungActive = isSuneungDeckKey(session.activeDeck);
+    const isToeicActive = isToeicDeckKey(session.activeDeck);
 
     const fragment = document.createDocumentFragment();
 
@@ -1765,7 +1785,26 @@
 
       const countSpan = document.createElement("span");
       countSpan.className = "deck-pill-count";
-      countSpan.textContent = "4단계";
+      countSpan.textContent = `${suneungDecks.length}단계`;
+
+      btn.append(labelSpan, countSpan);
+      groupRow.appendChild(btn);
+    }
+
+    if (toeicDecks.length > 0) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "deck-pill-btn";
+      btn.dataset.deckGroup = "toeic";
+      btn.classList.toggle("is-active", isToeicActive);
+      btn.setAttribute("aria-pressed", String(isToeicActive));
+
+      const labelSpan = document.createElement("span");
+      labelSpan.textContent = "토익";
+
+      const countSpan = document.createElement("span");
+      countSpan.className = "deck-pill-count";
+      countSpan.textContent = `${toeicDecks.length}단계`;
 
       btn.append(labelSpan, countSpan);
       groupRow.appendChild(btn);
@@ -1794,12 +1833,21 @@
 
     fragment.appendChild(groupRow);
 
-    // 2줄: 수능 선택 시 1~4단계 서브탭 표시
-    if (isSuneungActive && suneungDecks.length > 0) {
+    // 2줄: 수능(1~4단계) 또는 토익(3단계) 선택 시 서브탭 표시
+    const activeGroupDecks = isSuneungActive
+      ? suneungDecks
+      : isToeicActive
+        ? toeicDecks
+        : [];
+    const activeLabels = isSuneungActive
+      ? SUNEUNG_SHORT_LABELS
+      : TOEIC_SHORT_LABELS;
+
+    if (activeGroupDecks.length > 0) {
       const subRow = document.createElement("div");
       subRow.className = "deck-sub-row";
 
-      for (const deck of suneungDecks) {
+      for (const deck of activeGroupDecks) {
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "deck-pill-btn";
@@ -1810,7 +1858,7 @@
         btn.setAttribute("aria-pressed", String(isActive));
 
         const labelSpan = document.createElement("span");
-        labelSpan.textContent = SUNEUNG_SHORT_LABELS[deck.key] || deck.title;
+        labelSpan.textContent = activeLabels[deck.key] || deck.title;
 
         const countSpan = document.createElement("span");
         countSpan.className = "deck-pill-count";
@@ -2777,6 +2825,8 @@
     session.activeDeck = nextDeckKey;
     if (isSuneungDeckKey(nextDeckKey)) {
       session.lastSuneungDeck = nextDeckKey;
+    } else if (isToeicDeckKey(nextDeckKey)) {
+      session.lastToeicDeck = nextDeckKey;
     }
     persistedState.selectedDeck = nextDeckKey;
     savePersistedState({ markUpdated: false, syncCloud: false });
@@ -3053,6 +3103,8 @@
     session.activeDeck = getDefaultDeckKey();
     if (isSuneungDeckKey(session.activeDeck)) {
       session.lastSuneungDeck = session.activeDeck;
+    } else if (isToeicDeckKey(session.activeDeck)) {
+      session.lastToeicDeck = session.activeDeck;
     }
     session.activeTab = "all";
     session.wrongStudyScope = "all";
@@ -3362,6 +3414,8 @@
     session.activeDeck = resolveValidDeckKey(persistedState.selectedDeck);
     if (isSuneungDeckKey(session.activeDeck)) {
       session.lastSuneungDeck = session.activeDeck;
+    } else if (isToeicDeckKey(session.activeDeck)) {
+      session.lastToeicDeck = session.activeDeck;
     }
 
     if (dom.hideMeaningToggle) {
@@ -4267,6 +4321,16 @@
           }
           return;
         }
+        if (groupBtn && groupBtn.dataset.deckGroup === "toeic") {
+          if (!isToeicDeckKey(session.activeDeck)) {
+            const target = DECK_MAP.has(session.lastToeicDeck)
+              ? session.lastToeicDeck
+              : DECKS.find((d) => isToeicDeckKey(d.key))?.key ||
+                getDefaultDeckKey();
+            switchDeck(target);
+          }
+          return;
+        }
         const deckBtn = e.target.closest("button[data-deck]");
         if (!deckBtn) return;
         switchDeck(deckBtn.dataset.deck);
@@ -4446,6 +4510,8 @@
     session.activeDeck = resolveValidDeckKey(persistedState.selectedDeck);
     if (isSuneungDeckKey(session.activeDeck)) {
       session.lastSuneungDeck = session.activeDeck;
+    } else if (isToeicDeckKey(session.activeDeck)) {
+      session.lastToeicDeck = session.activeDeck;
     }
 
     applyTheme(persistedState.theme);
