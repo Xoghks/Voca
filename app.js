@@ -1882,6 +1882,7 @@
     toeic_lv1: "600점 · 입문·기본",
     toeic_lv2: "750점 · 중급 핵심",
     toeic_lv3: "900+ · 고득점 변별",
+    toeic_polysemy: "다의어",
   };
 
   const deckSelectorUi = {

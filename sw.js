@@ -1,4 +1,4 @@
-const CACHE_NAME = "lexicon-cache-v32";
+const CACHE_NAME = "lexicon-cache-v33";
 
 self.addEventListener("install", () => {
   self.skipWaiting();
