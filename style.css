@@ -1837,11 +1837,21 @@ kbd {
 
 .flashcard-front {
   z-index: 2;
+  touch-action: none;
 }
 
 .flashcard-back {
   transform: rotateY(180deg) translateZ(1px);
   z-index: 1;
+  touch-action: none;
+}
+
+.flashcard.is-flipped .flashcard-front {
+  pointer-events: none;
+}
+
+.flashcard:not(.is-flipped) .flashcard-back {
+  pointer-events: none;
 }
 
 /* Card Top Bar */
@@ -3446,10 +3456,8 @@ kbd {
     gap: 12px;
     padding: 8px 0;
     justify-content: center;
-    justify-content: safe center;
-    overflow-y: auto;
-    touch-action: pan-y;
-    -webkit-overflow-scrolling: touch;
+    overflow: hidden;
+    touch-action: none;
   }
 
   .card-meaning {
