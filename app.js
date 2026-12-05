@@ -108,6 +108,7 @@
           meaning: String(rawWord.meaning || ""),
           example: String(rawWord.example || ""),
           exampleKo: String(rawWord.exampleKo || ""),
+          polysemy: Boolean(rawWord.polysemy),
         };
 
         orderSeq += 1;
@@ -242,6 +243,7 @@
     // Flashcard Front / Back
     cardDeckBadge: document.getElementById("cardDeckBadge"),
     cardPos: document.getElementById("cardPos"),
+    cardPolysemyBadge: document.getElementById("cardPolysemyBadge"),
     cardLeechBadge: document.getElementById("cardLeechBadge"),
     cardMasteryMeta: document.getElementById("cardMasteryMeta"),
     cardLevelDots: document.getElementById("cardLevelDots"),
@@ -252,6 +254,7 @@
     cardPhonetic: document.getElementById("cardPhonetic"),
     cardBackWord: document.getElementById("cardBackWord"),
     cardBackPos: document.getElementById("cardBackPos"),
+    cardBackPolysemyBadge: document.getElementById("cardBackPolysemyBadge"),
     cardBackLeechBadge: document.getElementById("cardBackLeechBadge"),
     cardWrongBadge: document.getElementById("cardWrongBadge"),
     cardMeaning: document.getElementById("cardMeaning"),
@@ -641,6 +644,7 @@
     isFlipped: false,
     isAnimating: false,
     pendingAdvance: null, // { wordId, rating, flyDirection, createdAt } (모름/애매함 후 뒷면 확인 대기)
+    pendingPolysemyCheck: false, // 토익 다의어 알겠음 시 뒷면 뜻 확인 대기
     isMobileLayout: false,
     isMenuOpen: false,
     menuView: "main", // 'main' | 'cloud' (모바일 메뉴 하위 페이지)
@@ -1389,11 +1393,13 @@
 
   function clearPendingAdvance() {
     session.pendingAdvance = null;
+    session.pendingPolysemyCheck = false;
     if (dom.flashcard) {
       dom.flashcard.classList.remove(
         "is-awaiting-next",
         "awaiting-again",
         "awaiting-hard",
+        "is-polysemy-check",
       );
     }
     if (dom.controlBar) {
@@ -2591,6 +2597,9 @@
       dom.cardDeckBadge.textContent = word.deckTitle;
     }
     dom.cardPos.textContent = word.pos;
+    if (dom.cardPolysemyBadge) {
+      dom.cardPolysemyBadge.hidden = !word.polysemy;
+    }
     if (dom.cardLeechBadge) {
       dom.cardLeechBadge.hidden = !isFocusWord;
     }
@@ -2615,6 +2624,9 @@
     // Back face
     dom.cardBackWord.textContent = word.word;
     dom.cardBackPos.textContent = word.pos;
+    if (dom.cardBackPolysemyBadge) {
+      dom.cardBackPolysemyBadge.hidden = !word.polysemy;
+    }
     if (dom.cardBackLeechBadge) {
       dom.cardBackLeechBadge.hidden = !isFocusWord;
     }
@@ -2884,6 +2896,22 @@
 
     // 이미 모름/애매함으로 표시해 뒷면 확인 중이면 알겠음(3)은 차단
     if (session.pendingAdvance && rating === 3) return;
+
+    // 다의어 카드 앞면에서 처음 알겠음(3) 선택 시: 뒷면을 먼저 보여줘 토익 뜻을 한 번 확인
+    if (
+      rating === 3 &&
+      word.polysemy &&
+      !session.isFlipped &&
+      !session.pendingPolysemyCheck &&
+      !session.pendingAdvance
+    ) {
+      clearSwipeClasses();
+      session.isFlipped = true;
+      session.pendingPolysemyCheck = true;
+      dom.flashcard.classList.add("is-flipped", "is-polysemy-check");
+      dom.flashcard.setAttribute("aria-pressed", "true");
+      return;
+    }
 
     // 앞면에서 처음 모름(1) 또는 애매함(2) 선택 시: 뒷면(뜻·예문)을 먼저 보여주고 알겠음 차단
     if ((rating === 1 || rating === 2) && !session.pendingAdvance && !session.isFlipped) {

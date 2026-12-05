@@ -1833,6 +1833,10 @@ kbd {
   border-color: rgba(255, 149, 0, 0.38);
 }
 
+.flashcard.is-polysemy-check .flashcard-back {
+  border-color: rgba(88, 86, 214, 0.38);
+}
+
 .flashcard-front {
   z-index: 2;
   touch-action: none;
@@ -1877,6 +1881,28 @@ kbd {
   flex-wrap: wrap;
   gap: 6px;
   min-width: 0;
+}
+
+/* Polysemy (다의어) Badge */
+.polysemy-badge {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 9px;
+  border-radius: var(--radius-pill);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: #5856d6;
+  background: rgba(88, 86, 214, 0.11);
+  border: 1px solid rgba(88, 86, 214, 0.22);
+  white-space: nowrap;
+}
+
+[data-theme="dark"] .polysemy-badge {
+  color: #9b99ff;
+  background: rgba(125, 122, 255, 0.18);
+  border-color: rgba(125, 122, 255, 0.32);
 }
 
 /* Leech (집중 암기 필요) Indicator Badge */
@@ -2195,11 +2221,57 @@ kbd {
 }
 
 .flashcard.is-awaiting-next .card-bottom-hint .hint-desktop,
-.flashcard.is-awaiting-next .card-bottom-hint .hint-mobile {
+.flashcard.is-awaiting-next .card-bottom-hint .hint-mobile,
+.flashcard.is-polysemy-check .card-bottom-hint .hint-desktop,
+.flashcard.is-polysemy-check .card-bottom-hint .hint-mobile {
   display: none !important;
 }
 
 .flashcard.is-awaiting-next .card-bottom-hint .hint-next {
+  display: inline-flex;
+}
+
+.polysemy-check-notice {
+  display: none;
+  align-self: center;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: #5856d6;
+  background: rgba(88, 86, 214, 0.1);
+}
+
+[data-theme="dark"] .polysemy-check-notice {
+  color: #9b99ff;
+  background: rgba(125, 122, 255, 0.18);
+}
+
+.flashcard.is-polysemy-check .polysemy-check-notice {
+  display: inline-flex;
+}
+
+.card-bottom-hint .hint-polysemy {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 14px;
+  border-radius: var(--radius-pill);
+  font-size: 0.77rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: #5856d6;
+  background: rgba(88, 86, 214, 0.1);
+  white-space: nowrap;
+}
+
+[data-theme="dark"] .card-bottom-hint .hint-polysemy {
+  color: #9b99ff;
+  background: rgba(125, 122, 255, 0.18);
+}
+
+.flashcard.is-polysemy-check .card-bottom-hint .hint-polysemy {
   display: inline-flex;
 }
 
