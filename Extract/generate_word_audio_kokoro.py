@@ -44,31 +44,18 @@ def word_to_slug(word: str) -> str:
     return _SLUG_RE.sub("_", word.strip().lower())
 
 
+_WORD_FIELD_RE = re.compile(r'"?word"?\s*:\s*"([^"]+)"')
+
+
 def load_all_unique_words() -> list[str]:
-    js_code = """
-const fs = require('fs'), vm = require('vm'), path = require('path');
-const dir = process.argv[1];
-const words = new Set();
-for (const f of fs.readdirSync(dir)) {
-  if (!f.endsWith('.js')) continue;
-  const sb = { window: { VOCAB_DECKS: [] } };
-  vm.runInNewContext(fs.readFileSync(path.join(dir, f), 'utf8'), sb);
-  for (const d of sb.window.VOCAB_DECKS) {
-    for (const w of d.words || []) {
-      const k = String(w.word || '').trim().toLowerCase();
-      if (k) words.add(k);
-    }
-  }
-}
-process.stdout.write(JSON.stringify(Array.from(words).sort()));
-"""
-    res = subprocess.run(
-        ["node", "-e", js_code, str(DATA_DIR)],
-        capture_output=True,
-        text=True,
-        check=True,
-    )
-    return json.loads(res.stdout)
+    words: set[str] = set()
+    for path in sorted(DATA_DIR.glob("*.js")):
+        text = path.read_text(encoding="utf-8")
+        for m in _WORD_FIELD_RE.finditer(text):
+            w = m.group(1).strip().lower()
+            if w:
+                words.add(w)
+    return sorted(words)
 
 
 def _init_worker(model_path: str, voices_path: str, voice: str, lang: str, speed: float, bitrate: int, out_dir: str) -> None:

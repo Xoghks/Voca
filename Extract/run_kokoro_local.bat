@@ -16,13 +16,6 @@ if errorlevel 1 (
     exit /b 1
 )
 
-where node >nul 2>&1
-if errorlevel 1 (
-    echo [ERROR] Node.js is not installed or not in PATH.
-    pause
-    exit /b 1
-)
-
 echo [1/4] Installing required Python packages (kokoro-onnx, lameenc, numpy)...
 python -m pip install --quiet --upgrade kokoro-onnx lameenc numpy
 if errorlevel 1 (
