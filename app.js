@@ -1596,6 +1596,7 @@
     }
     // Force reflow so transition animates cleanly after removing hidden
     void dom.mobileMenu.offsetWidth;
+    syncDeckIndicators(false);
 
     dom.mobileMenu.classList.add("is-open");
     dom.mobileMenu.setAttribute("aria-hidden", "false");
@@ -1755,30 +1756,91 @@
     toeic_lv3: "900+ · 고득점 변별",
   };
 
-  function renderDeckSelector() {
+  const deckSelectorUi = {
+    built: false,
+    signature: "",
+    groupRow: null,
+    groupIndicator: null,
+    subViewport: null,
+    subTrack: null,
+    groupOrder: [], // e.g. ["suneung", "toeic"]
+    subPanels: new Map(), // groupKey -> { panel, row, indicator }
+  };
+
+  function positionDeckIndicator(row, indicator, activeBtn, animate = true) {
+    if (!row || !indicator) return;
+    if (!activeBtn || activeBtn.offsetWidth === 0) {
+      indicator.classList.remove("is-visible");
+      return;
+    }
+
+    const applyGeometry = () => {
+      indicator.style.width = `${activeBtn.offsetWidth}px`;
+      indicator.style.height = `${activeBtn.offsetHeight}px`;
+      indicator.style.transform = `translate3d(${activeBtn.offsetLeft}px, ${activeBtn.offsetTop}px, 0)`;
+      indicator.classList.add("is-visible");
+    };
+
+    if (!animate || !indicator.classList.contains("is-visible")) {
+      indicator.classList.add("no-transition");
+      applyGeometry();
+      void indicator.offsetWidth;
+      indicator.classList.remove("no-transition");
+    } else {
+      applyGeometry();
+    }
+  }
+
+  function syncDeckIndicators(animate = true) {
+    if (!deckSelectorUi.built || !dom.deckSelector) return;
+
+    if (deckSelectorUi.groupRow && deckSelectorUi.groupIndicator) {
+      const activeGroupBtn =
+        deckSelectorUi.groupRow.querySelector(".deck-pill-btn.is-active");
+      positionDeckIndicator(
+        deckSelectorUi.groupRow,
+        deckSelectorUi.groupIndicator,
+        activeGroupBtn,
+        animate,
+      );
+    }
+
+    deckSelectorUi.subPanels.forEach(({ row, indicator }) => {
+      const activeSubBtn = row.querySelector(".deck-pill-btn.is-active");
+      positionDeckIndicator(row, indicator, activeSubBtn, animate);
+    });
+  }
+
+  function ensureDeckSelectorDom() {
     if (!dom.deckSelector) return;
+    const sig = DECKS.map((d) => `${d.key}:${d.words.length}`).join("|");
+    if (deckSelectorUi.built && deckSelectorUi.signature === sig) return;
 
     const suneungDecks = DECKS.filter((d) => isSuneungDeckKey(d.key));
     const toeicDecks = DECKS.filter((d) => isToeicDeckKey(d.key));
     const otherDecks = DECKS.filter(
       (d) => !isSuneungDeckKey(d.key) && !isToeicDeckKey(d.key),
     );
-    const isSuneungActive = isSuneungDeckKey(session.activeDeck);
-    const isToeicActive = isToeicDeckKey(session.activeDeck);
 
     const fragment = document.createDocumentFragment();
+    deckSelectorUi.groupOrder = [];
+    deckSelectorUi.subPanels.clear();
 
-    // 1줄: 대분류 (수능 / 토익 등)
+    // 1줄: 대분류 (수능 / 토익 등) + 슬라이딩 활성 인디케이터
     const groupRow = document.createElement("div");
-    groupRow.className = "deck-group-row";
+    groupRow.className = "deck-group-row has-indicator";
+
+    const groupIndicator = document.createElement("span");
+    groupIndicator.className = "deck-active-indicator";
+    groupIndicator.setAttribute("aria-hidden", "true");
+    groupRow.appendChild(groupIndicator);
 
     if (suneungDecks.length > 0) {
+      deckSelectorUi.groupOrder.push("suneung");
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "deck-pill-btn";
       btn.dataset.deckGroup = "suneung";
-      btn.classList.toggle("is-active", isSuneungActive);
-      btn.setAttribute("aria-pressed", String(isSuneungActive));
 
       const labelSpan = document.createElement("span");
       labelSpan.textContent = "수능";
@@ -1792,12 +1854,11 @@
     }
 
     if (toeicDecks.length > 0) {
+      deckSelectorUi.groupOrder.push("toeic");
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "deck-pill-btn";
       btn.dataset.deckGroup = "toeic";
-      btn.classList.toggle("is-active", isToeicActive);
-      btn.setAttribute("aria-pressed", String(isToeicActive));
 
       const labelSpan = document.createElement("span");
       labelSpan.textContent = "토익";
@@ -1816,10 +1877,6 @@
       btn.className = "deck-pill-btn";
       btn.dataset.deck = deck.key;
 
-      const isActive = session.activeDeck === deck.key;
-      btn.classList.toggle("is-active", isActive);
-      btn.setAttribute("aria-pressed", String(isActive));
-
       const labelSpan = document.createElement("span");
       labelSpan.textContent = deck.title;
 
@@ -1832,47 +1889,154 @@
     }
 
     fragment.appendChild(groupRow);
+    deckSelectorUi.groupRow = groupRow;
+    deckSelectorUi.groupIndicator = groupIndicator;
 
-    // 2줄: 수능(1~4단계) 또는 토익(3단계) 선택 시 서브탭 표시
-    const activeGroupDecks = isSuneungActive
-      ? suneungDecks
-      : isToeicActive
-        ? toeicDecks
-        : [];
-    const activeLabels = isSuneungActive
-      ? SUNEUNG_SHORT_LABELS
-      : TOEIC_SHORT_LABELS;
+    // 2줄: 수능 / 토익 서브탭 좌우 슬라이드 트랙
+    const groupsConfig = [];
+    if (suneungDecks.length > 0) {
+      groupsConfig.push({
+        key: "suneung",
+        decks: suneungDecks,
+        labels: SUNEUNG_SHORT_LABELS,
+      });
+    }
+    if (toeicDecks.length > 0) {
+      groupsConfig.push({
+        key: "toeic",
+        decks: toeicDecks,
+        labels: TOEIC_SHORT_LABELS,
+      });
+    }
 
-    if (activeGroupDecks.length > 0) {
-      const subRow = document.createElement("div");
-      subRow.className = "deck-sub-row";
+    if (groupsConfig.length > 0) {
+      const subViewport = document.createElement("div");
+      subViewport.className = "deck-sub-viewport";
 
-      for (const deck of activeGroupDecks) {
-        const btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = "deck-pill-btn";
-        btn.dataset.deck = deck.key;
+      const subTrack = document.createElement("div");
+      subTrack.className = "deck-sub-track";
 
-        const isActive = session.activeDeck === deck.key;
-        btn.classList.toggle("is-active", isActive);
-        btn.setAttribute("aria-pressed", String(isActive));
+      for (const cfg of groupsConfig) {
+        const panel = document.createElement("div");
+        panel.className = "deck-sub-panel";
+        panel.dataset.subGroup = cfg.key;
 
-        const labelSpan = document.createElement("span");
-        labelSpan.textContent = activeLabels[deck.key] || deck.title;
+        const subRow = document.createElement("div");
+        subRow.className = "deck-sub-row has-indicator";
 
-        const countSpan = document.createElement("span");
-        countSpan.className = "deck-pill-count";
-        countSpan.textContent = String(deck.words.length);
+        const subIndicator = document.createElement("span");
+        subIndicator.className = "deck-active-indicator";
+        subIndicator.setAttribute("aria-hidden", "true");
+        subRow.appendChild(subIndicator);
 
-        btn.append(labelSpan, countSpan);
-        subRow.appendChild(btn);
+        for (const deck of cfg.decks) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "deck-pill-btn";
+          btn.dataset.deck = deck.key;
+
+          const labelSpan = document.createElement("span");
+          labelSpan.textContent = cfg.labels[deck.key] || deck.title;
+
+          const countSpan = document.createElement("span");
+          countSpan.className = "deck-pill-count";
+          countSpan.textContent = String(deck.words.length);
+
+          btn.append(labelSpan, countSpan);
+          subRow.appendChild(btn);
+        }
+
+        panel.appendChild(subRow);
+        subTrack.appendChild(panel);
+        deckSelectorUi.subPanels.set(cfg.key, {
+          panel,
+          row: subRow,
+          indicator: subIndicator,
+        });
       }
 
-      fragment.appendChild(subRow);
+      subViewport.appendChild(subTrack);
+      fragment.appendChild(subViewport);
+      deckSelectorUi.subViewport = subViewport;
+      deckSelectorUi.subTrack = subTrack;
+    } else {
+      deckSelectorUi.subViewport = null;
+      deckSelectorUi.subTrack = null;
     }
 
     dom.deckSelector.innerHTML = "";
     dom.deckSelector.appendChild(fragment);
+    deckSelectorUi.built = true;
+    deckSelectorUi.signature = sig;
+  }
+
+  function renderDeckSelector() {
+    if (!dom.deckSelector) return;
+
+    const wasBuilt = deckSelectorUi.built;
+    ensureDeckSelectorDom();
+
+    const isSuneungActive = isSuneungDeckKey(session.activeDeck);
+    const isToeicActive = isToeicDeckKey(session.activeDeck);
+    const activeGroupKey = isSuneungActive
+      ? "suneung"
+      : isToeicActive
+        ? "toeic"
+        : null;
+
+    // 1줄 대분류 활성 상태 갱신
+    if (deckSelectorUi.groupRow) {
+      deckSelectorUi.groupRow
+        .querySelectorAll(".deck-pill-btn")
+        .forEach((btn) => {
+          const isActive = btn.dataset.deckGroup
+            ? btn.dataset.deckGroup === activeGroupKey
+            : btn.dataset.deck === session.activeDeck;
+          btn.classList.toggle("is-active", isActive);
+          btn.setAttribute("aria-pressed", String(isActive));
+        });
+    }
+
+    // 2줄 서브탭 좌우 슬라이드 + 레벨 활성 상태 갱신
+    if (deckSelectorUi.subViewport && deckSelectorUi.subTrack) {
+      const groupIdx = activeGroupKey
+        ? deckSelectorUi.groupOrder.indexOf(activeGroupKey)
+        : -1;
+      const showSub = groupIdx >= 0;
+      deckSelectorUi.subViewport.hidden = !showSub;
+
+      if (showSub) {
+        if (!wasBuilt) {
+          deckSelectorUi.subTrack.classList.add("no-transition");
+        }
+        deckSelectorUi.subTrack.style.transform = `translate3d(-${groupIdx * 100}%, 0, 0)`;
+        if (!wasBuilt) {
+          void deckSelectorUi.subTrack.offsetWidth;
+          deckSelectorUi.subTrack.classList.remove("no-transition");
+        }
+      }
+
+      deckSelectorUi.subPanels.forEach(({ panel, row }, gKey) => {
+        const isCurrentPanel = gKey === activeGroupKey;
+        panel.classList.toggle("is-current", isCurrentPanel);
+        panel.setAttribute("aria-hidden", String(!isCurrentPanel));
+
+        // 비활성 패널도 마지막 선택 레벨을 기억해 두어 슬라이드 전환 시 바로 활성 표시 유지
+        const targetDeckInPanel = isCurrentPanel
+          ? session.activeDeck
+          : gKey === "suneung"
+            ? session.lastSuneungDeck
+            : session.lastToeicDeck;
+
+        row.querySelectorAll(".deck-pill-btn").forEach((btn) => {
+          const isActive = btn.dataset.deck === targetDeckInPanel;
+          btn.classList.toggle("is-active", isActive);
+          btn.setAttribute("aria-pressed", String(isCurrentPanel && isActive));
+        });
+      });
+    }
+
+    syncDeckIndicators(wasBuilt);
   }
 
   function getStreamFilterLabel(filter = session.streamFilter) {
@@ -4336,6 +4500,15 @@
         switchDeck(deckBtn.dataset.deck);
       });
     }
+
+    let deckIndicatorResizeRaf = 0;
+    window.addEventListener("resize", () => {
+      if (deckIndicatorResizeRaf) return;
+      deckIndicatorResizeRaf = window.requestAnimationFrame(() => {
+        deckIndicatorResizeRaf = 0;
+        syncDeckIndicators(false);
+      });
+    });
 
     // Mobile expandable menu controls & responsive breakpoint listener
     if (dom.mobileMenuBtn) {
