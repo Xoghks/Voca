@@ -40,8 +40,18 @@ _WORKER_BITRATE = 48
 _WORKER_OUT_DIR = OUT_DIR
 
 
+_WIN_RESERVED = {
+    "con", "prn", "aux", "nul",
+    *(f"com{i}" for i in range(1, 10)),
+    *(f"lpt{i}" for i in range(1, 10)),
+}
+
+
 def word_to_slug(word: str) -> str:
-    return _SLUG_RE.sub("_", word.strip().lower())
+    slug = _SLUG_RE.sub("_", word.strip().lower())
+    if slug in _WIN_RESERVED:
+        slug += "_"
+    return slug
 
 
 _WORD_FIELD_RE = re.compile(r'"?word"?\s*:\s*"([^"]+)"')
