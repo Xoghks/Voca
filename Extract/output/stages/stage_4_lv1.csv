@@ -1,0 +1,1101 @@
+﻿Rank,Word,LevelScore,CEFR,Stages,Count,DocFreq,ReusedFrom,Phonetic,POS,Meaning,Example,ExampleKo
+1,innovation,4.5,B2/C1,"3,4",51,21,suneung.js,/ˌɪn.əˈveɪ.ʃən/,n.,"혁신, 쇄신",Continuous technological innovation in battery chemistry has made long-range electric vehicles practical for everyday family commuting.,배터리 화학 분야의 지속적인 기술 혁신은 장거리 전기 자동차를 일상적인 가족 출퇴근에 실용적으로 만들었다.
+2,cognitive,5.5,C1/C2,4,41,24,,/ˈkɑgnɪtɪv/,adj.,,,
+3,evolutionary,5,C1,4,30,15,,/ˌɛvəˈluʃəˌnɛri/,adj.,,,
+4,ethical,4.5,B2/C1,"3,4",30,12,,/ˈɛθɪkəl/,adj.,,,
+5,mechanism,4.5,B2/C1,"3,4",29,19,,/ˈmɛkəˌnɪzəm/,n.,,,
+6,representation,5,C1,4,29,12,,/ˌrɛprəzɛnˈteɪʃən/,n.,,,
+7,stimulus,5,C1,4,26,16,,/ˈstɪmjələs/,n.,,,
+8,collective,5,C1,4,25,14,toeic.js,/kəˈlek.tɪv/,adj.,"집단적인, 공동의","Reducing factory carbon emissions requires a collective effort from suppliers, engineers, and senior management teams.","공장의 탄소 배출량을 줄이려면 공급업체, 엔지니어, 그리고 고위 경영진의 공동 노력이 필요하다."
+9,ignorance,4.5,B2/C1,"3,4",23,9,,/ˈɪgnərəns/,n.,,,
+10,dynamic,4.5,B2/C1,"3,4",22,19,suneung.js,/daɪˈnæm.ɪk/,adj.,"역동적인, 활발한","Earth's atmosphere is a constantly shifting, dynamic system driven by solar radiation and planetary rotation.",지구의 대기는 태양 복사 에너지와 행성의 자전에 의해 움직이는 끊임없이 변화하는 역동적인 시스템이다.
+11,consciousness,4.5,B2/C1,"3,4",22,15,toeic.js,/ˈkɑːn.ʃəs.nəs/,n.,"의식, 자각",Growing environmental consciousness among younger shoppers has boosted demand for refillable household cleaning products nationwide.,젊은 소비자들 사이에서 환경 의식이 높아지면서 전국적으로 리필형 가정용 세제에 대한 수요가 증가했다.
+12,algorithm,4.5,NAWL(B2/C1),"3,4",22,11,,/ˈælgərˌɪðəm/,n.,,,
+13,empathy,4.5,B2/C1,"3,4",22,9,,/ˈɛmpəθi/,n.,,,
+14,predator,5,C1,4,21,15,,/ˈprɛdətər/,n.,,,
+15,sensory,4.5,NAWL(B2/C1),"3,4",21,12,,/ˈsɛnsəri/,adj.,,,
+16,subjective,4.5,NAWL(B2/C1),"3,4",20,13,verbs.js,/səbˈdʒek.tɪv/,adj.,"주관적인, 개인적인",Performance evaluations should rely on measurable metrics rather than purely subjective managerial impressions.,성과 평가는 순전히 주관적인 관리자의 인상보다는 측정 가능한 지표에 의존해야 한다.
+17,aesthetic,5,C1,4,20,12,,/ɛsˈθɛtɪk/,adj.,,,
+18,domain,5,C1,4,20,9,,/doʊˈmeɪn/,n.,,,
+19,infant,4.5,B2/C1,"3,4",20,7,suneung.js,/ˈɪn.fənt/,n.,"유아, 아기",Pediatricians closely monitor a newborn infant's weight gain and sleep patterns during the first few months.,소아과 의사들은 생후 첫 몇 달 동안 신생아의 체중 증가와 수면 패턴을 면밀히 관찰한다.
+20,processing,5,C1,4,19,16,,/ˈprɑsɛsɪŋ/,n.,,,
+21,boundary,5,C1,4,19,15,,/ˈbaʊndəri/,n.,,,
+22,adaptation,5,C1,4,19,11,,/ˌædəpˈteɪʃən/,n.,,,
+23,mobility,4.5,B2/C1,"3,4",19,7,,/moʊˈbɪlɪti/,n.,,,
+24,linguistic,4.5,NAWL(B2/C1),"3,4",18,14,,/lɪŋgˈwɪstɪk/,adj.,,,
+25,productivity,5,C1,4,18,13,toeic.js,/ˌproʊ.dʌkˈtɪv.ə.t̬i/,n.,생산성,Introducing flexible remote work schedules has noticeably increased overall employee productivity across several departments.,유연한 원격 근무 일정을 도입한 결과 여러 부서에 걸쳐 전반적인 직원 생산성이 눈에 띄게 향상되었다.
+26,intellectual,4.5,B2/C1,"3,4",18,12,,/ˌɪnəˈlɛkʧuəl/,adj.,,,
+27,mathematical,4.5,B2/C1,"3,4",18,11,,/ˌmæθəˈmætɪkəl/,adj.,,,
+28,complexity,4.5,B2/C1,"3,4",17,15,,/kəmˈplɛksɪti/,n.,,,
+29,precision,5,C1,4,17,12,toeic.js,/prɪˈsɪʒ.ən/,n.,"정밀도, 정확성",Our automated laser cutting machinery manufactures medical aerospace components with extraordinary micrometer-level engineering precision.,당사의 자동화 레이저 절단 기계는 놀라운 마이크로미터 수준의 공학적 정밀도로 의료 및 항공우주 부품을 제조한다.
+30,attribute,4.5,B2/C1,"3,4",17,10,suneung.js,/əˈtrɪb.juːt/,v.,"~의 탓으로 돌리다, 기인하다",Historians largely attribute the rapid spread of Renaissance ideas to the invention of movable metal type.,역사가들은 르네상스 사상의 급속한 확산을 주로 금속 활자의 발명 덕분으로 돌린다.
+31,bind,4.5,B2/C1,"3,4",17,10,,/baɪnd/,v.,,,
+32,philosophical,4.5,B2/C1,"3,4",17,9,,/ˌfɪləˈsɑfɪkəl/,adj.,,,
+33,diminish,5.5,C1/C2,4,16,13,suneung.js,/dɪˈmɪn.ɪʃ/,v.,"줄어들다, 약화시키다",Regular aerobic exercise and proper sleep can significantly diminish the negative physical effects of daily stress.,규칙적인 유산소 운동과 적절한 수면은 일상적인 스트레스의 부정적인 신체적 영향을 크게 줄여줄 수 있다.
+34,maximize,5,C1,4,16,12,verbs.js,/ˈmæk.sə.maɪz/,v.,"극대화하다, 최대화하다",Engineers adjusted the angle of the solar panels to maximize energy absorption throughout the afternoon.,엔지니어들은 오후 내내 에너지 흡수량을 극대화하기 위해 태양광 패널의 각도를 조정했다.
+35,spatial,6,C2,4,16,12,,/ˈspeɪʃəl/,adj.,,,
+36,diversity,4.5,B2/C1,"3,4",16,10,,/dɪˈvərsɪti/,n.,,,
+37,reasoning,5,C1,4,16,10,,/ˈrizənɪŋ/,n.,,,
+38,flexibility,4.5,B2/C1,"3,4",15,12,,/ˌflɛksəˈbɪləti/,n.,,,
+39,sustain,4.5,B2/C1,"3,4",15,12,verbs.js,/səˈsteɪn/,v.,"유지하다, 지탱하다","Without continuous innovation, small startups often struggle to sustain their initial market momentum over time.",지속적인 혁신이 없으면 소규모 스타트업은 시간이 지나도 초기 시장의 상승세를 유지하는 데 종종 어려움을 겪는다.
+40,facilitate,4.5,B2/C1,"3,4",15,11,toeic.js,/fəˈsɪl.ə.teɪt/,v.,"용이하게 하다, 촉진하다",The new cloud software was designed to facilitate smooth communication among remote project teams.,새로운 클라우드 소프트웨어는 원격 프로젝트 팀 간의 원활한 의사소통을 촉진하기 위해 설계되었다.
+41,autonomy,5,C1,4,15,10,,/əˈtɑnəmi/,n.,,,
+42,regardless,4.5,B2/C1,"3,4",15,9,,/rəˈgɑrdləs/,adv.,,,
+43,offspring,5,C1,4,15,8,,/ˈɔfˌsprɪŋ/,n.,,,
+44,paradigm,4.5,NAWL(B2/C1),"3,4",15,6,toefl.js,/ˈpær.ə.daɪm/,n.,"패러다임, 인식의 틀",Plate tectonics established a unifying paradigm in twentieth-century geology.,판구조론은 20세기 지질학에 통합적인 패러다임을 확립했다.
+45,hence,4.5,B2/C1,"3,4",14,11,suneung.js,/hens/,adv.,"그러므로, 따라서","The bridge was damaged by severe flooding; hence, all commuter buses were rerouted through the tunnel.","심각한 홍수로 다리가 파손되었고, 따라서 모든 통근 버스가 터널을 통과하도록 우회 운행되었다."
+46,prey,5,C1,4,14,10,suneung.js,/preɪ/,n.,"먹이, 희생물",Owls rely on acute hearing and silent feathers to hunt small nocturnal prey in complete darkness.,올빼미는 완전한 어둠 속에서 작은 야행성 먹이를 사냥하기 위해 예민한 청력과 소리 없는 깃털에 의존한다.
+47,melody,4.5,B2/C1,"3,4",14,7,,/ˈmɛlədi/,n.,,,
+48,patent,5,C1,4,14,4,,/ˈpætənt/,n.,,,
+49,pest,4.5,NAWL(B2/C1),"3,4",14,3,,/pɛst/,n.,,,
+50,pose,4.5,B2/C1,"3,4",13,13,suneung.js,/poʊz/,v.,"제기하다, (위험 등을) 초래하다",Unchecked plastic pollution continues to pose a severe danger to marine ecosystems worldwide.,억제되지 않은 플라스틱 오염은 전 세계 해양 생태계에 계속해서 심각한 위험을 초래하고 있다.
+51,weaken,4.5,B2/C1,"3,4",13,13,,/ˈwikən/,v.,,,
+52,innovative,4.5,B2/C1,"3,4",13,12,,/ˈɪnəˌveɪtɪv/,adj.,,,
+53,behavioral,4.5,NAWL(B2/C1),"3,4",13,11,,/bɪˈheɪvjərəl/,adj.,,,
+54,cognition,5,C1,4,13,11,,/kɑgˈnɪʃən/,n.,,,
+55,thereby,5,C1,4,13,11,verbs.js,/ˌðerˈbaɪ/,adv.,"그로 인해, 그것에 의하여","The factory installed solar panels, thereby reducing its annual reliance on fossil fuels by forty percent.","그 공장은 태양광 패널을 설치했고, 그로 인해 연간 화석 연료 의존도를 40퍼센트 줄였다."
+56,desirable,4.5,B2/C1,"3,4",13,8,,/dɪˈzaɪərəbəl/,adj.,,,
+57,calorie,5,C1,4,13,6,,/ˈkælɔˌri/,n.,,,
+58,landmark,5,C1,4,13,6,toeic.js,/ˈlænd.mɑːrk/,n.,"명소, 획기적 사건","Built over a century ago, the historic stone railway station remains a beloved architectural landmark downtown.",1세기 전에 지어진 그 유서 깊은 석조 기차역은 시내에서 여전히 사랑받는 건축 명소로 남아 있다.
+59,fossil,4.5,B2/C1,"3,4",13,4,suneung.js,/ˈfɑː.səl/,n.,화석,Paleontologists carefully excavated a remarkably preserved marine fossil embedded inside coastal limestone cliffs over millions of years.,고생물학자들은 수백만 년에 걸쳐 해안 석회암 절벽 내부에 박혀 있던 놀라울 정도로 잘 보존된 해양 화석을 조심스럽게 발굴했다.
+60,minimal,5,C1,4,12,12,suneung.js,/ˈmɪn.ə.məl/,adj.,"최소한의, 아주 적은",Modern laparoscopic surgical techniques allow doctors to repair internal injuries with minimal scarring and faster recovery.,현대 복강경 수술 기법 덕분에 의사들은 최소한의 흉터와 더 빠른 회복으로 내부 손상을 치료할 수 있다.
+61,manipulate,4.5,B2/C1,"3,4",12,11,,/məˈnɪpjəˌleɪt/,v.,,,
+62,advocate,5,C1,4,12,10,verbs.js,/ˈæd.və.keɪt/,v.,"지지하다, 옹호하다",Urban planners increasingly advocate expanding pedestrian zones to reduce downtown carbon emissions.,도시 계획가들은 도심의 탄소 배출을 줄이기 위해 보행자 전용 구역을 확대할 것을 점점 더 옹호한다.
+63,confront,4.5,B2/C1,"3,4",12,10,suneung.js,/kənˈfrʌnt/,v.,"직면하다, 맞서다",Modern societies must confront the urgent challenge of balancing rapid industrial growth with long-term environmental conservation.,현대 사회는 급속한 산업 성장과 장기적인 환경 보전 사이의 균형을 맞추는 시급한 과제에 직면해야 한다.
+64,collaboration,5,C1,4,12,9,,/kəˌlæbərˈeɪʃən/,n.,,,
+65,dimension,4.5,B2/C1,"3,4",12,9,toeic.js,/ˌdaɪˈmen.ʃən/,n.,"치수, 차원",Please verify every interior dimension of the kitchen before ordering custom-built wooden cabinets online.,온라인으로 맞춤형 목재 수납장을 주문하기 전에 주방의 모든 내부 치수를 확인하시기 바랍니다.
+66,hypothesis,5,B2/C2,4,12,9,toeic.js,/haɪˈpɑː.θə.sɪs/,n.,"가설, 추정",Research scientists designed a controlled clinical experiment to test their initial hypothesis about the new medication.,연구 과학자들은 신약에 대한 초기 가설을 검증하기 위해 통제된 임상 실험을 설계했다.
+67,profitable,4.5,B2/C1,"3,4",12,9,,/ˈprɑfətəbəl/,adj.,,,
+68,effectiveness,4.5,B2/C1,"3,4",12,8,toeic.js,/ɪˈfek.tɪv.nəs/,n.,"효과, 유효성",Marketing analysts tracked website conversion rates to evaluate the overall effectiveness of the digital advertising campaign.,마케팅 분석가들은 디지털 광고 캠페인의 전반적인 효과를 평가하기 위해 웹사이트 전환율을 추적했다.
+69,orient,4.5,NAWL(B2/C1),"3,4",12,8,,/ˈɔriˌɛnt/,v.,,,
+70,embed,5.5,C1/C2,4,12,7,,/ɪmˈbɛd/,v.,,,
+71,capitalism,5,C1,4,12,5,,/ˈkæpɪtəˌlɪzəm/,n.,,,
+72,stereotype,4.5,B2/C1,"3,4",12,4,,/ˈstɛrioʊˌtaɪp/,n.,,,
+73,neuron,4.5,NAWL(B2/C1),"3,4",12,3,,/ˈnʊrɑn/,n.,,,
+74,readily,4.5,B2/C1,"3,4",11,11,toeic.js,/ˈred.əl.i/,adv.,"손쉽게, 기꺼이",Digital training manuals are readily accessible to all remote employees through our encrypted internal company portal.,디지털 교육 매뉴얼은 암호화된 사내 포털을 통해 모든 원격 근무 직원들이 손쉽게 이용할 수 있다.
+75,cast,4.5,B2/C1,"3,4",11,10,,/kæst/,v.,,,
+76,constraint,5,C1,4,11,10,,/kənˈstreɪnt/,n.,,,
+77,violate,4.5,B2/C1,"3,4",11,10,verbs.js,/ˈvaɪ.ə.leɪt/,v.,"위반하다, 침해하다",Collecting user location data without explicit consent violates strict digital privacy regulations.,명시적 동의 없이 사용자 위치 데이터를 수집하는 것은 엄격한 디지털 개인정보 보호 규정을 위반한다.
+78,accumulate,4.5,B2/C1,"3,4",11,9,verbs.js,/əˈkjuː.mjə.leɪt/,v.,"축적하다, 모으다","Microplastic particles gradually accumulate in marine food chains, eventually posing serious health risks to top predators.",미세 플라스틱 입자는 해양 먹이 사슬에 점차 축적되어 결국 최상위 포식자들에게 심각한 건강 위험을 초래한다.
+79,coordinate,5,C1,4,11,9,toeic.js,/koʊˈɔːr.dən.eɪt/,v.,"조정하다, 조직하다","The event manager will coordinate catering, audio equipment, and hotel accommodations for next month's international summit.","행사 관리자가 다음 달 국제 정상회의를 위한 케이터링, 음향 장비 및 호텔 숙박을 조정할 것이다."
+80,spark,4.5,B2/C1,"3,4",11,9,suneung.js,/spɑːrk/,v.,"유발하다, 촉발하다",A single insightful question from a curious student can often spark a lively classroom debate.,호기심 많은 학생의 통찰력 있는 질문 하나가 종종 활기찬 교실 토론을 촉발할 수 있다.
+81,underlie,5,C1,4,11,9,,/ˌəndərˈlaɪ/,v.,,,
+82,undermine,5,C1,4,11,9,verbs.js,/ˌʌn.dərˈmaɪn/,v.,"약화시키다, 훼손하다",Spreading unverified medical claims online can seriously undermine public trust in established scientific institutions and physicians.,온라인에 검증되지 않은 의학 주장을 퍼뜨리는 것은 기존 과학 기관과 의사에 대한 대중의 신뢰를 심각하게 훼손할 수 있다.
+83,adjustment,4.5,B2/C1,"3,4",11,8,toeic.js,/əˈdʒʌst.mənt/,n.,"조정, 수정","After reviewing customer feedback, the design team made a slight adjustment to the smartphone's keyboard layout.",고객 피드백을 검토한 후 디자인 팀은 스마트폰 키보드 배열을 약간 수정했다.
+84,anthropologist,5,C1,4,11,8,,/ˌænθrəˈpɑləʤɪst/,n.,,,
+85,cooperate,4.5,B2/C1,"3,4",11,8,suneung.js,/koʊˈɑː.pə.reɪt/,v.,"협력하다, 협동하다",Nations around the world must cooperate closely to protect endangered migratory species that cross international borders.,전 세계 국가들은 국경을 넘나드는 멸종 위기 철새 종을 보호하기 위해 긴밀히 협력해야 한다.
+86,overlook,4.5,B2/C1,"3,4",11,8,toeic.js,/ˌoʊ.vɚˈlʊk/,v.,"간과하다, 내려다보다",Accountants must carefully review every expense line item so they do not overlook duplicate vendor charges.,회계사들은 중복된 공급업체 청구 금액을 간과하지 않도록 모든 경비 항목을 면밀히 검토해야 한다.
+87,portray,5,C1,4,11,8,suneung.js,/pɔːrˈtreɪ/,v.,"묘사하다, 그리다",Biographical documentaries aim to portray historical figures accurately by highlighting both their achievements and personal flaws.,전기 다큐멘터리는 역사적 인물의 업적과 개인적 결점을 모두 조명함으로써 그들을 정확하게 묘사하는 것을 목표로 한다.
+88,architectural,5,C1,4,11,7,,/ˌɑrkəˈtɛkʧərəl/,adj.,,,
+89,capability,4.5,B2/C1,"3,4",11,7,toeic.js,/ˌkeɪ.pəˈbɪl.ə.t̬i/,n.,"능력, 역량",The upgraded cloud analytics platform has the capability to process millions of financial transactions per minute.,업그레이드된 클라우드 분석 플랫폼은 분당 수백만 건의 금융 거래를 처리할 수 있는 역량을 갖추고 있다.
+90,classification,4.5,B2/C1,"3,4",11,6,,/ˌklæsəfəˈkeɪʃən/,n.,,,
+91,compensate,4.5,B2/C1,"3,4",11,6,verbs.js,/ˈkɑːm.pən.seɪt/,v.,"보상하다, 보완하다",Advanced noise-canceling microphones compensate for loud background sounds during outdoor video conferences.,첨단 소음 제거 마이크는 야외 화상 회의 중 시끄러운 배경 소음을 보완해 준다.
+92,conform,5,C1,4,11,6,verbs.js,/kənˈfɔːrm/,v.,"따르다, 순응하다",Imported electronic appliances must conform to domestic voltage and electromagnetic interference regulations.,수입 전자제품은 국내 전압 및 전자파 간섭 규정에 부합해야 한다.
+93,mutation,4.5,NAWL(B2/C1),"3,4",11,4,,/mjuˈteɪʃən/,n.,,,
+94,bundle,4.5,NAWL(B2/C1),"3,4",11,3,,/ˈbəndəl/,n.,,,
+95,hormone,4.5,NAWL(B2/C1),"3,4",11,3,,/ˈhɔrˌmoʊn/,n.,,,
+96,foster,5,C1,4,10,10,suneung.js,/ˈfɑː.stɚ/,v.,"육성하다, 촉진하다",Open-ended science experiments foster genuine curiosity and independent critical thinking among middle and high school students.,열린 결말의 과학 실험은 중·고등학생들 사이에서 진정한 호기심과 독립적인 비판적 사고를 길러 준다.
+97,accordingly,4.5,B2/C1,"3,4",10,9,toeic.js,/əˈkɔːr.dɪŋ.li/,adv.,"그에 따라, 따라서","Severe winter weather may delay regional train arrivals, so please adjust your travel schedule accordingly.",심한 겨울철 기상 악화로 인해 지역 열차 도착이 지연될 수 있으므로 그에 따라 여행 일정을 조정하시기 바랍니다.
+98,costly,4.5,B2/C1,"3,4",10,9,,/ˈkɔstli/,adj.,,,
+99,ease,4.5,B2/C1,"3,4",10,9,verbs.js,/iːz/,v.,"완화하다, 누그러뜨리다",New automated customs lanes were opened at the port to ease bottlenecks in international freight.,국제 화물 운송의 병목 현상을 완화하기 위해 항만에 새로운 자동화 통관 차선이 개설되었다.
+100,engagement,4.5,B2/C1,"3,4",10,9,,/ɛnˈgeɪʤmənt/,n.,,,
+101,interfere,4.5,B2/C1,"3,4",10,9,suneung.js,/ˌɪn.t̬ɚˈfɪr/,v.,"방해하다, 간섭하다",Loud construction noise outside the library can seriously interfere with students trying to concentrate on exams.,도서관 밖의 시끄러운 공사 소음은 시험 공부에 집중하려는 학생들을 심각하게 방해할 수 있다.
+102,intervention,5,C1,4,10,9,,/ˌɪntərˈvɛnʃən/,n.,,,
+103,sacrifice,5,C1,4,10,9,,/ˈsækrəˌfaɪs/,n.,,,
+104,span,4.5,B2/C1,"3,4",10,9,,/spæn/,n.,,,
+105,adaptive,4.5,NAWL(B2/C1),"3,4",10,8,,/əˈdæptɪv/,n.,,,
+106,alert,4.5,B2/C1,"3,4",10,8,suneung.js,/əˈlɝːt/,adj.,"기민한, 경계하는",Drinking a glass of cold water and stretching briefly helps drivers stay mentally alert on highways.,차가운 물 한 잔을 마시고 잠시 스트레칭을 하는 것은 운전자들이 고속도로에서 정신을 기민하게 유지하도록 돕는다.
+107,biologist,4.5,NAWL(B2/C1),"3,4",10,8,,/baɪˈɑləʤɪst/,n.,,,
+108,coordination,5,C1,4,10,8,,/koʊˌɔrdəˈneɪʃən/,n.,,,
+109,correspond,4.5,B2/C1,"3,4",10,8,toeic.js,/ˌkɔːr.əˈspɑːnd/,v.,"일치하다, 서신을 주고받다",Please verify that the serial numbers on your shipping invoice correspond exactly to the delivered equipment.,배송 송장에 기재된 일련번호가 실제 인도된 장비와 정확히 일치하는지 확인해 주시기 바랍니다.
+110,differentiate,5,C1,4,10,8,verbs.js,/ˌdɪf.əˈren.ʃi.eɪt/,v.,"구분하다, 차별화하다",Startups often rely on superior customer service to differentiate their offerings in crowded software markets.,스타트업들은 경쟁이 치열한 소프트웨어 시장에서 자사 제품을 차별화하기 위해 종종 뛰어난 고객 서비스에 의존한다.
+111,inherent,5,C1,4,10,8,verbs.js,/ɪnˈhɪr.ənt/,adj.,"내재된, 고유한",Every statistical sampling method carries an inherent margin of error that researchers must account for.,모든 통계적 표본 추출 방법에는 연구자가 고려해야 할 내재된 오차 범위가 존재한다.
+112,reverse,4.5,B2/C1,"3,4",10,8,suneung.js,/rɪˈvɝːs/,v.,"뒤집다, 반전시키다",Large-scale reforestation projects can help reverse soil erosion and restore damaged habitats for native forest wildlife.,대규모 재조림 사업은 토양 침식을 반전시키고 토종 산림 야생 동물의 훼손된 서식지를 복원하는 데 도움이 될 수 있다.
+113,utilize,5,B2/C1/C2,4,10,8,toeic.js,/ˈjuː.t̬əl.aɪz/,v.,"활용하다, 이용하다",Modern logistics firms utilize real-time satellite tracking software to optimize delivery routes and save fuel.,현대 물류 기업들은 배송 경로를 최적화하고 연료를 절약하기 위해 실시간 위성 추적 소프트웨어를 활용한다.
+114,contract,4.5,B2/C1,"3,4",10,7,suneung.js,/ˈkɑːn.trækt/,n.,"계약, 계약서",Both parties signed the formal rental contract after agreeing on the monthly payment and maintenance terms.,양측은 월세 지급 및 유지 보수 조건에 합의한 후 공식 임대차 계약서에 서명했다.
+115,pathway,5,C1,4,10,4,,/ˈpæθˌweɪ/,n.,,,
+116,transit,5,C1,4,10,4,,/ˈtrænzɪt/,n.,,,
+117,affective,5,C1,4,10,3,,/əˈfɛktɪv/,n.,,,
+118,acquisition,4.5,B2/C1,"3,4",9,9,toeic.js,/ˌæk.wəˈzɪʃ.ən/,n.,"인수, 습득",The strategic acquisition of a regional software firm strengthened our company's presence in European financial markets.,지역 소프트웨어 기업의 전략적 인수는 유럽 금융 시장에서 우리 회사의 입지를 강화했다.
+119,exploit,4.5,B2/C1,"3,4",9,9,,/ˌɛkˈsplɔɪt/,v.,,,
+120,prevail,4.5,B2/C1,"3,4",9,8,suneung.js,/prɪˈveɪl/,v.,"우세하다, 만연하다","With persistent effort and mutual cooperation, logical reasoning will eventually prevail over unfounded fear and rumors.",끈기 있는 노력과 상호 협력이 있다면 논리적 추론이 결국 근거 없는 두려움과 소문을 이기고 우세해질 것이다.
+121,relevance,5,C1,4,9,8,,/ˈrɛləvəns/,n.,,,
+122,theoretical,5,C1,4,9,8,verbs.js,/ˌθiː.əˈret.ɪ.kəl/,adj.,"이론적인, 이론상의","While the quantum algorithm works in theoretical models, building reliable hardware remains a major challenge.",양자 알고리즘이 이론적 모델에서는 작동하지만 신뢰할 수 있는 하드웨어를 구축하는 것은 여전히 큰 과제로 남아 있다.
+123,consensus,4.5,B2/C1,"3,4",9,7,toeic.js,/kənˈsen.səs/,n.,"합의, 의견 일치","After two hours of productive discussion, committee members reached a unanimous consensus on the budget.",두 시간 동안의 생산적인 논의 끝에 위원회 위원들은 예산안에 대해 만장일치의 합의에 도달했다.
+124,disrupt,4.5,B2/C1,"3,4",9,7,verbs.js,/dɪsˈrʌpt/,v.,"방해하다, 혼란에 빠뜨리다",Even a brief labor strike at a major container terminal can disrupt global supply chains for weeks.,주요 컨테이너 터미널에서 짧은 파업만 발생해도 전 세계 공급망이 몇 주 동안 혼란에 빠질 수 있다.
+125,distinctive,5,C1,4,9,7,toeic.js,/dɪˈstɪŋk.tɪv/,adj.,"독특한, 특유의",The boutique hotel is easily recognized by its distinctive glass facade and rooftop botanical garden terrace.,그 부티크 호텔은 독특한 유리 외관과 옥상 식물원 테라스 덕분에 쉽게 알아볼 수 있다.
+126,empirical,5,C1,4,9,7,verbs.js,/ɪmˈpɪr.ɪ.kəl/,adj.,"실증적인, 경험에 의거한",Policy decisions should be guided by solid empirical evidence rather than anecdotal impressions.,정책 결정은 단편적인 인상보다는 탄탄한 실증적 증거에 의해 이끌려야 한다.
+127,intensity,5,C1,4,9,7,,/ˌɪnˈtɛnsɪti/,n.,,,
+128,justification,5,C1,4,9,7,,/ˌʤəstəfəˈkeɪʃən/,n.,,,
+129,manipulation,5,C1,4,9,7,,/məˌnɪpjəˈleɪʃən/,n.,,,
+130,neglect,4.5,B2/C1,"3,4",9,7,toeic.js,/nɪˈɡlekt/,v.,"소홀히 하다, 방치하다",Businesses that neglect routine software security updates leave their internal networks vulnerable to costly data breaches.,정기적인 소프트웨어 보안 업데이트를 소홀히 하는 기업들은 내부 네트워크를 막대한 비용을 초래하는 데이터 침해에 취약하게 방치한다.
+131,nest,5,C1,4,9,7,suneung.js,/nest/,n.,"둥지, 보금자리","Robins carefully weave dry twigs, grass, and soft moss together to build a sturdy spring nest.","울새들은 튼튼한 봄 둥지를 짓기 위해 마른 잔가지와 풀, 부드러운 이끼를 세심하게 엮는다."
+132,scenario,4.5,B2/C1,"3,4",9,7,,/sɪˈnɛrioʊ/,n.,,,
+133,variable,5,C1,4,9,7,,/ˈvɛriəbəl/,n.,,,
+134,verbal,4.5,B2/C1,"3,4",9,7,,/ˈvərbəl/,adj.,,,
+135,vulnerable,5,C1,4,9,7,toeic.js,/ˈvʌl.nɚ.ə.bəl/,adj.,"취약한, 연약한",Outdated office operating systems without regular security patches remain vulnerable to sophisticated external network intrusions.,정기 보안 패치가 없는 구식 사무용 운영체제는 정교한 외부 네트워크 침입에 취약한 상태로 남아 있다.
+136,analogy,4.5,B2/C1,"3,4",9,6,,/əˈnæləʤi/,n.,,,
+137,conceptual,4.5,NAWL(B2/C1),"3,4",9,6,,/kənˈsɛpʧuəl/,adj.,,,
+138,facial,5,C1,4,9,6,,/ˈfeɪʃəl/,adj.,,,
+139,perceptual,5,C1,4,9,6,,/pərˈsɛpʧəwəl/,adj.,,,
+140,reproduction,5,C1,4,9,6,,/ˌriprəˈdəkʃən/,n.,,,
+141,shrink,4.5,B2/C1,"3,4",9,6,suneung.js,/ʃrɪŋk/,v.,"줄어들다, 수축하다",Washing wool sweaters in hot water will cause the delicate natural fibers to shrink permanently.,양모 스웨터를 뜨거운 물로 세탁하면 섬세한 천연 섬유가 영구적으로 줄어들게 된다.
+142,specialized,5,C1,4,9,6,,/ˈspɛʃəˌlaɪzd/,adj.,,,
+143,causal,5,C1,4,9,5,,/ˈkɔzəl/,adj.,,,
+144,proposition,5.5,C1/C2,4,9,5,,/ˌprɑpəˈzɪʃən/,n.,,,
+145,utility,5,B2/C1/C2,4,9,5,suneung.js,/juːˈtɪl.ə.t̬i/,n.,"유용성, 공익사업","Public utility companies maintain essential infrastructure that delivers clean water, natural gas, and electricity to homes.","공익사업 회사들은 가정에 깨끗한 물, 천연가스, 전기를 공급하는 필수 기반 시설을 유지 관리한다."
+146,allocate,5,C1,4,9,2,,/ˈæləˌkeɪt/,v.,,,
+147,harsh,5,C1,4,8,8,suneung.js,/hɑːrʃ/,adj.,"가혹한, 거친",Arctic foxes grow thick white winter coats to survive harsh subzero winds across the frozen tundra.,북극여우는 얼어붙은 툰드라 전역에 부는 가혹한 영하의 강풍 속에서 살아남기 위해 두꺼운 흰색 겨울 털을 기른다.
+148,instinct,4.5,B2/C1,"3,4",8,8,,/ˈɪnstɪŋkt/,n.,,,
+149,strive,4.5,B2/C1,"3,4",8,8,suneung.js,/straɪv/,v.,"노력하다, 애쓰다","Dedicated scholars continuously strive to expand human knowledge through honest experimentation, open debate, and rigorous inquiry.","헌신적인 학자들은 정직한 실험, 열린 토론, 그리고 엄밀한 탐구를 통해 인간의 지식을 넓히려고 끊임없이 노력한다."
+150,sustainable,4.5,B2/C1,"3,4",8,8,verbs.js,/səˈsteɪ.nə.bəl/,adj.,지속 가능한,Adopting sustainable forestry practices ensures that timber harvesting does not deplete long-term ecosystems.,지속 가능한 임업 관행을 채택하면 목재 벌채가 장기적인 생태계를 고갈시키지 않도록 보장할 수 있다.
+151,accelerate,5,C1,4,8,7,verbs.js,/əkˈsel.ə.reɪt/,v.,"가속화하다, 촉진하다",Government funding for semiconductor research is intended to accelerate the development of next-generation computing chips.,반도체 연구에 대한 정부 지원금은 차세대 컴퓨팅 칩 개발을 가속화하기 위한 것이다.
+152,conceal,4.5,B2/C1,"3,4",8,7,toeic.js,/kənˈsiːl/,v.,"숨기다, 감추다",Interior designers installed custom wooden panels to conceal electrical cables behind the boardroom presentation screens.,인테리어 디자이너들은 이사회실 프레젠테이션 스크린 뒤의 전선을 가리기 위해 맞춤형 목재 패널을 설치했다.
+153,dominant,4.5,B2/C1,"3,4",8,7,,/ˈdɑmənənt/,adj.,,,
+154,entity,5,C1,4,8,7,,/ˈɛntɪti/,n.,,,
+155,institutional,5,C1,4,8,7,,/ˌɪnstɪˈtuʃənəl/,adj.,,,
+156,isolate,4.5,B2/C1,"3,4",8,7,suneung.js,/ˈaɪ.sə.leɪt/,v.,"고립시키다, 분리하다",Heavy winter blizzards frequently isolate small mountain villages by blocking narrow roads with deep drifts of snow.,심한 겨울 눈보라는 깊은 눈더미로 좁은 도로를 막아 작은 산간 마을들을 자주 고립시킨다.
+157,physiological,6,C2,4,8,7,,/ˌfɪziəˈlɑʤɪkəl/,adj.,,,
+158,submission,5,C1,4,8,7,,/səbˈmɪʃən/,n.,,,
+159,temporal,4.5,NAWL(B2/C1),"3,4",8,7,,/ˈtɛmpərəl/,adj.,,,
+160,upcoming,5,C1,4,8,7,,/ˈəpˌkəmɪŋ/,adj.,,,
+161,vocal,5,C1,4,8,7,verbs.js,/ˈvoʊ.kəl/,adj.,"목소리를 높이는, 거침없이 말하는",Local environmental groups have been vocal critics of the proposed highway expansion through the wetlands.,지역 환경 단체들은 습지를 관통하는 고속도로 확장 제안에 대해 목소리를 높여 비판해 왔다.
+162,wipe,4.5,B2/C1,"3,4",8,7,,/waɪp/,v.,,,
+163,yield,4.5,B2/C1,"3,4",8,7,suneung.js,/jiːld/,v.,"산출하다, 양보하다",Consistent investment in scientific research often takes years to yield practical technologies that benefit everyday society.,과학 연구에 대한 꾸준한 투자는 일상 사회에 혜택을 주는 실용적인 기술을 산출하기까지 종종 수년이 걸린다.
+164,aspiration,4.5,B2/C1,"3,4",8,6,,/ˌæspərˈeɪʃən/,n.,,,
+165,availability,4.5,B2/C1,"3,4",8,6,,/əˌveɪləˈbɪlɪti/,n.,,,
+166,identification,4.5,B2/C1,"3,4",8,6,,/aɪˌdɛntəfəˈkeɪʃən/,n.,,,
+167,influential,4.5,B2/C1,"3,4",8,6,verbs.js,/ˌɪn.fluˈen.ʃəl/,adj.,"영향력 있는, 유력한",Her influential paper on behavioral economics reshaped how policymakers design retirement savings plans.,행동경제학에 관한 그녀의 영향력 있는 논문은 정책 입안자들이 은퇴 저축 계획을 설계하는 방식을 바꾸어 놓았다.
+168,involvement,4.5,B2/C1,"3,4",8,6,,/ˌɪnˈvɑlvmənt/,n.,,,
+169,persist,4.5,B2/C1,"3,4",8,6,suneung.js,/pɚˈsɪst/,v.,"지속되다, 고집하다","If mild fever symptoms persist for more than three days, patients should promptly visit a doctor.",가벼운 발열 증상이 사흘 이상 지속되면 환자들은 즉시 의사를 찾아가야 한다.
+170,prone,6,C2,4,8,6,verbs.js,/proʊn/,adj.,"~하기 쉬운, 경향이 있는",Manual data entry processes are notoriously prone to human error when handling large spreadsheets.,수동 데이터 입력 프로세스는 방대한 스프레드시트를 다룰 때 인적 오류가 발생하기 쉽기로 악명 높다.
+171,coverage,4.5,B2/C1,"3,4",8,5,toeic.js,/ˈkʌv.ɚ.ɪdʒ/,n.,"보장 범위, 보도",The local newspaper published extensive coverage of the new technology park opening near the river.,지역 신문은 강변 근처에 개장하는 새로운 테크놀로지 파크에 관한 광범위한 보도를 실었다.
+172,gut,5,C1,4,8,5,,/gət/,n.,,,
+173,mask,4.5,B2/C1,"3,4",8,5,,/mæsk/,n.,,,
+174,subjectivity,5,C1,4,8,5,,/səbʤɛkˈtɪvɪti/,n.,,,
+175,experimental,5,C1,4,8,4,,/ɪkˌspɛrɪˈmɛntəl/,adj.,,,
+176,ratio,5,C1,4,8,4,,/ˈreɪʃiˌoʊ/,n.,,,
+177,ego,5,C1,4,8,3,,/ˈigoʊ/,n.,,,
+178,mentor,4.5,B2/C1,"3,4",8,3,,/ˈmɛnˌtɔr/,n.,,,
+179,plasticity,5,C1,4,8,3,,,n.,,,
+180,receptor,4.5,NAWL(B2/C1),"3,4",8,3,,/riˈsɛptər/,n.,,,
+181,spectacle,4.5,B2/C1,"3,4",8,2,,/ˈspɛktəkəl/,n.,,,
+182,dilemma,4.5,B2/C1,"3,4",7,7,,/dɪˈlɛmə/,n.,,,
+183,inherently,5,C1,4,7,7,verbs.js,/ɪnˈhɪr.ənt.li/,adv.,"본질적으로, 선천적으로",Wireless radio transmissions are inherently more vulnerable to interception than shielded fiber-optic cables.,무선 전파 전송은 차폐된 광섬유 케이블보다 본질적으로 도청에 더 취약하다.
+184,profound,5,C1,4,7,7,suneung.js,/prəˈfaʊnd/,adj.,"깊은, 심오한",The invention of the printing press had a profound influence on literacy and scientific progress worldwide.,인쇄기의 발명은 전 세계의 문해율과 과학적 발전에 깊은 영향을 미쳤다.
+185,resistance,4.5,B2/C1,"3,4",7,7,,/rɪˈzɪstəns/,n.,,,
+186,accessibility,5,B2/C2,4,7,6,,/ˌæksɛsəˈbɪlɪti/,n.,,,
+187,defensive,5,C1,4,7,6,verbs.js,/dɪˈfen.sɪv/,adj.,"방어적인, 수비의",Investors often shift toward defensive stocks during periods of heightened economic uncertainty.,투자자들은 경제적 불확실성이 커지는 시기에 종종 방어주로 눈을 돌린다.
+188,distort,5,C1,4,7,6,,/dɪˈstɔrt/,v.,,,
+189,emergence,4.5,B2/C1,"3,4",7,6,,/ˈimərʤəns/,n.,,,
+190,inferior,4.5,NAWL(B2/C1),"3,4",7,6,,/ˌɪnˈfɪriər/,adj.,,,
+191,integral,5,C1,4,7,6,toeic.js,/ˈɪn.t̬ə.ɡrəl/,adj.,"필수적인, 없어서는 안 될",Accurate quality control inspection is an integral part of our pharmaceutical manufacturing process at every stage.,정확한 품질 관리 검사는 모든 단계에서 당사 의약품 제조 공정의 필수적인 부분이다.
+192,invisible,4.5,B2/C1,"3,4",7,6,,/ˌɪnˈvɪzəbəl/,adj.,,,
+193,mature,4.5,B2/C1,"3,4",7,6,suneung.js,/məˈtʃʊr/,adj.,"성숙한, 다 자란",She handled the unexpected criticism with remarkably mature composure and thanked her colleagues for their honest feedback.,그녀는 예상치 못한 비판을 놀라울 정도로 성숙한 침착함으로 대처했고 솔직한 피드백을 준 동료들에게 감사를 표했다.
+194,niche,5,C1,4,7,6,,/nɪʧ/,n.,,,
+195,peak,4.5,B2/C1,"3,4",7,6,,/pik/,n.,,,
+196,personalize,5,C1,4,7,6,,/ˈpərsənəˌlaɪz/,v.,,,
+197,refine,5,C1,4,7,6,suneung.js,/rɪˈfaɪn/,v.,"정제하다, 개선하다","Software engineers continuously refine search algorithms to deliver faster, more accurate answers to millions of users.",소프트웨어 엔지니어들은 수백만 명의 사용자에게 더 빠르고 정확한 답변을 제공하기 위해 검색 알고리즘을 지속적으로 개선한다.
+198,supplement,4.5,B2/C1,"3,4",7,6,verbs.js,/ˈsʌp.lə.ment/,v.,"보충하다, 추가하다",Many retired professionals take on part-time consulting projects to supplement their regular monthly pension income.,많은 은퇴 전문가들이 매달 받는 정기 연금 소득을 보충하기 위해 시간제 컨설팅 프로젝트를 맡는다.
+199,coincide,4.5,B2/C1,"3,4",7,5,toeic.js,/ˌkoʊ.ɪnˈsaɪd/,v.,"동시에 일어나다, 일치하다",The software company scheduled its product launch to coincide with the annual international electronics trade show.,그 소프트웨어 회사는 연례 국제 전자제품 무역 박람회와 시기가 일치하도록 제품 출시 일정을 잡았다.
+200,correspondence,4.5,B2/C1,"3,4",7,5,toeic.js,/ˌkɔːr.əˈspɑːn.dəns/,n.,"서신, 주고받은 편지",Administrative assistants organize all incoming and outgoing business correspondence in digital folders by client name.,행정 보조 직원들은 주고받는 모든 업무 서신을 고객 이름별로 디지털 폴더에 정리한다.
+201,elaborate,5,C1,4,7,5,verbs.js,/ɪˈlæb.ə.reɪt/,v.,"상세히 말하다, 부연 설명하다",Could you please elaborate on how the proposed software architecture handles sudden spikes in traffic?,제안된 소프트웨어 아키텍처가 갑작스러운 트래픽 급증을 어떻게 처리하는지 좀 더 상세히 설명해 주시겠습니까?
+202,loop,5,C1,4,7,5,,/lup/,n.,,,
+203,namely,5,C1,4,7,5,,/ˈneɪmli/,adv.,,,
+204,phase,5,B2/C2,4,7,5,,/feɪz/,n.,,,
+205,selective,5,C1,4,7,5,,/səˈlɛktɪv/,adj.,,,
+206,spontaneously,5,C1,4,7,5,verbs.js,/spɑːnˈteɪ.ni.əs.li/,adv.,"자발적으로, 자연발생적으로",Certain unstable chemical compounds can ignite spontaneously when exposed to ambient air moisture.,특정 불안정한 화학 화합물은 대기 중 습기에 노출되면 자연발화할 수 있다.
+207,surplus,5,C1,4,7,5,toeic.js,/ˈsɝː.plʌs/,n.,"흑자, 잉여분",Strong export demand generated a record trade surplus for the manufacturing sector during the third quarter.,탄탄한 수출 수요 덕분에 3분기 동안 제조업 부문에서 사상 최대의 무역 흑자가 발생했다.
+208,unstable,4.5,NAWL(B2/C1),"3,4",7,5,,/ənˈsteɪbəl/,adj.,,,
+209,validate,4.5,B2/C1,"3,4",7,5,verbs.js,/ˈvæl.ə.deɪt/,v.,"입증하다, 유효성을 확인하다",Large-scale clinical trials are required to validate the preliminary findings from animal studies.,동물 실험에서 나온 예비 연구 결과를 입증하기 위해서는 대규모 임상 시험이 필요하다.
+210,cargo,5,C1,4,7,4,,/ˈkɑrˌgoʊ/,n.,,,
+211,disposal,4.5,B2/C1,"3,4",7,4,,/dɪˈspoʊzəl/,n.,,,
+212,explicitly,5,C1,4,7,4,verbs.js,/ɪkˈsplɪs.ɪt.li/,adv.,"명시적으로, 분명하게",The user license explicitly prohibits redistributing the proprietary dataset without written permission.,사용자 라이선스는 서면 허가 없이 독점 데이터세트를 재배포하는 것을 명시적으로 금지한다.
+213,industrialization,4.5,NAWL(B2/C1),"3,4",7,4,,/ˌɪnˌdəstriəlɪˈzeɪʃən/,n.,,,
+214,neuroscientist,4.5,B2/C1,"3,4",7,4,,/nˈjʊroʊˌsaɪənɪst/,n.,,,
+215,objectivity,5,C1,4,7,4,,/ˌɑbʤɛkˈtɪvɪti/,n.,,,
+216,ore,6,C2,4,7,4,,/ɔr/,n.,,,
+217,rental,4.5,B2/C1,"3,4",7,4,,/ˈrɛntəl/,n.,,,
+218,sketch,4.5,B2/C1,"3,4",7,4,,/skɛʧ/,n.,,,
+219,archive,5,C1,4,7,3,,/ˈɑrˌkaɪv/,n.,,,
+220,equilibrium,6,C2,4,7,3,,/ˌikwəˈlɪbriəm/,n.,,,
+221,bower,6,C2,4,7,2,,/baʊər/,n.,,,
+222,craftsmanship,5,C1,4,7,2,,/ˈkræftsmənˌʃɪp/,n.,,,
+223,pesticide,4.5,NAWL(B2/C1),"3,4",7,2,,/ˈpɛstəˌsaɪd/,n.,,,
+224,cooperative,4.5,B2/C1,"3,4",6,6,verbs.js,/koʊˈɑː.pər.ə.tɪv/,adj.,"협조적인, 협력하는",Solving cross-border river pollution requires a cooperative effort among all neighboring municipalities.,국경을 넘는 하천 오염 문제를 해결하려면 모든 인접 지방 자치 단체 간의 협력적인 노력이 필요하다.
+225,correlate,5.5,C1/C2,4,6,6,verbs.js,/ˈkɔːr.ə.leɪt/,v.,"연관성이 있다, 상관관계를 보여주다",Higher educational attainment consistently correlates with greater long-term financial resilience across demographics.,더 높은 교육 수준은 모든 인구 집단에 걸쳐 더 큰 장기적 재정 회복력과 일관된 상관관계를 보인다.
+226,discourse,5,C1,4,6,6,,/ˈdɪskɔrs/,n.,,,
+227,enforce,4.5,B2/C1,"3,4",6,6,verbs.js,/ɪnˈfɔːrs/,v.,"집행하다, 강제하다",Local authorities deployed additional inspectors to enforce water conservation rules during the drought.,지방 당국은 가뭄 기간 동안 물 절약 규정을 집행하기 위해 추가 검사관을 배치했다.
+228,finite,4.5,NAWL(B2/C1),"3,4",6,6,,/ˈfaɪˌnaɪt/,n.,,,
+229,flourish,5,C1,4,6,6,verbs.js,/ˈflɜːr.ɪʃ/,v.,"번영하다, 번창하다",Artistic expression tends to flourish in open societies that actively protect freedom of thought and inquiry.,예술적 표현은 사상과 탐구의 자유를 적극적으로 보호하는 개방된 사회에서 번성하는 경향이 있다.
+230,inhibit,5,C1,4,6,6,verbs.js,/ɪnˈhɪb.ɪt/,v.,"억제하다, 저해하다",Cold soil temperatures in early spring can significantly inhibit seed germination and delay the entire agricultural harvest.,이른 봄의 차가운 토양 온도는 종자 발아를 크게 억제하고 전체 농작물 수확 시기를 늦출 수 있다.
+231,merit,5.5,C1/C2,4,6,6,suneung.js,/ˈmer.ɪt/,n.,"장점, 가치",One major merit of studying pure mathematics is developing rigorous logical reasoning skills for solving complex problems.,순수 수학을 공부하는 것의 한 가지 큰 장점은 복잡한 문제를 해결하기 위한 엄밀한 논리적 추론 능력을 기르는 것이다.
+232,orientation,5,C1,4,6,6,,/ˌɔriɛnˈteɪʃən/,n.,,,
+233,physician,4.5,B2/C1,"3,4",6,6,suneung.js,/fɪˈzɪʃ.ən/,n.,"의사, 내과 의사",Every patient should consult a licensed physician before changing prescribed dosages of daily heart blood-pressure medication.,모든 환자는 매일 복용하는 심장 혈압약의 처방 용량을 변경하기 전에 면허를 소지한 의사와 상담해야 한다.
+234,quantitative,4.5,NAWL(B2/C1),"3,4",6,6,,/kˈwɑntɪˌteɪtɪv/,adj.,,,
+235,superficial,5,C1,4,6,6,,/ˌsupərˈfɪʃəl/,adj.,,,
+236,unprecedented,5,C1,4,6,6,toeic.js,/ʌnˈpres.ə.den.t̬ɪd/,adj.,"전례 없는, 사상 초유의",The electric vehicle manufacturer experienced unprecedented demand following the release of its affordable compact model.,그 전기차 제조사는 합리적인 가격의 소형 모델 출시 이후 전례 없는 수요를 경험했다.
+237,validity,5,C1,4,6,6,,/vəˈlɪdɪti/,n.,,,
+238,venture,5,B2/C1/C2,4,6,6,,/ˈvɛnʧər/,n.,,,
+239,analytic,4.5,B2/C1,"3,4",6,5,,/ˌænəˈlɪtɪk/,adj.,,,
+240,arena,4.5,B2/C1,"3,4",6,5,,/ərˈinə/,n.,,,
+241,circulate,5,C1,4,6,5,toeic.js,/ˈsɝː.kjə.leɪt/,v.,"순환하다, 배포하다",The executive assistant will circulate the revised quarterly budget draft to all department heads before Friday.,임원 비서는 금요일 전까지 수정된 분기 예산 초안을 모든 부서장에게 회람시킬 예정이다.
+242,conception,4.5,B2/C1,"3,4",6,5,,/kənˈsɛpʃən/,n.,,,
+243,dependence,5,C1,4,6,5,,/dɪˈpɛndəns/,n.,,,
+244,disclose,5,C1,4,6,5,,/dɪˈskloʊz/,v.,,,
+245,exceptional,4.5,B2/C1,"3,4",6,5,toeic.js,/ɪkˈsep.ʃən.əl/,adj.,"뛰어난, 예외적인",The hotel concierge team received an industry award for delivering exceptional service to international business travelers.,그 호텔 컨시어지 팀은 해외 비즈니스 여행객들에게 뛰어난 서비스를 제공한 공로로 업계 상을 받았다.
+246,inequality,5,C1,4,6,5,,/ˌɪnɪkˈwɑləti/,n.,,,
+247,infinite,4.5,NAWL(B2/C1),"3,4",6,5,suneung.js,/ˈɪn.fə.nət/,adj.,"무한한, 끝없는",Mathematicians study infinite series to understand how adding endlessly many tiny terms can produce a finite sum.,수학자들은 끝없이 많은 작은 항들을 더하는 것이 어떻게 유한한 합을 만들어 낼 수 있는지 이해하기 위해 무한 급수를 연구한다.
+248,initiate,5,C1,4,6,5,toeic.js,/ɪˈnɪʃ.i.eɪt/,v.,"개시하다, 시작하다",The human resources department will initiate a comprehensive review of employee health benefits next month.,인사부는 다음 달 직원 건강 복리후생에 대한 포괄적인 검토를 개시할 예정이다.
+249,intuitive,5,C1,4,6,5,verbs.js,/ɪnˈtuː.ɪ.tɪv/,adj.,"직관적인, 이해하기 쉬운",Well-designed software interfaces feel completely intuitive even to users with minimal technical background.,잘 설계된 소프트웨어 인터페이스는 기술적 배경지식이 거의 없는 사용자에게도 완전히 직관적으로 느껴진다.
+250,irrelevant,5,C1,4,6,5,,/ˌɪˈrɛləvənt/,adj.,,,
+251,originate,4.5,B2/C1,"3,4",6,5,verbs.js,/əˈrɪdʒ.ə.neɪt/,v.,"유래하다, 비롯되다",Many modern architectural principles originated from early twentieth-century industrial design movements.,많은 현대 건축 원리들은 20세기 초 산업 디자인 운동에서 비롯되었다.
+252,privilege,4.5,B2/C1,"3,4",6,5,,/ˈprɪvɪlɪʤ/,n.,,,
+253,resistant,4.5,NAWL(B2/C1),"3,4",6,5,verbs.js,/rɪˈzɪs.tənt/,adj.,"저항하는, 잘 견디는",Agricultural scientists bred drought-resistant wheat varieties capable of thriving in dry regions.,농업 과학자들은 건조 지역에서도 잘 자랄 수 있는 가뭄 저항성 밀 품종을 육종했다.
+254,ritual,4.5,B2/C1,"3,4",6,5,,/ˈrɪʧuəl/,adj.,,,
+255,thrive,5,C1,4,6,5,suneung.js,/θraɪv/,v.,"번창하다, 잘 자라다",Native wildflowers thrive in sunny meadows where bees and butterflies pollinate blossoms throughout the warm summer.,토종 야생화는 따뜻한 여름 내내 벌과 나비가 꽃을 수분시키는 햇볕이 잘 드는 초원에서 잘 자란다.
+256,complementary,5,C1,4,6,4,verbs.js,/ˌkɑːm.pləˈmen.tər.i/,adj.,상호 보완적인,Solar and wind energy often serve as complementary power sources across different times of day.,태양광과 풍력 에너지는 하루 중 서로 다른 시간대에 걸쳐 종종 상호 보완적인 전력원 역할을 한다.
+257,density,5,C1,4,6,4,,/ˈdɛnsɪti/,n.,,,
+258,depict,5,C1,4,6,4,suneung.js,/dɪˈpɪkt/,v.,"묘사하다, 그리다",Ancient cave paintings vividly depict prehistoric hunters tracking herds of wild bison across open grassy plains.,고대 동굴 벽화는 탁 트인 초원을 가로질러 야생 들소 떼를 추적하는 선사 시대 사냥꾼들을 생생하게 묘사한다.
+259,escalate,5,C1,4,6,4,verbs.js,/ˈes.kə.leɪt/,v.,"확대되다, 악화시키다",Minor trade disagreements can quickly escalate into serious economic conflicts without timely diplomatic intervention.,사소한 무역 마찰도 적시의 외교적 개입이 없으면 심각한 경제 갈등으로 빠르게 확대될 수 있다.
+260,gear,4.5,B2/C1,"3,4",6,4,suneung.js,/ɡɪr/,n.,"장비, 기어",Experienced hikers always pack lightweight rain gear and extra socks before setting out on mountain trails.,숙련된 등산객들은 산길에 나서기 전에 항상 가벼운 우천 장비와 여분의 양말을 챙긴다.
+261,likelihood,5,C1,4,6,4,,/ˈlaɪkliˌhʊd/,n.,,,
+262,linear,5,C1,4,6,4,,/ˈlɪniər/,adj.,,,
+263,metabolism,4.5,NAWL(B2/C1),"3,4",6,4,,/məˈtæbəˌlɪzəm/,n.,,,
+264,rationality,4.5,NAWL(B2/C1),"3,4",6,4,,/ˌræʃəˈnælɪti/,n.,,,
+265,reconstruct,4.5,NAWL(B2/C1),"3,4",6,4,verbs.js,/ˌriː.kənˈstrʌkt/,v.,"재건하다, 복원하다",Archaeologists used digital laser scanning to accurately reconstruct the layout of the ancient temple.,고고학자들은 고대 사원의 배치를 정확하게 복원하기 위해 디지털 레이저 스캐닝을 사용했다.
+266,reproductive,4.5,B2/C1,"3,4",6,4,,/ˌriprəˈdəktɪv/,adj.,,,
+267,secrecy,5,C1,4,6,4,,/ˈsikrəsi/,n.,,,
+268,soak,4.5,B2/C1,"3,4",6,4,suneung.js,/soʊk/,v.,"적시다, 담그다",Cooks usually soak dried beans in cold water overnight to soften them before boiling soup.,요리사들은 수프를 끓이기 전에 말린 콩을 부드럽게 만들기 위해 보통 밤새 찬물에 담가 둔다.
+269,spectrum,5,C1,4,6,4,,/ˈspɛktrəm/,n.,,,
+270,stabilize,5.5,C1/C2,4,6,4,verbs.js,/ˈsteɪ.bə.laɪz/,v.,"안정시키다, 안정되다",Emergency liquidity measures helped stabilize currency exchange rates after weeks of market turbulence.,긴급 유동성 공급 조치는 수주간의 시장 혼란 이후 환율을 안정시키는 데 도움이 되었다.
+271,algorithmic,5,C1,4,6,3,,,adj.,,,
+272,beam,4.5,B2/C1,"3,4",6,3,,/bim/,n.,,,
+273,capitalist,5,C1,4,6,3,,/ˈkæpətəlɪst/,adj.,,,
+274,cohesion,5,C1,4,6,3,,/koʊˈhiʒən/,n.,,,
+275,differential,4.5,NAWL(B2/C1),"3,4",6,3,,/ˌdɪfərˈɛnʃəl/,adj.,,,
+276,eclipse,4.5,B2/C1,"3,4",6,3,,/ɪˈklɪps/,n.,,,
+277,equation,4.5,B2/C1,"3,4",6,3,,/ɪkˈweɪʒən/,n.,,,
+278,forager,5,C1,4,6,3,,,n.,,,
+279,genome,5,C1,4,6,3,,/ˈʤiˌnoʊm/,n.,,,
+280,grip,4.5,B2/C1,"3,4",6,3,,/grɪp/,n.,,,
+281,octave,5,C1,4,6,3,,/ˈɑktɪv/,n.,,,
+282,pollinator,5,C1,4,6,3,,,n.,,,
+283,antelope,5,C1,4,6,2,,/ˈæntəˌloʊp/,n.,,,
+284,mainstream,5,C1,4,6,2,verbs.js,/ˈmeɪn.striːm/,adj.,"주류의, 대세의","Once considered a niche hobby, residential solar power has rapidly entered mainstream energy markets.",한때 틈새 취미로 여겨졌던 가정용 태양광 발전은 빠르게 주류 에너지 시장으로 진입했다.
+285,supervisor,4.5,B2/C1,"3,4",6,2,toeic.js,/ˈsuː.pɚ.vaɪ.zɚ/,n.,"감독관, 관리자",Employees seeking unpaid personal leave must obtain written approval from their immediate department supervisor beforehand.,무급 개인 휴가를 신청하려는 직원은 사전에 직속 부서 관리자로부터 서면 승인을 받아야 한다.
+286,adaptability,4.5,B2/C1,"3,4",5,5,,/əˌdæptəˈbɪləti/,n.,,,
+287,align,5,C1,4,5,5,verbs.js,/əˈlaɪn/,v.,"일치시키다, 조정하다",Department heads meet quarterly to align their project milestones with overall corporate objectives.,부서장들은 프로젝트의 주요 단계들을 전반적인 기업 목표와 일치시키기 위해 분기별로 회의를 갖는다.
+288,assert,4.5,B2/C1,"3,4",5,5,toeic.js,/əˈsɝːt/,v.,"주장하다, 단언하다",Industry leaders continue to assert that investing in renewable infrastructure creates sustainable long-term economic growth.,업계 지도자들은 재생 에너지 인프라에 투자하는 것이 지속 가능한 장기 경제 성장을 창출한다고 계속 주장한다.
+289,competent,4.5,B2/C1,"3,4",5,5,toeic.js,/ˈkɑːm.pə.t̬ənt/,adj.,"유능한, 능숙한",Hiring competent bilingual technical support specialists helped improve customer satisfaction scores across our overseas branches.,유능한 이중 언어 기술 지원 전문가들을 채용한 덕분에 해외 지사 전반의 고객 만족도 점수가 향상되었다.
+290,confine,4.5,B2/C1,"3,4",5,5,verbs.js,/kənˈfaɪn/,v.,"국한하다, 제한하다","To meet the strict publication deadline, researchers chose to confine their statistical analysis strictly to metropolitan hospitals.",엄격한 출판 마감일을 맞추기 위해 연구진은 통계 분석 범위를 대도시 병원으로 엄격히 국한하기로 결정했다.
+291,doctoral,4.5,B2/C1,"3,4",5,5,,/ˈdɑktərəl/,adj.,,,
+292,educator,4.5,B2/C1,"3,4",5,5,,/ˈɛʤəˌkeɪtər/,n.,,,
+293,embody,5.5,C1/C2,4,5,5,,/ɪmˈbɑdi/,v.,,,
+294,enterprise,4.5,B2/C1,"3,4",5,5,,/ˈɛnərˌpraɪz/,n.,,,
+295,envision,5,C1,4,5,5,verbs.js,/ɪnˈvɪʒ.ən/,v.,"마음속에 그리다, 구상하다",Urban architects envision future neighborhoods powered entirely by decentralized rooftop solar microgrids.,도시 건축가들은 분산형 옥상 태양광 마이크로그리드로만 전력을 공급받는 미래의 주거 단지를 구상한다.
+296,fluid,4.5,B2/C1,"3,4",5,5,verbs.js,/ˈfluː.ɪd/,adj.,"유동적인, 매끄러운","Supply chain logistics remain highly fluid, requiring managers to adjust shipping routes on short notice.",공급망 물류는 매우 유동적인 상태를 유지하고 있어 관리자들이 촉박한 통지에도 운송 경로를 조정해야 한다.
+297,formulate,5,C1,4,5,5,,/ˈfɔrmjəˌleɪt/,v.,,,
+298,fulfillment,4.5,B2/C1,"3,4",5,5,,/fʊlˈfɪlmənt/,n.,,,
+299,gathering,5,C1,4,5,5,,/ˈgæðərɪŋ/,n.,,,
+300,grasp,4.5,B2/C1,"3,4",5,5,verbs.js,/ɡræsp/,v.,"파악하다, 완전히 이해하다","Once students grasp the fundamental axioms of linear algebra, advanced matrix theorems become intuitive.",학생들이 선형대수학의 기본 공리를 파악하고 나면 고급 행렬 정리들이 직관적으로 이해된다.
+301,handful,5,C1,4,5,5,,/ˈhændˌfʊl/,n.,,,
+302,intimate,4.5,B2/C1,"3,4",5,5,suneung.js,/ˈɪn.t̬ə.mət/,adj.,"친밀한, 상세한","Spending quiet evenings together around the dinner table helps family members maintain close, intimate personal relationships.",식탁에 둘러앉아 조용한 저녁 시간을 함께 보내는 것은 가족 구성원들이 가깝고 친밀한 개인적 관계를 유지하도록 돕는다.
+303,intuition,5,C1,4,5,5,,/ˌɪntuˈɪʃən/,n.,,,
+304,mediate,6,C2,4,5,5,verbs.js,/ˈmiː.di.eɪt/,v.,"중재하다, 조정하다",An independent labor board was called in to mediate the prolonged dispute over pension benefits.,연금 혜택을 둘러싼 장기화된 분쟁을 중재하기 위해 독립 노동위원회가 소집되었다.
+305,metabolic,5,C1,4,5,5,,/ˌmɛtəˈbɑlɪk/,n.,,,
+306,migration,4.5,B2/C1,"3,4",5,5,,/maɪˈgreɪʃən/,n.,,,
+307,morality,4.5,B2/C1,"3,4",5,5,,/ˌmɔˈræləˌti/,n.,,,
+308,notably,5,C1,4,5,5,verbs.js,/ˈnoʊ.tə.bli/,adv.,"특히, 현저히","Several European nations, most notably Denmark and Germany, have invested heavily in offshore wind.","여러 유럽 국가들, 특히 덴마크와 독일은 해상 풍력 발전에 막대한 투자를 해왔다."
+309,nurture,4.5,B2/C1,"3,4",5,5,suneung.js,/ˈnɝː.tʃɚ/,v.,"양육하다, 육성하다",Supportive parents and teachers nurture children's natural curiosity by encouraging them to explore new creative hobbies.,지지해 주는 부모와 교사들은 아이들이 새로운 창의적 취미를 탐구하도록 격려함으로써 타고난 호기심을 육성한다.
+310,obscure,5,C1,4,5,5,verbs.js,/əbˈskjʊr/,adj.,"모호한, 잘 알려지지 않은",The historian uncovered an obscure nineteenth-century manuscript detailing early meteorological observations.,그 역사학자는 초기 기상 관측을 상세히 기록한 잘 알려지지 않은 19세기 필사본을 발굴했다.
+311,realm,5,C1,4,5,5,,/rɛlm/,n.,,,
+312,respectively,5,C1,4,5,5,verbs.js,/rɪˈspek.tɪv.li/,adv.,"각각, 저마다",Solar and wind capacity grew by eighteen and twenty-two percent respectively over the past fiscal year.,지난 회계연도 동안 태양광과 풍력 발전 용량은 각각 18퍼센트와 22퍼센트 증가했다.
+313,selectively,5,C1,4,5,5,,/səˈlɛktɪvli/,adv.,,,
+314,spare,4.5,B2/C1,"3,4",5,5,suneung.js,/sper/,adj.,"여분의, 한가한","During his spare time on weekends, he enjoys restoring vintage mechanical wristwatches and reading classic science fiction.",주말 여가 시간 동안 그는 빈티지 기계식 손목시계를 복원하고 고전 공상과학 소설을 읽는 것을 즐긴다.
+315,structural,5,C1,4,5,5,,/ˈstrəkʧərəl/,adj.,,,
+316,stylistic,5,C1,4,5,5,,/staɪˈlɪstɪk/,adj.,,,
+317,suppress,4.5,B2/C1,"3,4",5,5,verbs.js,/səˈpres/,v.,"억압하다, 억제하다",Modern allergy medications work by helping suppress the immune system's overreaction to harmless seasonal pollen particles.,현대 알레르기 치료제는 무해한 계절성 꽃가루 입자에 대한 면역 체계의 과잉 반응을 억제하는 방식으로 작용한다.
+318,toxic,4.5,B2/C1,"3,4",5,5,verbs.js,/ˈtɑːk.sɪk/,adj.,"유독성의, 중독성의",Manufacturers are actively replacing toxic heavy metals in electronics with safer recyclable materials.,제조업체들은 전자제품 내 유독성 중금속을 더 안전한 재활용 가능 소재로 적극 대체하고 있다.
+319,varied,4.5,B2/C1,"3,4",5,5,,/ˈvɛrid/,adj.,,,
+320,absorption,4.5,NAWL(B2/C1),"3,4",5,4,,/əbˈzɔrpʃən/,n.,,,
+321,accustomed,5,C1,4,5,4,,/əˈkəstəmd/,adj.,,,
+322,appliance,5,C1,4,5,4,suneung.js,/əˈplaɪ.əns/,n.,"가전제품, 기기",Purchasing an energy-efficient kitchen appliance may cost slightly more upfront but saves significant electricity over time.,에너지 효율이 높은 주방 가전제품을 구매하는 것은 초기 비용이 약간 더 들 수 있지만 시간이 지나면서 상당한 전기를 절약해 준다.
+323,artifact,6,C2,4,5,4,toeic.js,/ˈɑːr.t̬ə.fækt/,n.,"유물, 인공물",Archaeologists carefully cataloged every ancient pottery artifact discovered during excavations near the historic river valley.,고고학자들은 유서 깊은 강 계곡 근처의 발굴 작업 중에 발견된 모든 고대 도자기 유물을 세심하게 목록화했다.
+324,await,4.5,B2/C1,"3,4",5,4,,/əˈweɪt/,v.,,,
+325,cease,4.5,B2/C1,"3,4",5,4,suneung.js,/siːs/,v.,"중단하다, 그치다",Factory operations had to cease temporarily while engineers inspected the automated assembly line for safety compliance.,엔지니어들이 안전 규정 준수 여부를 확인하기 위해 자동 조립 라인을 점검하는 동안 공장 가동이 일시적으로 중단되어야 했다.
+326,circulation,5,C1,4,5,4,,/ˈsərkjəˌleɪʃən/,n.,,,
+327,critique,5,C1,4,5,4,verbs.js,/krɪˈtiːk/,v.,"비평하다, 분석적으로 평가하다",Graduate students are expected to rigorously critique the experimental design of assigned journal articles.,대학원생들은 지정된 학술 논문의 실험 설계를 엄밀하게 비평할 수 있어야 한다.
+328,cutting,5,C1,4,5,4,,/ˈkətɪŋ/,n.,,,
+329,dispose,5,C1,4,5,4,suneung.js,/dɪˈspoʊz/,v.,"처리하다, 배치하다",Citizens should safely dispose of used lithium batteries at designated recycling centers rather than regular trash bins.,시민들은 다 쓴 리튬 배터리를 일반 쓰레기통 대신 지정된 재활용 센터에 안전하게 처리해야 한다.
+330,exotic,4.5,B2/C1,"3,4",5,4,,/ɪgˈzɑtɪk/,adj.,,,
+331,facilitator,5,C1,4,5,4,,/fəˈsɪləˌteɪtər/,n.,,,
+332,fraction,4.5,B2/C1,"3,4",5,4,,/ˈfrækʃən/,n.,,,
+333,fungus,4.5,NAWL(B2/C1),"3,4",5,4,,/ˈfəŋgəs/,n.,,,
+334,induce,5.5,C1/C2,4,5,4,verbs.js,/ɪnˈduːs/,v.,"유발하다, 유도하다",Chronic sleep deprivation can induce severe hormonal imbalances that negatively affect both metabolism and emotional stability.,만성적인 수면 부족은 신진대사와 정서적 안정 모두에 악영향을 미치는 심각한 호르몬 불균형을 유발할 수 있다.
+335,intellectually,4.5,B2/C1,"3,4",5,4,,/ˌɪnəˈlɛkʧuəli/,adv.,,,
+336,intervene,5,C1,4,5,4,verbs.js,/ˌɪn.tərˈviːn/,v.,"개입하다, 중재하다",Government regulators rarely intervene in private sector pricing unless monopolistic practices are detected.,정부 규제 당국은 독점적 관행이 적발되지 않는 한 민간 부문의 가격 책정에 거의 개입하지 않는다.
+337,machinery,5,C1,4,5,4,,/məˈʃinəri/,n.,,,
+338,mining,5,C1,4,5,4,,/ˈmaɪnɪŋ/,n.,,,
+339,navigational,4.5,B2/C1,"3,4",5,4,,/ˌnævəˈgeɪʃənəl/,adj.,,,
+340,outsider,4.5,B2/C1,"3,4",5,4,,/aʊtˈsaɪdər/,n.,,,
+341,premise,5,C1,4,5,4,,/ˈprɛmɪs/,n.,,,
+342,premium,5,C1,4,5,4,,/ˈprimiəm/,n.,,,
+343,realism,5,C1,4,5,4,,/ˈriəlɪzm/,n.,,,
+344,regulatory,5.5,C1/C2,4,5,4,,/ˈrɛgjələˌtɔri/,adj.,,,
+345,replacement,4.5,B2/C1,"3,4",5,4,toeic.js,/rɪˈpleɪs.mənt/,n.,"교체, 후임자","If your courier package arrives damaged, please contact support immediately to request a free replacement shipment.",택배 소포가 파손된 상태로 도착한 경우 즉시 고객 지원 센터에 연락하여 무료 교환 배송을 요청하세요.
+346,scholarly,6,C2,4,5,4,,/ˈskɑlərli/,adj.,,,
+347,sensitivity,5,C1,4,5,4,,/ˌsɛnsɪˈtɪvɪti/,n.,,,
+348,static,4.5,NAWL(B2/C1),"3,4",5,4,,/ˈstætɪk/,adj.,,,
+349,tailor,5,C1,4,5,4,verbs.js,/ˈteɪ.lər/,v.,"맞추다, 조정하다",Adaptive learning software tailors practice questions to match each student's individual proficiency level.,적응형 학습 소프트웨어는 각 학생의 개별 숙련도 수준에 맞추어 연습 문제를 조정한다.
+350,banner,5,C1,4,5,3,,/ˈbænər/,n.,,,
+351,climatic,4.5,B2/C1,"3,4",5,3,,/klaɪˈmætɪk/,adj.,,,
+352,commodity,5.5,C1/C2,4,5,3,suneung.js,/kəˈmɑː.də.ti/,n.,"상품, 원자재",Clean drinking water is becoming an increasingly precious commodity in regions affected by severe drought.,깨끗한 식수는 극심한 가뭄의 영향을 받는 지역에서 점점 더 귀중한 상품이 되고 있다.
+353,dimensional,4.5,NAWL(B2/C1),"3,4",5,3,,/dɪˈmɛnʃənəl/,adj.,,,
+354,dominance,5,C1,4,5,3,,/ˈdɑmənəns/,n.,,,
+355,gravity,5,C1,4,5,3,suneung.js,/ˈɡræv.ə.t̬i/,n.,"중력, 심각성",Earth's invisible force of gravity keeps the moon in steady orbit and prevents our atmosphere from escaping.,지구의 보이지 않는 중력은 달을 일정한 궤도에 유지하고 우리의 대기가 우주로 빠져나가는 것을 막아 준다.
+356,hint,4.5,B2/C1,"3,4",5,3,,/hɪnt/,n.,,,
+357,iteration,5,C1,4,5,3,,/ˌɪtəˈreɪʃən/,n.,,,
+358,misleading,4.5,B2/C1,"3,4",5,3,,/mɪsˈlidɪŋ/,adj.,,,
+359,particularity,5,C1,4,5,3,,/pərˌtɪkjəˈlærəti/,n.,,,
+360,prescribe,4.5,B2/C1,"3,4",5,3,suneung.js,/prɪˈskraɪb/,v.,"처방하다, 규정하다",Doctors only prescribe antibiotics when laboratory tests confirm that an illness is caused by bacterial infection.,의사들은 실험실 검사 결과 질병이 세균 감염으로 인한 것임이 확인될 때만 항생제를 처방한다.
+361,segment,4.5,B2/C1,"3,4",5,3,toeic.js,/ˈseɡ.mənt/,n.,"부문, 부분",Compact electric vehicles represent the fastest-growing sales segment across European and Asian automotive markets today.,소형 전기차는 오늘날 유럽과 아시아 자동차 시장 전반에서 가장 빠르게 성장하는 판매 부문이다.
+362,simulate,5,C1,4,5,3,,/ˈsɪmjəˌleɪt/,v.,,,
+363,subtle,4.5,B2/C1,"3,4",5,3,suneung.js,/ˈsʌt̬.əl/,adj.,"미묘한, 섬세한",Experienced art restorers can detect subtle differences in brushstroke texture that reveal a painting's true historical era.,숙련된 미술품 복원가들은 그림의 진정한 역사적 시대를 밝혀주는 붓질 질감의 미묘한 차이를 감지할 수 있다.
+364,synthetic,5,C1,4,5,3,,/sɪnˈθɛtɪk/,adj.,,,
+365,tactile,5,B2/C2,4,5,3,,/ˈtækˌtaɪl/,n.,,,
+366,tech,4.5,NAWL(B2/C1),"3,4",5,3,,/tɛk/,n.,,,
+367,closeness,5,C1,4,5,2,,/ˈkloʊsnɪs/,n.,,,
+368,conservationist,4.5,B2/C1,"3,4",5,2,,/ˌkɑnsərˈveɪʃənɪst/,n.,,,
+369,disruption,5,C1,4,5,2,toeic.js,/dɪsˈrʌp.ʃən/,n.,"중단, 차질",IT engineers scheduled the server upgrade for midnight to minimize any disruption to daily business operations.,IT 엔지니어들은 일상적인 업무 운영에 미치는 차질을 최소화하기 위해 서버 업그레이드를 자정으로 예정했다.
+370,empathize,4.5,B2/C1,"3,4",5,2,,/ˈɛmpəˌθaɪz/,v.,,,
+371,freight,4.5,B2/C1,"3,4",5,2,,/freɪt/,n.,,,
+372,interface,5,C1,4,5,2,,/ˈɪnərˌfeɪs/,n.,,,
+373,abundance,4.67,B1/C1/C2,4,4,4,,/əˈbəndəns/,n.,,,
+374,applicable,5,C1,4,4,4,,/ˈæpləkəbəl/,adj.,,,
+375,authentic,5,C1,4,4,4,verbs.js,/ɔːˈθen.tɪk/,adj.,"진품의, 진짜의",Digital cryptographic signatures allow recipients to verify that an electronic document is completely authentic.,디지털 암호화 서명을 통해 수신자는 전자 문서가 완전히 진본임을 확인할 수 있다.
+376,biodiversity,4.5,NAWL(B2/C1),"3,4",4,4,,/ˌbaɪoʊdaɪˈvərsəti/,n.,,,
+377,clarity,5,C1,4,4,4,,/ˈklɛrɪti/,n.,,,
+378,commonality,5,C1,4,4,4,,/ˌkɑməˈnæləti/,n.,,,
+379,comparable,5,C1,4,4,4,toeic.js,/ˈkɑːm.pɚ.ə.bəl/,adj.,"비슷한, 비교할 만한",Our new wireless headphones deliver sound quality comparable to studio models costing twice as much.,우리의 새로운 무선 헤드폰은 가격이 두 배나 비싼 스튜디오용 모델에 필적하는 음질을 제공한다.
+380,compel,5,C1,4,4,4,verbs.js,/kəmˈpel/,v.,"강요하다, ~하게 만들다",Mounting financial losses compelled the board to restructure the company's overseas operations.,눈덩이처럼 불어나는 재정적 손실은 이사회가 회사의 해외 사업을 구조조정하도록 만들었다.
+381,comprehend,4.5,B2/C1,"3,4",4,4,verbs.js,/ˌkɑːm.prɪˈhend/,v.,"이해하다, 파악하다",Visual diagrams make it much easier for non-specialists to comprehend complex macroeconomic feedback loops.,시각적 도표는 비전문가들이 복잡한 거시경제적 피드백 루프를 이해하는 것을 훨씬 쉽게 만들어 준다.
+382,conceive,4.5,B2/C1,"3,4",4,4,verbs.js,/kənˈsiːv/,v.,"상상하다, 구상하다",It is difficult to conceive how global supply chains could function today without standardized shipping containers.,표준화된 운송 컨테이너 없이 오늘날의 글로벌 공급망이 어떻게 작동할 수 있을지 상상하기 어렵다.
+383,conserve,5,C1,4,4,4,suneung.js,/kənˈsɝːv/,v.,"보존하다, 아끼다",Turning off unused lights and unplugging electronic chargers are easy daily habits that help conserve household electricity.,사용하지 않는 조명을 끄고 전자기기 충전기를 뽑는 것은 가정용 전기를 절약하는 데 도움이 되는 쉬운 일상 습관이다.
+384,corresponding,4.5,B2/C1,"3,4",4,4,,/ˌkɔrəˈspɑndɪŋ/,adj.,,,
+385,cosmo,5,C1,4,4,4,,/ˈkɔzmoʊ/,n.,,,
+386,cumulative,5,C1,4,4,4,,/ˈkjumjələtɪv/,adj.,,,
+387,dedicated,5,C1,4,4,4,toeic.js,/ˈded.ə.keɪ.t̬ɪd/,adj.,"헌신적인, 전용의",Each corporate client is assigned a dedicated account manager to handle billing inquiries and custom orders.,각 기업 고객에게는 청구 문의와 맞춤 주문을 처리하는 전담 계정 관리자가 배정된다.
+388,deliberate,5,B2/C2,4,4,4,suneung.js,/dɪˈlɪb.ɚ.ət/,adj.,"의도적인, 신중한",Mastering a complex musical instrument requires years of deliberate daily practice focused on correcting weak spots.,복잡한 악기를 숙달하려면 약점을 교정하는 데 집중하는 수년간의 의도적인 매일의 연습이 필요하다.
+389,denial,5,C1,4,4,4,,/dɪˈnaɪəl/,n.,,,
+390,displace,4.5,B2/C1,"3,4",4,4,,/dɪˈspleɪs/,v.,,,
+391,distress,5,C1,4,4,4,,/dɪˈstrɛs/,n.,,,
+392,duration,4.5,B2/C1,"3,4",4,4,,/ˈdʊˈreɪʃən/,n.,,,
+393,encompass,5.5,C1/C2,4,4,4,,/ɛnˈkəmpəs/,v.,,,
+394,enrol,4.5,B2/C1,"3,4",4,4,,/ɛnˈroʊld/,v.,,,
+395,exclusion,4.5,B2/C1,"3,4",4,4,,/ɪkˈskluʒən/,n.,,,
+396,exclusively,4.5,B2/C1,"3,4",4,4,toeic.js,/ɪkˈskluː.sɪv.li/,adv.,"독점적으로, 오직",The third-floor executive lounge is reserved exclusively for first-class passengers and gold-tier airline loyalty members.,3층 이그제큐티브 라운지는 일등석 승객과 골드 등급 항공사 우수 회원만을 위해 독점적으로 마련되어 있다.
+397,exhaust,4.5,B2/C1,"3,4",4,4,verbs.js,/ɪɡˈzɔːst/,v.,"고갈시키다, 다 써버리다",Continuing to expand at this pace without securing fresh capital will exhaust the startup's cash reserves quickly.,신규 자본을 확보하지 않은 채 이 속도로 계속 확장하면 그 스타트업의 현금 보유고가 빠르게 고갈될 것이다.
+398,faculty,4.5,B2/C1,"3,4",4,4,,/ˈfækəlti/,n.,,,
+399,fixate,5,C1,4,4,4,,/ˈfɪkˌseɪt/,v.,,,
+400,forage,5,C1,4,4,4,,/ˈfɔrɪʤ/,v.,,,
+401,functional,4.5,B2/C1,"3,4",4,4,,/ˈfəŋkʃənəl/,adj.,,,
+402,heighten,5,C1,4,4,4,verbs.js,/ˈhaɪ.tən/,v.,"고조시키다, 높이다",Recent data breaches have served to heighten public concern regarding corporate privacy standards and security.,최근의 데이터 유출 사건들은 기업의 개인정보 보호 기준과 보안에 대한 대중의 우려를 고조시켰다.
+403,inclined,5,C1,4,4,4,,/ˌɪnˈklaɪnd/,adj.,,,
+404,instinctive,5,C1,4,4,4,,/ˌɪnˈstɪŋktɪv/,adj.,,,
+405,instrumental,5,C1,4,4,4,verbs.js,/ˌɪn.strəˈmen.təl/,adj.,"중요한 역할을 하는, 도움이 되는",Dr. Kim was instrumental in securing international funding for the climate research initiative.,김 박사는 기후 연구 계획을 위한 국제 자금을 확보하는 데 결정적인 역할을 했다.
+406,insufficient,4.5,B2/C1,"3,4",4,4,,/ˌɪnsəˈfɪʃənt/,adj.,,,
+407,invaluable,4.5,B2/C1,"3,4",4,4,toeic.js,/ɪnˈvæl.jə.bəl/,adj.,"매우 귀중한, 값을 매길 수 없는",Ms. Song's fluent translation skills proved invaluable during complex contract negotiations with our Japanese manufacturing partners.,송 씨의 유창한 통역 능력은 일본 제조 파트너들과의 복잡한 계약 협상 과정에서 매우 귀중한 역할을 했다.
+408,mere,4.67,B1/C1/C2,4,4,4,suneung.js,/mɪr/,adj.,단지 ~에 불과한,Modern fiber-optic cables can transmit vast amounts of data across oceans in a mere millisecond.,현대 광섬유 케이블은 불과 1밀리초 만에 바다를 건너 방대한 양의 데이터를 전송할 수 있다.
+409,merge,4.5,B2/C1,"3,4",4,4,,/mərʤ/,v.,,,
+410,methodology,5.5,C1/C2,4,4,4,,/ˌmɛθəˈdɑləʤi/,n.,,,
+411,motif,4.5,NAWL(B2/C1),"3,4",4,4,,/moʊˈtif/,n.,,,
+412,neurological,5,C1,4,4,4,,/ˌnʊrəˈlɑʤɪkəl/,adj.,,,
+413,neuroscience,4.5,B2/C1,"3,4",4,4,,/nˈjʊroʊˌsaɪəns/,n.,,,
+414,nostalgia,6,C2,4,4,4,,/nɔˈstælʤə/,n.,,,
+415,oblige,5,C1,4,4,4,verbs.js,/əˈblaɪdʒ/,v.,"의무화하다, 강요하다",New consumer protection laws oblige retailers to clearly display unit prices on all shelves.,새로운 소비자 보호법은 소매업체가 모든 진열대에 단위 가격을 명확히 표시하도록 의무화한다.
+416,optimal,4.5,NAWL(B2/C1),"3,4",4,4,suneung.js,/ˈɑːp.tə.məl/,adj.,"최적의, 최선의",Maintaining an indoor room temperature around twenty degrees Celsius provides optimal comfort for focused daytime studying.,실내 온도를 섭씨 20도 안팎으로 유지하는 것은 집중적인 주간 학습을 위한 최적의 쾌적함을 제공한다.
+417,organizational,5,C1,4,4,4,,/ˌɔrgənəˈzeɪʃənəl/,adj.,,,
+418,paralyze,4.5,B1/C2,"3,4",4,4,,/ˈpɛrəˌlaɪz/,v.,,,
+419,partially,5,C1,4,4,4,,/ˈpɑrʃəli/,adv.,,,
+420,partition,4.5,NAWL(B2/C1),"3,4",4,4,,/pɑrˈtɪʃən/,v.,,,
+421,pinpoint,4.5,B2/C1,"3,4",4,4,verbs.js,/ˈpɪn.pɔɪnt/,v.,"정확히 찾아내다, 지적하다",Diagnostic software allowed technicians to quickly pinpoint the exact circuit causing the power failure.,진단 소프트웨어 덕분에 기술자들은 정전을 일으킨 정확한 회로를 신속히 찾아낼 수 있었다.
+422,planner,4.5,NAWL(B2/C1),"3,4",4,4,,/ˈplænər/,n.,,,
+423,predominantly,5,C1,4,4,4,verbs.js,/prɪˈdɑː.mə.nənt.li/,adv.,"주로, 대개",The northern highlands are predominantly covered by dense coniferous forests adapted to cold winters.,북부 고지대는 추운 겨울에 적응한 울창한 침엽수림으로 주로 덮여 있다.
+424,predominate,5,C1,4,4,4,,/prɪˈdɑməˌneɪt/,v.,,,
+425,privileged,5,C1,4,4,4,,/ˈprɪvɪlɪʤd/,adj.,,,
+426,profitability,6,C2,4,4,4,,/ˌprɑfɪtəˈbɪlɪti/,n.,,,
+427,projection,4.5,B2/C1,"3,4",4,4,toeic.js,/prəˈdʒek.ʃən/,n.,"예상, 추정치","According to the latest economic projection, regional manufacturing output will grow by four percent next year.",최신 경제 전망에 따르면 내년 지역 제조업 생산량은 4퍼센트 성장할 것이다.
+428,proliferation,6,C2,4,4,4,,/ˌproʊlɪfərˈeɪʃən/,n.,,,
+429,prolong,6,C2,4,4,4,verbs.js,/prəˈlɔːŋ/,v.,"연장하다, 늘이다",Routine maintenance and timely component replacements can significantly prolong the operational lifespan of industrial machinery.,정기적인 유지보수와 적시의 부품 교체는 산업용 기계의 가동 수명을 크게 연장할 수 있다.
+430,qualitative,6,C2,4,4,4,,/kˈwɑləˌteɪtɪv/,adj.,,,
+431,reflexive,5,C1,4,4,4,,/rəˈflɛksɪv/,adj.,,,
+432,refresh,4.5,B2/C1,"3,4",4,4,suneung.js,/rɪˈfreʃ/,v.,"상쾌하게 하다, 새롭게 하다",Splashing cool water on your face and stretching outdoors can quickly refresh your mind during studying.,공부하는 동안 시원한 물로 세수하고 야외에서 스트레칭을 하면 정신을 빠르게 상쾌하게 만들 수 있다.
+433,reliability,5,C1,4,4,4,,/riˌlaɪəˈbɪləti/,n.,,,
+434,reliance,4.5,B2/C1,"3,4",4,4,,/rɪˈlaɪəns/,n.,,,
+435,rigid,4.5,B2/C1,"3,4",4,4,verbs.js,/ˈrɪdʒ.ɪd/,adj.,"엄격한, 융통성 없는",Overly rigid bureaucratic procedures can slow down emergency responses during natural disasters.,지나치게 경직된 관료주의적 절차는 자연재해 발생 시 긴급 대응을 늦출 수 있다.
+436,severity,4.5,B2/C1,"3,4",4,4,,/sɪˈvɛrɪti/,n.,,,
+437,snap,4.5,B2/C1,"3,4",4,4,,/snæp/,v.,,,
+438,solidify,4.5,B2/C1,"3,4",4,4,verbs.js,/səˈlɪd.ə.faɪ/,v.,"확고히 하다, 굳어지다",Signing the long-term distribution agreement helped solidify the partnership between the two pharmaceutical firms.,장기 유통 계약 체결은 두 제약 회사 간의 파트너십을 확고히 하는 데 기여했다.
+439,spotlight,5,C1,4,4,4,,/ˈspɑˌtlaɪt/,n.,,,
+440,stability,4.5,B2/C1,"3,4",4,4,,/stəˈbɪlɪti/,n.,,,
+441,stake,4.5,B2/C1,"3,4",4,4,,/steɪk/,n.,,,
+442,standardize,4.5,NAWL(B2/C1),"3,4",4,4,verbs.js,/ˈstæn.dər.daɪz/,v.,"표준화하다, 통일하다",The consortium voted to standardize charging connectors across all portable electronic devices.,컨소시엄은 모든 휴대용 전자 기기 전반에 걸쳐 충전 커넥터를 표준화하기로 의결했다.
+443,stock,4.5,B2/C1,"3,4",4,4,suneung.js,/stɑːk/,n.,"주식, 재고",Many individual investors purchase shares of company stock to build long-term wealth for their retirement.,많은 개인 투자자가 은퇴를 위한 장기적인 자산을 구축하기 위해 회사 주식을 매입한다.
+444,straightforward,4.5,B2/C1,"3,4",4,4,,/ˈstreɪtˈfɔrwərd/,adj.,,,
+445,tactic,5.5,C1/C2,4,4,4,toeic.js,/ˈtæk.tɪk/,n.,"전략, 전술",Offering limited-time bundle discounts proved to be an effective marketing tactic for boosting autumn online sales.,한정 기간 묶음 할인을 제공하는 것은 가을 온라인 판매를 늘리는 데 효과적인 마케팅 전략임이 입증되었다.
+446,taxation,4.5,B2/C1,"3,4",4,4,,/tækˈseɪʃən/,n.,,,
+447,thrilled,4.5,B2/C1,"3,4",4,4,,/θrɪld/,adj.,,,
+448,tolerate,4.5,B2/C1,"3,4",4,4,suneung.js,/ˈtɑː.lə.reɪt/,v.,"용인하다, 견디다",Desert camels can tolerate extreme daytime heat and survive for weeks without drinking fresh liquid water.,사막 낙타는 극심한 낮 더위를 견딜 수 있으며 신선한 액체 상태의 물을 마시지 않고도 몇 주 동안 생존할 수 있다.
+449,transplant,4.5,NAWL(B2/C1),"3,4",4,4,,/trænˈsplænt/,n.,,,
+450,variability,4.5,NAWL(B2/C1),"3,4",4,4,,/vɛriəˈbɪlɪti/,n.,,,
+451,voluntarily,5,C1,4,4,4,,/ˌvɑlənˈtɛrəli/,adv.,,,
+452,vulnerability,5,C1,4,4,4,,/ˌvəlnərəˈbɪlɪti/,n.,,,
+453,widen,4.5,B2/C1,"3,4",4,4,,/ˈwaɪdən/,v.,,,
+454,abundant,4.5,B1/C2,"3,4",4,3,toeic.js,/əˈbʌn.dənt/,adj.,"풍부한, 많은",Large floor-to-ceiling windows allow abundant natural sunlight to brighten every workspace on the top floor.,바닥부터 천장까지 이어지는 대형 창문 덕분에 풍부한 자연 채광이 최상층의 모든 업무 공간을 밝게 비춘다.
+455,biomass,5,C1,4,4,3,,/ˈbaɪəmæs/,n.,,,
+456,centric,5,C1,4,4,3,,,adj.,,,
+457,clash,5,C1,4,4,3,verbs.js,/klæʃ/,v.,"충돌하다, 의견이 엇갈리다",Urban developers and conservationists frequently clash over zoning regulations near protected coastal wetlands.,도시 개발업자들과 환경 보호론자들은 보호 연안 습지 인근의 용도 지역 규제를 두고 빈번히 충돌한다.
+458,clich,5,C1,4,4,3,,,n.,,,
+459,deplete,5,C1,4,4,3,verbs.js,/dɪˈpliːt/,v.,"고갈시키다, 대폭 감소시키다",Unregulated commercial overfishing can rapidly deplete marine fish populations and disrupt entire oceanic ecosystems for decades.,규제되지 않은 상업적 남획은 해양 어류 개체 수를 빠르게 고갈시키고 수십 년간 해양 생태계 전체를 교란할 수 있다.
+460,detection,5,C1,4,4,3,,/dɪˈtɛkʃən/,n.,,,
+461,discern,5,C1,4,4,3,verbs.js,/dɪˈsɜːrn/,v.,"분별하다, 알아차리다",Trained radiologists can discern subtle tissue anomalies that automated screening tools might overlook.,숙련된 영상의학과 전문의는 자동화된 선별 도구가 간과할 수 있는 미세한 조직 이상을 식별할 수 있다.
+462,dispute,4.5,B2/C1,"3,4",4,3,verbs.js,/dɪˈspjuːt/,v.,"논박하다, 이의를 제기하다",Several independent economists disputed the accuracy of the agency's optimistic employment projections.,여러 독립 경제학자들이 해당 기관의 낙관적인 고용 전망치의 정확성에 이의를 제기했다.
+463,divert,4.5,B2/C1,"3,4",4,3,,/dɪˈvərt/,v.,,,
+464,domesticate,5,C1,4,4,3,,/dəˈmɛstəˌkeɪt/,v.,,,
+465,flee,4.5,B2/C1,"3,4",4,3,,/fli/,v.,,,
+466,gaze,4.5,B2/C1,"3,4",4,3,suneung.js,/ɡeɪz/,v.,"응시하다, 바라보다",Campers lay on warm blankets to gaze upward at brilliant meteor showers streaking across dark skies.,야영객들은 어두운 하늘을 가로지르며 쏟아지는 찬란한 유성우를 위로 바라보기 위해 따뜻한 담요 위에 누웠다.
+467,geometric,4.5,B2/C1,"3,4",4,3,,/ˌʤiəˈmɛtrɪk/,adj.,,,
+468,grammatical,4.5,NAWL(B2/C1),"3,4",4,3,,/grəˈmætɪkəl/,adj.,,,
+469,individuality,5,C1,4,4,3,,/ˌɪnˌdɪvɪʤuˈælɪti/,n.,,,
+470,intensify,5,C1,4,4,3,verbs.js,/ɪnˈten.sə.faɪ/,v.,"강화하다, 심화시키다",Competition among electric vehicle manufacturers is expected to intensify rapidly over the next five years.,전기차 제조사 간의 경쟁은 향후 5년 동안 급격히 심화될 것으로 예상된다.
+471,layout,5,C1,4,4,3,toeic.js,/ˈleɪ.aʊt/,n.,"배치, 설계",Interior architects redesigned the open office layout to improve natural lighting and cross-team collaboration spaces.,실내 건축가들은 자연 채광과 팀 간 협업 공간을 개선하기 위해 개방형 사무실 배치를 재설계했다.
+472,mentality,4.5,B2/C1,"3,4",4,3,,/mɛnˈtælɪti/,n.,,,
+473,molecular,4.5,NAWL(B2/C1),"3,4",4,3,,/məˈlɛkjələr/,adj.,,,
+474,nonlinear,4.5,NAWL(B2/C1),"3,4",4,3,,/nɑnˈlɪˌniər/,adj.,,,
+475,normalize,4.5,B2/C1,"3,4",4,3,,/ˈnɔrməˌlaɪz/,v.,,,
+476,offering,5,C1,4,4,3,,/ˈɔfərɪŋ/,n.,,,
+477,pioneer,5,C1,4,4,3,toeic.js,/ˌpaɪ.əˈnɪr/,v.,"개척하다, 선도하다",The engineering institute helped pioneer biodegradable packaging materials made entirely from recycled agricultural plant fibers.,그 공학 연구소는 전적으로 재활용 농업 식물 섬유로 만든 생분해성 포장재를 개척하는 데 기여했다.
+478,portrayal,5,C1,4,4,3,,/pɔrˈtreɪəl/,n.,,,
+479,prospective,5,C1,4,4,3,toeic.js,/prəˈspek.tɪv/,adj.,"장래의, 유망한",Real estate agents guided prospective commercial tenants through the newly renovated downtown office spaces yesterday.,부동산 중개인들이 어제 잠재적인 상업용 임차인들을 안내하며 새롭게 개조된 시내 사무실 공간을 둘러보게 했다.
+480,rejection,4.5,B2/C1,"3,4",4,3,,/rɪˈʤɛkʃən/,n.,,,
+481,respective,5,C1,4,4,3,toeic.js,/rɪˈspek.tɪv/,adj.,"각각의, 저마다의","After the opening ceremony, workshop participants returned to their respective rooms for group discussions.",개회식이 끝난 후 워크숍 참가자들은 그룹 토론을 위해 각각의 방으로 돌아갔다.
+482,restrictive,4.5,B2/C1,"3,4",4,3,verbs.js,/rɪˈstrɪk.tɪv/,adj.,"제한적인, 구속하는",Startups often relocate to regions with less restrictive licensing requirements for new technologies.,스타트업들은 종종 신기술에 대한 인허가 요건이 덜 제한적인 지역으로 이전한다.
+483,retreat,4.5,B2/C1,"3,4",4,3,,/riˈtrit/,n.,,,
+484,seldom,4.5,B2/C1,"3,4",4,3,suneung.js,/ˈsel.dəm/,adv.,좀처럼 ~않는,True scientific breakthroughs seldom happen overnight without years of patient experimentation and careful data analysis.,진정한 과학적 돌파구는 수년간의 끈기 있는 실험과 세심한 데이터 분석 없이는 좀처럼 하룻밤 사이에 일어나지 않는다.
+485,sentiment,5,C1,4,4,3,,/ˈsɛnəmənt/,n.,,,
+486,shuttle,4.5,NAWL(B2/C1),"3,4",4,3,,/ˈʃətəl/,n.,,,
+487,skip,4.5,B2/C1,"3,4",4,3,suneung.js,/skɪp/,v.,"거르다, 건너뛰다",Nutritionists warn that students who regularly skip breakfast often struggle to concentrate during morning classes.,영양학자들은 아침 식사를 규칙적으로 거르는 학생들이 오전 수업 중에 집중하는 데 종종 어려움을 겪는다고 경고한다.
+488,socioeconomic,5,C1,4,4,3,,/soʊˌsiˌoʊˌɛkəˈnɑmɪk/,adj.,,,
+489,subordinate,5,C1,4,4,3,toeic.js,/səˈbɔːr.dən.ət/,n.,"부하 직원, 하급자",Effective department managers provide clear constructive feedback and mentorship to help every subordinate achieve career growth.,유능한 부서 관리자들은 모든 부하 직원이 경력 성장을 이룰 수 있도록 명확하고 건설적인 피드백과 멘토링을 제공한다.
+490,synchronize,5,C1,4,4,3,verbs.js,/ˈsɪŋ.krə.naɪz/,v.,"동기화하다, 동시에 움직이다","Cloud storage services automatically synchronize edited documents across smartphones, tablets, and laptops.","클라우드 스토리지 서비스는 편집된 문서를 스마트폰, 태블릿, 노트북 간에 자동으로 동기화한다."
+491,tackle,4.5,B2/C1,"3,4",4,3,,/ˈtækəl/,v.,,,
+492,transaction,5,C1,4,4,3,suneung.js,/trænˈzæk.ʃən/,n.,"거래, 처리",Modern encryption protocols protect every online banking transaction against unauthorized access and digital identity theft.,현대 암호화 프로토콜은 무단 접근과 디지털 신원 도용으로부터 모든 온라인 뱅킹 거래를 보호한다.
+493,trustworthiness,4.5,B2/C1,"3,4",4,3,,/ˈtrəstˌwərðinəs/,n.,,,
+494,uniformity,5,C1,4,4,3,,/ˌjunəˈfɔrməti/,n.,,,
+495,utilitarian,6,C2,4,4,3,,/juˌtɪləˈtɛriən/,adj.,,,
+496,biographer,4.5,B2/C1,"3,4",4,2,,/baɪˈɑgrəfər/,n.,,,
+497,collaborative,5,C1,4,4,2,,/kəˈlæbərˌeɪtɪv/,adj.,,,
+498,consumerism,4.5,B2/C1,"3,4",4,2,,/kənˈsumərˌɪzəm/,n.,,,
+499,diagnose,5,C1,4,4,2,verbs.js,/ˌdaɪ.əɡˈnoʊs/,v.,"진단하다, 원인을 규명하다",Telemetry sensors allow mechanics to diagnose engine performance issues before a breakdown occurs.,원격 측정 센서 덕분에 정비사들은 고장이 발생하기 전에 엔진 성능 문제를 진단할 수 있다.
+500,dietary,4.5,B2/C1,"3,4",4,2,,/ˈdaɪəˌtɛri/,adj.,,,
+501,disassociate,5,C1,4,4,2,,/ˌdɪsəˈsoʊʃieɪt/,v.,,,
+502,elicit,5,C1,4,4,2,verbs.js,/iˈlɪs.ɪt/,v.,"이끌어내다, 유발하다",Open-ended interview questions tend to elicit far more detailed feedback from software users.,개방형 인터뷰 질문은 소프트웨어 사용자들로부터 훨씬 더 상세한 피드백을 이끌어내는 경향이 있다.
+503,generality,5,C1,4,4,2,,/ˌʤɛnərˈæləti/,n.,,,
+504,inclination,5,C1,4,4,2,,/ˌɪnkləˈneɪʃən/,n.,,,
+505,intelligible,5,C1,4,4,2,,/ˌɪnˈtɛləʤəbəl/,adj.,,,
+506,metaphysical,5.5,C1/C2,4,4,2,,/ˌmɛtəˈfɪzɪkəl/,adj.,,,
+507,pad,4.5,B2/C1,"3,4",4,2,,/pæd/,n.,,,
+508,patch,4.5,B2/C1,"3,4",4,2,,/pæʧ/,n.,,,
+509,pharmaceutical,5,C1,4,4,2,toeic.js,/ˌfɑːr.məˈsuː.t̬ɪ.kəl/,adj.,"제약의, 약학의",The multinational pharmaceutical corporation invested two hundred million dollars in building a new vaccine research center.,그 다국적 제약 기업은 새로운 백신 연구 센터를 건립하는 데 2억 달러를 투자했다.
+510,remotely,5,C1,4,4,2,,/riˈmoʊtli/,adv.,,,
+511,reputational,5,C1,4,4,2,,,adj.,,,
+512,seal,4.5,B2/C1,"3,4",4,2,suneung.js,/siːl/,v.,"봉인하다, 밀폐하다",Always seal opened bags of coffee beans tightly in airtight containers to preserve their fresh aroma.,신선한 향을 보존하기 위해 개봉한 원두커피 봉지는 항상 밀폐 용기에 단단히 밀봉하세요.
+513,seamless,5,C1,4,4,2,,/ˈsimləs/,adj.,,,
+514,valuation,5,C1,4,4,2,,/væljuˈeɪʃən/,n.,,,
+515,wavelength,4.5,NAWL(B2/C1),"3,4",4,2,,/ˈweɪvˌlɛŋθ/,n.,,,
+516,accumulation,5,C1,4,3,3,toeic.js,/əˌkjuː.mjəˈleɪ.ʃən/,n.,"축적, 누적",Regularly cleaning air conditioning filters prevents the accumulation of dust that reduces indoor cooling efficiency.,에어컨 필터를 정기적으로 청소하면 실내 냉방 효율을 떨어뜨리는 먼지의 축적을 방지할 수 있다.
+517,administrative,4.5,B2/C1,"3,4",3,3,,/ədˈmɪnɪˌstreɪtɪv/,adj.,,,
+518,alien,4.5,B2/C1,"3,4",3,3,suneung.js,/ˈeɪ.li.ən/,adj.,"이질적인, 외계의",Moving from a quiet rural village to a bustling metropolis initially felt like entering an alien world.,조용한 시골 마을에서 번화한 대도시로 이사하는 것은 처음에 마치 이질적인 세계로 들어가는 것처럼 느껴졌다.
+519,ally,5,B2/C1/C2,4,3,3,,/ˈælaɪ/,n.,,,
+520,amateur,5,C1,4,3,3,,/ˈæməˌʧər/,adj.,,,
+521,aptitude,6,C2,4,3,3,,/ˈæptəˌtud/,n.,,,
+522,artefact,4.5,NAWL(B2/C1),"3,4",3,3,,,n.,,,
+523,articulate,5,B2/C1/C2,4,3,3,verbs.js,/ɑːrˈtɪk.jə.leɪt/,v.,"분명히 표현하다, 명확히 설명하다",Successful leaders must clearly articulate their strategic vision so every department understands its role.,성공적인 리더는 모든 부서가 각자의 역할을 이해할 수 있도록 전략적 비전을 명확히 표현해야 한다.
+524,aspire,4.5,B2/C1,"3,4",3,3,,/əˈspaɪr/,v.,,,
+525,assemble,4.5,B2/C1,"3,4",3,3,,/əˈsɛmbəl/,v.,,,
+526,assertion,5,C1,4,3,3,,/əˈsərʃən/,n.,,,
+527,beforehand,5,C1,4,3,3,,/bɪˈfɔˌrhænd/,adv.,,,
+528,breakdown,4.5,B2/C1,"3,4",3,3,suneung.js,/ˈbreɪk.daʊn/,n.,"고장, 붕괴",Regular preventive vehicle maintenance helps drivers avoid an unexpected engine breakdown on busy intercity highways.,정기적인 예방 차량 정비는 운전자들이 분주한 시외 고속도로에서 예기치 못한 엔진 고장을 피하도록 돕는다.
+529,brief,4.5,B1/B2/C1/C2,"3,4",3,3,suneung.js,/briːf/,adj.,"짧은, 간결한",The manager held a brief ten-minute meeting every morning to review the team's daily priorities.,관리자는 팀의 일일 우선순위를 검토하기 위해 매일 아침 10분간의 짧은 회의를 열었다.
+530,canopy,5,C1,4,3,3,,/ˈkænəpi/,n.,,,
+531,canvas,5,C1,4,3,3,,/ˈkænvəs/,n.,,,
+532,censor,4.5,NAWL(B2/C1),"3,4",3,3,,/ˈsɛnsər/,v.,,,
+533,cite,4.5,B2/C1,"3,4",3,3,verbs.js,/saɪt/,v.,"인용하다, 예로 들다",The report cites rapid urbanization and aging infrastructure as the primary drivers of water shortages.,그 보고서는 급속한 도시화와 노후화된 인프라를 물 부족의 주요 원인으로 꼽고 있다.
+534,clarification,4.5,B2/C1,"3,4",3,3,,/ˌklɛrəfəˈkeɪʃən/,n.,,,
+535,clinical,5,C1,4,3,3,,/ˈklɪnɪkəl/,adj.,,,
+536,cognitively,5.5,C1/C2,4,3,3,,,adv.,,,
+537,collaborate,5,C1,4,3,3,toeic.js,/kəˈlæb.ə.reɪt/,v.,"협력하다, 공동 작업하다",Software engineers in Seoul frequently collaborate with product designers in San Francisco on mobile updates.,서울의 소프트웨어 엔지니어들은 모바일 업데이트를 위해 샌프란시스코의 제품 디자이너들과 자주 협력한다.
+538,colonial,4.5,B2/C1,"3,4",3,3,,/kəˈloʊniəl/,adj.,,,
+539,commentary,5,C1,4,3,3,,/ˈkɑmənˌtɛri/,n.,,,
+540,compliance,5,C1,4,3,3,toeic.js,/kəmˈplaɪ.əns/,n.,"준수, 따름",Regular safety audits verify that all manufacturing plants remain in full compliance with environmental protection laws.,정기적인 안전 감사는 모든 제조 공장이 환경 보호법을 완전히 준수하고 있는지 확인한다.
+541,comprise,4.5,B2/C1,"3,4",3,3,,/kəmˈpraɪz/,v.,,,
+542,computing,4.5,B2/C1,"3,4",3,3,,/kəmˈpjutɪŋ/,n.,,,
+543,conformity,5,C1,4,3,3,,/kənˈfɔrməti/,n.,,,
+544,constrain,6,C2,4,3,3,verbs.js,/kənˈstreɪn/,v.,"제약하다, 제한하다",Severe shortages of skilled semiconductor engineers continue to constrain expansion plans at several newly built fabrication plants.,숙련된 반도체 엔지니어의 심각한 부족은 새로 건설된 여러 제조 공장의 확장 계획을 계속해서 제약하고 있다.
+545,continuum,5.5,C1/C2,4,3,3,,/kənˈtɪnjuəm/,n.,,,
+546,conviction,5,C1,4,3,3,,/kənˈvɪkʃən/,n.,,,
+547,coordinated,4.5,NAWL(B2/C1),"3,4",3,3,,/koʊˈɔrdəneɪtɪd/,adj.,,,
+548,damaging,5,C1,4,3,3,,/ˈdæmɪʤɪŋ/,adj.,,,
+549,definitive,5,C1,4,3,3,verbs.js,/dɪˈfɪn.ə.tɪv/,adj.,"확정적인, 결정적인",The textbook is widely regarded as the definitive reference guide on modern statistical mechanics.,그 교과서는 현대 통계역학에 관한 결정적인 참고 지침서로 널리 인정받고 있다.
+550,designate,5,C1,4,3,3,toeic.js,/ˈdez.ɪɡ.neɪt/,v.,"지정하다, 지명하다",Building management agreed to designate the first ten parking spaces near the entrance for visitors.,건물 관리 측은 입구 근처의 처음 열 개 주차 공간을 방문객 전용으로 지정하기로 동의했다.
+551,devise,5,C1,4,3,3,,/dɪˈvaɪz/,v.,,,
+552,drain,4.5,B2/C1,"3,4",3,3,verbs.js,/dreɪn/,v.,"고갈시키다, 빼내다",Prolonged legal disputes over patent rights can severely drain both the financial resources and leadership focus of firms.,특허권을 둘러싼 장기 법적 분쟁은 기업의 재정 자원과 경영진의 집중력을 모두 심각하게 고갈시킬 수 있다.
+553,elevate,5,C1,4,3,3,verbs.js,/ˈel.ə.veɪt/,v.,"높이다, 승격시키다",Consistent investment in employee training will gradually elevate the overall quality of our customer service.,직원 교육에 대한 지속적인 투자는 우리 고객 서비스의 전반적인 수준을 점차 높여줄 것이다.
+554,encode,4.5,NAWL(B2/C1),"3,4",3,3,,/ɛnˈkoʊd/,v.,,,
+555,execution,4.5,B2/C1,"3,4",3,3,,/ˌɛksəˈkjuʃən/,n.,,,
+556,expend,5,C1,4,3,3,,/ɪkˈspɛnd/,v.,,,
+557,explicit,5,C1,4,3,3,verbs.js,/ɪkˈsplɪs.ɪt/,adj.,"명시적인, 분명한",Applications must obtain explicit user permission before accessing microphone or camera hardware.,애플리케이션은 마이크나 카메라 하드웨어에 접근하기 전에 반드시 명시적인 사용자 허가를 받아야 한다.
+558,exploitation,5,C1,4,3,3,,/ˌɛkˌsplɔɪˈteɪʃən/,n.,,,
+559,exploratory,5,C1,4,3,3,,/ɪkˈsplɔrəˌtɔri/,adj.,,,
+560,extract,4.5,B2/C1,"3,4",3,3,,/ˈɛkˌstrækt/,v.,,,
+561,fierce,4.5,B2/C1,"3,4",3,3,suneung.js,/fɪrs/,adj.,"사나운, 치열한","Fierce competition among smartphone manufacturers drives rapid innovation in camera sensors, battery efficiency, and display quality.","스마트폰 제조업체 간의 치열한 경쟁은 카메라 센서, 배터리 효율성, 그리고 디스플레이 품질의 빠른 혁신을 이끈다."
+562,flaw,4.5,B2/C1,"3,4",3,3,toeic.js,/flɑː/,n.,"결함, 흠",Quality control inspectors discovered a minor design flaw before the new appliances reached retail stores.,품질 관리 검사관들이 신형 가전제품이 소매점에 도착하기 전에 사소한 설계 결함을 발견했다.
+563,foreseeable,4.5,B2/C1,"3,4",3,3,verbs.js,/fɔːrˈsiː.ə.bəl/,adj.,"예견할 수 있는, 가까운 장래의",Demand for skilled cybersecurity specialists is expected to remain strong for the foreseeable future.,숙련된 사이버 보안 전문가에 대한 수요는 예측 가능한 미래 동안 계속 강세를 유지할 것으로 예상된다.
+564,foundational,4.5,B2/C1,"3,4",3,3,,/faʊnˈdeɪʃənəl/,adj.,,,
+565,fragmentation,5,C1,4,3,3,,/ˌfrægmənˈteɪʃən/,n.,,,
+566,hallmark,5,C1,4,3,3,,/ˈhɑlˌmɑrk/,n.,,,
+567,harmonize,4.5,B2/C1,"3,4",3,3,verbs.js,/ˈhɑːr.mə.naɪz/,v.,"조화시키다, 통일하다",Member states are working to harmonize safety testing standards so products need only one certification.,회원국들은 제품이 단 한 번의 인증만 받으면 되도록 안전성 테스트 기준을 통일하기 위해 노력하고 있다.
+568,hierarchical,5,C1,4,3,3,,/ˌhaɪˈrɑrkəkəl/,adj.,,,
+569,hierarchy,5,C1,4,3,3,,/ˈhaɪˌrɑrki/,n.,,,
+570,idiosyncratic,6,C2,4,3,3,,/ˌɪdioʊˌsɪnˈkrætɪk/,adj.,,,
+571,improvise,4.5,B2/C1,"3,4",3,3,,/ˌɪmprəˈvaɪz/,v.,,,
+572,inadequate,4.5,B2/C1,"3,4",3,3,,/ˌɪˈnædəkˌweɪt/,adj.,,,
+573,inappropriate,5,C1,4,3,3,,/ˌɪnəˈproʊpriɪt/,adj.,,,
+574,insecure,5,C1,4,3,3,,/ˈɪnsəkjər/,n.,,,
+575,instability,4.5,NAWL(B2/C1),"3,4",3,3,,/ˌɪnstəˈbɪlɪti/,n.,,,
+576,instinctively,5,C1,4,3,3,,/ˌɪnˈstɪŋktɪvˌli/,adv.,,,
+577,institutionalize,5,C1,4,3,3,,/ˌɪnstɪˈtuʃənəˌlaɪz/,v.,,,
+578,integration,5.5,C1/C2,4,3,3,toeic.js,/ˌɪn.t̬əˈɡreɪ.ʃən/,n.,"통합, 융합",Seamless integration between our accounting software and online banking portal eliminated manual transaction data entry.,당사의 회계 소프트웨어와 온라인 뱅킹 포털 간의 원활한 통합 덕분에 수동 거래 데이터 입력이 사라졌다.
+579,integrity,5,C1,4,3,3,,/ˌɪnˈtɛgrəti/,n.,,,
+580,interrelated,4.5,B2/C1,"3,4",3,3,,/ˌɪntərrɪˈleɪtɪd/,adj.,,,
+581,intimidate,4.5,B2/C1,"3,4",3,3,,/ˌɪnˈtɪmɪˌdeɪt/,v.,,,
+582,isolated,4.5,B2/C1,"3,4",3,3,verbs.js,/ˈaɪ.sə.leɪ.tɪd/,adj.,"고립된, 외딴",Satellite internet has transformed educational access for students living in geographically isolated communities.,위성 인터넷은 지리적으로 고립된 지역사회에 사는 학생들의 교육 접근성을 획기적으로 바꾸어 놓았다.
+583,lag,4.5,B2/C1,"3,4",3,3,,/læg/,n.,,,
+584,leak,4.5,B2/C1,"3,4",3,3,suneung.js,/liːk/,v.,"새다, 누설되다",A small crack in the kitchen pipe caused water to slowly leak onto the wooden floor overnight.,주방 파이프의 작은 균열로 인해 밤새 물이 나무 바닥 위로 천천히 새어 나왔다.
+585,leverage,5,C1,4,3,3,verbs.js,/ˈlev.ər.ɪdʒ/,v.,"최대한 활용하다, 지렛대로 삼다",Small regional exporters can leverage global e-commerce platforms to reach international buyers without opening foreign offices.,소규모 지역 수출업체들은 해외 지사를 열지 않고도 국제 구매자에게 다가가기 위해 글로벌 전자상거래 플랫폼을 활용할 수 있다.
+586,liken,5,C1,4,3,3,,/ˈlaɪkən/,v.,,,
+587,livelihood,4.5,B2/C1,"3,4",3,3,,/ˈlaɪvliˌhʊd/,n.,,,
+588,lobby,4.5,B2/C1,"3,4",3,3,,/ˈlɑbi/,n.,,,
+589,magnetic,5,C1,4,3,3,,/mægˈnɛtɪk/,adj.,,,
+590,manifest,5,C1,4,3,3,verbs.js,/ˈmæn.ə.fest/,v.,"나타내다, 분명히 보여주다",Chronic workplace stress often manifests itself through declining productivity and higher absenteeism.,만성적인 직장 내 스트레스는 종종 생산성 저하와 높은 결근율을 통해 그 모습을 드러낸다.
+591,marginalize,5,C1,4,3,3,verbs.js,/ˈmɑːr.dʒə.nə.laɪz/,v.,"소외시키다, 주변화하다",Rapid urban redevelopment projects can unintentionally marginalize longtime small shopkeepers by sharply raising commercial property rents.,급속한 도시 재개발 사업은 상업용 임대료를 급격히 끌어올려 오랜 소상공인들을 의도치 않게 소외시킬 수 있다.
+592,meaningless,5,C1,4,3,3,,/ˈminɪŋləs/,adj.,,,
+593,metaphorical,5,C1,4,3,3,,/ˌmɛtəˈfɔrɪkəl/,adj.,,,
+594,migrate,4.5,NAWL(B2/C1),"3,4",3,3,,/ˈmaɪˌgreɪt/,v.,,,
+595,mindful,4.5,B2/C1,"3,4",3,3,,/ˈmaɪndfəl/,adj.,,,
+596,misinterpret,4.5,B2/C1,"3,4",3,3,,/mɪsɪnˈtərprət/,v.,,,
+597,mold,5,B2/C2,4,3,3,,/moʊld/,v.,,,
+598,monopoly,5,C1,4,3,3,,/məˈnɑpəli/,n.,,,
+599,multitude,5,C1,4,3,3,,/ˈməltəˌtud/,n.,,,
+600,myriad,6,C2,4,3,3,,/ˈmɪriəd/,n.,,,
+601,necessitate,5,C1,4,3,3,verbs.js,/nəˈses.ə.teɪt/,v.,"필요로 하다, 수반하다",Expanding production capacity will necessitate hiring at least fifty additional skilled technicians.,생산 능력을 확장하려면 최소 50명의 숙련된 기술자를 추가로 고용해야 할 것이다.
+602,notify,5,C1,4,3,3,,/ˈnoʊtəˌfaɪ/,v.,,,
+603,nuance,5,C1,4,3,3,,/nuɑns/,n.,,,
+604,nuanced,5,C1,4,3,3,,/nuɑnst/,adj.,,,
+605,obsession,4.5,B2/C1,"3,4",3,3,,/əbˈsɛʃən/,n.,,,
+606,offset,5,C1,4,3,3,verbs.js,/ˈɔːf.set/,v.,"상쇄하다, 메우다",Strong international sales in Southeast Asia helped offset sluggish retail performance across mature European markets this quarter.,동남아시아 지역의 탄탄한 해외 매출은 이번 분기 성숙한 유럽 시장의 부진한 소매 실적을 상쇄하는 데 도움이 되었다.
+607,operational,5,C1,4,3,3,,/ˌɑpərˈeɪʃənəl/,adj.,,,
+608,optimize,4.5,B2/C1,"3,4",3,3,verbs.js,/ˈɑːp.tə.maɪz/,v.,"최적화하다, 최대한 활용하다",Logistics managers rely on predictive analytics to optimize delivery routes and reduce unnecessary fuel consumption.,물류 관리자들은 배송 경로를 최적화하고 불필요한 연료 소비를 줄이기 위해 예측 분석에 의존한다.
+609,outperform,4.5,B2/C1,"3,4",3,3,verbs.js,/ˌaʊt.pərˈfɔːrm/,v.,"~보다 더 나은 성과를 내다, 능가하다",Diversified index funds consistently outperform actively managed portfolios over extended investment horizons of twenty years.,분산 투자된 인덱스 펀드는 20년이라는 장기 투자 기간 동안 액티브 운용 포트폴리오보다 꾸준히 더 나은 성과를 낸다.
+610,overly,4.5,B2/C1,"3,4",3,3,,/ˈoʊvərli/,adv.,,,
+611,override,5,C1,4,3,3,,/ˈoʊvərˌraɪd/,v.,,,
+612,overvalue,4.5,B2/C1,"3,4",3,3,,/ˈoʊvərˌvælju/,v.,,,
+613,pheromone,5.5,C1/C2,4,3,3,,/ˈfɛrəˌmoʊn/,n.,,,
+614,plurality,5,C1,4,3,3,,/plərˈælɪti/,n.,,,
+615,postpone,4.5,B2/C1,"3,4",3,3,suneung.js,/poʊstˈpoʊn/,v.,"연기하다, 미루다",Tournament officials had to postpone the outdoor tennis finals until Sunday morning due to heavy rain.,대회 관계자들은 폭우로 인해 야외 테니스 결승전을 일요일 아침까지 연기해야 했다.
+616,practitioner,5.5,C1/C2,4,3,3,,/prækˈtɪʃənər/,n.,,,
+617,predetermine,5,C1,4,3,3,,/ˌpridɪˈtərmən/,v.,,,
+618,predictability,4.5,B2/C1,"3,4",3,3,,/prɪˌdɪktəˈbɪlɪti/,n.,,,
+619,preparedness,4.5,B2/C1,"3,4",3,3,,/priˈpɛrədnəs/,n.,,,
+620,presumably,4.5,B2/C1,"3,4",3,3,verbs.js,/prɪˈzuː.mə.bli/,adv.,"아마, 추정컨대","The outdoor event was canceled overnight, presumably due to the severe thunderstorm warning issued earlier.","야외 행사는 밤사이 취소되었는데, 추정컨대 앞서 발령된 심한 뇌우 경보 때문인 것으로 보인다."
+621,problematic,5,C1,4,3,3,,/ˌprɑbləˈmætɪk/,adj.,,,
+622,propel,5,C1,4,3,3,verbs.js,/prəˈpel/,v.,"추진하다, 나아가게 하다",Breakthrough discoveries in battery chemistry could soon propel electric aviation from experimental prototypes into commercial reality.,배터리 화학 분야의 획기적인 발견은 머지않아 전기 항공기를 실험용 시제품에서 상업적 현실로 추진할 수 있다.
+623,provision,4.5,B2/C1,"3,4",3,3,,/prəˈvɪʒən/,n.,,,
+624,randomness,4.5,B2/C1,"3,4",3,3,,/ˈrændəmnəs/,n.,,,
+625,reassure,5,C1,4,3,3,,/ˌriəˈʃʊr/,v.,,,
+626,rediscover,5,C1,4,3,3,,/ridɪˈskəvər/,v.,,,
+627,refined,4.5,B2/C1,"3,4",3,3,verbs.js,/rɪˈfaɪnd/,adj.,"정제된, 세련된",The second-generation prototype features a much more refined user interface based on customer testing.,2세대 시제품은 고객 테스트를 바탕으로 훨씬 더 정교하게 다듬어진 사용자 인터페이스를 갖추고 있다.
+628,refinement,5,C1,4,3,3,,/rəˈfaɪnmənt/,n.,,,
+629,regime,4.5,B2/C1,"3,4",3,3,,/rəˈʒim/,n.,,,
+630,reluctant,4.5,B2/C1,"3,4",3,3,verbs.js,/rɪˈlʌk.tənt/,adj.,"꺼리는, 주저하는",Many consumers remain reluctant to adopt autonomous vehicles until safety records are firmly established.,많은 소비자들은 안전 기록이 확고히 입증될 때까지 자율주행차를 채택하는 것을 여전히 꺼리고 있다.
+631,renowned,5,C1,4,3,3,toeic.js,/rɪˈnaʊnd/,adj.,"유명한, 명성 있는",The university invited a renowned economist to deliver a lecture on global trade trends.,그 대학은 세계 무역 동향에 관한 강연을 위해 유명한 경제학자를 초청했다.
+632,representational,5,C1,4,3,3,,/ˌrɛprəzənˈteɪʃənəl/,adj.,,,
+633,resonate,5,C1,4,3,3,,/ˈrɛzəˌneɪt/,v.,,,
+634,restoration,5,C1,4,3,3,,/ˌrɛstərˈeɪʃən/,n.,,,
+635,revival,4.5,B2/C1,"3,4",3,3,,/rɪˈvaɪvəl/,n.,,,
+636,shed,4.5,B2/C1,"3,4",3,3,,/ʃɛd/,v.,,,
+637,silhouette,5,C1,4,3,3,,/ˌsɪləˈwɛt/,n.,,,
+638,simplicity,5,C1,4,3,3,,/sɪmˈplɪsɪti/,n.,,,
+639,socialization,5,C1,4,3,3,,/ˌsoʊʃəlɪˈzeɪʃən/,n.,,,
+640,societal,4.5,B2/C1,"3,4",3,3,,/səˈsaɪɪtəl/,adj.,,,
+641,sole,5,C1,4,3,3,,/soʊl/,adj.,,,
+642,specialization,4.5,B2/C1,"3,4",3,3,toeic.js,/ˌspeʃ.əl.əˈzeɪ.ʃən/,n.,"전문화, 전공","Graduate students can choose an academic specialization in applied statistics, financial mathematics, or computational modeling.","대학원생들은 응용통계학, 금융수학, 또는 전산 모델링 중에서 학문적 세부 전공을 선택할 수 있다."
+643,stakeholder,4.5,B2/C1,"3,4",3,3,,/ˈsteɪˌkhoʊldər/,n.,,,
+644,trench,5,C1,4,3,3,,/trɛnʧ/,n.,,,
+645,unconditional,4.5,B2/C1,"3,4",3,3,,/ˌənkənˈdɪʃənəl/,adj.,,,
+646,undergraduate,4.5,B2/C1,"3,4",3,3,,/ˌəndərˈgræʤəwət/,n.,,,
+647,unification,4.5,B2/C1,"3,4",3,3,,/ˌjunəfəˈkeɪʃən/,n.,,,
+648,unresolved,4.5,B2/C1,"3,4",3,3,,/ənrɪˈzɑlvd/,adj.,,,
+649,vacuum,5,C1,4,3,3,,/ˈvækjum/,n.,,,
+650,veil,4.5,B2/C1,"3,4",3,3,,/veɪl/,v.,,,
+651,verse,4.5,B2/C1,"3,4",3,3,,/vərs/,n.,,,
+652,zoology,6,C2,4,3,3,,/zoʊˈɑləʤi/,n.,,,
+653,acoustic,5,C1,4,3,2,,/əˈkustɪk/,adj.,,,
+654,acute,4.5,B2/C1,"3,4",3,2,verbs.js,/əˈkjuːt/,adj.,"극심한, 예리한",Many rural hospitals face an acute shortage of specialized diagnostic equipment and trained technicians.,많은 농촌 병원들이 전문 진단 장비와 숙련된 기술자의 극심한 부족에 직면해 있다.
+655,afterlife,4.5,B2/C1,"3,4",3,2,,/ˈæftərˌlaɪf/,n.,,,
+656,altruism,5,C1,4,3,2,,/ˈæltruˌɪzəm/,n.,,,
+657,altruistic,5,C1,4,3,2,,/ˌɔltruˈɪstɪk/,adj.,,,
+658,anchor,4.5,B2/C1,"3,4",3,2,toeic.js,/ˈæŋ.kɚ/,v.,"고정시키다, 정박하다",Technicians used heavy steel bolts to anchor the rooftop solar panel frames securely against coastal winds.,기술자들은 해안 강풍에 견딜 수 있도록 옥상 태양광 패널 프레임을 단단히 고정하기 위해 튼튼한 강철 볼트를 사용했다.
+659,aura,5,C1,4,3,2,,/ˈɔrə/,n.,,,
+660,circularity,5.5,C1/C2,4,3,2,,,n.,,,
+661,colonize,4.5,B2/C1,"3,4",3,2,,/ˈkɑləˌnaɪz/,v.,,,
+662,combat,5,C1,4,3,2,suneung.js,/ˈkɑːm.bæt/,v.,"싸우다, 방지하다",Public health agencies launched a nationwide vaccination campaign to combat the seasonal spread of respiratory viruses.,공중 보건 기관들은 호흡기 바이러스의 계절적 확산에 맞서 싸우기 위해 전국적인 예방 접종 캠페인을 시작했다.
+663,commerce,4.5,B2/C1,"3,4",3,2,suneung.js,/ˈkɑː.mɜːrs/,n.,"상업, 무역",Advances in global shipping and digital payment systems have rapidly accelerated international commerce in recent decades.,국제 해운과 디지털 결제 시스템의 발전은 최근 수십 년 동안 국제 무역을 빠르게 가속화했다.
+664,compensation,4.5,B2/C1,"3,4",3,2,toeic.js,/ˌkɑːm.pənˈseɪ.ʃən/,n.,"보상, 급여",The corporation offers an attractive compensation package that includes annual performance bonuses and comprehensive health insurance.,그 기업은 연간 성과 상여금과 포괄적인 건강 보험이 포함된 매력적인 급여 패키지를 제공한다.
+665,complication,5,C1,4,3,2,toeic.js,/ˌkɑːm.pləˈkeɪ.ʃən/,n.,"복잡한 문제, 합병증",An unexpected customs paperwork complication delayed the arrival of our exhibition booth materials by two days.,예상치 못한 세관 서류상의 복잡한 문제로 인해 전시회 부스 자재의 도착이 이틀 지연되었다.
+666,conceptualize,5,C1,4,3,2,,,v.,,,
+667,connotation,6,C2,4,3,2,,/ˌkɑnəˈteɪʃən/,n.,,,
+668,contagion,6,C2,4,3,2,,/kənˈteɪʤən/,n.,,,
+669,contractor,5,C1,4,3,2,toeic.js,/ˈkɑːn.træk.tɚ/,n.,"계약업자, 도급업자",The building manager hired an electrical contractor to upgrade the lighting system on every floor.,건물 관리자는 모든 층의 조명 시스템을 업그레이드하기 위해 전기 공사업자를 고용했다.
+670,cortex,4.5,NAWL(B2/C1),"3,4",3,2,,/ˈkɔrtɛks/,n.,,,
+671,credible,5,C1,4,3,2,verbs.js,/ˈkred.ə.bəl/,adj.,"신뢰할 수 있는, 믿을 만한",Journalists must cross-check sensitive information with at least two credible independent sources.,언론인은 민감한 정보를 최소 두 곳 이상의 신뢰할 수 있는 독립적인 출처와 교차 확인해야 한다.
+672,desirability,4.5,B2/C1,"3,4",3,2,,/dɪˌzaɪrəˈbɪlɪti/,n.,,,
+673,disadvantageous,4.5,B2/C1,"3,4",3,2,,/ˌdɪˌsædˌvænˈteɪʤəs/,adj.,,,
+674,disciplinary,4.5,B2/C1,"3,4",3,2,,/ˈdɪsəpləˌnɛri/,adj.,,,
+675,disclosure,5,C1,4,3,2,,/dɪˈskloʊʒər/,n.,,,
+676,diversification,5,C1,4,3,2,,/dɪˌvərsəfəˈkeɪʃən/,n.,,,
+677,donor,5,C1,4,3,2,,/ˈdoʊnər/,n.,,,
+678,downstream,4.5,B2/C1,"3,4",3,2,,/ˈdaʊnˈstrim/,adj.,,,
+679,durable,5,C1,4,3,2,toeic.js,/ˈdʊr.ə.bəl/,adj.,"내구성이 있는, 튼튼한",These outdoor patio chairs are constructed from durable weather-resistant aluminum designed to last for years.,이 야외 테라스 의자들은 수년간 사용할 수 있도록 설계된 내구성 있는 내후성 알루미늄으로 제작되었다.
+680,enclosure,4.5,B2/C1,"3,4",3,2,,/ɪnˈkloʊʒər/,n.,,,
+681,esteem,4.5,B2/C1,"3,4",3,2,,/ɛˈstim/,n.,,,
+682,formalist,5.5,C1/C2,4,3,2,,/ˈfɔrmələst/,n.,,,
+683,frustrating,5,C1,4,3,2,,/ˈfrəˌstreɪtɪŋ/,adj.,,,
+684,hemisphere,4.5,B2/C1,"3,4",3,2,,/ˈhɛmɪsˌfɪr/,n.,,,
+685,humanoid,5,C1,4,3,2,,/ˈhjuməˌnɔɪd/,adj.,,,
+686,immediacy,5,C1,4,3,2,,/ˌɪˈmiˌdiəsi/,n.,,,
+687,improvisational,6,C2,4,3,2,,/ˌɪmprɑvɪˈzeɪʃənəl/,adj.,,,
+688,indefinite,5,C1,4,3,2,,/ˌɪnˈdɛfənət/,adj.,,,
+689,indicator,5,C1,4,3,2,,/ˈɪndəˌkeɪtər/,n.,,,
+690,interactive,4.5,B2/C1,"3,4",3,2,,/ˌɪnərˈæktɪv/,adj.,,,
+691,interventionist,5.5,C1/C2,4,3,2,,/ˌɪntərˈvɛnʃənɪst/,adj.,,,
+692,lawn,4.5,B2/C1,"3,4",3,2,,/lɔn/,n.,,,
+693,locality,4.5,B2/C1,"3,4",3,2,,/loʊˈkæləti/,n.,,,
+694,lure,4.5,B2/C1,"3,4",3,2,toeic.js,/lʊr/,v.,"유인하다, 꾀다",Department stores frequently advertise steep weekend clearance discounts to lure shoppers into physical retail locations.,백화점들은 쇼핑객들을 오프라인 소매 매장으로 유인하기 위해 주말 대폭 재고 정리 할인을 자주 광고한다.
+695,multidimensional,5,C1,4,3,2,,,adj.,,,
+696,nesting,5,C1,4,3,2,,/ˈnɛstɪŋ/,adj.,,,
+697,neural,4.5,NAWL(B2/C1),"3,4",3,2,,/ˈnʊrəl/,adj.,,,
+698,neutrality,4.5,B2/C1,"3,4",3,2,,/nuˈtræləti/,n.,,,
+699,obsess,4.5,B2/C1,"3,4",3,2,,/əbˈsɛs/,v.,,,
+700,occupant,5,C1,4,3,2,,/ˈɑkjəpənt/,n.,,,
+701,predecessor,5.5,C1/C2,4,3,2,toeic.js,/ˈpred.ə.ses.ɚ/,n.,"전임자, 이전 모델",The newly released tablet computer is significantly lighter and faster than its best-selling predecessor.,새롭게 출시된 태블릿 컴퓨터는 베스트셀러였던 이전 모델보다 훨씬 더 가볍고 빠르다.
+702,preprogrammed,4.5,B2/C1,"3,4",3,2,,,adj.,,,
+703,prevalent,5,C1,4,3,2,,/ˈprɛvələnt/,adj.,,,
+704,primate,5,C1,4,3,2,,/ˈpraɪˌmeɪt/,n.,,,
+705,proprietary,6,C2,4,3,2,,/prəˈpraɪəˌtɛri/,adj.,,,
+706,radar,4.5,B2/C1,"3,4",3,2,,/ˈreɪˌdɑr/,n.,,,
+707,randomization,5,C1,4,3,2,,,n.,,,
+708,recipient,5,C1,4,3,2,toeic.js,/rɪˈsɪp.i.ənt/,n.,"수령인, 수상자",Dr. Kwon was named this year's recipient of the national applied mathematics research excellence award.,권 박사는 올해 국가 응용수학 연구 우수상 수상자로 선정되었다.
+709,recognizable,5,C1,4,3,2,,/ˌrɛkəgˈnaɪzəbəl/,adj.,,,
+710,reconcile,6,C2,4,3,2,verbs.js,/ˈrek.ən.saɪl/,v.,"조화시키다, 화해시키다",The mediator helped both parties reconcile their conflicting demands and sign a mutually beneficial contract.,중재자는 양측이 상충하는 요구 사항을 조율하고 상호 이익이 되는 계약에 서명하도록 도왔다.
+711,reflex,4.5,B2/C1,"3,4",3,2,,/ˈriflɛks/,n.,,,
+712,reluctantly,5,C1,4,3,2,verbs.js,/rɪˈlʌk.tənt.li/,adv.,"마지못해, 꺼리며",The committee reluctantly agreed to postpone the conference after key speakers canceled their flights.,위원회는 주요 연사들이 항공편을 취소한 후 마지못해 학회를 연기하기로 합의했다.
+713,reside,5,C1,4,3,2,toeic.js,/rɪˈzaɪd/,v.,"거주하다, 살다",Many university faculty members reside in quiet apartment neighborhoods within walking distance of the main campus.,많은 대학 교수진이 본교 캠퍼스에서 도보 거리에 있는 조용한 아파트 단지에 거주한다.
+714,retention,5,C1,4,3,2,,/riˈtɛnʃən/,n.,,,
+715,sensibility,5,C1,4,3,2,,/ˌsɛnsɪˈbɪlɪti/,n.,,,
+716,soar,4.5,B2/C1,"3,4",3,2,verbs.js,/sɔːr/,v.,"급등하다, 치솟다",Housing prices in major metropolitan areas continued to soar despite rising mortgage interest rates nationwide.,전국적인 주택담보대출 금리 인상에도 불구하고 주요 대도시 지역의 주택 가격은 계속해서 급등했다.
+717,spin,4.5,B2/C1,"3,4",3,2,,/spɪn/,v.,,,
+718,stillness,4.5,B2/C1,"3,4",3,2,,/ˈstɪlnəs/,n.,,,
+719,succession,5,C1,4,3,2,,/səkˈsɛʃən/,n.,,,
+720,tangible,5,C1,4,3,2,verbs.js,/ˈtæn.dʒə.bəl/,adj.,"실질적인, 만질 수 있는",Upgrading the factory lighting delivered tangible cost savings within the very first billing cycle.,공장 조명을 업그레이드한 것은 첫 번째 청구 주기 내에 실질적인 비용 절감 효과를 가져다주었다.
+721,temper,4.5,B1/C2,"3,4",3,2,suneung.js,/ˈtem.pɚ/,n.,"성질, 기질",Learning to control a quick temper during heated workplace disagreements helps maintain healthy professional relationships.,격렬한 직장 내 의견 충돌 중에 급한 성질을 다스리는 법을 배우는 것은 건강한 직업적 관계를 유지하는 데 도움이 된다.
+722,timbre,6,C2,4,3,2,,/ˈtɪmbər/,n.,,,
+723,ubiquitous,5.5,C1/C2,4,3,2,toefl.js,/juːˈbɪk.wɪ.təs/,adj.,"어디에나 있는, 아주 흔한",Smartphones have become ubiquitous in modern classrooms and research labs.,스마트폰은 현대의 교실과 연구실에서 어디에나 있는 존재가 되었다.
+724,unbiased,4.5,B2/C1,"3,4",3,2,,/ˌənˈbaɪəst/,adj.,,,
+725,upstream,4.5,B2/C1,"3,4",3,2,,/ˈəpˈstrim/,adj.,,,
+726,uranium,4.5,B2/C1,"3,4",3,2,,/jərˈeɪniəm/,n.,,,
+727,virtue,4.5,B2/C1,"3,4",3,2,,/ˈvərʧu/,n.,,,
+728,visionary,5,C1,4,3,2,,/ˈvɪʒəˌnɛri/,adj.,,,
+729,abstraction,5,C1,4,2,2,,/æbˈstrækʃən/,n.,,,
+730,accomplishment,5,C1,4,2,2,,/əˈkɑmplɪʃmənt/,n.,,,
+731,accordance,5,C1,4,2,2,,/əˈkɔrdəns/,n.,,,
+732,accountability,5.5,C1/C2,4,2,2,,/əˈkaʊntəˌbɪlɪti/,n.,,,
+733,acrobatic,6,C2,4,2,2,,/ˌækrəˈbætɪk/,adj.,,,
+734,additive,6,C2,4,2,2,toeic.js,/ˈæd.ə.t̬ɪv/,n.,"첨가물, 첨가제",All organic fruit juices produced at our facility are bottled without any artificial flavor additive.,우리 시설에서 생산되는 모든 유기농 과일 주스는 어떠한 인공 향료 첨가물도 없이 병에 담깁니다.
+735,adolescence,4.5,B2/C1,"3,4",2,2,,/ˌædəˈlɛsəns/,n.,,,
+736,adverse,5,B2/C1/C2,4,2,2,verbs.js,/ˈæd.vɜːrs/,adj.,"불리한, 부정적인",Adverse weather conditions forced the cargo vessel to delay its departure by forty-eight hours.,불리한 기상 조건으로 인해 화물선은 출항을 48시간 연기해야 했다.
+737,affirm,4.5,NAWL(B2/C1),"3,4",2,2,verbs.js,/əˈfɜːrm/,v.,"단언하다, 확언하다",The committee unanimously voted to affirm the revised ethical guidelines for artificial intelligence research.,위원회는 인공지능 연구를 위한 개정된 윤리 지침을 확언하기 위해 만장일치로 투표했다.
+738,affirmation,5,C1,4,2,2,,/ˌæfərˈmeɪʃən/,n.,,,
+739,affordability,4.5,B2/C1,"3,4",2,2,,/əˌfɔrdəˈbɪləti/,n.,,,
+740,afresh,5,C1,4,2,2,,/əˈfrɛʃ/,n.,,,
+741,aggregate,4.5,NAWL(B2/C1),"3,4",2,2,,/ˈægrəgət/,adj.,,,
+742,alienated,5,C1,4,2,2,,/ˈeɪliəˌneɪtɪd/,adj.,,,
+743,alliance,4.5,B2/C1,"3,4",2,2,toeic.js,/əˈlaɪ.əns/,n.,"동맹, 제휴",Two leading Asian airlines formed a strategic alliance to offer seamless connecting flights and shared lounges.,아시아의 두 주요 항공사가 원활한 연결 항공편과 공용 라운지를 제공하기 위해 전략적 제휴를 맺었다.
+744,allowable,4.5,B2/C1,"3,4",2,2,,/əˈlaʊəbəl/,adj.,,,
+745,anonymity,6,C2,4,2,2,,/ˌænəˈnɪmɪti/,n.,,,
+746,arguably,5,C1,4,2,2,verbs.js,/ˈɑːr.ɡju.ə.bli/,adv.,"거의 틀림없이, 주장하건대",Clean water infrastructure is arguably the single most important public health investment any city makes.,깨끗한 상수도 인프라는 거의 틀림없이 모든 도시가 하는 가장 중요한 단일 공중 보건 투자이다.
+747,array,5,C1,4,2,2,,/əreɪ/,n.,,,
+748,assimilate,6,C2,4,2,2,verbs.js,/əˈsɪm.ə.leɪt/,v.,"흡수하다, 완전히 이해하다",Breaking dense technical documentation into concise summaries helps readers assimilate new concepts faster.,빽빽한 기술 문서를 간결한 요약본으로 나누면 독자들이 새로운 개념을 더 빨리 흡수하는 데 도움이 된다.
+749,assurance,4.5,B2/C1,"3,4",2,2,,/əˈʃʊrəns/,n.,,,
+750,attainment,5,B2/C2,4,2,2,,/əˈteɪnmənt/,n.,,,
+751,attentional,5,C1,4,2,2,,,adj.,,,
+752,auditory,5,C1,4,2,2,,/ˈɔdɪˌtɔri/,adj.,,,
+753,authenticity,6,C2,4,2,2,,/ˌɔθənˈtɪsɪti/,n.,,,
+754,autobiographical,4.5,B2/C1,"3,4",2,2,,/ˌɔtəˌbaɪəˈgræfɪkəl/,adj.,,,
+755,automate,6,C2,4,2,2,toeic.js,/ˈɑː.t̬ə.meɪt/,v.,자동화하다,Software engineers developed custom scripts to automate routine monthly invoice generation for enterprise subscription accounts.,소프트웨어 엔지니어들은 기업 구독 계정의 정기 월간 청구서 생성을 자동화하기 위해 맞춤형 스크립트를 개발했다.
+756,automaton,5.5,C1/C2,4,2,2,,/ɔˈtɑməˌtɑn/,n.,,,
+757,autonomous,6,C2,4,2,2,,/ɔˈtɑnəməs/,adj.,,,
+758,avail,5,C1,4,2,2,,/əˈveɪl/,v.,,,
+759,backfire,4.5,B2/C1,"3,4",2,2,,/ˈbækˌfaɪr/,v.,,,
+760,bass,5,C1,4,2,2,,/bæs/,n.,,,
+761,bearer,4.5,B2/C1,"3,4",2,2,,/ˈbɛrər/,n.,,,
+762,biosphere,5,C1,4,2,2,,/ˈbaɪoʊsˌfɪr/,n.,,,
+763,bizarre,4.5,B2/C1,"3,4",2,2,,/bɪˈzɑr/,adj.,,,
+764,blade,4.5,B2/C1,"3,4",2,2,,/bleɪd/,n.,,,
+765,blueprint,4.5,B2/C1,"3,4",2,2,suneung.js,/ˈbluː.prɪnt/,n.,"청사진, 설계도",DNA molecules serve as the fundamental genetic blueprint containing instructions for building every living organism.,DNA 분자는 모든 살아 있는 유기체를 구성하기 위한 지침을 담고 있는 근본적인 유전적 청사진 역할을 한다.
+766,blunt,4.5,B2/C1,"3,4",2,2,,/blənt/,adj.,,,
+767,bonobo,5.5,C1/C2,4,2,2,,/ˈbɑnəbə/,n.,,,
+768,bouquet,5,C1,4,2,2,,/buˈkeɪ/,n.,,,
+769,brutally,5,C1,4,2,2,,/ˈbrutəli/,adv.,,,
+770,bulky,5,C1,4,2,2,,/ˈbəlki/,adj.,,,
+771,bureaucratic,5,C1,4,2,2,,/ˌbjʊrəˈkrætɪk/,adj.,,,
+772,causality,5,C1,4,2,2,,/ˌkɔˈzɑlɪti/,n.,,,
+773,citizenry,5,C1,4,2,2,,/ˈsɪtɪzənri/,n.,,,
+774,civic,5,C1,4,2,2,,/ˈsɪvɪk/,adj.,,,
+775,clay,4.5,NAWL(B2/C1),"3,4",2,2,,/kleɪ/,n.,,,
+776,cluster,5,C1,4,2,2,,/ˈkləstər/,n.,,,
+777,coexistence,4.5,B2/C1,"3,4",2,2,,/ˌkoʊɪgˈzɪstəns/,n.,,,
+778,collaborator,5,C1,4,2,2,,/kəˈlæbərˌeɪtər/,n.,,,
+779,collectively,5,C1,4,2,2,,/kəˈlɛktɪvli/,adv.,,,
+780,collision,5,C1,4,2,2,,/kəˈlɪʒən/,n.,,,
+781,compassion,4.5,B2/C1,"3,4",2,2,,/kəmˈpæʃən/,n.,,,
+782,compelling,5,C1,4,2,2,verbs.js,/kəmˈpel.ɪŋ/,adj.,"설득력 있는, 강력한",The researchers presented compelling evidence linking urban green spaces to improved mental health.,연구자들은 도시 녹지 공간과 정신 건강 개선을 연결 짓는 설득력 있는 증거를 제시했다.
+783,comply,5,C1,4,2,2,toeic.js,/kəmˈplaɪ/,v.,"준수하다, 따르다",All imported electronic appliances must comply with national energy efficiency standards before entering retail distribution.,모든 수입 전자 가전제품은 소매 유통에 들어가기 전에 국가 에너지 효율 기준을 준수해야 한다.
+784,con,5,C1,4,2,2,,/kɑn/,n.,,,
+785,concede,4.5,B2/C1,"3,4",2,2,,/kənˈsid/,v.,,,
+786,conflicted,4.5,B2/C1,"3,4",2,2,,/kənˈflɪktɪd/,adj.,,,
+787,connective,4.5,B2/C1,"3,4",2,2,,/kəˈnɛktɪv/,adj.,,,
+788,connectivity,4.5,B2/C1,"3,4",2,2,,/kənɛkˈtɪvɪti/,n.,,,
+789,connector,4.5,NAWL(B2/C1),"3,4",2,2,,/kəˈnɛktər/,n.,,,
+790,consistency,5,C1,4,2,2,toeic.js,/kənˈsɪs.tən.si/,n.,"일관성, 농도",Maintaining strict consistency in brand messaging helps global customers easily recognize our products everywhere.,브랜드 메시지의 엄격한 일관성을 유지하는 것은 전 세계 고객들이 어디서나 우리 제품을 쉽게 알아보도록 돕는다.
+791,constituent,5,C1,4,2,2,,/kənˈstɪʧuənt/,adj.,,,
+792,contaminant,5,C1,4,2,2,,/kənˈtæmənənt/,n.,,,
+793,continuity,5,C1,4,2,2,,/ˌkɑntəˈnuəti/,n.,,,
+794,contradiction,4.5,B2/C1,"3,4",2,2,,/ˌkɑntrəˈdɪkʃən/,n.,,,
+795,counterpart,5,C1,4,2,2,toeic.js,/ˈkaʊn.t̬ɚ.pɑːrt/,n.,"상대방, 대응하는 사람",Our regional marketing director met with her European counterpart in London to coordinate global brand campaigns.,당사의 지역 마케팅 이사는 글로벌 브랜드 캠페인을 조율하기 위해 런던에서 유럽 담당 책임자와 만났다.
+796,counterproductive,6,C2,4,2,2,verbs.js,/ˌkaʊn.tər.prəˈdʌk.tɪv/,adj.,"역효과를 낳는, 비생산적인",Forcing employees to work excessive overtime often proves counterproductive due to rising error rates.,직원들에게 과도한 초과 근무를 강요하는 것은 오류율 상승으로 인해 종종 역효과를 낳는다.
+797,curate,6,C2,4,2,2,,/ˈkjʊrət/,v.,,,
+798,curb,4.5,B2/C1,"3,4",2,2,toeic.js,/kɝːb/,v.,"억제하다, 제한하다",The central bank raised interest rates slightly in an effort to curb rising consumer inflation.,중앙은행은 상승하는 소비자 인플레이션을 억제하기 위한 노력의 일환으로 금리를 소폭 인상했다.
+799,debut,5,C1,4,2,2,toeic.js,/deɪˈbjuː/,n.,"데뷔, 첫선",The automaker's compact electric crossover made its official public debut at yesterday's international motor show.,그 자동차 제조사의 소형 전기 크로스오버 차량이 어제 국제 모터쇼에서 공식적으로 대중에게 첫선을 보였다.
+800,decisive,4.5,B2/C1,"3,4",2,2,verbs.js,/dɪˈsaɪ.sɪv/,adj.,"결정적인, 단호한",Swift action by the engineering team proved decisive in preventing a widespread data outage.,엔지니어링 팀의 신속한 조치는 광범위한 데이터 중단 사태를 막는 데 결정적이었다.
+801,decode,4.5,B2/C1,"3,4",2,2,verbs.js,/ˌdiːˈkoʊd/,v.,"해독하다, 이해하다",Modern bioinformatics tools allow geneticists to rapidly decode the entire genome of newly discovered organisms.,현대 생물정보학 도구 덕분에 유전학자들은 새로 발견된 유기체의 전체 게놈을 신속하게 해독할 수 있다.
+802,defect,5,C1,4,2,2,suneung.js,/ˈdiː.fekt/,n.,"결함, 단점",Quality control inspectors carefully examine every finished microchip to detect any microscopic manufacturing defect before shipping.,품질 관리 검사관들은 출하 전에 미세한 제조 결함을 발견하기 위해 완성된 모든 마이크로칩을 면밀히 검사한다.
+803,deficit,5,B2/C1/C2,4,2,2,,/ˈdɛfəsət/,n.,,,
+804,degradation,5,C1,4,2,2,,/ˌdɛgrəˈdeɪʃən/,n.,,,
+805,demographic,5,C1,4,2,2,,/ˌdɛməˈgræfɪk/,adj.,,,
+806,dense,4.5,B2/C1,"3,4",2,2,suneung.js,/dens/,adj.,"빽빽한, 밀도가 높은",Sunlight barely reaches the forest floor beneath the dense canopy of towering ancient trees in the jungle.,정글 속 우뚝 솟은 고대 나무들의 빽빽한 나뭇가지 덮개 아래로는 햇빛이 숲 바닥에 거의 닿지 않는다.
+807,depiction,5,C1,4,2,2,,/dɪˈpɪkʃən/,n.,,,
+808,destine,4.5,B2/C1,"3,4",2,2,,/ˈdɛstɪnd/,v.,,,
+809,deteriorate,5,C1,4,2,2,verbs.js,/dɪˈtɪr.i.ə.reɪt/,v.,"악화되다, 저하되다",Diplomatic relations between the neighboring states continued to deteriorate rapidly following the breakdown of trade negotiations.,무역 협상이 결렬된 이후 인접 국가들 간의 외교 관계는 계속해서 급속히 악화되었다.
+810,devalue,4.5,B2/C1,"3,4",2,2,verbs.js,/ˌdiːˈvæl.juː/,v.,"평가절하하다, 가치를 떨어뜨리다",Some export-driven nations intentionally devalue their domestic currencies to make manufactured goods more competitive in foreign markets.,일부 수출 주도국들은 해외 시장에서 자국 공산품의 가격 경쟁력을 높이기 위해 의도적으로 자국 통화를 평가절하한다.
+811,developmental,4.5,NAWL(B2/C1),"3,4",2,2,,/dɪˌvɛləpˈmɛnəl/,adj.,,,
+812,deviation,4.5,NAWL(B2/C1),"3,4",2,2,,/ˌdiviˈeɪʃən/,n.,,,
+813,diagnosis,5,C1,4,2,2,toeic.js,/ˌdaɪ.əɡˈnoʊ.sɪs/,n.,"진단, 원인 규명",Early diagnosis of mechanical wear prevents costly emergency repairs on heavy industrial manufacturing machinery.,기계 마모의 조기 진단은 중공업 제조 기계에 대한 비용이 많이 드는 긴급 수리를 예방한다.
+814,differentiation,4.5,NAWL(B2/C1),"3,4",2,2,,/ˌdɪfərˌɛnʧiˈeɪʃən/,n.,,,
+815,diligent,4.5,B1/C2,"3,4",2,2,toeic.js,/ˈdɪl.ə.dʒənt/,adj.,"성실한, 근면한","Thanks to the diligent efforts of our quality assurance engineers, the software launched without critical bugs.",품질 보증 엔지니어들의 성실한 노력 덕분에 그 소프트웨어는 치명적인 버그 없이 출시되었다.
+816,diminished,5,C1,4,2,2,,/dɪˈmɪnɪʃt/,adj.,,,
+817,disbelief,4.5,B2/C1,"3,4",2,2,,/ˌdɪsbɪˈlif/,n.,,,
+818,discharge,4.5,B2/C1,"3,4",2,2,,/ˈdɪsˌʧɑrʤ/,v.,,,
+819,dispersed,4.5,B2/C1,"3,4",2,2,,/dɪˈspərst/,adj.,,,
+820,displacement,4.5,NAWL(B2/C1),"3,4",2,2,,/dɪˈspleɪsmənt/,n.,,,
+821,distorted,4.5,B2/C1,"3,4",2,2,,/dɪˈstɔrtɪd/,adj.,,,
+822,downplay,5,C1,4,2,2,verbs.js,/ˈdaʊn.pleɪ/,v.,"축소해 말하다, 경시하다",Company spokespersons initially attempted to downplay the severity of the server outage despite widespread disruptions to banking clients.,금융 고객들에게 광범위한 차질이 빚어졌음에도 회사 대변인들은 처음에 서버 장애의 심각성을 축소해 말하려 했다.
+823,draftsmanship,5.5,C1/C2,4,2,2,,/ˈdræftsmənˌʃɪp/,n.,,,
+824,drastically,4.5,B2/C1,"3,4",2,2,,/ˈdræstɪkli/,adv.,,,
+825,earning,4.5,B2/C1,"3,4",2,2,,/ˈərnɪŋ/,n.,,,
+826,echo,5.5,C1/C2,4,2,2,,/ˈɛkoʊ/,n.,,,
+827,effortlessly,5,C1,4,2,2,,/ˈɛfərtləsli/,adv.,,,
+828,elastic,5,C1,4,2,2,,/ɪˈlæstɪk/,adj.,,,
+829,elimination,4.5,NAWL(B2/C1),"3,4",2,2,,/ɪˌlɪməˈneɪʃən/,n.,,,
+830,elite,4.5,B2/C1,"3,4",2,2,,/ɪˈlit/,n.,,,
+831,embodiment,6,C2,4,2,2,,/ɛmˈbɑdimənt/,n.,,,
+832,emit,4.5,NAWL(B2/C1),"3,4",2,2,suneung.js,/iˈmɪt/,v.,"방출하다, 내뿜다","Electric vehicles emit zero tailpipe pollutants, making them a cleaner alternative for crowded metropolitan cities.",전기 자동차는 배기관 오염 물질을 전혀 방출하지 않아 혼잡한 대도시를 위한 더 깨끗한 대안이 된다.
+833,empiricist,5.5,C1/C2,4,2,2,,/ɪmˈpɪrəsəst/,adj.,,,
+834,enlightenment,5,C1,4,2,2,,/ˌɛnˈlaɪtənmənt/,n.,,,
+835,enormously,5,C1,4,2,2,,/ɪˈnɔrməsli/,adv.,,,
+836,entail,5,C1,4,2,2,verbs.js,/ɪnˈteɪl/,v.,"수반하다, 필요로 하다",Upgrading the entire legacy network will entail substantial upfront costs and temporary downtime.,전체 구형 네트워크를 업그레이드하는 것은 상당한 초기 비용과 일시적인 가동 중단을 수반할 것이다.
+837,enzyme,4.5,NAWL(B2/C1),"3,4",2,2,,/ˈɛnˌzaɪm/,n.,,,
+838,epidemic,5,C1,4,2,2,,/ˌɛpɪˈdɛmɪk/,n.,,,
+839,estimation,5,C1,4,2,2,,/ˌɛstəˈmeɪʃən/,n.,,,
+840,evaluative,5,C1,4,2,2,,,adj.,,,
+841,evaporation,4.5,B2/C1,"3,4",2,2,,/ɪˌvæpərˈeɪʃən/,n.,,,
+842,evoke,5,C1,4,2,2,verbs.js,/ɪˈvoʊk/,v.,"불러일으키다, 환기하다",The minimalist product packaging was carefully designed to evoke a sense of calm reliability.,미니멀리스트 제품 포장은 차분한 신뢰감을 불러일으키도록 세심하게 디자인되었다.
+843,experiential,5,C1,4,2,2,,/ɛkˌspɛriˈɛnʃəl/,adj.,,,
+844,exposition,5,C1,4,2,2,,/ˌɛkspəˈzɪʃən/,n.,,,
+845,fairness,5,C1,4,2,2,,/ˈfɛrnəs/,n.,,,
+846,fallacy,6,C2,4,2,2,,/ˈfæləsi/,n.,,,
+847,fallibility,5.5,C1/C2,4,2,2,,/ˌfælɪˈbɪlɪti/,n.,,,
+848,fate,4.5,B2/C1,"3,4",2,2,suneung.js,/feɪt/,n.,"운명, 숙명",Ancient Greek tragedies often explored how heroic characters struggled against a predetermined fate foretold by oracles.,고대 그리스 비극은 영웅적인 인물들이 신탁에 의해 예언된 미리 정해진 운명에 어떻게 맞서 싸웠는지를 자주 탐구했다.
+849,favorably,5,C1,4,2,2,,/ˈfeɪvərəbli/,adv.,,,
+850,feat,4.5,B2/C1,"3,4",2,2,,/fit/,n.,,,
+851,fiercely,5,C1,4,2,2,,/ˈfɪrsli/,adv.,,,
+852,flawed,5,C1,4,2,2,verbs.js,/flɔːd/,adj.,"결함이 있는, 불완전한",Critics pointed out that the economic forecast relied on fundamentally flawed assumptions about inflation.,비평가들은 그 경제 예측이 인플레이션에 관한 근본적으로 결함 있는 가정에 의존했다고 지적했다.
+853,flesh,4.5,B2/C1,"3,4",2,2,,/flɛʃ/,n.,,,
+854,flourishing,5,C1,4,2,2,,/ˈflərɪʃɪŋ/,adj.,,,
+855,fluctuation,6,C2,4,2,2,toeic.js,/ˌflʌk.tʃuˈeɪ.ʃən/,n.,"변동, 오르내림",Automated thermostat sensors prevent sudden temperature fluctuation inside the museum's climate-controlled rare manuscript archive.,자동 온도 조절 센서는 박물관의 항온·항습 희귀 필사본 보관소 내부의 급격한 온도 변동을 방지한다.
+856,formulation,4.5,NAWL(B2/C1),"3,4",2,2,,/ˌfɔrmjəˈleɪʃən/,n.,,,
+857,fragile,5,C1,4,2,2,suneung.js,/ˈfrædʒ.əl/,adj.,"깨지기 쉬운, 취약한",Museum curators carefully pack fragile ancient glass vessels in custom foam containers before shipping them abroad.,박물관 큐레이터들은 깨지기 쉬운 고대 유리 그릇을 해외로 운송하기 전에 맞춤형 발포 용기에 세심하게 포장한다.
+858,frankly,4.5,B2/C1,"3,4",2,2,,/ˈfræŋkli/,adv.,,,
+859,fruitful,4.5,B2/C1,"3,4",2,2,verbs.js,/ˈfruːt.fəl/,adj.,"결실이 많은, 유익한",The international summit led to a fruitful partnership between universities and renewable energy firms.,그 국제 정상회의는 대학들과 신재생 에너지 기업들 간의 결실 있는 파트너십으로 이어졌다.
+860,fugue,6,C2,4,2,2,,/fjug/,n.,,,
+861,fulfilment,4.5,B2/C1,"3,4",2,2,,,n.,,,
+862,gaseous,5,C1,4,2,2,,/ˈgæsiəs/,adj.,,,
+863,geological,5,C1,4,2,2,,/ˌʤiəˈlɑʤɪkəl/,adj.,,,
+864,grind,5,C1,4,2,2,,/graɪnd/,v.,,,
+865,habitual,4.5,B2/C1,"3,4",2,2,,/həˈbɪʧuəl/,adj.,,,
+866,habituate,5.5,C1/C2,4,2,2,,,v.,,,
+867,handling,5,C1,4,2,2,,/ˈhændəlɪŋ/,n.,,,
+868,hardware,4.5,B2/C1,"3,4",2,2,,/ˈhɑrdˌwɛr/,n.,,,
+869,hardwired,5,C1,4,2,2,,/ˌhɑrdˈwaɪərd/,adj.,,,
+870,harmonic,5,C1,4,2,2,,/hɑrˈmɑnɪk/,adj.,,,
+871,heritage,4.5,B2/C1,"3,4",2,2,toeic.js,/ˈher.ɪ.t̬ɪdʒ/,n.,"유산, 전통",The municipal government allocated special preservation funds to protect historic stone buildings of cultural heritage.,시 정부는 문화유산 가치가 있는 유서 깊은 석조 건물들을 보호하기 위해 특별 보존 기금을 배정했다.
+872,heuristic,5.5,C1/C2,4,2,2,,/hjʊˈrɪstɪk/,n.,,,
+873,hibernation,5,C1,4,2,2,,/ˌhaɪbərˈneɪʃən/,n.,,,
+874,hinder,6,C2,4,2,2,verbs.js,/ˈhɪn.dər/,v.,"방해하다, 저해하다",Unreliable rural broadband connections continue to hinder remote learning opportunities for thousands of students across mountainous regions.,불안정한 농촌 초고속 인터넷 연결은 산간 지역 수천 명 학생들의 원격 학습 기회를 계속해서 저해하고 있다.
+875,hinge,4.5,B2/C1,"3,4",2,2,,/hɪnʤ/,n.,,,
+876,hook,4.5,B2/C1,"3,4",2,2,,/hʊk/,n.,,,
+877,hostile,5,C1,4,2,2,toeic.js,/ˈhɑː.stəl/,adj.,"적대적인, 비우호적인",The board of directors unanimously rejected the rival conglomerate's unsolicited hostile takeover offer yesterday afternoon.,이사회는 어제 오후 경쟁 대기업의 원치 않는 적대적 인수 제안을 만장일치로 거부했다.
+878,idealize,4.5,B2/C1,"3,4",2,2,,/aɪˈdiəˌlaɪz/,v.,,,
+879,ideology,4.5,B2/C1,"3,4",2,2,,/ˌaɪdiˈɑləʤi/,n.,,,
+880,illiteracy,4.5,B2/C1,"3,4",2,2,,/ˌɪˈlɪtərəsi/,n.,,,
+881,illumination,5,C1,4,2,2,,/ˌɪˌluməˈneɪʃən/,n.,,,
+882,illustrative,5,C1,4,2,2,,/ˌɪˈləstrətɪv/,adj.,,,
+883,imagery,4.5,B2/C1,"3,4",2,2,,/ˈɪmɪʤri/,n.,,,
+884,immense,5,C1,4,2,2,,/ˌɪˈmɛns/,adj.,,,
+885,immobile,4.5,B2/C1,"3,4",2,2,,/ˌɪˈmoʊˌbil/,n.,,,
+886,impartiality,5,C1,4,2,2,,/ˌɪmˌpɑrʃiˈælɪti/,n.,,,
+887,implementation,5,C1,4,2,2,,/ˌɪmpləmɛnˈteɪʃən/,n.,,,
+888,imposition,6,C2,4,2,2,,/ˌɪmpəˈzɪʃən/,n.,,,
+889,inaccessible,4.5,B2/C1,"3,4",2,2,verbs.js,/ˌɪn.əkˈses.ə.bəl/,adj.,"접근하기 어려운, 도달할 수 없는",Heavy winter snowstorms render several mountain research stations completely inaccessible for months.,겨울철 심한 눈보라로 인해 여러 산악 연구소는 몇 달 동안 완전히 접근이 불가능해진다.
+890,inaccuracy,4.5,B2/C1,"3,4",2,2,toeic.js,/ɪnˈæk.jɚ.ə.si/,n.,"부정확성, 오류",Please contact the accounting department immediately if you notice any billing inaccuracy on your monthly statement.,월간 명세서에서 청구 오류가 발견되면 즉시 회계 부서로 연락해 주시기 바랍니다.
+891,incline,5,C1,4,2,2,,/ˌɪnˈklaɪn/,n.,,,
+892,incomprehensible,4.5,B2/C1,"3,4",2,2,,/ˌɪŋˌkɑmprəˈhɛnsɪbəl/,adj.,,,
+893,indistinguishable,5,C1,4,2,2,,/ˌɪndɪˈstɪŋgwɪʃəbəl/,adj.,,,
+894,individualized,4.5,B2/C1,"3,4",2,2,,/ˌɪndɪˈvɪʤəlaɪzd/,adj.,,,
+895,infancy,4.5,B2/C1,"3,4",2,2,,/ˈɪnfənsi/,n.,,,
+896,innovate,5,C1,4,2,2,,/ˈɪnəˌveɪt/,v.,,,
+897,insofar,5.5,C1/C2,4,2,2,,/ˈɪnsəfɑr/,adv.,,,
+898,inspect,4.5,B2/C1,"3,4",2,2,,/ˌɪnˈspɛkt/,v.,,,
+899,instinctual,5,C1,4,2,2,,,adj.,,,
+900,instruct,4.5,B2/C1,"3,4",2,2,toeic.js,/ɪnˈstrʌkt/,v.,"지시하다, 가르치다",Supervisors will instruct all warehouse technicians on proper forklift safety procedures during tomorrow morning's mandatory briefing.,감독관들은 내일 오전 의무 브리핑 동안 모든 창고 기술자에게 올바른 지게차 안전 절차를 교육할 것이다.
+901,intake,5,C1,4,2,2,,/ˈɪnˌteɪk/,n.,,,
+902,intangible,5,C1,4,2,2,,/ˌɪnˈtænʤəbəl/,adj.,,,
+903,intellect,5,C1,4,2,2,suneung.js,/ˈɪn.t̬əl.ekt/,n.,"지성, 지력",Curiosity and rigorous critical thinking sharpen human intellect far more effectively than passive memorization of facts.,호기심과 엄밀한 비판적 사고는 사실을 수동적으로 암기하는 것보다 훨씬 더 효과적으로 인간의 지성을 날카롭게 다듬는다.
+904,intensifie,5,C1,4,2,2,,/ˌɪnˈtɛnsɪˌfaɪz/,n.,,,
+905,intentionality,5.5,C1/C2,4,2,2,,,n.,,,
+906,interdisciplinary,5,C1,4,2,2,,/ˌɪntərˈdɪsəpləˌnɛri/,adj.,,,
+907,interplay,5,C1,4,2,2,,/ˈɪntərˌpleɪ/,n.,,,
+908,interweave,6,C2,4,2,2,,/ˌɪntərˈwiv/,v.,,,
+909,intoxicate,5,C1,4,2,2,,/ˌɪnˈtɑksəˌkeɪt/,v.,,,
+910,intrigue,4.5,B2/C1,"3,4",2,2,,/ˌɪnˈtrig/,v.,,,
+911,intrinsic,6,C2,4,2,2,verbs.js,/ɪnˈtrɪn.zɪk/,adj.,"고유한, 본질적인",Curiosity is an intrinsic motivator that drives scientists to explore unanswered fundamental questions.,호기심은 과학자들이 해답이 없는 근본적인 질문을 탐구하도록 이끄는 본질적인 동기 요인이다.
+912,intuit,5,C1,4,2,2,,/ˌɪnˈtuət/,v.,,,
+913,intuitively,5,C1,4,2,2,,/ˌɪnˈtuɪtɪvli/,adv.,,,
+914,invariant,5.5,C1/C2,4,2,2,verbs.js,/ɪnˈver.i.ənt/,adj.,"불변의, 변하지 않는",The speed of light in a vacuum is a fundamental invariant constant in modern physics.,진공 상태에서의 빛의 속도는 현대 물리학에서 근본적인 불변의 상수이다.
+915,inventiveness,4.5,B2/C1,"3,4",2,2,,/ˌɪnˈvɛntɪvnəs/,n.,,,
+916,involuntary,4.5,B2/C1,"3,4",2,2,,/ˌɪnˈvɑlənˌtɛri/,adj.,,,
+917,ironically,4.5,B2/C1,"3,4",2,2,,/aɪˈrɑnɪkli/,adv.,,,
+918,irregularity,4.5,B2/C1,"3,4",2,2,,/ˌɪˌrɛgjəˈlɛrəti/,n.,,,
+919,lap,4.5,B2/C1,"3,4",2,2,,/læp/,n.,,,
+920,legislature,4.5,B2/C1,"3,4",2,2,,/ˈlɛʤəsˌleɪʧər/,n.,,,
+921,lesser,5,C1,4,2,2,,/ˈlɛsər/,adv.,,,
+922,lexical,4.5,NAWL(B2/C1),"3,4",2,2,,/ˈlɛksɪkəl/,adj.,,,
+923,limb,4.5,B2/C1,"3,4",2,2,,/lɪm/,adj.,,,
+924,livestock,4.5,B2/C1,"3,4",2,2,,/ˈlaɪvˌstɑk/,n.,,,
+925,localize,4.5,B2/C1,"3,4",2,2,,/ˈloʊkəˌlaɪz/,v.,,,
+926,locational,4.5,B2/C1,"3,4",2,2,,,adj.,,,
+927,magnitude,5,C1,4,2,2,,/ˈmægnəˌtud/,n.,,,
+928,mandate,5,C1,4,2,2,verbs.js,/ˈmæn.deɪt/,v.,"의무화하다, 명령하다",Updated building codes mandate that all new commercial structures include electric vehicle charging stations.,개정된 건축 법규는 모든 신규 상업용 건축물에 전기차 충전소를 포함하도록 의무화한다.
+929,manifestation,5,C1,4,2,2,,/ˌmænəfɛˈsteɪʃən/,n.,,,
+930,melodic,4.5,B2/C1,"3,4",2,2,,/məˈlɑdɪk/,adj.,,,
+931,millennium,4.5,B2/C1,"3,4",2,2,,/məˈlɛniəm/,n.,,,
+932,misinterpretation,4.5,B2/C1,"3,4",2,2,,/mɪsɪnˌtərprəˈteɪʃən/,n.,,,
+933,mismatch,4.5,B2/C1,"3,4",2,2,,/ˈmɪsˌmæʧ/,n.,,,
+934,misperception,5,C1,4,2,2,,/ˌmɪspərˈsɛpʃən/,n.,,,
+935,misstep,4.5,B2/C1,"3,4",2,2,,/mɪˈstɛp/,n.,,,
+936,mistrust,4.5,B2/C1,"3,4",2,2,,/mɪˈstrəst/,v.,,,
+937,modernist,5,C1,4,2,2,,/ˈmɑdərnɪst/,n.,,,
+938,modernity,5,C1,4,2,2,,/mɑˈdərnəti/,n.,,,
+939,momentous,5,C1,4,2,2,,/moʊˈmɛntəs/,adj.,,,
+940,mortality,4.5,NAWL(B2/C1),"3,4",2,2,,/mɔrˈtæləti/,n.,,,
+941,motorize,4.5,B2/C1,"3,4",2,2,,/ˈmoʊtərˌaɪz/,v.,,,
+942,mutually,5,C1,4,2,2,toeic.js,/ˈmjuː.tʃu.ə.li/,adv.,"상호 간에, 서로",Both companies negotiated in good faith to reach a mutually beneficial distribution partnership agreement yesterday.,양사는 어제 상호 이익이 되는 유통 파트너십 합의에 도달하기 위해 성실하게 협상했다.
+943,mythical,4.5,B2/C1,"3,4",2,2,,/ˈmɪθɪkəl/,adj.,,,
+944,negligible,5,C1,4,2,2,,/ˈnɛglɪʤəbəl/,adj.,,,
+945,noble,4.5,B2/C1,"3,4",2,2,suneung.js,/ˈnoʊ.bəl/,adj.,"고귀한, 숭고한",Dedicating one's career to teaching underserved students in rural communities is widely admired as a noble pursuit.,농촌 지역의 소외된 학생들을 가르치는 데 자신의 경력을 바치는 것은 고귀한 추구로 널리 존경받는다.
+946,notable,5,C1,4,2,2,toeic.js,/ˈnoʊ.t̬ə.bəl/,adj.,"주목할 만한, 유명한",One notable feature of the new electric sedan is its extended driving range on single charges.,새로운 전기 세단의 주목할 만한 특징 중 하나는 한 번 충전으로 주행 가능한 거리가 늘어났다는 점이다.
+947,observance,5,C1,4,2,2,,/əbˈzərvəns/,n.,,,
+948,obstruction,5,C1,4,2,2,,/əbˈstrəkʃən/,n.,,,
+949,omission,4.5,B2/C1,"3,4",2,2,,/oʊˈmɪʃən/,n.,,,
+950,outcompete,5,C1,4,2,2,,,v.,,,
+951,outgrowth,5,C1,4,2,2,,/ˈaʊtˌgroʊθ/,n.,,,
+952,overrun,4.5,B2/C1,"3,4",2,2,,/ˈoʊvərˌrən/,n.,,,
+953,palette,4.5,B2/C1,"3,4",2,2,,/ˈpælət/,n.,,,
+954,parameter,5.5,C1/C2,4,2,2,,/pərˈæmətər/,n.,,,
+955,periodical,4.5,B2/C1,"3,4",2,2,,/ˌpɪriˈɑdɪkəl/,n.,,,
+956,persistently,4.5,B2/C1,"3,4",2,2,verbs.js,/pərˈsɪs.tənt.li/,adv.,"끈질기게, 지속적으로",Engineers worked persistently for months to eliminate subtle thermal throttling in the compact laptop.,엔지니어들은 초슬림 노트북의 미세한 발열 성능 저하 현상을 없애기 위해 수개월 동안 끈질기게 노력했다.
+957,personalization,5,C1,4,2,2,,/ˌpərsənələˈzeɪʃən/,n.,,,
+958,personnel,4.5,B2/C1,"3,4",2,2,toeic.js,/ˌpɝː.sənˈel/,n.,"인사, 직원들",Only authorized laboratory personnel wearing proper identification badges are permitted to enter the research facility.,적절한 신분증을 착용한 허가된 연구실 직원만이 해당 연구 시설에 출입할 수 있다.
+959,pervasive,6,C2,4,2,2,,/pərˈveɪsɪv/,adj.,,,
+960,petition,5,C1,4,2,2,,/pəˈtɪʃən/,n.,,,
+961,photographic,4.5,NAWL(B2/C1),"3,4",2,2,,/ˌfoʊtəˈgræfɪk/,adj.,,,
+962,photosynthesize,5,C1,4,2,2,,,v.,,,
+963,physiology,5,C1,4,2,2,,/ˌfɪziˈɑləʤi/,n.,,,
+964,pictorial,5,C1,4,2,2,,/pɪkˈtɔriəl/,adj.,,,
+965,pitfall,5,C1,4,2,2,,/ˈpɪtˌfɔl/,v.,,,
+966,planetary,4.5,B2/C1,"3,4",2,2,,/ˈplænəˌtɛri/,adj.,,,
+967,polar,4.5,NAWL(B2/C1),"3,4",2,2,,/ˈpoʊlər/,adj.,,,
+968,policymaker,4.5,B2/C1,"3,4",2,2,,/ˈpɑləsiˌmeɪkər/,n.,,,
+969,portable,5,C1,4,2,2,toeic.js,/ˈpɔːr.t̬ə.bəl/,adj.,"휴대용의, 이동할 수 있는",Field technicians carry a portable diagnostic computer when repairing equipment at remote client sites.,현장 기술자들은 원격 고객 현장에서 장비를 수리할 때 휴대용 진단 컴퓨터를 휴대한다.
+970,precedent,5,C1,4,2,2,,/ˈprɛsɪdənt/,n.,,,
+971,preconceive,5,C1,4,2,2,,/ˌprikənˈsiv/,v.,,,
+972,predetermined,4.5,B2/C1,"3,4",2,2,,/ˌpridiˈtərmɪnd/,adj.,,,
+973,prerequisite,5,C1,4,2,2,,/priˈrɛkwəzət/,n.,,,
+974,prescriptive,6,C2,4,2,2,,,adj.,,,
+975,prestigious,4.5,B2/C1,"3,4",2,2,toeic.js,/presˈtɪdʒ.əs/,adj.,"명망 있는, 일류의",Dr. Choi was honored to receive a prestigious international award for her groundbreaking medical research.,최 박사는 획기적인 의학 연구 공로로 명망 있는 국제상을 수상하게 되어 영광스러워했다.
+976,presuppose,6,C2,4,2,2,,/ˌprisəˈpoʊz/,v.,,,
+977,prevention,4.5,B2/C1,"3,4",2,2,,/priˈvɛnʃən/,n.,,,
+978,proactive,4.5,B2/C1,"3,4",2,2,,/ˌproʊˈæktɪv/,adj.,,,
+979,probabilistic,5.5,C1/C2,4,2,2,,,adj.,,,
+980,professionalism,5,C1,4,2,2,,/prəˈfɛʃənəˌlɪzəm/,n.,,,
+981,progression,4.5,NAWL(B2/C1),"3,4",2,2,,/prəˈgrɛʃən/,n.,,,
+982,prosecutor,5,C1,4,2,2,,/ˈprɑsɪˌkjutər/,n.,,,
+983,protocol,5,C1,4,2,2,,/ˈproʊtəˌkɔl/,n.,,,
+984,psychic,4.5,B2/C1,"3,4",2,2,,/ˈsaɪkɪk/,adj.,,,
+985,ranking,5,C1,4,2,2,,/ˈræŋkɪŋ/,v.,,,
+986,rationalize,5,C1,4,2,2,,/ˈræʃənəˌlaɪz/,v.,,,
+987,reactive,4.5,NAWL(B2/C1),"3,4",2,2,,/riˈæktɪv/,n.,,,
+988,realization,4.5,B2/C1,"3,4",2,2,,/ˈriləˈzeɪʃən/,n.,,,
+989,rear,4.5,B2/C1,"3,4",2,2,suneung.js,/rɪr/,adj.,"뒤쪽의, 후방의",Modern vehicles include wide-angle rear cameras to help drivers park safely in tight urban spaces.,현대 차량에는 운전자들이 좁은 도시 공간에 안전하게 주차할 수 있도록 돕는 광각 후방 카메라가 포함되어 있다.
+990,reassurance,5,C1,4,2,2,,/ˌriəˈʃʊrəns/,n.,,,
+991,receptive,5,C1,4,2,2,verbs.js,/rɪˈsep.tɪv/,adj.,"수용적인, 잘 받아들이는",Younger consumers are generally more receptive to digital-only banking services than older demographics.,젊은 소비자들은 일반적으로 기성세대보다 디지털 전용 뱅킹 서비스에 대해 더 수용적이다.
+992,recess,5,C1,4,2,2,,/ˈrisɛs/,n.,,,
+993,reciprocate,5,C1,4,2,2,,/rɪˈsɪprəˌkeɪt/,v.,,,
+994,recollection,4.5,B2/C1,"3,4",2,2,,/ˌrɛkəˈlɛkʃən/,n.,,,
+995,redefine,4.5,B2/C1,"3,4",2,2,,/ridɪˈfaɪn/,v.,,,
+996,redundant,5,B2/C2,4,2,2,,/rɪˈdəndənt/,adj.,,,
+997,reexamine,4.5,B2/C1,"3,4",2,2,,/riɛgˈzæmən/,n.,,,
+998,referential,5.5,C1/C2,4,2,2,,,adj.,,,
+999,reform,4.5,B2/C1,"3,4",2,2,,/rɪˈfɔrm/,n.,,,
+1000,regress,5,C1,4,2,2,,/ˈrigrɛs/,v.,,,
+1001,reliant,4.5,B2/C1,"3,4",2,2,,/rɪˈlaɪənt/,adj.,,,
+1002,reminder,4.5,B2/C1,"3,4",2,2,,/riˈmaɪndər/,n.,,,
+1003,replicate,4.5,NAWL(B2/C1),"3,4",2,2,verbs.js,/ˈrep.lə.keɪt/,v.,"복제하다, 재현하다",Independent laboratories must successfully replicate the original experiment before the scientific community accepts the findings.,과학계가 그 연구 결과를 받아들이려면 독립적인 연구실들이 원래 실험을 성공적으로 재현해야 한다.
+1004,reshape,4.5,B2/C1,"3,4",2,2,,/riˈʃeɪp/,v.,,,
+1005,restrain,4.5,B2/C1,"3,4",2,2,verbs.js,/rɪˈstreɪn/,v.,"억제하다, 제지하다",Independent regulatory committees were established to restrain monopolistic pricing practices across the domestic telecommunications industry.,국내 통신 산업 전반의 독점적 가격 책정 관행을 억제하기 위해 독립 규제 위원회가 설립되었다.
+1006,restructure,4.5,B2/C1,"3,4",2,2,toeic.js,/ˌriːˈstrʌk.tʃɚ/,v.,"재편성하다, 구조 조정하다",Senior management plans to restructure the regional sales divisions to improve communication with enterprise clients.,고위 경영진은 기업 고객과의 의사소통을 개선하기 위해 지역 영업 부서들을 재편성할 계획이다.
+1007,resultant,5,C1,4,2,2,,/riˈzəltənt/,adj.,,,
+1008,retrieve,4.5,B2/C1,"3,4",2,2,toeic.js,/rɪˈtriːv/,v.,"되찾다, 검색하다",Authorized employees can easily retrieve archived client contracts from the encrypted cloud database within seconds.,권한이 있는 직원들은 암호화된 클라우드 데이터베이스에서 보관된 고객 계약서를 몇 초 만에 쉽게 검색할 수 있다.
+1009,revolutionary,4.5,B2/C1,"3,4",2,2,,/ˌrɛvəˈluʃəˌnɛri/,adj.,,,
+1010,rhetorical,6,C2,4,2,2,,/rɪˈtɔrɪkəl/,adj.,,,
+1011,rift,6,C2,4,2,2,,/rɪft/,n.,,,
+1012,rotation,5,C1,4,2,2,,/roʊˈteɪʃən/,n.,,,
+1013,rumination,6,C2,4,2,2,,/ˌrumɪˈneɪʃən/,n.,,,
+1014,salience,5.5,C1/C2,4,2,2,,,n.,,,
+1015,screenplay,5,C1,4,2,2,,/ˈskrinˌpleɪ/,n.,,,
+1016,scroll,6,C2,4,2,2,,/skroʊl/,v.,,,
+1017,seasoned,4.5,B2/C1,"3,4",2,2,,/ˈsizənd/,adj.,,,
+1018,secretive,4.5,B2/C1,"3,4",2,2,,/ˈsikrətɪv/,adj.,,,
+1019,seemingly,5,C1,4,2,2,verbs.js,/ˈsiː.mɪŋ.li/,adv.,"겉보기에는, 외견상",A seemingly minor typographical error in the configuration file caused the entire database to crash.,구성 파일의 겉보기에 사소한 오타 하나가 전체 데이터베이스의 충돌을 일으켰다.
+1020,selfhood,5.5,C1/C2,4,2,2,,,n.,,,
+1021,selflessness,4.5,B2/C1,"3,4",2,2,,/ˈsɛlfləsnɪs/,n.,,,
+1022,sequential,5,C1,4,2,2,,/səkˈwɛnʃəl/,adj.,,,
+1023,shamanistic,6,C2,4,2,2,,,adj.,,,
+1024,sideline,4.5,B2/C1,"3,4",2,2,,/ˈsaɪˌdlaɪn/,n.,,,
+1025,signifi,6,C2,4,2,2,,,adj.,,,
+1026,simulated,4.5,NAWL(B2/C1),"3,4",2,2,,/ˈsɪmjəˌleɪtɪd/,adj.,,,
+1027,situate,5,C1,4,2,2,,/ˈsɪʧuˌeɪt/,v.,,,
+1028,spar,5,C1,4,2,2,,/spɑr/,v.,,,
+1029,spontaneity,6,C2,4,2,2,,/ˌspɑntəˈniəti/,n.,,,
+1030,spontaneous,5,C1,4,2,2,,/spɑnˈteɪniəs/,adj.,,,
+1031,stabilization,4.5,B2/C1,"3,4",2,2,,/ˌsteɪbələˈzeɪʃən/,n.,,,
+1032,stalk,4.5,B2/C1,"3,4",2,2,,/stɔk/,v.,,,
+1033,stationary,4.5,B2/C1,"3,4",2,2,,/ˈsteɪʃəˌnɛri/,adj.,,,
+1034,statistical,5,C1,4,2,2,,/stəˈtɪstɪkəl/,adj.,,,
+1035,stereotypical,4.5,B2/C1,"3,4",2,2,,/ˌstɛrioʊˈtɪpɪkəl/,adj.,,,
+1036,strap,5,C1,4,2,2,,/stræp/,v.,,,
+1037,striking,4.5,B2/C1,"3,4",2,2,verbs.js,/ˈstraɪ.kɪŋ/,adj.,"두드러진, 인상적인",There is a striking contrast between urban and rural adoption rates of electric passenger vehicles.,전기 승용차의 도시와 농촌 간 보급률 사이에는 두드러진 대조가 나타난다.
+1038,strikingly,4.5,B2/C1,"3,4",2,2,,/ˈstraɪkɪŋli/,adv.,,,
+1039,subset,4.5,NAWL(B2/C1),"3,4",2,2,,/ˈsəbˌsɛt/,n.,,,
+1040,substantiate,6,C2,4,2,2,verbs.js,/səbˈstæn.ʃi.eɪt/,v.,"입증하다, 실증하다",Researchers must provide raw experimental data to substantiate their claims before publication.,연구자들은 논문 게재 전에 자신들의 주장을 입증할 수 있는 원시 실험 데이터를 제출해야 한다.
+1041,substantive,5,C1,4,2,2,verbs.js,/ˈsʌb.stən.tɪv/,adj.,"실질적인, 중요한",The two delegations made substantive progress toward finalizing the bilateral clean energy agreement.,양국 대표단은 양자 간 청정에너지 협정을 마무리 짓는 데 있어 실질적인 진전을 이루었다.
+1042,subtly,5,C1,4,2,2,,/ˈsətəli/,adv.,,,
+1043,suburban,5,C1,4,2,2,,/səˈbərbən/,adj.,,,
+1044,suggestive,4.5,B2/C1,"3,4",2,2,,/səˈʤɛstɪv/,n.,,,
+1045,summarily,6,C2,4,2,2,,/səˈmɛrɪli/,adv.,,,
+1046,supervision,4.5,B2/C1,"3,4",2,2,,/ˌsupərˈvɪʒən/,n.,,,
+1047,surgical,5,C1,4,2,2,,/ˈsərʤɪkəl/,adj.,,,
+1048,surpass,4.5,B2/C1,"3,4",2,2,toeic.js,/sɚˈpæs/,v.,"능가하다, 초과하다",Fourth-quarter electric vehicle deliveries are projected to surpass initial annual production estimates by fifteen thousand units.,4분기 전기차 인도량은 초기 연간 생산 추정치를 1만 5천 대 초과할 것으로 전망된다.
+1049,surveillance,4.5,B2/C1,"3,4",2,2,,/sərˈveɪləns/,n.,,,
+1050,suspicious,4.5,B2/C1,"3,4",2,2,,/səˈspɪʃəs/,adj.,,,
+1051,sustained,4.5,B2/C1,"3,4",2,2,,/səˈsteɪnd/,adj.,,,
+1052,swing,4.5,B2/C1,"3,4",2,2,suneung.js,/swɪŋ/,v.,"흔들리다, 휘두르다",Strong coastal winds made the heavy wooden porch lantern swing back and forth throughout the stormy night.,강한 해안 바람으로 인해 무거운 나무 현관 등이 폭풍우 치는 밤 내내 앞뒤로 흔들렸다.
+1053,synonymous,5,C1,4,2,2,,/səˈnɑnəməs/,adj.,,,
+1054,systematize,5,C1,4,2,2,,,v.,,,
+1055,systemic,5,C1,4,2,2,,/sɪˈstɛmɪk/,adj.,,,
+1056,taboo,4.5,B2/C1,"3,4",2,2,,/tæˈbu/,n.,,,
+1057,terrestrial,5,C1,4,2,2,,/tərˈɛstriəl/,adj.,,,
+1058,territorial,4.5,B2/C1,"3,4",2,2,,/ˌtɛrɪˈtɔriəl/,adj.,,,
+1059,texture,5,C1,4,2,2,,/ˈtɛksʧər/,n.,,,
+1060,theatrical,5,C1,4,2,2,toeic.js,/θiˈæt.rɪ.kəl/,adj.,"연극의, 극장의",The historic downtown playhouse will host twelve acclaimed international theatrical productions during this autumn's arts festival.,그 유서 깊은 시내 극장은 올가을 예술제 기간 동안 호평받는 12편의 국제 연극 작품을 무대에 올릴 예정이다.
+1061,theoretically,5,C1,4,2,2,verbs.js,/ˌθiː.əˈret.ɪ.kəl.i/,adv.,"이론상으로는, 이론적으로","While theoretically possible, extracting trace minerals from seawater remains far too expensive for commercial use.",이론상으로는 가능하지만 해수에서 미량 광물을 추출하는 것은 상업적으로 이용하기에는 여전히 너무 비싸다.
+1062,therapeutic,5,C1,4,2,2,verbs.js,/ˌθer.əˈpjuː.tɪk/,adj.,"치료상의, 심신을 치유하는",Spending time in quiet natural surroundings has proven therapeutic benefits for reducing workplace stress.,조용한 자연환경에서 시간을 보내는 것은 직장 내 스트레스를 줄이는 데 입증된 치유 효과가 있다.
+1063,thereafter,4.5,B2/C1,"3,4",2,2,,/ðɛˈræftər/,adv.,,,
+1064,tolerance,5,C1,4,2,2,,/ˈtɑlərəns/,n.,,,
+1065,tonal,5,C1,4,2,2,,/ˈtoʊnəl/,adj.,,,
+1066,toolmaking,5,C1,4,2,2,,,adj.,,,
+1067,topography,6,C2,4,2,2,,/təˈpɑgrəfi/,n.,,,
+1068,totality,5,C1,4,2,2,,/toʊˈtæləti/,n.,,,
+1069,toxin,4.5,B2/C1,"3,4",2,2,,/ˈtɑksən/,n.,,,
+1070,transmission,4.5,B2/C1,"3,4",2,2,,/trænzˈmɪʃən/,n.,,,
+1071,transparent,4.5,B2/C1,"3,4",2,2,,/trænˈspɛrənt/,adj.,,,
+1072,trauma,5,C1,4,2,2,,/ˈtrɔmə/,n.,,,
+1073,turnover,5,C1,4,2,2,,/ˈtərˌnoʊvər/,n.,,,
+1074,unconventional,5,C1,4,2,2,,/ˌənkənˈvɛnʃənəl/,adj.,,,
+1075,uncritically,4.5,B2/C1,"3,4",2,2,,/ənˈkrɪtɪkəli/,adv.,,,
+1076,undeniable,4.5,B2/C1,"3,4",2,2,verbs.js,/ˌʌn.dɪˈnaɪ.ə.bəl/,adj.,"부인할 수 없는, 명백한","Despite initial skepticism, the economic benefits of high-speed fiber internet are now undeniable.",초기의 회의론에도 불구하고 초고속 광섬유 인터넷의 경제적 이점은 이제 부인할 수 없다.
+1077,underlying,5,C1,4,2,2,verbs.js,/ˌʌn.dərˈlaɪ.ɪŋ/,adj.,"근본적인, 기저에 있는",Effective treatment requires addressing the underlying causes of inflammation rather than just symptoms.,효과적인 치료를 위해서는 단순한 증상이 아니라 염증의 근본적인 원인을 해결해야 한다.
+1078,universality,5,C1,4,2,2,,/ˌjunəvərˈsæləti/,n.,,,
+1079,unmove,5,C1,4,2,2,,,v.,,,
+1080,unreality,4.5,B2/C1,"3,4",2,2,,/ˌənriˈæləti/,n.,,,
+1081,unspoken,4.5,B2/C1,"3,4",2,2,,/ənˈspoʊkən/,adj.,,,
+1082,unsystematic,4.5,B2/C1,"3,4",2,2,,,adj.,,,
+1083,urbanization,4.5,B2/C1,"3,4",2,2,,/ˌərbənɪˈzeɪʃən/,n.,,,
+1084,utilization,6,C2,4,2,2,,/ˌjutələˈzeɪʃən/,n.,,,
+1085,validation,4.5,B2/C1,"3,4",2,2,,/ˌvæləˈdeɪʃən/,n.,,,
+1086,variant,4.5,NAWL(B2/C1),"3,4",2,2,,/ˈvɛriənt/,n.,,,
+1087,vend,4.5,B2/C1,"3,4",2,2,,/ˈvɛndɪŋ/,v.,,,
+1088,violation,5,C1,4,2,2,,/vaɪəˈleɪʃən/,n.,,,
+1089,vocalization,5,C1,4,2,2,,,n.,,,
+1090,wax,4.5,B1/C2,"3,4",2,2,,/wæks/,n.,,,
+1091,weave,4.5,B2/C1,"3,4",2,2,,/wiv/,v.,,,
+1092,weaving,4.5,B2/C1,"3,4",2,2,,/ˈwivɪŋ/,n.,,,
+1093,whatsoever,5,C1,4,2,2,,/ˌwətsoʊˈɛvər/,adv.,,,
+1094,wholeheartedly,4.5,B2/C1,"3,4",2,2,,/ˈhoʊlhɑrtɪdli/,adv.,,,
+1095,wholly,5.5,C1/C2,4,2,2,,/ˈhoʊli/,adv.,,,
+1096,width,4.5,B2/C1,"3,4",2,2,,/wɪdθ/,n.,,,
+1097,withhold,5,C1,4,2,2,verbs.js,/wɪðˈhoʊld/,v.,"보류하다, 주지 않다",The client decided to withhold final payment until all software bugs were completely resolved.,고객사는 모든 소프트웨어 버그가 완전히 해결될 때까지 잔금 지급을 보류하기로 결정했다.
+1098,withstand,4.5,B2/C1,"3,4",2,2,verbs.js,/wɪðˈstænd/,v.,"견뎌내다, 버티다",Modern skyscrapers in coastal regions are built to withstand extreme wind speeds during typhoons.,해안 지역의 현대식 고층 빌딩들은 태풍 시 극한의 풍속을 견뎌낼 수 있도록 지어진다.
+1099,worship,4.5,B2/C1,"3,4",2,2,suneung.js,/ˈwɝː.ʃɪp/,v.,"숭배하다, 예배하다",Ancient agricultural societies often gathered at stone temples to worship deities associated with rain and harvest.,고대 농경 사회에서는 비와 수확과 관련된 신들을 숭배하기 위해 종종 석조 신전에 모였다.
+1100,zoologist,6,C2,4,2,2,,/zoʊˈɑləʤəst/,n.,,,

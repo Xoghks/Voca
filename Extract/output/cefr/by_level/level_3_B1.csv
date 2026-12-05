@@ -1,0 +1,1796 @@
+﻿Rank,Word,LevelScore,CEFR_Levels,MatchType,Tier,Count,DocFreq,UnglossedDocs,GlossedDocs,POS,Forms
+1,well,3,"A1, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),329,42,42,0,ADV,"best, better, well"
+2,say,3.33,"A1, B2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),256,42,42,0,VERB,"said, say, saying, says"
+3,individual,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),184,39,39,0,NOUN,"individual, individuals"
+4,process,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),157,38,38,0,NOUN,"process, processed, processes, processing"
+5,environment,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),133,39,39,0,NOUN,"environment, environments"
+6,percentage,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),128,26,26,0,NOUN,"percentage, percentages"
+7,value,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),116,36,36,0,NOUN,"value, valued, values, valuing"
+8,medium,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),112,30,30,0,NOUN,"media, medium, mediums"
+9,require,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),111,38,38,0,VERB,"require, required, requires, requiring"
+10,man,3,"A1, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),109,42,42,0,NOUN,"man, men"
+11,sense,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),108,38,38,0,NOUN,"sense, sensing"
+12,object,2.67,"A1, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),106,30,30,0,NOUN,"object, objected, objects"
+13,particular,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),103,35,35,0,ADJ,"particular, particulars"
+14,research,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),102,36,36,0,NOUN,"research, researched, researching"
+15,leave,2.67,"A1, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),101,36,35,1,VERB,"leave, leaves, leaving, left"
+16,produce,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),96,33,33,0,VERB,"produce, produced, produces, producing"
+17,water,2.67,"A1, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),94,30,30,0,NOUN,"water, waters"
+18,nature,3.5,"A2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),91,31,31,0,NOUN,nature
+19,term,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),90,36,36,0,NOUN,"term, terms"
+20,material,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),89,29,29,0,NOUN,"material, materials"
+21,class,3,"A1, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),88,29,29,0,NOUN,"class, classed, classes"
+22,thus,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),85,36,36,0,ADV,thus
+23,influence,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),84,34,34,0,NOUN,"influence, influenced, influences, influencing"
+24,sound,3,"A1, A2, B2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),84,32,32,0,NOUN,"sound, sounded, sounding, sounds"
+25,participant,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),83,32,32,0,NOUN,"participant, participants"
+26,cultural,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),81,32,31,1,ADJ,cultural
+27,emotion,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),79,28,28,0,NOUN,"emotion, emotions"
+28,economic,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),78,26,26,0,ADJ,"economic, economics"
+29,development,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),77,35,35,0,NOUN,"development, developments"
+30,resource,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),77,28,28,0,NOUN,"resource, resources"
+31,cause,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),76,34,34,0,VERB,"cause, caused, causes, causing"
+32,community,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),76,32,32,0,NOUN,"communities, community"
+33,benefit,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),75,32,32,0,NOUN,"benefit, benefited, benefits"
+34,shape,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),75,32,32,0,NOUN,"shape, shaped, shapes, shaping"
+35,low,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),73,34,34,0,ADJ,"low, lower, lowest"
+36,limit,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),73,33,33,0,VERB,"limit, limited, limiting, limits"
+37,reality,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),73,30,29,1,NOUN,"realities, reality"
+38,reach,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),72,34,34,0,VERB,"reach, reached, reaches, reaching"
+39,risk,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),72,30,30,0,NOUN,"risk, risking, risks"
+40,challenge,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),71,30,30,0,NOUN,"challenge, challenged, challenges, challenging"
+41,drive,2.67,"A1, A2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),71,28,28,0,VERB,"drive, driven, drives, driving, drove"
+42,power,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),68,33,33,0,NOUN,"power, powered, powers"
+43,tend,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),67,35,35,0,VERB,"tend, tended, tending, tends"
+44,approach,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),66,30,30,0,NOUN,"approach, approached, approaches, approaching"
+45,visual,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),66,24,24,0,ADJ,"visual, visuals"
+46,condition,3.5,"A2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),65,32,32,0,NOUN,"condition, conditioned, conditions"
+47,theory,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),65,29,29,0,NOUN,"theories, theory"
+48,state,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),64,31,30,1,NOUN,"state, stated, states, stating"
+49,level,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),62,29,29,0,NOUN,"level, levels"
+50,energy,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),62,27,27,0,NOUN,"energies, energy"
+51,least,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),60,34,34,0,ADJ,least
+52,amount,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),60,23,23,0,NOUN,"amount, amounted, amounts"
+53,understanding,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),59,34,34,0,NOUN,"understanding, understandings"
+54,gain,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),59,29,29,0,VERB,"gain, gained, gaining, gains"
+55,emotional,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),58,26,26,0,ADJ,emotional
+56,once,2.67,"A1, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),57,30,30,0,ADV,once
+57,win,2.67,"A1, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),57,28,28,0,VERB,"win, winning, wins, won"
+58,datum,3,"A2, B2",secondary(fix:data),Lv3 B1 (2.5초과~3.5 · 수능 기본),56,27,27,0,NOUN,data
+59,belief,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),56,26,26,0,NOUN,"belief, beliefs"
+60,user,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),56,22,22,0,NOUN,"user, users"
+61,various,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),55,31,31,0,ADJ,various
+62,desire,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),55,27,27,0,NOUN,"desire, desired, desires, desiring"
+63,issue,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),55,26,26,0,NOUN,"issue, issues, issuing"
+64,consumer,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),55,19,19,0,NOUN,"consumer, consumers"
+65,potential,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),54,27,27,0,ADJ,"potential, potentials"
+66,structure,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),54,24,24,0,NOUN,"structure, structured, structures, structuring"
+67,particularly,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),53,29,29,0,ADV,particularly
+68,rule,2.67,"A1, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),53,24,24,0,NOUN,"rule, ruled, rules"
+69,engage,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),52,26,26,0,VERB,"engage, engaged, engaging"
+70,growth,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),52,22,22,0,NOUN,growth
+71,position,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),51,28,28,0,NOUN,"position, positioned, positions"
+72,occur,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),50,28,28,0,VERB,"occur, occurred, occurring, occurs"
+73,function,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),50,27,27,0,NOUN,"function, functioned, functioning, functions"
+74,interaction,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),50,27,27,0,NOUN,"interaction, interactions"
+75,factor,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),50,25,25,0,NOUN,"factor, factors"
+76,seek,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),49,30,30,0,VERB,"seek, seeking, seeks, sought"
+77,expert,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),49,21,21,0,NOUN,"expert, experts"
+78,feature,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),48,30,30,0,NOUN,"feature, featured, features, featuring"
+79,lack,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),48,24,24,0,NOUN,"lack, lacked, lacking, lacks"
+80,musical,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),48,22,22,0,ADJ,musical
+81,graph,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),47,36,36,0,NOUN,"graph, graphs"
+82,concern,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),47,29,29,0,NOUN,"concern, concerned, concerning, concerns"
+83,maintain,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),47,29,29,0,VERB,"maintain, maintained, maintaining, maintains"
+84,complex,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),47,27,27,0,ADJ,"complex, complexes"
+85,principle,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),47,25,25,0,NOUN,"principle, principles"
+86,conflict,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),47,23,23,0,NOUN,"conflict, conflicting, conflicts"
+87,measure,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),47,20,20,0,VERB,"measure, measured, measures, measuring"
+88,organism,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),47,13,13,0,NOUN,"organism, organisms"
+89,attempt,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),46,27,27,0,VERB,"attempt, attempted, attempting, attempts"
+90,waste,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),46,18,18,0,NOUN,"waste, wasted, wasting"
+91,rely,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),45,29,29,0,VERB,"relied, relies, rely, relying"
+92,aspect,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),45,26,26,0,NOUN,"aspect, aspects"
+93,generate,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),45,24,24,0,VERB,"generate, generated, generates, generating"
+94,observe,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),45,24,24,0,VERB,"observe, observed, observes, observing"
+95,learning,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),45,23,23,0,NOUN,learning
+96,original,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),45,23,23,0,ADJ,original
+97,define,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),44,29,29,0,VERB,"define, defined, defines, defining"
+98,regard,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),44,29,29,0,VERB,"regard, regarded, regarding, regards"
+99,experiment,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),44,24,24,0,NOUN,"experiment, experimented, experimenting, experiments"
+100,figure,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),44,24,24,0,NOUN,"figure, figured, figures"
+101,positive,2.67,"A1, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),44,24,24,0,ADJ,positive
+102,application,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),44,22,22,0,NOUN,"application, applications"
+103,capacity,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),44,20,20,0,NOUN,"capacities, capacity"
+104,force,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),43,28,28,0,NOUN,"force, forced, forces, forcing"
+105,concept,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),43,26,26,0,NOUN,"concept, concepts"
+106,demand,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),43,25,25,0,NOUN,"demand, demanded, demanding, demands"
+107,minute,3,"A1, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),43,23,23,0,NOUN,"minute, minutes"
+108,category,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),43,21,21,0,NOUN,"categories, category"
+109,top,2.75,"A1, A2, B1, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),43,19,19,0,NOUN,"top, topping"
+110,reward,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),43,17,17,0,NOUN,"reward, rewarded, rewards"
+111,historical,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),43,15,15,0,ADJ,historical
+112,identify,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),42,24,24,0,VERB,"identified, identifies, identify, identifying"
+113,assume,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),42,22,22,0,VERB,"assume, assumed, assumes, assuming"
+114,enable,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),41,28,28,0,VERB,"enable, enabled, enables, enabling"
+115,participate,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),41,24,24,0,VERB,"participate, participated, participating"
+116,unique,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),41,22,22,0,ADJ,unique
+117,environmental,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),41,21,21,0,ADJ,environmental
+118,fix,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),41,19,19,0,VERB,"fix, fixed, fixes, fixing"
+119,access,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),40,26,26,0,NOUN,"access, accessed, accessing"
+120,professional,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),40,23,23,0,ADJ,"professional, professionals"
+121,expand,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),40,21,21,0,VERB,"expand, expanded, expanding, expands"
+122,associate,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),39,24,24,0,VERB,"associate, associated"
+123,fear,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),39,19,19,0,NOUN,"fear, feared, fearing, fears"
+124,identity,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),39,19,19,0,NOUN,"identities, identity"
+125,display,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),38,23,23,0,NOUN,"display, displayed, displaying, displays"
+126,employee,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),38,14,14,0,NOUN,"employee, employees"
+127,account,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),37,26,26,0,NOUN,"account, accounted, accounting, accounts"
+128,establish,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),37,23,23,0,VERB,"establish, established, establishes, establishing"
+129,location,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),37,22,22,0,NOUN,"location, locations"
+130,loss,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),37,19,19,0,NOUN,"loss, losses"
+131,shift,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),36,27,27,0,NOUN,"shift, shifted, shifting, shifts"
+132,effective,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),36,23,23,0,ADJ,effective
+133,rate,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),36,21,21,0,NOUN,"rate, rates"
+134,typically,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),36,21,21,0,ADV,typically
+135,economy,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),36,19,19,0,NOUN,"economies, economy"
+136,global,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),35,24,24,0,ADJ,global
+137,ensure,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),35,22,22,0,VERB,"ensure, ensured, ensures, ensuring"
+138,characteristic,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),35,20,20,0,NOUN,"characteristic, characteristics"
+139,select,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),35,19,19,0,VERB,"select, selected, selecting, selects"
+140,speed,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),35,19,19,0,NOUN,"speed, speeding, speeds"
+141,ecosystem,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),35,16,16,0,NOUN,"ecosystem, ecosystems"
+142,designer,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),35,15,15,0,NOUN,"designer, designers"
+143,struggle,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),34,23,23,0,VERB,"struggle, struggled, struggles, struggling"
+144,forward,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),34,20,20,0,ADV,forward
+145,treat,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),34,19,19,0,VERB,"treat, treated, treating, treats"
+146,stress,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),34,13,13,0,NOUN,"stress, stressed, stresses, stressing"
+147,instance,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),33,23,23,0,NOUN,"instance, instances"
+148,current,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),33,20,20,0,ADJ,"current, currents"
+149,observation,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),33,15,15,0,NOUN,"observation, observations"
+150,shadow,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),33,10,10,0,NOUN,"shadow, shadows"
+151,schedule,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),32,24,24,0,NOUN,"schedule, scheduled, schedules"
+152,promote,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),32,22,22,0,VERB,"promote, promoted, promotes, promoting"
+153,separate,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),32,22,22,0,VERB,"separate, separated, separates, separating"
+154,emerge,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),32,21,21,0,VERB,"emerge, emerged, emerges, emerging"
+155,generally,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),32,21,21,0,ADV,generally
+156,survival,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),32,21,21,0,NOUN,survival
+157,creativity,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),32,20,20,0,NOUN,creativity
+158,acquire,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),32,19,19,0,VERB,"acquire, acquired, acquires, acquiring"
+159,significant,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),32,19,19,0,ADJ,significant
+160,damage,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),32,18,18,0,NOUN,"damage, damaged, damages, damaging"
+161,moral,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),32,18,18,0,ADJ,"moral, morals"
+162,relate,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),31,23,23,0,VERB,"relate, related, relates, relating"
+163,attract,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),31,21,21,0,VERB,"attract, attracted, attracting, attracts"
+164,basis,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),31,20,20,0,NOUN,"bases, basis"
+165,determine,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),31,20,20,0,VERB,"determine, determined, determines, determining"
+166,date,2.67,"A1, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),31,19,19,0,NOUN,"date, dated, dates, dating"
+167,novel,3.5,"A2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),31,19,19,0,NOUN,"novel, novels"
+168,major,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),31,18,18,0,ADJ,"major, majoring, majors"
+169,client,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),31,15,15,0,NOUN,"client, clients"
+170,voice,3.5,"A2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),31,15,15,0,NOUN,"voice, voices"
+171,balance,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),30,23,23,0,NOUN,"balance, balanced, balancing"
+172,conduct,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),30,21,21,0,VERB,"conduct, conducted, conducting"
+173,essential,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),30,21,21,0,ADJ,essential
+174,operate,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),30,21,21,0,VERB,"operate, operated, operates, operating"
+175,preference,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),30,21,21,0,NOUN,"preference, preferences"
+176,reveal,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),30,21,21,0,VERB,"reveal, revealed, revealing, reveals"
+177,employ,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),30,20,20,0,VERB,"employ, employed, employing"
+178,encounter,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),30,20,20,0,VERB,"encounter, encountered, encountering, encounters"
+179,notion,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),30,20,20,0,NOUN,"notion, notions"
+180,inspire,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),30,19,19,0,VERB,"inspire, inspired, inspires, inspiring"
+181,philosophy,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),30,14,14,0,NOUN,philosophy
+182,deep,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),29,24,24,0,ADJ,"deep, deeper"
+183,adapt,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),29,22,22,0,VERB,"adapt, adapted, adapting, adapts"
+184,frequently,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),29,21,21,0,ADV,frequently
+185,policy,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),29,21,21,0,NOUN,"policies, policy"
+186,spot,2.67,"A1, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),29,20,19,1,NOUN,"spot, spots, spotted, spotting"
+187,examine,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),29,19,19,0,VERB,"examine, examined, examines, examining"
+188,standard,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),29,19,19,0,NOUN,"standard, standards"
+189,critical,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),29,18,18,0,ADJ,critical
+190,house,3.33,"A1, B2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),29,18,18,0,NOUN,"house, houses"
+191,motivation,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),29,11,11,0,NOUN,"motivation, motivations"
+192,connection,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),28,21,21,0,NOUN,"connection, connections"
+193,ignore,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),28,21,21,0,VERB,"ignore, ignored, ignoring"
+194,combine,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),28,19,19,0,VERB,"combine, combined, combines, combining"
+195,element,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),28,19,18,1,NOUN,"element, elements"
+196,insight,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),28,19,19,0,NOUN,"insight, insights"
+197,root,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),28,17,17,0,NOUN,"root, rooted, roots"
+198,overcome,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),28,16,16,0,VERB,"overcame, overcome, overcoming"
+199,prove,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),28,16,16,0,VERB,"prove, proved, proven, proves, proving"
+200,volume,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),28,14,14,0,NOUN,"volume, volumes"
+201,range,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),27,20,20,0,NOUN,"range, ranges, ranging"
+202,advance,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),27,19,19,0,NOUN,"advance, advanced, advances, advancing"
+203,contribute,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),27,19,19,0,VERB,"contribute, contributed, contributes, contributing"
+204,necessarily,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),27,19,19,0,ADV,necessarily
+205,deliver,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),27,18,18,0,VERB,"deliver, delivered, delivering, delivers"
+206,literature,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),27,18,18,0,NOUN,literature
+207,status,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),27,18,16,2,NOUN,status
+208,stick,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),27,18,18,0,VERB,"stick, sticking, sticks, stuck"
+209,decrease,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),27,17,17,0,VERB,"decrease, decreased, decreases, decreasing"
+210,highly,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),27,17,17,0,ADV,highly
+211,rich,3,"A1, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),27,16,16,0,ADJ,"rich, richer, richest"
+212,cell,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),27,10,10,0,NOUN,"cell, cells"
+213,respect,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),26,22,22,0,NOUN,"respect, respected, respects"
+214,additional,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),26,20,20,0,ADJ,additional
+215,eventually,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),26,20,20,0,ADV,eventually
+216,truly,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),26,18,18,0,ADV,truly
+217,management,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),26,17,17,0,NOUN,management
+218,preserve,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),26,17,17,0,VERB,"preserve, preserved, preserving"
+219,scale,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),26,17,17,0,NOUN,"scale, scales"
+220,trust,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),26,17,17,0,NOUN,"trust, trusted, trusting, trusts"
+221,limited,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),26,16,16,0,ADJ,limited
+222,worth,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),26,16,16,0,ADJ,worth
+223,label,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),26,14,14,0,NOUN,"label, labeled, labels"
+224,selection,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),26,14,14,0,NOUN,selection
+225,responsibility,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),26,13,13,0,NOUN,"responsibilities, responsibility"
+226,percent,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),26,11,11,0,NOUN,percent
+227,poetry,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),26,8,8,0,NOUN,poetry
+228,robot,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),26,4,4,0,NOUN,"robot, robots"
+229,address,2.67,"A1, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),25,19,19,0,VERB,"address, addressed, addresses, addressing"
+230,deeply,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),25,19,19,0,ADV,"deeper, deeply"
+231,relative,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),25,19,19,0,ADJ,"relative, relatives"
+232,demonstrate,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),25,18,18,0,VERB,"demonstrate, demonstrated, demonstrates, demonstrating"
+233,threat,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),25,18,18,0,NOUN,"threat, threats"
+234,consume,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),25,16,16,0,VERB,"consume, consumed, consuming"
+235,ground,2.67,"A1, A2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),25,16,16,0,NOUN,"ground, grounded, grounds"
+236,mental,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),25,16,16,0,ADJ,mental
+237,practical,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),25,16,16,0,ADJ,practical
+238,safety,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),25,16,16,0,NOUN,safety
+239,technique,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),25,16,16,0,NOUN,"technique, techniques"
+240,trade,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),25,16,16,0,NOUN,"trade, trades, trading"
+241,mass,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),25,15,14,1,NOUN,"mass, masses"
+242,objective,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),25,15,15,0,ADJ,"objective, objectives"
+243,phenomenon,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),25,15,15,0,NOUN,"phenomena, phenomenon"
+244,clothing,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),25,14,14,0,NOUN,clothing
+245,contest,3.33,"A1, B2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),25,12,12,0,NOUN,"contest, contests"
+246,property,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),25,9,9,0,NOUN,"properties, property"
+247,significance,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),24,20,20,0,NOUN,significance
+248,artistic,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),24,18,18,0,ADJ,artistic
+249,fee,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),24,17,17,0,NOUN,"fee, fees"
+250,theme,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),24,17,17,0,NOUN,"theme, themed, themes"
+251,previous,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),24,16,16,0,ADJ,previous
+252,relatively,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),24,16,16,0,ADV,relatively
+253,tendency,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),24,16,16,0,NOUN,"tendencies, tendency"
+254,awareness,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),24,15,15,0,NOUN,awareness
+255,progress,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),24,14,14,0,NOUN,"progress, progressed"
+256,patient,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),24,13,13,0,NOUN,"patient, patients"
+257,financial,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),24,12,12,0,ADJ,financial
+258,transportation,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),24,12,12,0,NOUN,transportation
+259,frequency,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),24,10,10,0,NOUN,"frequencies, frequency"
+260,gene,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),24,7,7,0,NOUN,"gene, genes"
+261,extent,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),23,18,18,0,NOUN,extent
+262,restrict,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),23,17,17,0,VERB,"restrict, restricted, restricting, restricts"
+263,similarly,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),23,17,17,0,ADV,similarly
+264,ancestor,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),23,16,16,0,NOUN,"ancestor, ancestors"
+265,conscious,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),23,16,16,0,ADJ,conscious
+266,relation,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),23,16,16,0,NOUN,"relation, relations"
+267,diverse,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),23,15,15,0,ADJ,diverse
+268,effectively,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),23,15,15,0,ADV,effectively
+269,failure,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),23,14,14,0,NOUN,"failure, failures"
+270,resident,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),23,13,13,0,NOUN,"resident, residents"
+271,confidence,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),23,12,12,0,NOUN,confidence
+272,citizen,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),23,10,10,0,NOUN,"citizen, citizens"
+273,existence,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),22,18,18,0,NOUN,existence
+274,immediate,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),22,18,18,0,ADJ,immediate
+275,limitation,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),22,18,18,0,NOUN,"limitation, limitations"
+276,construct,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),22,17,17,0,VERB,"construct, constructed, constructing, constructs"
+277,decade,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),22,17,17,0,NOUN,"decade, decades"
+278,flow,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),22,17,17,0,VERB,"flow, flowed, flowing, flows"
+279,profit,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),22,17,17,0,NOUN,"profit, profiting, profits"
+280,registration,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),22,16,16,0,NOUN,registration
+281,supply,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),22,16,16,0,NOUN,"supplies, supply, supplying"
+282,spread,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),22,15,15,0,VERB,"spread, spreading, spreads"
+283,fit,3.5,"A2, B1, B2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),22,14,14,0,VERB,"fit, fits, fittest"
+284,perfect,2.67,"A1, A2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),22,14,14,0,ADJ,perfect
+285,aim,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),22,13,13,0,VERB,"aim, aimed, aiming, aims"
+286,industrial,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),22,13,13,0,ADJ,industrial
+287,listener,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),22,13,13,0,NOUN,"listener, listeners"
+288,charge,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),22,11,11,0,VERB,"charge, charged, charges, charging"
+289,print,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),22,11,11,0,NOUN,"print, printed, printing, prints"
+290,hunt,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),22,10,10,0,VERB,"hunt, hunting, hunts"
+291,transport,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),22,8,8,0,NOUN,"transport, transported, transporting, transports"
+292,burn,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),22,6,6,0,VERB,"burn, burned, burning, burns, burnt"
+293,absolutely,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),21,20,20,0,ADV,absolutely
+294,aware,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),21,19,19,0,ADJ,aware
+295,calm,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),21,19,19,0,ADJ,"calm, calmed"
+296,distinguish,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),21,17,17,0,VERB,"distinguish, distinguished, distinguishes, distinguishing"
+297,imagination,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),21,16,16,0,NOUN,"imagination, imaginations"
+298,largely,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),21,16,16,0,ADV,largely
+299,vary,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),21,16,16,0,VERB,"varied, varies, vary, varying"
+300,arm,3,"A1, B1, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),21,15,15,0,NOUN,"arm, armed, arms"
+301,expose,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),21,15,15,0,VERB,"expose, exposed"
+302,freedom,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),21,15,15,0,NOUN,freedom
+303,presentation,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),21,14,14,0,NOUN,presentation
+304,psychologist,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),21,14,14,0,NOUN,"psychologist, psychologists"
+305,target,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),21,14,14,0,NOUN,"target, targeted, targeting, targets"
+306,technological,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),21,13,13,0,ADJ,technological
+307,cancel,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),20,18,18,0,VERB,"cancel, canceled, cancelled"
+308,register,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),20,16,16,0,VERB,"register, registered, registering, registers"
+309,surround,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),20,16,16,0,VERB,"surround, surrounded, surrounding, surrounds"
+310,unable,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),20,16,16,0,ADJ,unable
+311,appropriate,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),20,15,15,0,ADJ,appropriate
+312,broad,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),20,15,15,0,ADJ,"broad, broader"
+313,fine,3.25,"A1, B1, B2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),20,15,15,0,ADJ,"fine, finer, finest"
+314,obstacle,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),20,15,15,0,NOUN,"obstacle, obstacles"
+315,rarely,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),20,15,15,0,ADV,rarely
+316,blind,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),20,14,14,0,ADJ,"blind, blinded, blinds"
+317,competitive,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),20,14,14,0,ADJ,competitive
+318,consideration,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),20,14,14,0,NOUN,"consideration, considerations"
+319,definition,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),20,14,14,0,NOUN,"definition, definitions"
+320,emphasis,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),20,14,14,0,NOUN,"emphases, emphasis"
+321,increasingly,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),20,14,14,0,ADV,increasingly
+322,presence,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),20,14,14,0,NOUN,presence
+323,directly,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),20,13,13,0,ADV,directly
+324,fully,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),20,12,12,0,ADV,fully
+325,legal,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),20,10,10,0,ADJ,legal
+326,volunteer,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),20,9,9,0,VERB,"volunteer, volunteered, volunteering, volunteers"
+327,privacy,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),20,7,7,0,NOUN,privacy
+328,ad,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),20,6,6,0,NOUN,"ad, ads"
+329,tax,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),20,5,5,0,NOUN,"tax, taxing"
+330,satisfied,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),19,17,17,0,ADJ,satisfied
+331,adopt,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),19,16,16,0,VERB,"adopt, adopted, adopting"
+332,accurate,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),19,15,15,0,ADJ,accurate
+333,differ,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),19,15,15,0,VERB,"differ, differing, differs"
+334,disappoint,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),19,15,15,0,VERB,"disappoint, disappointed, disappointing"
+335,era,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),19,15,15,0,NOUN,"era, eras"
+336,sort,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),19,15,15,0,NOUN,"sort, sorting, sorts"
+337,analysis,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),19,14,14,0,NOUN,"analyses, analysis"
+338,delay,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),19,14,14,0,VERB,"delay, delayed, delaying, delays"
+339,document,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),19,14,14,0,VERB,"document, documented, documenting, documents"
+340,literary,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),19,14,14,0,ADJ,literary
+341,decline,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),19,13,13,0,NOUN,"decline, declined, declines"
+342,fire,2.67,"A1, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),19,13,13,0,NOUN,"fire, fired, fires"
+343,marketing,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),19,13,13,0,NOUN,marketing
+344,reaction,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),19,13,13,0,NOUN,"reaction, reactions"
+345,sufficient,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),19,13,13,0,ADJ,sufficient
+346,anxiety,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),19,12,12,0,NOUN,anxiety
+347,equal,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),19,12,12,0,ADJ,"equal, equals"
+348,invest,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),19,11,11,0,VERB,"invest, invested, investing, invests"
+349,silence,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),19,11,11,0,NOUN,"silence, silences, silencing"
+350,delivery,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),19,10,10,0,NOUN,"deliveries, delivery"
+351,security,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),19,10,10,0,NOUN,security
+352,surface,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),19,10,10,0,NOUN,"surface, surfaces"
+353,vision,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),19,10,10,0,NOUN,"vision, visions"
+354,artificial,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),19,8,8,0,ADJ,artificial
+355,unlikely,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),18,17,17,0,ADJ,unlikely
+356,host,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),18,15,15,0,NOUN,"host, hosting, hosts"
+357,intend,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),18,15,15,0,VERB,"intend, intended"
+358,inform,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),18,14,14,0,VERB,"inform, informed, informs"
+359,divide,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),18,13,13,0,VERB,"divide, divided, divides, dividing"
+360,extend,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),18,13,13,0,VERB,"extend, extended, extending, extends"
+361,capture,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),18,12,12,0,VERB,"capture, captured, captures, capturing"
+362,creature,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),18,12,12,0,NOUN,"creature, creatures"
+363,distribution,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),18,12,12,0,NOUN,"distribution, distributions"
+364,interact,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),18,12,12,0,VERB,"interact, interacted, interacting, interacts"
+365,transform,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),18,11,11,0,VERB,"transform, transformed, transforming, transforms"
+366,technical,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),18,10,10,0,ADJ,technical
+367,female,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),18,9,9,0,NOUN,"female, females"
+368,length,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),18,9,9,0,NOUN,"length, lengths"
+369,composer,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),18,8,8,0,NOUN,"composer, composers"
+370,ingredient,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),18,8,8,0,NOUN,"ingredient, ingredients"
+371,viewer,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),18,7,7,0,NOUN,"viewer, viewers"
+372,translation,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),18,4,4,0,NOUN,"translation, translations"
+373,authority,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),17,15,15,0,NOUN,"authorities, authority"
+374,visible,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),17,14,14,0,ADJ,visible
+375,considerable,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),17,13,13,0,ADJ,considerable
+376,reservation,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),17,13,13,0,NOUN,"reservation, reservations"
+377,modify,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),17,12,12,0,VERB,"modified, modifies, modify, modifying"
+378,scholar,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),17,12,12,0,NOUN,"scholar, scholars"
+379,valuable,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),17,12,12,0,ADJ,valuable
+380,arise,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),17,11,11,0,VERB,"arise, arisen, arises, arising, arose"
+381,discount,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),17,11,11,0,NOUN,"discount, discounted, discounting, discounts"
+382,atmosphere,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),17,10,10,0,NOUN,"atmosphere, atmospheres"
+383,package,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),17,10,10,0,NOUN,"package, packages, packaging"
+384,trick,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),17,10,10,0,NOUN,"trick, tricks"
+385,uncertainty,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),17,10,10,0,NOUN,"uncertainties, uncertainty"
+386,habitat,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),17,7,7,0,NOUN,"habitat, habitats"
+387,religious,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),17,7,7,0,ADJ,religious
+388,delight,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),16,14,14,0,VERB,"delight, delighted"
+389,internal,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),16,14,14,0,ADJ,internal
+390,abstract,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),16,13,13,0,ADJ,"abstract, abstracts"
+391,commercial,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),16,13,13,0,ADJ,"commercial, commercials"
+392,complicated,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),16,13,13,0,ADJ,complicated
+393,logical,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),16,13,13,0,ADJ,logical
+394,translate,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),16,13,13,0,VERB,"translate, translated, translates, translating"
+395,academic,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),16,12,12,0,ADJ,"academic, academics"
+396,analyze,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),16,12,12,0,VERB,"analyze, analyzed, analyzing"
+397,capable,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),16,12,12,0,ADJ,capable
+398,conclude,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),16,12,12,0,VERB,"conclude, concluded, concludes"
+399,constantly,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),16,12,12,0,ADV,constantly
+400,construction,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),16,12,12,0,NOUN,"construction, constructions"
+401,greatly,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),16,12,12,0,ADV,greatly
+402,judgment,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),16,12,12,0,NOUN,"judgment, judgments"
+403,strengthen,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),16,12,12,0,VERB,"strengthen, strengthened, strengthening, strengthens"
+404,track,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),16,12,12,0,VERB,"track, tracking, tracks"
+405,doubt,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),16,11,11,0,NOUN,"doubt, doubts"
+406,initial,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),16,11,11,0,ADJ,initial
+407,surrounding,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),16,11,11,0,NOUN,surroundings
+408,narrative,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),16,10,10,0,NOUN,"narrative, narratives"
+409,soil,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),16,10,10,0,NOUN,soil
+410,crop,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),16,9,9,0,NOUN,"crop, crops"
+411,liquid,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),16,6,6,0,NOUN,"liquid, liquids"
+412,obvious,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,15,15,0,ADJ,obvious
+413,improvement,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,14,14,0,NOUN,"improvement, improvements"
+414,entirely,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,13,13,0,ADV,entirely
+415,grant,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,13,13,0,VERB,"grant, granted, grants"
+416,harmful,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,13,13,0,ADJ,harmful
+417,hop,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,13,13,0,VERB,"hop, hoped, hopes, hoping"
+418,majority,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,13,13,0,NOUN,majority
+419,moreover,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,13,13,0,ADV,moreover
+420,adjust,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,12,12,0,VERB,"adjust, adjusted, adjusting"
+421,attraction,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,12,12,0,NOUN,"attraction, attractions"
+422,contribution,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,12,12,0,NOUN,"contribution, contributions"
+423,extreme,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,12,12,0,ADJ,"extreme, extremes"
+424,regulation,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,12,12,0,NOUN,"regulation, regulations"
+425,setting,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,12,12,0,NOUN,"setting, settings"
+426,suffer,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,12,12,0,VERB,"suffer, suffered, suffering, suffers"
+427,switch,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,12,12,0,VERB,"switch, switched"
+428,comparison,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,11,11,0,NOUN,"comparison, comparisons"
+429,living,2.67,"A1, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,11,11,0,NOUN,living
+430,neutral,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,11,11,0,ADJ,neutral
+431,otherwise,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,11,11,0,ADV,otherwise
+432,proportion,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,10,10,0,NOUN,"proportion, proportions"
+433,reliable,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,10,10,0,ADJ,reliable
+434,channel,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,9,9,0,NOUN,"channel, channeled, channelling, channels"
+435,furthermore,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,9,9,0,ADV,furthermore
+436,muscle,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,9,9,0,NOUN,"muscle, muscles"
+437,nutrient,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,9,8,1,NOUN,"nutrient, nutrients"
+438,rhythm,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,9,9,0,NOUN,"rhythm, rhythms"
+439,treatment,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,9,9,0,NOUN,"treatment, treatments"
+440,compound,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,8,8,0,NOUN,"compounded, compounding, compounds"
+441,recover,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,8,8,0,VERB,"recover, recovered, recovering"
+442,stream,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,8,8,0,NOUN,"stream, streaming, streams"
+443,ant,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,7,7,0,NOUN,"ant, ants"
+444,battery,3.33,"A2, B1, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,6,6,0,NOUN,"batteries, battery"
+445,molecule,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),15,6,5,1,NOUN,"molecule, molecules"
+446,anxious,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,14,14,0,ADJ,anxious
+447,announce,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,13,13,0,VERB,"announce, announced"
+448,concerned,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,13,13,0,ADJ,concerned
+449,psychological,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,13,13,0,ADJ,psychological
+450,slightly,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,13,13,0,ADV,slightly
+451,unexpected,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,13,13,0,ADJ,unexpected
+452,acknowledge,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,12,12,0,VERB,"acknowledge, acknowledged, acknowledges, acknowledging"
+453,expense,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,12,12,0,NOUN,"expense, expenses"
+454,joy,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,12,12,0,NOUN,joy
+455,praise,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,12,12,0,NOUN,"praise, praised, praising"
+456,primary,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,12,12,0,ADJ,primary
+457,vast,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,12,12,0,ADJ,vast
+458,aid,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,11,10,1,NOUN,"aid, aided, aiding, aids"
+459,tension,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,11,11,0,NOUN,tension
+460,virtual,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,11,11,0,ADJ,virtual
+461,deadline,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,10,10,0,NOUN,"deadline, deadlines"
+462,intense,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,10,10,0,ADJ,intense
+463,resolve,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,10,10,0,VERB,"resolve, resolved, resolves, resolving"
+464,comfort,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,9,9,0,NOUN,"comfort, comforted, comforting"
+465,comment,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,9,9,0,NOUN,"comment, comments"
+466,critic,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,9,9,0,NOUN,"critic, critics"
+467,producer,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,9,9,0,NOUN,"producer, producers"
+468,rid,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,9,9,0,VERB,"rid, riding"
+469,satisfaction,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,9,9,0,NOUN,satisfaction
+470,origin,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,8,8,0,NOUN,"origin, origins"
+471,planning,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,8,8,0,NOUN,planning
+472,press,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,8,8,0,VERB,"press, pressed, presses, pressing"
+473,bond,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,7,7,0,NOUN,"bond, bonded, bonds"
+474,negotiation,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,6,6,0,NOUN,"negotiation, negotiations"
+475,pie,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,6,6,0,NOUN,"pie, pies"
+476,audio,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),14,4,4,0,NOUN,audio
+477,tip,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),13,13,13,0,NOUN,"tip, tips"
+478,chain,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),13,12,12,0,NOUN,"chain, chains"
+479,former,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),13,12,12,0,ADJ,former
+480,upset,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),13,12,12,0,ADJ,"upset, upsetting"
+481,widely,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),13,12,12,0,ADV,widely
+482,achievement,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),13,11,11,0,NOUN,"achievement, achievements"
+483,categorize,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),13,11,11,0,VERB,"categorize, categorized, categorizes, categorizing"
+484,central,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),13,11,11,0,ADJ,central
+485,colleague,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),13,11,11,0,NOUN,"colleague, colleagues"
+486,deny,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),13,11,11,0,VERB,"denied, deny, denying"
+487,eliminate,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),13,11,11,0,VERB,"eliminate, eliminated, eliminates, eliminating"
+488,entire,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),13,11,11,0,ADJ,entire
+489,intention,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),13,11,11,0,NOUN,"intention, intentions"
+490,monitor,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),13,11,11,0,VERB,"monitor, monitoring, monitors"
+491,occasion,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),13,11,11,0,NOUN,"occasion, occasions"
+492,substance,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),13,11,11,0,NOUN,"substance, substances"
+493,abandon,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),13,10,10,0,VERB,"abandon, abandoned, abandoning"
+494,accomplish,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),13,10,10,0,VERB,"accomplish, accomplished, accomplishes, accomplishing"
+495,derive,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),13,10,10,0,VERB,"derive, derived, derives, deriving"
+496,gradually,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),13,9,9,0,ADV,gradually
+497,screen,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),13,9,9,0,NOUN,"screen, screening, screens"
+498,sens,3,"A2, B2",secondary(fix:sense),Lv3 B1 (2.5초과~3.5 · 수능 기본),13,9,9,0,NOUN,senses
+499,consciously,3.5,"B1, B2",secondary(ly:conscious),Lv3 B1 (2.5초과~3.5 · 수능 기본),13,8,8,0,ADV,consciously
+500,poet,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),13,7,7,0,NOUN,"poet, poets"
+501,shade,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),13,7,7,0,NOUN,"shade, shades, shading"
+502,nap,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),13,2,2,0,NOUN,"nap, naps"
+503,refund,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,12,12,0,NOUN,"refund, refunded, refunding, refunds"
+504,compose,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,11,11,0,VERB,"compose, composed, composing"
+505,curious,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,11,11,0,ADJ,curious
+506,obtain,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,11,11,0,VERB,"obtain, obtained, obtaining"
+507,rush,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,11,11,0,VERB,"rush, rushed, rushing"
+508,socially,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,11,11,0,ADV,socially
+509,cheer,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,10,10,0,VERB,"cheer, cheered, cheering, cheers"
+510,commonly,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,10,10,0,ADV,commonly
+511,convey,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,10,10,0,VERB,"convey, conveyed, conveys"
+512,efficient,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,10,10,0,ADJ,efficient
+513,emphasize,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,10,10,0,VERB,"emphasize, emphasized, emphasizes, emphasizing"
+514,numerous,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,10,10,0,ADJ,numerous
+515,previously,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,10,10,0,ADV,previously
+516,rank,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,10,10,0,VERB,"rank, ranked"
+517,silent,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,10,10,0,ADJ,silent
+518,budget,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,9,9,0,NOUN,"budget, budgets"
+519,frame,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,9,9,0,VERB,"frame, framed, frames, framing"
+520,narrow,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,9,9,0,VERB,"narrow, narrowed, narrower, narrowing, narrows"
+521,permit,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,9,9,0,VERB,"permit, permits, permitted, permitting"
+522,pursue,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,9,9,0,VERB,"pursue, pursued, pursuing"
+523,reputation,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,9,9,0,NOUN,"reputation, reputations"
+524,restore,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,9,9,0,VERB,"restore, restored, restores, restoring"
+525,version,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,9,9,0,NOUN,"version, versions"
+526,depth,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,8,8,0,NOUN,"depth, depths"
+527,handle,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,8,8,0,VERB,"handle, handled, handling"
+528,mechanical,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,8,8,0,ADJ,mechanical
+529,tiny,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,8,8,0,ADJ,tiny
+530,wildlife,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,8,8,0,NOUN,wildlife
+531,assignment,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,7,7,0,NOUN,"assignment, assignments"
+532,format,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,7,7,0,NOUN,"format, formats"
+533,coal,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,5,5,0,NOUN,coal
+534,giant,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),12,5,5,0,NOUN,"giant, giants"
+535,ashamed,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,11,11,0,ADJ,ashamed
+536,credit,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,11,11,0,NOUN,"credit, credited"
+537,national,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,11,11,0,ADJ,national
+538,afford,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,10,10,0,VERB,"afford, affording, affords"
+539,beat,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,10,10,0,VERB,"beat, beating"
+540,discourage,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,10,10,0,VERB,"discourage, discouraged, discouraging"
+541,guarantee,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,10,10,0,NOUN,"guarantee, guaranteed, guarantees"
+542,hang,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,10,10,0,VERB,"hang, hanging, hung"
+543,opening,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,10,10,0,NOUN,"opening, openings"
+544,proud,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,10,10,0,ADJ,proud
+545,route,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,10,10,0,NOUN,"route, routes"
+546,routine,2.67,"A1, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,10,10,0,ADJ,routine
+547,strike,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,10,10,0,VERB,"strike, strikes, striking, struck"
+548,transfer,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,10,10,0,NOUN,"transfer, transferring"
+549,trap,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,10,10,0,VERB,"trap, trapped, trapping"
+550,unknown,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,10,10,0,ADJ,unknown
+551,confirm,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,9,9,0,VERB,"confirm, confirmed, confirming, confirms"
+552,data,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,9,9,0,NOUN,data
+553,equally,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,9,9,0,ADV,equally
+554,govern,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,9,9,0,VERB,"govern, governed, governing, governs"
+555,harvest,3.5,"A2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,9,9,0,NOUN,"harvest, harvested, harvests"
+556,initially,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,9,9,0,ADV,initially
+557,mix,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,9,9,0,NOUN,"mix, mixed, mixes, mixing"
+558,naturally,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,9,9,0,ADV,naturally
+559,responsible,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,9,9,0,ADJ,responsible
+560,retain,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,9,9,0,VERB,"retain, retained"
+561,agreement,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,8,8,0,NOUN,"agreement, agreements"
+562,attach,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,8,8,0,VERB,"attach, attached"
+563,departure,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,8,8,0,NOUN,"departure, departures"
+564,destination,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,8,8,0,NOUN,"destination, destinations"
+565,hire,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,8,8,0,VERB,"hire, hired, hiring"
+566,motivate,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,8,8,0,VERB,"motivate, motivated, motivating"
+567,possess,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,8,8,0,VERB,"possess, possessing"
+568,rare,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,8,8,0,ADJ,rare
+569,reduction,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,8,8,0,NOUN,"reduction, reductions"
+570,widespread,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,8,8,0,ADJ,widespread
+571,workplace,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,8,8,0,NOUN,"workplace, workplaces"
+572,command,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,7,7,0,NOUN,"command, commanded, commanding, commands"
+573,session,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,7,6,1,NOUN,"session, sessions"
+574,trend,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,7,7,0,NOUN,"trend, trends"
+575,consumption,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,6,6,0,NOUN,consumption
+576,spirit,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,6,6,0,NOUN,"spirit, spirits"
+577,motor,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,5,5,0,NOUN,"motor, motors"
+578,packaging,3.5,"B1, B2",secondary(ing:package),Lv3 B1 (2.5초과~3.5 · 수능 기본),11,5,5,0,NOUN,packaging
+579,passion,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,5,5,0,NOUN,passion
+580,gesture,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,4,4,0,NOUN,"gesture, gestures, gesturing"
+581,teammate,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,4,4,0,NOUN,"teammate, teammates"
+582,chart,3,"A1, A2, B2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),11,2,2,0,NOUN,chart
+583,consequently,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,10,10,0,ADV,consequently
+584,facility,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,10,10,0,NOUN,"facilities, facility"
+585,rapidly,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,10,10,0,ADV,rapidly
+586,raw,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,10,10,0,ADJ,raw
+587,upload,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,10,10,0,VERB,"upload, uploaded, uploading"
+588,annual,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,9,9,0,ADJ,annual
+589,appeal,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,9,9,0,VERB,"appeal, appealing, appeals"
+590,combination,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,9,9,0,NOUN,"combination, combinations"
+591,courage,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,9,9,0,NOUN,courage
+592,finding,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,9,9,0,NOUN,"finding, findings"
+593,grade,2.67,"A1, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,9,9,0,NOUN,"grade, grades"
+594,protection,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,9,9,0,NOUN,"protection, protections"
+595,pure,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,9,9,0,ADJ,"pure, purest"
+596,safely,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,9,9,0,ADV,safely
+597,settle,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,9,9,0,VERB,"settle, settled, settling"
+598,specifically,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,9,9,0,ADV,specifically
+599,temporary,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,9,9,0,ADJ,temporary
+600,arrival,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,8,8,0,NOUN,"arrival, arrivals"
+601,automobile,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,8,8,0,NOUN,"automobile, automobiles"
+602,behind,3,"A1, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,8,8,0,ADV,behind
+603,criticize,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,8,8,0,VERB,"criticize, criticized, criticizing"
+604,entry,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,8,8,0,NOUN,"entries, entry"
+605,obviously,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,8,8,0,ADV,obviously
+606,reference,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,8,8,0,NOUN,"reference, references"
+607,absorb,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,7,7,0,VERB,"absorb, absorbed, absorbing, absorbs"
+608,attachment,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,7,7,0,NOUN,"attachment, attachments"
+609,cave,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,7,7,0,NOUN,"cave, caves"
+610,competitor,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,7,7,0,NOUN,competitors
+611,defense,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,7,7,0,NOUN,"defense, defenses"
+612,income,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,7,7,0,NOUN,"income, incomes"
+613,inner,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,7,7,0,ADJ,inner
+614,specialist,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,7,7,0,NOUN,"specialist, specialists"
+615,tear,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,7,7,0,NOUN,"tear, tears, tore, torn"
+616,wealth,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,7,7,0,NOUN,wealth
+617,workshop,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,7,7,0,NOUN,"workshop, workshops"
+618,insurance,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,6,6,0,NOUN,insurance
+619,plane,3.5,"A1, C2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,6,6,0,NOUN,"plane, planes"
+620,profession,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,6,6,0,NOUN,"profession, professions"
+621,recipe,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,6,6,0,NOUN,"recipe, recipes"
+622,shock,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,6,6,0,NOUN,"shock, shocked"
+623,usage,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,6,6,0,NOUN,usage
+624,engineering,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,5,5,0,NOUN,engineering
+625,probability,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,5,5,0,NOUN,"probabilities, probability"
+626,preferred,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,4,4,0,ADJ,preferred
+627,committee,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),10,3,3,0,NOUN,committee
+628,breath,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,9,9,0,NOUN,breath
+629,classic,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,9,9,0,ADJ,classic
+630,investigate,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,9,9,0,VERB,"investigate, investigated, investigating"
+631,jealous,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,9,9,0,ADJ,jealous
+632,occasionally,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,9,9,0,ADV,occasionally
+633,remarkable,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,9,9,0,ADJ,remarkable
+634,calculate,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,8,8,0,VERB,"calculate, calculated, calculates, calculating"
+635,educate,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,8,8,0,VERB,"educate, educated"
+636,embarrassed,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,8,8,0,ADJ,embarrassed
+637,emotionally,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,8,8,0,ADV,emotionally
+638,foundation,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,8,8,0,NOUN,"foundation, foundations"
+639,grab,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,8,8,0,VERB,"grab, grabbed, grabbing"
+640,harm,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,8,8,0,VERB,"harm, harmed, harming, harms"
+641,propose,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,8,8,0,VERB,"propose, proposed, proposes, proposing"
+642,reject,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,8,8,0,VERB,"reject, rejected, rejecting, rejects"
+643,sake,3.5,"A2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,8,8,0,NOUN,sake
+644,stable,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,8,8,0,ADJ,stable
+645,universe,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,8,8,0,NOUN,universe
+646,alarm,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,7,7,0,NOUN,"alarm, alarms"
+647,apparent,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,7,7,0,ADJ,apparent
+648,confusion,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,7,7,0,NOUN,confusion
+649,crisis,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,7,7,0,NOUN,crisis
+650,distant,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,7,7,0,ADJ,distant
+651,engineer,2.67,"A1, A2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,7,7,0,NOUN,"engineer, engineered, engineers"
+652,file,2.67,"A1, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,7,7,0,NOUN,"file, filed"
+653,fuel,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,7,7,0,NOUN,"fuel, fueled, fuels"
+654,grain,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,7,7,0,NOUN,"grain, grains"
+655,imitate,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,7,7,0,VERB,"imitate, imitating"
+656,layer,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,7,7,0,NOUN,"layer, layers"
+657,locate,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,7,7,0,VERB,"locate, located, locates, locating"
+658,mineral,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,7,7,0,NOUN,"mineral, minerals"
+659,nearby,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,7,7,0,ADV,nearby
+660,neighborhood,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,7,7,0,NOUN,"neighborhood, neighborhoods"
+661,operation,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,7,7,0,NOUN,"operation, operations"
+662,precise,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,7,7,0,ADJ,precise
+663,bug,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,6,6,0,NOUN,"bug, bugs"
+664,continuous,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,6,6,0,ADJ,continuous
+665,media,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,6,6,0,NOUN,media
+666,owe,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,6,6,0,VERB,"owe, owes, owing"
+667,precious,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,6,6,0,ADJ,precious
+668,reserve,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,6,6,0,NOUN,"reserve, reserved, reserves"
+669,shoot,3.33,"A2, B1, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,6,6,0,NOUN,"shoot, shooting, shoots, shot"
+670,update,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,6,6,0,VERB,"update, updated, updates"
+671,ceremony,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,5,5,0,NOUN,"ceremonies, ceremony"
+672,gender,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,5,5,0,NOUN,"gender, genders"
+673,leadership,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,5,5,0,NOUN,leadership
+674,similarity,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,5,5,0,NOUN,"similarities, similarity"
+675,taxis,3,B1,llm_merge(tax),Lv3 B1 (2.5초과~3.5 · 수능 기본),9,5,5,0,NOUN,taxes
+676,tissue,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,5,5,0,NOUN,"tissue, tissues"
+677,cliff,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,4,4,0,NOUN,"cliff, cliffs"
+678,lyric,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,4,4,0,NOUN,"lyric, lyrics"
+679,organic,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,4,4,0,ADJ,organic
+680,shelter,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,4,4,0,NOUN,shelter
+681,yoga,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),9,4,4,0,NOUN,yoga
+682,accompany,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,8,8,0,VERB,"accompanied, accompanies"
+683,assist,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,8,8,0,VERB,"assist, assisted, assisting"
+684,convince,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,8,8,0,VERB,"convince, convinced, convincing"
+685,cool,2.67,"A1, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,8,8,0,ADJ,"cool, cooler"
+686,debate,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,8,8,0,NOUN,"debate, debates, debating"
+687,excitement,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,8,8,0,NOUN,excitement
+688,hesitate,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,8,8,0,VERB,"hesitate, hesitated, hesitates"
+689,historically,3,B1,secondary(ly:historical),Lv3 B1 (2.5초과~3.5 · 수능 기본),8,8,8,0,ADV,historically
+690,honor,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,8,8,0,NOUN,"honor, honored, honors"
+691,impressive,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,8,8,0,ADJ,impressive
+692,inch,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,8,8,0,NOUN,"inch, inches"
+693,incomplete,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,8,8,0,ADJ,incomplete
+694,individually,3,"A2, B1, B2",secondary(ly:individual),Lv3 B1 (2.5초과~3.5 · 수능 기본),8,8,8,0,ADV,individually
+695,official,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,8,8,0,NOUN,"official, officials"
+696,originally,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,8,8,0,ADV,originally
+697,personally,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,8,8,0,ADV,personally
+698,reasonable,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,8,8,0,ADJ,reasonable
+699,undergo,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,8,8,0,VERB,"undergo, undergoes, undergoing, undergone"
+700,acceptable,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,7,7,0,ADJ,acceptable
+701,altogether,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,7,7,0,ADV,altogether
+702,bore,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,7,7,0,VERB,bored
+703,currently,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,7,7,0,ADV,currently
+704,defend,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,7,7,0,VERB,"defend, defending"
+705,delighted,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,7,7,0,ADJ,delighted
+706,duty,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,7,7,0,NOUN,"duties, duty"
+707,edge,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,7,7,0,NOUN,"edge, edges"
+708,elsewhere,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,7,7,0,ADV,elsewhere
+709,estimate,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,7,7,0,VERB,"estimate, estimated, estimates"
+710,genetic,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,7,7,0,ADJ,genetic
+711,harmony,3.5,"A2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,7,7,0,NOUN,harmony
+712,highlight,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,7,7,0,VERB,"highlight, highlighting, highlights"
+713,newly,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,7,7,0,ADV,newly
+714,opposition,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,7,7,0,NOUN,opposition
+715,pause,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,7,7,0,VERB,"pause, paused, pausing"
+716,politic,3,B1,secondary(form:politics),Lv3 B1 (2.5초과~3.5 · 수능 기본),8,7,7,0,NOUN,politics
+717,primarily,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,7,7,0,ADV,primarily
+718,related,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,7,7,0,ADJ,related
+719,round,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,7,7,0,NOUN,"round, rounding"
+720,traditionally,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,7,7,0,ADV,traditionally
+721,witness,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,7,7,0,VERB,"witness, witnessed, witnesses"
+722,depart,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,6,6,0,VERB,"depart, departed, departing, departs"
+723,double,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,6,6,0,ADJ,"double, doubled"
+724,organ,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,6,6,0,NOUN,"organ, organs"
+725,plot,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,6,6,0,NOUN,"plot, plots, plotting"
+726,satisfy,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,6,6,0,VERB,"satisfy, satisfying"
+727,sculpture,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,6,6,0,NOUN,"sculpture, sculptures"
+728,sequence,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,6,6,0,NOUN,"sequence, sequences"
+729,totally,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,6,6,0,ADV,totally
+730,trash,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,6,6,0,NOUN,trash
+731,conference,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,5,5,0,NOUN,"conference, conferences"
+732,historian,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,5,5,0,NOUN,"historian, historians"
+733,medal,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,5,5,0,NOUN,"medal, medals"
+734,rough,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,5,5,0,ADJ,"rough, rougher, roughing"
+735,solid,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,5,5,0,ADJ,solid
+736,wisdom,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,5,5,0,NOUN,wisdom
+737,license,3.5,"A2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,4,4,0,NOUN,"license, licensed, licenses"
+738,garment,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,3,2,1,NOUN,"garment, garments"
+739,librarian,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,3,3,0,NOUN,librarian
+740,oxygen,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,3,3,0,NOUN,oxygen
+741,upper,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,3,3,0,ADJ,upper
+742,puppy,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),8,2,2,0,ADJ,"puppies, puppy"
+743,assign,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,7,7,0,VERB,"assign, assigned, assigning, assigns"
+744,bend,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,7,7,0,VERB,"bend, bending, bends, bent"
+745,brightly,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,7,7,0,ADV,brightly
+746,closely,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,7,7,0,ADV,closely
+747,conclusion,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,7,7,0,NOUN,"conclusion, conclusions"
+748,deserve,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,7,7,0,VERB,"deserve, deserved, deserves, deserving"
+749,extraordinary,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,7,7,0,ADJ,extraordinary
+750,filmmaker,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,7,7,0,NOUN,"filmmaker, filmmakers"
+751,inspiration,3.5,"A2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,7,7,0,NOUN,inspiration
+752,joyful,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,7,7,0,ADJ,joyful
+753,nevertheless,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,7,7,0,ADV,nevertheless
+754,pound,2.67,"A1, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,7,7,0,VERB,"pound, pounded, pounding, pounds"
+755,properly,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,7,7,0,ADV,properly
+756,recycling,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,7,7,0,NOUN,recycling
+757,requirement,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,7,7,0,NOUN,"requirement, requirements"
+758,agenda,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,6,6,0,NOUN,"agenda, agendas"
+759,awkward,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,6,6,0,ADJ,awkward
+760,candidate,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,6,6,0,NOUN,"candidate, candidates"
+761,commitment,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,6,6,0,NOUN,commitment
+762,convenience,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,6,6,0,NOUN,convenience
+763,dig,2.67,"A1, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,6,6,0,VERB,"dig, digging, dug"
+764,employer,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,6,6,0,NOUN,"employer, employers"
+765,enjoyment,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,6,6,0,NOUN,enjoyment
+766,frequent,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,6,6,0,ADJ,frequent
+767,impress,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,6,6,0,VERB,"impress, impressed"
+768,inevitable,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,6,6,0,ADJ,inevitable
+769,load,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,6,6,0,NOUN,"load, loaded"
+770,massive,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,6,6,0,ADJ,massive
+771,surely,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,6,6,0,ADV,surely
+772,terrify,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,6,6,0,VERB,terrified
+773,urge,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,6,6,0,VERB,"urge, urged, urges"
+774,viewpoint,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,6,6,0,NOUN,"viewpoint, viewpoints"
+775,accidental,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,5,5,0,ADJ,accidental
+776,aggressive,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,5,5,0,ADJ,aggressive
+777,conservation,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,5,5,0,NOUN,conservation
+778,focused,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,5,5,0,ADJ,focused
+779,household,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,5,5,0,NOUN,"household, households"
+780,judgement,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,5,5,0,NOUN,"judgement, judgements"
+781,occupy,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,5,5,0,VERB,"occupied, occupy, occupying"
+782,performer,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,5,5,0,NOUN,"performer, performers"
+783,politician,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,5,5,0,NOUN,"politician, politicians"
+784,scan,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,5,5,0,VERB,"scan, scanned, scanning, scans"
+785,talented,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,5,5,0,ADJ,talented
+786,unfold,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,5,5,0,VERB,"unfold, unfolding"
+787,buyer,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,4,4,0,NOUN,"buyer, buyers"
+788,clerk,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,4,4,0,NOUN,clerk
+789,concentration,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,4,4,0,NOUN,"concentration, concentrations"
+790,dramatic,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,4,4,0,ADJ,dramatic
+791,ecology,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,4,3,1,NOUN,ecology
+792,flash,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,4,4,0,VERB,"flash, flashed"
+793,joint,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,4,4,0,ADJ,joint
+794,pianist,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,4,4,0,NOUN,pianist
+795,rating,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,4,4,0,NOUN,"rating, ratings"
+796,satellite,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,4,4,0,NOUN,"satellite, satellites"
+797,lottery,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,3,3,0,NOUN,"lotteries, lottery"
+798,password,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,3,3,0,NOUN,"password, passwords"
+799,shopper,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,3,3,0,NOUN,shoppers
+800,brick,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,2,2,0,NOUN,"brick, bricks"
+801,salmon,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,2,2,0,NOUN,salmon
+802,magician,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),7,1,1,0,NOUN,magicians
+803,barely,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,6,6,0,ADV,barely
+804,commit,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,6,6,0,VERB,"commit, committed, committing"
+805,determination,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,6,6,0,NOUN,"determination, determinations"
+806,donate,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,6,6,0,VERB,"donated, donating"
+807,download,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,6,6,0,VERB,"download, downloaded, downloading"
+808,driving,3.5,"A2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,6,6,0,NOUN,driving
+809,favour,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,6,6,0,VERB,"favour, favoured"
+810,geographical,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,6,6,0,ADJ,geographical
+811,intentionally,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,6,6,0,ADV,intentionally
+812,meanwhile,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,6,6,0,ADV,meanwhile
+813,odd,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,6,6,0,ADJ,"odd, odds"
+814,passage,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,6,6,0,NOUN,"passage, passages"
+815,regret,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,6,6,0,VERB,"regret, regrets, regretted"
+816,resist,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,6,6,0,VERB,"resist, resisting, resists"
+817,secondary,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,6,6,0,ADJ,secondary
+818,steady,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,6,6,0,ADJ,steady
+819,surprisingly,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,6,6,0,ADV,surprisingly
+820,teamwork,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,6,6,0,NOUN,teamwork
+821,trouble,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,6,6,0,NOUN,"trouble, troubled, troubles, troubling"
+822,unfortunate,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,6,6,0,ADJ,unfortunate
+823,anger,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,5,5,0,NOUN,anger
+824,association,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,5,5,0,NOUN,associations
+825,chip,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,5,5,0,NOUN,"chip, chips"
+826,drag,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,5,5,0,VERB,"dragged, dragging, drags"
+827,enemy,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,5,5,0,NOUN,"enemies, enemy"
+828,historic,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,5,5,0,ADJ,historic
+829,imaginative,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,5,5,0,ADJ,imaginative
+830,impression,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,5,5,0,NOUN,impression
+831,iron,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,5,5,0,NOUN,iron
+832,labour,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,5,5,0,NOUN,labour
+833,mechanic,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,5,5,0,NOUN,"mechanic, mechanics"
+834,melt,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,5,5,0,VERB,"melt, melting"
+835,outward,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,5,5,0,ADV,"outward, outwards"
+836,panic,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,5,5,0,VERB,"panic, panicked"
+837,persuasive,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,5,5,0,ADJ,persuasive
+838,scatter,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,5,5,0,VERB,"scatter, scattered, scatters"
+839,shortly,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,5,5,0,ADV,shortly
+840,slide,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,5,5,0,NOUN,"slide, slides, sliding"
+841,slight,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,5,5,0,ADJ,"slight, slightest"
+842,suspect,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,5,5,0,VERB,"suspect, suspected, suspects"
+843,vivid,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,5,5,0,ADJ,vivid
+844,weakness,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,5,5,0,NOUN,"weakness, weaknesses"
+845,western,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,5,5,0,ADJ,western
+846,booking,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,4,4,0,NOUN,"booking, bookings"
+847,chase,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,4,4,0,VERB,"chase, chases, chasing"
+848,explosion,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,4,4,0,NOUN,explosion
+849,favorable,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,4,4,0,ADJ,favorable
+850,folk,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,4,4,0,NOUN,"folk, folks"
+851,fragment,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,4,2,2,NOUN,"fragmented, fragments"
+852,honesty,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,4,4,0,NOUN,honesty
+853,inquiry,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,4,4,0,NOUN,"inquiries, inquiry"
+854,kindness,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,4,4,0,NOUN,kindness
+855,membership,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,4,4,0,NOUN,"membership, memberships"
+856,oppose,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,4,4,0,VERB,"oppose, opposed, opposes, opposing"
+857,rapid,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,4,4,0,ADJ,rapid
+858,recovery,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,4,4,0,NOUN,recovery
+859,row,2.67,"A1, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,4,4,0,NOUN,"row, rows"
+860,sample,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,4,4,0,NOUN,"sample, samples"
+861,shot,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,4,4,0,NOUN,"shot, shots"
+862,stressful,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,4,4,0,ADJ,stressful
+863,warning,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,4,4,0,NOUN,"warning, warnings"
+864,wire,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,4,4,0,NOUN,"wire, wired, wiring"
+865,fitness,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,3,3,0,NOUN,fitness
+866,mixture,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,3,3,0,NOUN,mixture
+867,steel,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),6,1,1,0,NOUN,steel
+868,admiration,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,NOUN,admiration
+869,approximately,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,ADV,approximately
+870,aside,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,ADV,aside
+871,collapse,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,VERB,"collapse, collapsed, collapsing"
+872,crash,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,VERB,"crash, crashing"
+873,dining,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,NOUN,dining
+874,disturb,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,VERB,"disturb, disturbed, disturbing"
+875,exploration,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,NOUN,exploration
+876,globe,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,NOUN,globe
+877,gratitude,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,NOUN,gratitude
+878,highway,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,NOUN,"highway, highways"
+879,honest,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,ADJ,honest
+880,innovator,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,NOUN,"innovator, innovators"
+881,laptop,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,NOUN,laptop
+882,logo,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,NOUN,"logo, logos"
+883,luxury,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,NOUN,luxury
+884,maximum,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,ADJ,maximum
+885,memorable,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,ADJ,memorable
+886,memorize,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,VERB,"memorize, memorized, memorizing"
+887,military,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,ADJ,military
+888,overseas,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,ADV,overseas
+889,phenomena,3.5,"B1, B2",llm_merge(phenomenon),Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,NOUN,phenomena
+890,proceed,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,VERB,"proceed, proceeded, proceeds"
+891,proposal,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,NOUN,"proposal, proposals"
+892,scream,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,VERB,"scream, screamed, screams"
+893,severe,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,ADJ,severe
+894,spill,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,VERB,"spill, spilled, spilling, spills"
+895,statistic,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,NOUN,statistics
+896,stretch,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,VERB,"stretched, stretches, stretching"
+897,textbook,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,NOUN,"textbook, textbooks"
+898,unpredictable,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,ADJ,unpredictable
+899,warn,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,VERB,"warn, warned, warns"
+900,wound,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,NOUN,"wound, wounded, wounds"
+901,zone,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,5,5,0,NOUN,"zone, zones"
+902,accommodation,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,NOUN,"accommodation, accommodations"
+903,accuracy,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,NOUN,accuracy
+904,bat,3.25,"A1, B1, B2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,NOUN,bats
+905,border,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,NOUN,"border, borders"
+906,campsite,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,NOUN,campsite
+907,costume,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,NOUN,"costume, costumes"
+908,council,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,NOUN,council
+909,cure,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,NOUN,"cure, cures"
+910,declare,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,VERB,"declare, declared"
+911,fool,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,VERB,"fool, fooled"
+912,fortunate,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,ADJ,fortunate
+913,fund,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,NOUN,"fund, funds"
+914,hardship,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,NOUN,"hardship, hardships"
+915,import,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,VERB,"import, imported, imports"
+916,insist,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,VERB,"insist, insisted"
+917,laboratory,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,NOUN,"laboratories, laboratory"
+918,lasting,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,ADJ,lasting
+919,negotiate,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,VERB,"negotiate, negotiated"
+920,net,3.33,"A2, B1, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,ADJ,net
+921,newcomer,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,NOUN,"newcomer, newcomers"
+922,noticeable,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,ADJ,noticeable
+923,organisation,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,NOUN,"organisation, organisations"
+924,outstanding,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,ADJ,outstanding
+925,painful,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,ADJ,painful
+926,palm,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,NOUN,palms
+927,positively,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,ADV,positively
+928,pride,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,NOUN,"pride, prided"
+929,profile,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,NOUN,"profile, profiles"
+930,punishment,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,NOUN,"punishment, punishments"
+931,recognise,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,VERB,"recognise, recognised"
+932,roughly,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,ADV,roughly
+933,ruin,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,VERB,"ruin, ruined"
+934,scholarship,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,NOUN,scholarship
+935,sharp,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,ADJ,sharp
+936,shortage,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,NOUN,"shortage, shortages"
+937,tight,2.67,"A1, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,ADJ,"tight, tighter"
+938,treasure,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,4,4,0,NOUN,"treasure, treasured"
+939,blame,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,3,3,0,VERB,"blame, blaming"
+940,cancer,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,3,3,0,NOUN,cancer
+941,civilization,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,3,3,0,NOUN,"civilization, civilizations"
+942,informal,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,3,3,0,ADJ,informal
+943,orbit,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,3,2,1,NOUN,"orbit, orbited, orbits"
+944,primitive,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,3,3,0,ADJ,primitive
+945,promotion,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,3,3,0,NOUN,"promotion, promotions"
+946,roll,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,3,3,0,NOUN,"rolling, rolls"
+947,stuff,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,3,3,0,NOUN,stuff
+948,violence,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,3,3,0,NOUN,violence
+949,wetland,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,3,3,0,NOUN,"wetland, wetlands"
+950,defender,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,2,2,0,NOUN,defender
+951,fare,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,2,2,0,NOUN,"fare, fares"
+952,farth,3,B1,secondary(form:farther),Lv3 B1 (2.5초과~3.5 · 수능 기본),5,2,2,0,ADJ,"farther, farthest"
+953,gasoline,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,2,2,0,NOUN,gasoline
+954,greenhouse,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,2,2,0,NOUN,greenhouse
+955,selfie,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,2,2,0,NOUN,"selfie, selfies"
+956,songwriter,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,2,2,0,NOUN,"songwriter, songwriters"
+957,volunteering,3.5,"B1, B2",secondary(ing:volunteer),Lv3 B1 (2.5초과~3.5 · 수능 기본),5,2,2,0,NOUN,volunteering
+958,ape,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,1,1,0,NOUN,apes
+959,blush,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),5,1,1,0,VERB,"blush, blushes, blushing"
+960,licensing,3.5,"A2, C1",secondary(ing:license),Lv3 B1 (2.5초과~3.5 · 수능 기본),5,1,1,0,NOUN,licensing
+961,affair,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,NOUN,"affair, affairs"
+962,agriculture,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,NOUN,agriculture
+963,amazed,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADJ,amazed
+964,anti,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,3,1,ADJ,anti
+965,apparently,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADV,apparently
+966,astronomer,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,NOUN,"astronomer, astronomers"
+967,bark,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,NOUN,"bark, barking"
+968,bent,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADJ,bent
+969,challenging,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADJ,challenging
+970,civil,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADJ,civil
+971,continuously,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADV,continuously
+972,controversial,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADJ,controversial
+973,defeat,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,VERB,"defeat, defeated, defeating, defeats"
+974,disagreement,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,NOUN,"disagreement, disagreements"
+975,disappointment,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,NOUN,disappointment
+976,dozen,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,NOUN,"dozen, dozens"
+977,drill,3.5,"A2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,NOUN,"drill, drills"
+978,eco,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,NOUN,eco
+979,excuse,2.67,"A1, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,VERB,"excuse, excuses"
+980,experienced,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADJ,experienced
+981,faithfully,3,B1,secondary(ly:faithful),Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADV,faithfully
+982,fascinate,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,VERB,"fascinate, fascinated"
+983,freely,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADV,freely
+984,golden,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADJ,golden
+985,hidden,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADJ,hidden
+986,hug,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,NOUN,"hug, hugged, hugging"
+987,independence,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,NOUN,independence
+988,instant,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADJ,instant
+989,interrupt,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,VERB,"interrupt, interrupted, interrupting"
+990,invade,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,VERB,"invaded, invades, invading"
+991,involved,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADJ,involved
+992,irregular,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADJ,irregular
+993,jar,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,NOUN,"jar, jars"
+994,journal,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,NOUN,journals
+995,lean,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,VERB,"lean, leaned"
+996,marked,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADJ,marked
+997,mount,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,VERB,"mounted, mounting"
+998,northern,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADJ,northern
+999,outweigh,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,VERB,outweigh
+1000,permanent,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADJ,permanent
+1001,persuade,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,VERB,"persuade, persuading"
+1002,pop,3,"A1, A2, B2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,NOUN,pop
+1003,qualified,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADJ,qualified
+1004,regional,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADJ,regional
+1005,rescue,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,VERB,"rescue, rescued"
+1006,routinely,2.67,"A1, B1, B2",secondary(ly:routine),Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADV,routinely
+1007,shame,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,NOUN,shame
+1008,sidewalk,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,NOUN,"sidewalk, sidewalks"
+1009,silk,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,NOUN,silk
+1010,sized,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADJ,sized
+1011,southern,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADJ,southern
+1012,souvenir,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,NOUN,souvenir
+1013,spectacular,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADJ,spectacular
+1014,split,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,VERB,split
+1015,sweaty,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,NOUN,sweaty
+1016,terrified,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADJ,terrified
+1017,tightly,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADV,tightly
+1018,uniquely,3.5,"B1, B2",secondary(ly:unique),Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADV,uniquely
+1019,urgent,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,ADJ,urgent
+1020,usefulness,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,NOUN,usefulness
+1021,whisper,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,4,4,0,VERB,"whispered, whispering, whispers"
+1022,administration,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,NOUN,administration
+1023,advertiser,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,NOUN,advertisers
+1024,basically,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,ADV,basically
+1025,circular,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,ADJ,circular
+1026,coworker,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,NOUN,"coworker, coworkers"
+1027,dedicate,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,VERB,"dedicate, dedicated"
+1028,edition,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,NOUN,edition
+1029,elderly,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,ADJ,elderly
+1030,employment,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,NOUN,employment
+1031,excitedly,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,ADV,excitedly
+1032,fantasy,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,NOUN,"fantasies, fantasy"
+1033,fur,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,NOUN,"fur, furs"
+1034,god,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,NOUN,"god, gods"
+1035,hunger,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,NOUN,hunger
+1036,immigration,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,NOUN,immigration
+1037,indirect,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,ADJ,indirect
+1038,jam,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,2,1,NOUN,"jam, jams"
+1039,keyboard,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,NOUN,keyboard
+1040,lay,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,2,1,VERB,"laid, lay"
+1041,legally,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,ADV,legally
+1042,mathematician,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,NOUN,"mathematician, mathematicians"
+1043,orchestra,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,NOUN,"orchestra, orchestras"
+1044,payment,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,NOUN,payment
+1045,playlist,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,NOUN,"playlist, playlists"
+1046,prayer,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,NOUN,"prayer, prayers"
+1047,senior,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,ADJ,senior
+1048,shared,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,ADJ,shared
+1049,shark,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,NOUN,"shark, sharks"
+1050,signature,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,NOUN,"signature, signatures"
+1051,slice,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,VERB,"slice, sliced"
+1052,teen,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,NOUN,teens
+1053,teller,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,NOUN,teller
+1054,uncover,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,VERB,"uncover, uncovering, uncovers"
+1055,undo,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,VERB,"undo, undone"
+1056,worldwide,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,3,3,0,ADV,worldwide
+1057,ache,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,2,2,0,NOUN,ache
+1058,audiobook,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,2,2,0,NOUN,"audiobook, audiobooks"
+1059,bonding,3.5,"B1, B2",secondary(ing:bond),Lv3 B1 (2.5초과~3.5 · 수능 기본),4,2,2,0,NOUN,bonding
+1060,cowboy,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,2,2,0,NOUN,"cowboy, cowboys"
+1061,groom,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,2,2,0,VERB,"grooming, grooms"
+1062,immigrant,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,2,2,0,NOUN,"immigrant, immigrants"
+1063,jail,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,2,2,0,NOUN,"jail, jailed"
+1064,jungle,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,2,2,0,NOUN,jungle
+1065,pile,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,2,2,0,NOUN,pile
+1066,religion,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,2,2,0,NOUN,"religion, religions"
+1067,sail,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,2,2,0,VERB,"sail, sailing"
+1068,scanner,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,2,2,0,NOUN,scanner
+1069,slip,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,2,2,0,ADJ,"slip, slipped"
+1070,stamp,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,2,2,0,NOUN,"stamp, stamping"
+1071,thump,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,2,2,0,NOUN,thump
+1072,feast,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,1,1,0,NOUN,feast
+1073,helmet,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,1,1,0,NOUN,helmet
+1074,mission,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,1,1,0,NOUN,"mission, missions"
+1075,pillow,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,1,1,0,NOUN,"pillow, pillows"
+1076,scratch,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),4,1,1,0,VERB,"scratch, scratched"
+1077,accurately,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADV,accurately
+1078,afterward,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADV,afterward
+1079,afterwards,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADV,afterwards
+1080,ambitious,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADJ,ambitious
+1081,announcement,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,announcement
+1082,annoyed,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADJ,annoyed
+1083,anxiously,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADV,anxiously
+1084,assistance,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,assistance
+1085,bakery,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,bakery
+1086,battle,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,"battle, battling"
+1087,beautifully,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADV,beautifully
+1088,bound,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,"bounded, bounds"
+1089,campfire,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,campfire
+1090,certainty,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,certainty
+1091,cod,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,VERB,"coded, coding"
+1092,continual,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADJ,continual
+1093,criminal,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,"criminal, criminals"
+1094,democratic,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADJ,democratic
+1095,demonstration,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,demonstration
+1096,despair,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,despair
+1097,developer,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,developers
+1098,discomfort,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,discomfort
+1099,diver,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,"diver, divers"
+1100,election,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,"election, elections"
+1101,enjoyable,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADJ,enjoyable
+1102,evident,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADJ,evident
+1103,export,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,"export, exporting"
+1104,extinct,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADJ,extinct
+1105,feather,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,feathers
+1106,fellow,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADJ,"fellow, fellows"
+1107,firmly,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADV,firmly
+1108,forbid,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,VERB,"forbid, forbidden, forbids"
+1109,fortune,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,fortune
+1110,frozen,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADJ,frozen
+1111,genetically,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADV,genetically
+1112,giraffe,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,"giraffe, giraffes"
+1113,gorilla,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,gorillas
+1114,graphic,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,"graphic, graphics"
+1115,grouping,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,grouping
+1116,hearing,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,hearing
+1117,helpless,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADJ,helpless
+1118,hip,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,"hip, hips"
+1119,hopelessly,3,B1,secondary(ly:hopeless),Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADV,hopelessly
+1120,hurriedly,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADV,hurriedly
+1121,imaginary,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADJ,imaginary
+1122,informative,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADJ,informative
+1123,inspiring,3.5,"B1, B2",secondary(ing:inspire),Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADJ,inspiring
+1124,instal,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,VERB,"installed, installing"
+1125,investigation,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,"investigation, investigations"
+1126,justice,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,justice
+1127,kingdom,3.5,"A2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,kingdom
+1128,ladder,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,ladder
+1129,liberate,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,VERB,"liberate, liberated, liberating"
+1130,liberty,3.5,"A2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,liberty
+1131,lively,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADJ,lively
+1132,lizard,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,"lizard, lizards"
+1133,mat,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,"mat, mating"
+1134,measurement,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,"measurement, measurements"
+1135,mentally,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADV,mentally
+1136,minimum,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADJ,minimum
+1137,misunderstanding,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,"misunderstanding, misunderstandings"
+1138,monument,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,2,1,NOUN,"monument, monuments"
+1139,mud,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,mud
+1140,mysterious,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADJ,mysterious
+1141,notification,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,"notification, notifications"
+1142,nutrition,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,2,1,NOUN,nutrition
+1143,outline,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,"outline, outlines"
+1144,overjoy,3,B1,secondary(form:overjoyed),Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,VERB,overjoyed
+1145,patience,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,patience
+1146,pharmacy,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,"pharmacies, pharmacy"
+1147,plain,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADJ,plain
+1148,poison,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,"poison, poisons"
+1149,poverty,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,poverty
+1150,prepared,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADJ,prepared
+1151,printing,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,printing
+1152,punish,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,VERB,"punished, punishing"
+1153,remark,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,VERB,"remark, remarking, remarks"
+1154,repeatedly,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADV,repeatedly
+1155,representative,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADJ,representative
+1156,reset,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,VERB,reset
+1157,retail,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADJ,retail
+1158,sadness,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,sadness
+1159,safeguard,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,VERB,"safeguard, safeguarding"
+1160,saying,3.33,"A1, B2, C1",secondary(ing:say),Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,"saying, sayings"
+1161,shell,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,"shell, shells"
+1162,shortcut,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,shortcut
+1163,shorten,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,VERB,"shorten, shortened, shortens"
+1164,sorrow,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,sorrow
+1165,soul,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,soul
+1166,steam,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,steam
+1167,strawberry,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,"strawberries, strawberry"
+1168,studio,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,"studio, studios"
+1169,sunrise,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,sunrise
+1170,supporter,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,supporters
+1171,sympathy,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,sympathy
+1172,threatening,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADJ,threatening
+1173,tremble,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,"tremble, trembled"
+1174,unexpectedly,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADV,unexpectedly
+1175,upward,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADJ,upward
+1176,victim,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,victims
+1177,wander,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,VERB,wandering
+1178,warmth,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,warmth
+1179,weapon,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,"weapon, weapons"
+1180,weird,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,ADJ,weird
+1181,whale,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,3,3,0,NOUN,whales
+1182,arrow,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,"arrow, arrows"
+1183,avenue,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,"avenue, avenues"
+1184,backpack,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,"backpack, backpacks"
+1185,basin,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,1,1,NOUN,"basin, basins"
+1186,billion,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,billions
+1187,broccoli,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,broccoli
+1188,caterpillar,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,1,1,NOUN,"caterpillar, caterpillars"
+1189,checklist,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,"checklist, checklists"
+1190,checkup,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,checkup
+1191,counseling,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,counseling
+1192,cruel,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,ADJ,cruel
+1193,cruise,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,"cruise, cruised"
+1194,disability,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,disability
+1195,dishonest,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,ADJ,dishonest
+1196,dolphin,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,"dolphin, dolphins"
+1197,downward,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,ADV,downward
+1198,extinction,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,extinction
+1199,fake,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,ADJ,"fake, faking"
+1200,flashlight,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,flashlight
+1201,flavor,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,"flavor, flavors"
+1202,foolish,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,ADJ,foolish
+1203,forehead,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,forehead
+1204,functioning,3,"A2, B1, B2",secondary(ing:function),Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,functioning
+1205,graduation,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,graduation
+1206,handwriting,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,handwriting
+1207,harvesting,3.5,"A2, C1",secondary(ing:harvest),Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,harvesting
+1208,illuminate,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,1,1,VERB,"illuminate, illuminated, illuminating"
+1209,inhabitant,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,inhabitants
+1210,intensely,3.5,"B1, B2",secondary(ly:intense),Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,ADV,intensely
+1211,licence,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,licence
+1212,mess,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,mess
+1213,nickname,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,"nicknamed, nicknames"
+1214,nut,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,nuts
+1215,pat,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,VERB,"pat, patting"
+1216,prisoner,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,prisoner
+1217,protest,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,"protest, protesting"
+1218,quit,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,VERB,quit
+1219,rearrange,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,VERB,rearrange
+1220,revision,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,"revision, revisions"
+1221,riding,3.5,"B1, B2",secondary(ing:rid),Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,riding
+1222,simplify,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,VERB,"simplified, simplifying"
+1223,squirrel,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,1,1,NOUN,squirrel
+1224,summarize,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,VERB,"summarized, summarizes, summarizing"
+1225,surgery,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,surgery
+1226,swimmer,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,"swimmer, swimmers"
+1227,thumb,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,NOUN,"thumb, thumbs"
+1228,tropical,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,ADJ,tropical
+1229,trustworthy,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,2,2,0,ADJ,trustworthy
+1230,animation,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,1,1,0,NOUN,animation
+1231,choir,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,1,1,0,NOUN,choir
+1232,compliment,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,1,0,1,NOUN,"compliment, compliments"
+1233,daisy,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,1,1,0,NOUN,"daisies, daisy"
+1234,dealer,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,1,1,0,NOUN,"dealer, dealers"
+1235,democracy,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,1,1,0,NOUN,democracy
+1236,flavour,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,1,1,0,NOUN,"flavour, flavours"
+1237,guard,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,1,1,0,NOUN,guard
+1238,marble,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,1,1,0,NOUN,marble
+1239,occupation,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,1,1,0,NOUN,occupation
+1240,publisher,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,1,1,0,NOUN,"publisher, publishers"
+1241,salary,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,1,1,0,NOUN,"salaries, salary"
+1242,skyscraper,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,1,1,0,NOUN,"skyscraper, skyscrapers"
+1243,surgeon,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),3,1,1,0,NOUN,surgeon
+1244,accidentally,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADV,accidentally
+1245,accounting,3,"A2, B1, B2",secondary(ing:account),Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,accounting
+1246,affected,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,affected
+1247,almond,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,almond
+1248,analyse,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,VERB,analyse
+1249,anniversary,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,anniversary
+1250,annually,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADV,annually
+1251,apology,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"apologies, apology"
+1252,approval,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,approval
+1253,athletic,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,athletic
+1254,baggage,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,baggage
+1255,basement,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,basement
+1256,basket,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,basket
+1257,beard,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,beard
+1258,besides,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADV,besides
+1259,bonus,3.5,"A2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,bonus
+1260,brake,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,VERB,"brakes, braking"
+1261,breathing,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,breathing
+1262,broadcast,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"broadcast, broadcasts"
+1263,broadcasting,3.5,"B1, B2",secondary(ing:broadcast),Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,broadcasting
+1264,bull,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,VERB,bulls
+1265,bump,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"bump, bumping"
+1266,burning,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,burning
+1267,canal,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,canal
+1268,champion,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"champion, champions"
+1269,championship,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,championships
+1270,chemist,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,chemists
+1271,chief,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,chief
+1272,chore,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,1,1,NOUN,chores
+1273,classify,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,VERB,"classify, classifying"
+1274,claw,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,VERB,claws
+1275,clip,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"clip, clips"
+1276,coffin,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,1,1,NOUN,coffin
+1277,comic,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,comic
+1278,conflicting,3.5,"B1, B2",secondary(ing:conflict),Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,conflicting
+1279,confusing,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,confusing
+1280,continued,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,continued
+1281,cotton,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,cotton
+1282,coupon,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,coupon
+1283,courtroom,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,courtroom
+1284,currency,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,currency
+1285,damaged,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,damaged
+1286,definite,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,definite
+1287,delightful,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,delightful
+1288,depressed,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,depressed
+1289,determined,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,determined
+1290,devotion,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,devotion
+1291,digit,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,1,1,NOUN,digit
+1292,dioxide,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,dioxide
+1293,dirt,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,dirt
+1294,distribute,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,VERB,distributed
+1295,district,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"district, districts"
+1296,disturbance,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,disturbance
+1297,documentary,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,documentary
+1298,downtown,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,downtown
+1299,dull,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,dull
+1300,emphasise,3.5,"B1, B2",llm_merge(emphasize),Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,VERB,"emphasise, emphasising"
+1301,enlarge,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,VERB,"enlarge, enlarging"
+1302,enthusiastic,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,enthusiastic
+1303,environmentalist,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,environmentalists
+1304,envy,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"envied, envy"
+1305,examination,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"examination, examinations"
+1306,exhausted,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,exhausted
+1307,expected,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,expected
+1308,explode,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,VERB,"exploded, exploding"
+1309,eyed,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,eyed
+1310,eyesight,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,eyesight
+1311,float,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,VERB,"floated, floating"
+1312,flock,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,VERB,flock
+1313,fold,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"fold, folds"
+1314,fond,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,fond
+1315,forecast,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,VERB,"forecast, forecasts"
+1316,forgetful,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,forgetful
+1317,formally,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADV,formally
+1318,freshman,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"freshman, freshmen"
+1319,glide,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,1,1,NOUN,glides
+1320,goodness,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,goodness
+1321,handmade,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,handmade
+1322,headlight,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,headlights
+1323,heal,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,VERB,"heal, healing"
+1324,heartbeat,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,heartbeat
+1325,heaven,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,heavens
+1326,homeless,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,homeless
+1327,homemade,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,homemade
+1328,honour,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"honour, honouring"
+1329,horrible,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,horrible
+1330,humour,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,humour
+1331,hunted,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,hunted
+1332,iceberg,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,iceberg
+1333,impair,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,1,1,VERB,impair
+1334,impatient,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,impatient
+1335,incident,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,incidents
+1336,inconvenient,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,inconvenient
+1337,incorrect,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,incorrect
+1338,infection,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"infection, infections"
+1339,interval,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,intervals
+1340,irregularly,3,B1,secondary(ly:irregular),Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADV,irregularly
+1341,jointly,3.5,"B1, B2",secondary(ly:joint),Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADV,jointly
+1342,joyfully,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADV,joyfully
+1343,keen,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,keen
+1344,kit,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,kit
+1345,leading,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,leading
+1346,leftover,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,leftover
+1347,limiting,3,B1,secondary(ing:limit),Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,limiting
+1348,lived,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,lived
+1349,loose,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,loose
+1350,loser,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,losers
+1351,lung,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,lungs
+1352,mayor,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,mayor
+1353,medalist,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,medalist
+1354,messy,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,messy
+1355,minor,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,minor
+1356,miserable,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,miserable
+1357,myth,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"myth, myths"
+1358,naked,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,naked
+1359,nectar,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,nectar
+1360,negotiating,3.5,"B1, B2",secondary(ing:negotiate),Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,negotiating
+1361,nonfiction,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,nonfiction
+1362,nowadays,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADV,nowadays
+1363,nuclear,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,nuclear
+1364,octopus,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,octopuses
+1365,orderly,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,orderly
+1366,outdoor,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,outdoor
+1367,outer,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,outer
+1368,overjoyed,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,overjoyed
+1369,pale,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,"paler, pales"
+1370,pickup,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,pickup
+1371,pipe,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,pipe
+1372,pity,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,pity
+1373,pleasantly,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADV,pleasantly
+1374,politely,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADV,politely
+1375,powder,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"powder, powders"
+1376,preparation,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"preparation, preparations"
+1377,preserving,3.5,"B1, B2",secondary(ing:preserve),Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,preserving
+1378,pretend,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,VERB,"pretend, pretending"
+1379,publicly,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADV,publicly
+1380,qualification,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,qualifications
+1381,qualify,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,VERB,"qualifies, qualify"
+1382,quote,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,VERB,"quoted, quoting"
+1383,realistic,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,realistic
+1384,recommendation,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,recommendation
+1385,recorder,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,recorder
+1386,recycled,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,recycled
+1387,reopening,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,reopening
+1388,revise,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,VERB,"revise, revised"
+1389,rewrite,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,VERB,"rewrites, rewritten"
+1390,rewriting,3,B1,secondary(ing:rewrite),Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"rewriting, rewritings"
+1391,ripe,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,ripe
+1392,roadside,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,roadside
+1393,rob,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,VERB,robbing
+1394,secondly,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADV,secondly
+1395,selfish,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,selfish
+1396,sender,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,sender
+1397,sensible,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,sensible
+1398,setup,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,setup
+1399,shaping,3,"A2, B1, B2",secondary(ing:shape),Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,shaping
+1400,shocking,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,shocking
+1401,slippery,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,slippery
+1402,soften,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,VERB,"softened, softening"
+1403,somehow,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADV,somehow
+1404,sometime,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADV,sometime
+1405,soothe,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,VERB,"soothe, soothes"
+1406,sparkle,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,VERB,sparkling
+1407,specialize,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,VERB,specialized
+1408,specially,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADV,specially
+1409,spectator,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"spectator, spectators"
+1410,speedy,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,"speedier, speedy"
+1411,spiritual,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,spiritual
+1412,spoil,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"spoil, spoils"
+1413,sponsor,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"sponsoring, sponsors"
+1414,steadily,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADV,steadily
+1415,strangeness,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,strangeness
+1416,subconsciously,3,B1,secondary(ly:subconscious),Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADV,subconsciously
+1417,sunset,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"sunset, sunsets"
+1418,swell,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,VERB,"swelled, swelling"
+1419,symptom,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,symptoms
+1420,tail,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,tail
+1421,tap,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,VERB,tapping
+1422,tasty,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,tasty
+1423,tense,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,tense
+1424,tent,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,tent
+1425,terrorist,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"terrorist, terrorists"
+1426,theft,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,theft
+1427,thorough,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,thorough
+1428,toothpaste,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,toothpaste
+1429,tragedy,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,tragedy
+1430,trainer,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"trainer, trainers"
+1431,trembling,3,B1,secondary(ing:tremble),Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,trembling
+1432,turning,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,turning
+1433,turtle,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"turtle, turtles"
+1434,underground,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADV,underground
+1435,unreal,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,unreal
+1436,unrelated,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,unrelated
+1437,unused,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,unused
+1438,useless,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,useless
+1439,vain,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,vain
+1440,vegan,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,vegan
+1441,victory,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,victory
+1442,visually,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADV,visually
+1443,voyage,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"voyage, voyages"
+1444,wearer,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"wearer, wearers"
+1445,widened,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,widened
+1446,wildly,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADV,wildly
+1447,wise,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,ADJ,wise
+1448,zipper,3,B1,llm_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,2,2,0,NOUN,"zipper, zippers"
+1449,applause,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,NOUN,applause
+1450,bench,3.5,"A2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,NOUN,bench
+1451,blushing,3.5,"B1, B2",secondary(ing:blush),Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,NOUN,blushing
+1452,bomb,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,NOUN,bomb
+1453,briefly,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,ADV,briefly
+1454,categorise,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,VERB,"categorise, categorised"
+1455,cushion,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,NOUN,cushion
+1456,deadly,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,ADJ,deadly
+1457,decorate,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,VERB,"decorate, decorating"
+1458,disc,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,NOUN,discs
+1459,gardening,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,NOUN,gardening
+1460,grooming,3,B1,secondary(ing:groom),Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,NOUN,grooming
+1461,idiom,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,NOUN,"idiom, idioms"
+1462,irritate,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,VERB,irritating
+1463,mend,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,VERB,mend
+1464,mild,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,ADJ,mild
+1465,militarily,3,"A2, B2",secondary(ly:military),Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,ADV,militarily
+1466,minority,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,NOUN,minority
+1467,modifying,3.5,"B1, B2",secondary(ing:modify),Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,NOUN,modifying
+1468,monthly,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,ADJ,monthly
+1469,motto,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,NOUN,motto
+1470,outdoors,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,ADV,outdoors
+1471,parcel,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,NOUN,parcel
+1472,parrot,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,NOUN,"parrot, parrots"
+1473,partly,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,ADV,partly
+1474,pot,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,NOUN,pots
+1475,procrastination,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,0,1,NOUN,procrastination
+1476,proof,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,NOUN,proof
+1477,spending,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,NOUN,spending
+1478,sticky,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,ADJ,sticky
+1479,tile,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,NOUN,"tile, tiles"
+1480,trimming,3,B1,secondary(ing:trim),Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,NOUN,trimmings
+1481,underwater,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,ADJ,underwater
+1482,unemployment,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,NOUN,unemployment
+1483,union,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),2,1,1,0,NOUN,union
+1484,accessory,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,accessories
+1485,accompanying,3.5,"B1, B2",secondary(ing:accompany),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,accompanying
+1486,accuse,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,accused
+1487,aching,3.5,"B1, B2",secondary(ing:ache),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,aching
+1488,acknowledgement,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,acknowledgement
+1489,acquaintance,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,acquaintances
+1490,allergic,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,allergic
+1491,approve,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,approved
+1492,atomic,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,atomic
+1493,awkwardly,3.5,"B1, B2",secondary(ly:awkward),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,awkwardly
+1494,backwards,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,backwards
+1495,balancing,3.5,"B1, B2",secondary(ing:balance),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,balancing
+1496,balloon,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,balloon
+1497,ban,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,banned
+1498,bandage,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,bandages
+1499,beaver,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,beavers
+1500,bedside,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,bedside
+1501,bet,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,bet
+1502,bitter,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,bitter
+1503,blanket,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,blanket
+1504,blinding,3.5,"B1, B2",secondary(ing:blind),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,blinding
+1505,bold,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,bold
+1506,boredom,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,boredom
+1507,breast,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,breast
+1508,bronze,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,bronze
+1509,bubble,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,bubbles
+1510,builder,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,builder
+1511,bulletin,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,bulletin
+1512,bunch,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,bunch
+1513,bush,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,bushes
+1514,cabin,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,cabin
+1515,calculator,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,calculator
+1516,candle,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,candle
+1517,capsule,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,capsule
+1518,centrally,3,B1,secondary(ly:central),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,centrally
+1519,characterise,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,characterised
+1520,charging,3,B1,secondary(ing:charge),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,charging
+1521,cheating,3.5,"B1, B2",secondary(ing:cheat),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,cheating
+1522,cheering,3,"A2, B2",secondary(ing:cheer),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,cheering
+1523,choke,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,choking
+1524,circus,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,circus
+1525,clinic,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,clinic
+1526,coding,3,B1,secondary(ing:cod),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,coding
+1527,collar,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,collars
+1528,coloured,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,coloured
+1529,comet,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,0,1,NOUN,comets
+1530,comma,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,comma
+1531,commanding,3.5,"B1, B2",secondary(ing:command),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,commanding
+1532,competitively,3,B1,secondary(ly:competitive),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,competitively
+1533,complicate,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,complicate
+1534,composing,3.5,"B1, B2",secondary(ing:compose),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,composing
+1535,conditioning,3.5,"A2, C1",secondary(ing:condition),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,conditioning
+1536,conservative,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,conservative
+1537,cop,3,"A1, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,coping
+1538,coughing,3.5,"B1, B2",secondary(ing:cough),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,coughing
+1539,county,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,county
+1540,courageous,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,courageous
+1541,courageously,3,B1,secondary(ly:courageous),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,courageously
+1542,covered,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,covered
+1543,cropping,3.5,"B1, B2",secondary(ing:crop),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,cropping
+1544,crossing,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,crossing
+1545,crow,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,crows
+1546,crown,3.5,"A2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,0,1,NOUN,crowns
+1547,damp,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,damp
+1548,dangerously,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,dangerously
+1549,daring,3.5,"B1, B2",secondary(ing:dare),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,daring
+1550,daze,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,0,1,VERB,dazed
+1551,dazzle,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,dazzled
+1552,dazzling,3,B1,secondary(ing:dazzle),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,dazzling
+1553,deaf,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,deaf
+1554,debt,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,debt
+1555,delete,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,deleted
+1556,depression,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,depression
+1557,deserving,3.5,"B1, B2",secondary(ing:deserve),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,deserving
+1558,desperate,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,desperate
+1559,destruction,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,destruction
+1560,diaper,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,0,1,NOUN,diapers
+1561,disable,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,disable
+1562,disgusting,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,disgusting
+1563,diving,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,diving
+1564,doubling,3,"A2, B1, B2",secondary(ing:double),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,doubling
+1565,doubting,3,"A2, B1, B2",secondary(ing:doubt),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,doubting
+1566,drunk,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,drunk
+1567,dump,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,dumping
+1568,dumping,3.5,"B1, B2",secondary(ing:dump),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,dumping
+1569,eagerness,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,eagerness
+1570,embarrass,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,embarrass
+1571,endanger,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,endangered
+1572,entertain,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,entertained
+1573,entertainer,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,entertainer
+1574,enthusiasm,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,enthusiasm
+1575,estimating,3.5,"B1, B2",secondary(ing:estimate),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,estimating
+1576,evenly,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,evenly
+1577,expertly,3,"A2, B2",secondary(ly:expert),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,expertly
+1578,extensively,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,extensively
+1579,faint,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,faint
+1580,faintly,3.5,"B1, B2",secondary(ly:faint),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,faintly
+1581,faithful,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,faithful
+1582,fallen,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,fallen
+1583,fault,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,fault
+1584,ferry,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,ferry
+1585,fighting,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,fighting
+1586,firefighter,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,firefighters
+1587,firework,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,firework
+1588,firing,2.67,"A1, B1, B2",secondary(ing:fire),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,firing
+1589,firstly,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,firstly
+1590,fitting,3.5,"A2, B1, B2, C1",secondary(ing:fit),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,fitting
+1591,fixed,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,fixed
+1592,flute,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,flute
+1593,forgiving,3.5,"B1, B2",secondary(ing:forgive),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,forgiving
+1594,framing,3,"A2, B1, B2",secondary(ing:frame),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,framing
+1595,furnishing,3,B1,secondary(ing:furnish),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,furnishings
+1596,gentleman,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,gentlemen
+1597,geographically,3,B1,secondary(ly:geographical),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,geographically
+1598,geology,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,geology
+1599,gifted,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,gifted
+1600,goddess,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,goddess
+1601,grace,3.5,"A2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,grace
+1602,granting,3.5,"B1, B2",secondary(ing:grant),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,granting
+1603,greeting,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,greetings
+1604,guilty,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,guilty
+1605,hammer,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,hammer
+1606,harness,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,harness
+1607,hasty,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,hasty
+1608,headline,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,headline
+1609,hearted,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,hearted
+1610,heavenly,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,heavenly
+1611,heel,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,heels
+1612,hiring,3.5,"B1, B2",secondary(ing:hire),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,hiring
+1613,hopefully,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,hopefully
+1614,horrify,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,horrifying
+1615,housework,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,housework
+1616,humor,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,humor
+1617,humorous,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,humorous
+1618,hurricane,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,hurricanes
+1619,hut,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,hut
+1620,idol,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,idols
+1621,immigrate,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,immigrated
+1622,incredibly,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,incredibly
+1623,indirectly,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,indirectly
+1624,informally,3,"A2, B2",secondary(ly:informal),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,informally
+1625,injured,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,injured
+1626,ink,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,ink
+1627,innocent,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,innocent
+1628,inscription,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,0,1,NOUN,inscription
+1629,install,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,install
+1630,invasion,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,invasion
+1631,involuntarily,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,involuntarily
+1632,jogging,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,jogging
+1633,juicy,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,juicy
+1634,keenly,3.5,"B1, B2",secondary(ly:keen),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,keenly
+1635,killing,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,killing
+1636,knit,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,knit
+1637,lamb,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,lambs
+1638,lane,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,lanes
+1639,lessen,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,lessen
+1640,lettuce,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,lettuce
+1641,lightning,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,lightning
+1642,likeness,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,likeness
+1643,loaf,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,loaf
+1644,logically,3,"A2, B2",secondary(ly:logical),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,logically
+1645,loudspeaker,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,loudspeaker
+1646,loyal,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,loyal
+1647,luggage,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,luggage
+1648,mankind,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,mankind
+1649,markedly,3,B1,secondary(ly:marked),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,markedly
+1650,marriage,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,marriage
+1651,materially,3,"A2, B2",secondary(ly:material),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,materially
+1652,measuring,3,B1,secondary(ing:measure),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,measuring
+1653,mechanically,3.5,"B1, B2",secondary(ly:mechanical),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,mechanically
+1654,melting,3.5,"B1, B2",secondary(ing:melt),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,melting
+1655,mending,3,B1,secondary(ing:mend),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,mending
+1656,mislead,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,misleads
+1657,moisture,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,moisture
+1658,monitoring,3.5,"B1, B2",secondary(ing:monitor),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,monitoring
+1659,mosquito,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,mosquitos
+1660,motionless,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,motionless
+1661,motivating,3.5,"B1, B2",secondary(ing:motivate),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,motivating
+1662,motoring,3.5,"B1, B2",secondary(ing:motor),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,motoring
+1663,mourning,3,B1,secondary(ing:mourn),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,mourning
+1664,mustard,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,mustard
+1665,nail,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,nails
+1666,narrate,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,narrate
+1667,narratively,3,B1,secondary(ly:narrative),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,narratively
+1668,narrowing,3,"A2, B1, B2",secondary(ing:narrow),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,narrowing
+1669,nasty,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,nasty
+1670,necklace,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,necklaces
+1671,neither,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,neither
+1672,nervousness,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,nervousness
+1673,newborn,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,newborns
+1674,noon,3.5,"A2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,noon
+1675,northeast,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,northeast
+1676,northwestern,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,northwestern
+1677,novelist,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,novelist
+1678,nucleus,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,nucleus
+1679,nutritious,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,nutritious
+1680,objectively,3.5,"B1, B2",secondary(ly:objective),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,objectively
+1681,onstage,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,onstage
+1682,ought,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,ought
+1683,overnight,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,overnight
+1684,permanently,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,permanently
+1685,pin,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,pinned
+1686,port,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,port
+1687,pottery,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,pottery
+1688,prefix,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,prefix
+1689,pregnant,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,pregnant
+1690,pressing,3,B1,secondary(ing:press),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,pressing
+1691,progressively,3,"A2, B2",secondary(ly:progressive),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,progressively
+1692,prohibition,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,prohibitions
+1693,prosperous,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,prosperous
+1694,proverb,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,proverb
+1695,racial,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,racial
+1696,racing,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,racing
+1697,rail,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,rail
+1698,raspberry,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,raspberries
+1699,ray,3.5,"A2, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,ray
+1700,razor,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,razor
+1701,rebuild,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,rebuild
+1702,reclaim,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,reclaims
+1703,reef,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,reefs
+1704,referee,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,referee
+1705,respectable,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,respectable
+1706,retailing,3.5,"B1, B2",secondary(ing:retail),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,retailing
+1707,retell,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,retells
+1708,rewarding,3.5,"B1, B2",secondary(ing:reward),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,rewarding
+1709,rolling,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,rolling
+1710,rotten,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,rotten
+1711,rubber,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,rubber
+1712,sand,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,sand
+1713,satisfying,3,"A2, B2",secondary(ing:satisfy),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,satisfying
+1714,scattering,3,B1,secondary(ing:scatter),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,scattering
+1715,scenic,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,scenic
+1716,scold,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,scold
+1717,seawee,3,B1,secondary(form:seaweed),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,seaweed
+1718,secretly,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,secretly
+1719,seeking,3,"A2, B2",secondary(ing:seek),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,seeking
+1720,sensing,3,"A2, B2",secondary(ing:sense),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,sensing
+1721,settler,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,settlers
+1722,severely,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,severely
+1723,shifting,3.5,"B1, B2",secondary(ing:shift),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,shifting
+1724,shiver,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,shivered
+1725,shockingly,3.5,"B1, B2",secondary(ly:shocking),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,shockingly
+1726,shrimp,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,shrimp
+1727,sickness,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,sickness
+1728,skeleton,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,0,1,NOUN,skeleton
+1729,slope,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,slope
+1730,smoker,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,smokers
+1731,snowstorm,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,snowstorm
+1732,sour,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,sour
+1733,specialise,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,specialised
+1734,spectacularly,3.5,"B1, B2",secondary(ly:spectacular),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,spectacularly
+1735,speeding,3,"A2, B1, B2",secondary(ing:speed),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,speeding
+1736,spinach,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,spinach
+1737,spiral,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,0,1,NOUN,spiral
+1738,splash,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,splash
+1739,spreading,3,"A2, B1, B2",secondary(ing:spread),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,spreading
+1740,spy,3,"A1, C1",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,spied
+1741,stare,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,stare
+1742,steep,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,steep
+1743,strangely,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,strangely
+1744,streaming,3.5,"B1, B2",secondary(ing:stream),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,streaming
+1745,strengthening,3.5,"B1, B2",secondary(ing:strengthen),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,strengthening
+1746,stricken,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,stricken
+1747,stripe,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,stripe
+1748,stubborn,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,stubborn
+1749,stuck,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,stuck
+1750,sunbathing,3,B1,secondary(ing:sunbathe),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,sunbathing
+1751,superstition,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,superstition
+1752,survivor,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,survivors
+1753,swallow,3,"A2, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,swallowed
+1754,swarm,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,swarm
+1755,switching,3.5,"B1, B2",secondary(ing:switch),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,switching
+1756,talente,3,B1,secondary(form:talented),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,talented
+1757,tapping,3,"A2, B2",secondary(ing:tap),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,tapping
+1758,tasteless,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,tasteless
+1759,terribly,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,terribly
+1760,terror,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,terror
+1761,thankful,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,thankful
+1762,thirst,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,thirst
+1763,thriller,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,thrillers
+1764,thumping,3,B1,secondary(ing:thump),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,thumping
+1765,thunderous,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,thunderous
+1766,tire,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,tired
+1767,tiring,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,tiring
+1768,tongue,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,tongue
+1769,tournament,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,tournament
+1770,transitional,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,transitional
+1771,trim,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,trim
+1772,trumpet,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,trumpet
+1773,unbelievable,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,unbelievable
+1774,uncontrollable,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,uncontrollable
+1775,uncovering,3,B1,secondary(ing:uncover),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,uncovering
+1776,unemployed,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,unemployed
+1777,unfairly,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,unfairly
+1778,uninterested,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,uninterested
+1779,uninteresting,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,uninteresting
+1780,unite,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,unite
+1781,unusually,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,unusually
+1782,unwanted,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,unwanted
+1783,upsetting,3,"A2, B1, B2",secondary(ing:upset),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,upsetting
+1784,variously,3,B1,secondary(ly:various),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,variously
+1785,varying,3.5,"B1, B2",secondary(ing:vary),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,varying
+1786,vastly,3.5,"B1, B2",secondary(ly:vast),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,vastly
+1787,vividly,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,vividly
+1788,wandering,3,"A2, B2",secondary(ing:wander),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADJ,wandering
+1789,whistle,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,VERB,whistle
+1790,winning,2.67,"A1, B1, B2",secondary(ing:win),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,winning
+1791,wiring,3.5,"B1, B2",secondary(ing:wire),Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,wiring
+1792,worse,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,worse
+1793,worst,3,"A2, B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,ADV,worst
+1794,wrist,3.5,"B1, B2",direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,wrist
+1795,wristwatch,3,B1,direct_cefr,Lv3 B1 (2.5초과~3.5 · 수능 기본),1,1,1,0,NOUN,wristwatch

@@ -1,0 +1,165 @@
+﻿Rank,Word,LevelScore,CEFR_Levels,MatchType,Tier,Count,DocFreq,UnglossedDocs,GlossedDocs,POS,Forms
+1,spatial,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),16,12,12,0,ADJ,spatial
+2,physiological,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),8,7,6,1,ADJ,physiological
+3,prone,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),8,6,4,2,ADJ,prone
+4,ore,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),7,4,1,3,NOUN,ore
+5,equilibrium,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),7,3,1,2,NOUN,"equilibria, equilibrium"
+6,bower,6,C2,llm_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),7,2,2,0,NOUN,"bower, bowers"
+7,mediate,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),5,5,5,0,VERB,mediated
+8,artifact,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),5,4,1,3,NOUN,"artifact, artifacts"
+9,scholarly,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),5,4,4,0,ADJ,scholarly
+10,vortex,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),5,1,0,1,NOUN,"vortex, vortices"
+11,nostalgia,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),4,4,4,0,NOUN,nostalgia
+12,profitability,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),4,4,4,0,NOUN,profitability
+13,proliferation,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),4,4,0,4,NOUN,proliferation
+14,prolong,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),4,4,4,0,VERB,"prolong, prolonged, prolonging"
+15,qualitative,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),4,4,4,0,ADJ,qualitative
+16,utilitarian,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),4,3,3,0,ADJ,utilitarian
+17,aptitude,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),3,3,3,0,NOUN,"aptitude, aptitudes"
+18,constrain,6,C2,secondary(form:constrained),Lv6 C2 (5.5초과~6.0 · 최상급),3,3,2,1,VERB,"constrain, constrained"
+19,idiosyncratic,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),3,3,0,3,ADJ,idiosyncratic
+20,myriad,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),3,3,1,2,NOUN,myriad
+21,zoology,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),3,3,3,0,NOUN,zoology
+22,connotation,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),3,2,0,2,NOUN,connotations
+23,contagion,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),3,2,2,0,NOUN,contagion
+24,improvisational,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),3,2,1,1,ADJ,improvisational
+25,proprietary,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),3,2,2,0,ADJ,proprietary
+26,reconcile,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),3,2,0,2,VERB,"reconcile, reconciling"
+27,timbre,6,C2,llm_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),3,2,1,1,NOUN,timbre
+28,gravitate,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),3,1,0,1,VERB,gravitate
+29,acrobatic,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,1,1,ADJ,acrobatic
+30,additive,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,2,0,NOUN,"additive, additives"
+31,anonymity,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,1,1,NOUN,anonymity
+32,assimilate,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,2,0,VERB,"assimilate, assimilated"
+33,authenticity,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,2,0,NOUN,authenticity
+34,automate,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,2,0,VERB,"automate, automated"
+35,autonomous,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,2,0,ADJ,autonomous
+36,counterproductive,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,2,0,ADJ,counterproductive
+37,curate,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,2,0,VERB,"curated, curating"
+38,embodiment,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,1,1,NOUN,embodiment
+39,fallacy,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,2,0,NOUN,fallacy
+40,fluctuation,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,1,1,NOUN,"fluctuation, fluctuations"
+41,fugue,6,C2,llm_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,1,1,NOUN,"fugue, fugues"
+42,hinder,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,2,0,VERB,"hinder, hindering"
+43,imposition,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,1,1,NOUN,"imposition, impositions"
+44,interweave,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,2,0,VERB,interwoven
+45,intrinsic,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,2,0,ADJ,intrinsic
+46,pervasive,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,0,2,ADJ,pervasive
+47,prescriptive,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,2,0,ADJ,prescriptive
+48,presuppose,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,2,0,VERB,"presuppose, presupposes"
+49,rhetorical,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,0,2,ADJ,rhetorical
+50,rift,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,1,1,NOUN,"rift, rifts"
+51,rumination,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,0,2,NOUN,"rumination, ruminations"
+52,scroll,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,2,0,VERB,"scrolled, scrolling"
+53,shamanistic,6,C2,llm_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,2,0,ADJ,shamanistic
+54,signifi,6,C2,llm_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,2,0,ADJ,signifier
+55,spontaneity,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,1,1,NOUN,spontaneity
+56,substantiate,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,1,1,VERB,substantiate
+57,summarily,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,2,0,ADV,summarily
+58,topography,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,0,2,NOUN,topography
+59,utilization,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,2,0,NOUN,utilization
+60,zoologist,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,2,2,0,NOUN,zoologist
+61,attuned,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,1,1,0,ADJ,attuned
+62,choreography,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,1,0,1,NOUN,choreography
+63,condensation,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,1,0,1,NOUN,condensation
+64,gravitational,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,1,1,0,ADJ,gravitational
+65,malicious,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,1,1,0,ADJ,malicious
+66,modernism,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,1,1,0,NOUN,modernism
+67,paradoxical,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,1,1,0,ADJ,paradoxical
+68,preoccupation,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,1,1,0,NOUN,preoccupation
+69,presentational,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,1,1,0,ADJ,presentational
+70,preservationist,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,1,1,0,NOUN,preservationists
+71,selectivity,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,1,1,0,NOUN,selectivity
+72,solitude,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,1,1,0,NOUN,solitude
+73,vindicate,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),2,1,0,1,VERB,vindicate
+74,adept,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,ADJ,adept
+75,amorphous,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,ADJ,amorphous
+76,antithetical,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,ADJ,antithetical
+77,archival,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,NOUN,archival
+78,assimilation,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,NOUN,assimilation
+79,autopilot,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,NOUN,autopilot
+80,averse,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,ADV,averse
+81,avian,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,ADJ,avian
+82,banish,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,VERB,banished
+83,baroque,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,ADJ,baroque
+84,bereft,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,ADJ,bereft
+85,brood,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,NOUN,brood
+86,centralize,6,C2,secondary(form:centralized),Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,VERB,centralized
+87,collide,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,VERB,collided
+88,colloquially,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,ADV,colloquially
+89,combustion,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,NOUN,combustion
+90,constrained,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,ADJ,constrained
+91,corpus,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,NOUN,corpus
+92,cosmic,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,ADJ,cosmic
+93,counsel,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,VERB,counsel
+94,crony,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,ADJ,crony
+95,deficient,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,ADJ,deficient
+96,denote,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,VERB,denote
+97,diffuse,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,ADJ,diffuse
+98,dispersal,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,NOUN,dispersal
+99,disperse,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,VERB,dispersing
+100,disseminate,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,VERB,disseminated
+101,echolocation,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,NOUN,echolocation
+102,ephemeral,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,ADJ,ephemeral
+103,etch,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,VERB,etched
+104,etching,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,NOUN,etchings
+105,extracurricular,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,ADJ,extracurricular
+106,exude,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,NOUN,exudes
+107,fabricate,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,VERB,fabricate
+108,fabrication,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,NOUN,fabrication
+109,fluctuate,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,VERB,fluctuate
+110,haphazard,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,NOUN,haphazard
+111,happenstance,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,NOUN,happenstances
+112,hermit,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,NOUN,hermits
+113,hindrance,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,NOUN,hindrances
+114,hypothesize,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,VERB,hypothesized
+115,idiomatic,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,ADJ,idiomatic
+116,imperceptible,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,ADJ,imperceptible
+117,imperceptibly,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,ADV,imperceptibly
+118,incumbent,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,NOUN,incumbent
+119,infallibility,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,NOUN,infallibility
+120,informant,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,NOUN,informants
+121,instantaneous,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,ADJ,instantaneous
+122,interrogatively,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,ADV,interrogatively
+123,intersperse,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,VERB,interspersed
+124,intrinsically,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,ADV,intrinsically
+125,irrelevancy,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,NOUN,irrelevancies
+126,locomotion,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,NOUN,locomotion
+127,lyricist,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,NOUN,lyricists
+128,malice,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,NOUN,malice
+129,malleable,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,ADJ,malleable
+130,materialistic,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,ADJ,materialistic
+131,methodologically,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,ADV,methodologically
+132,monastic,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,ADJ,monastic
+133,notoriously,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,ADV,notoriously
+134,outmoded,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,ADJ,outmoded
+135,overlaying,6,C2,secondary(ing:overlay),Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,NOUN,overlaying
+136,palatable,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,ADJ,palatable
+137,paramount,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,ADJ,paramount
+138,parasitic,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,ADJ,parasitic
+139,perversely,6,C2,secondary(ly:perverse),Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,ADV,perversely
+140,physiologically,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,ADV,physiologically
+141,portraiture,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,NOUN,portraiture
+142,preconception,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,NOUN,preconceptions
+143,presupposition,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,NOUN,presuppositions
+144,protrusion,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,NOUN,protrusions
+145,proximal,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,ADJ,proximal
+146,qualitatively,6,C2,secondary(ly:qualitative),Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,ADV,qualitatively
+147,recourse,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,VERB,recourse
+148,reissue,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,VERB,reissue
+149,relegate,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,VERB,relegated
+150,residual,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,ADJ,residual
+151,reverberation,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,NOUN,reverberations
+152,rife,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,ADJ,rife
+153,scavenger,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,NOUN,scavengers
+154,seismic,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,ADJ,seismic
+155,snippet,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,NOUN,snippet
+156,squirm,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,VERB,squirmed
+157,subsistence,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,NOUN,subsistence
+158,succumb,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,VERB,succumbing
+159,suffuse,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,VERB,suffused
+160,surreptitious,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,ADJ,surreptitious
+161,unnerve,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,VERB,unnerving
+162,veritable,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,0,1,ADJ,veritable
+163,virtuoso,6,C2,direct_cefr,Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,ADJ,virtuoso
+164,wallowing,6,C2,secondary(ing:wallow),Lv6 C2 (5.5초과~6.0 · 최상급),1,1,1,0,NOUN,wallowing

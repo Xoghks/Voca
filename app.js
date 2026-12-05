@@ -315,11 +315,30 @@
     return "light";
   }
 
+  function getDefaultDeckKey() {
+    if (DECK_MAP.has("suneung_lv1")) return "suneung_lv1";
+    return DECKS[0] ? DECKS[0].key : "toeic";
+  }
+
+  function isSuneungDeckKey(deckKey) {
+    return typeof deckKey === "string" && deckKey.startsWith("suneung_");
+  }
+
+  function resolveValidDeckKey(candidate, fallback) {
+    if (typeof candidate === "string" && DECK_MAP.has(candidate)) {
+      return candidate;
+    }
+    if (typeof fallback === "string" && DECK_MAP.has(fallback)) {
+      return fallback;
+    }
+    return getDefaultDeckKey();
+  }
+
   function createDefaultState() {
     return {
       version: 4,
       theme: getSystemDefaultTheme(),
-      selectedDeck: "all",
+      selectedDeck: getDefaultDeckKey(),
       hideMeanings: false,
       randomOrder: false,
       randomSeed: null,
@@ -394,25 +413,19 @@
   function sanitizeStatePayload(raw, options = {}) {
     const {
       fallbackTheme = getSystemDefaultTheme(),
-      fallbackDeck = "all",
+      fallbackDeck = getDefaultDeckKey(),
       overrideUpdatedAt = null,
     } = options;
     const state = createDefaultState();
     state.theme = fallbackTheme === "dark" ? "dark" : "light";
-    state.selectedDeck =
-      fallbackDeck === "all" || DECK_MAP.has(fallbackDeck)
-        ? fallbackDeck
-        : "all";
+    state.selectedDeck = resolveValidDeckKey(fallbackDeck);
 
     if (!raw || typeof raw !== "object") return state;
 
     if (raw.theme === "light" || raw.theme === "dark") {
       state.theme = raw.theme;
     }
-    if (
-      typeof raw.selectedDeck === "string" &&
-      (raw.selectedDeck === "all" || DECK_MAP.has(raw.selectedDeck))
-    ) {
+    if (typeof raw.selectedDeck === "string" && DECK_MAP.has(raw.selectedDeck)) {
       state.selectedDeck = raw.selectedDeck;
     }
     state.hideMeanings = Boolean(raw.hideMeanings);
@@ -580,7 +593,8 @@
 
   // Ephemeral UI / Session State
   const session = {
-    activeDeck: "all", // 'all' | deck.key ('toeic', 'toefl', ...)
+    activeDeck: "suneung_lv1", // deck.key ('suneung_lv1'..'suneung_lv4', 'toeic', ...)
+    lastSuneungDeck: "suneung_lv1",
     activeTab: "all", // 'all' | 'wrong-study' | 'wrong-archive'
     wrongStudyScope: "all", // 'all' | 'focus' (오답 3회 이상 집중 암기)
     streamFilter: "smart-mix", // 'smart-mix' | 'new-only' | 'review-only' | 'bookmarked'
@@ -1733,38 +1747,95 @@
     renderViewVisibility();
   }
 
+  const SUNEUNG_SHORT_LABELS = {
+    suneung_lv1: "Lv.1 기초 · 4~5등급",
+    suneung_lv2: "Lv.2 기본 · 3등급",
+    suneung_lv3: "Lv.3 핵심 · 2등급",
+    suneung_lv4: "Lv.4 킬러 · 1등급",
+  };
+
   function renderDeckSelector() {
     if (!dom.deckSelector) return;
 
-    const fragment = document.createDocumentFragment();
-    const entries = [
-      { key: "all", title: "전체", count: WORDS.length },
-      ...DECKS.map((deck) => ({
-        key: deck.key,
-        title: deck.title,
-        count: deck.words.length,
-      })),
-    ];
+    const suneungDecks = DECKS.filter((d) => isSuneungDeckKey(d.key));
+    const otherDecks = DECKS.filter((d) => !isSuneungDeckKey(d.key));
+    const isSuneungActive = isSuneungDeckKey(session.activeDeck);
 
-    for (const entry of entries) {
+    const fragment = document.createDocumentFragment();
+
+    // 1줄: 대분류 (수능 / 토익 등)
+    const groupRow = document.createElement("div");
+    groupRow.className = "deck-group-row";
+
+    if (suneungDecks.length > 0) {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "deck-pill-btn";
-      btn.dataset.deck = entry.key;
+      btn.dataset.deckGroup = "suneung";
+      btn.classList.toggle("is-active", isSuneungActive);
+      btn.setAttribute("aria-pressed", String(isSuneungActive));
 
-      const isActive = session.activeDeck === entry.key;
+      const labelSpan = document.createElement("span");
+      labelSpan.textContent = "수능";
+
+      const countSpan = document.createElement("span");
+      countSpan.className = "deck-pill-count";
+      countSpan.textContent = "4단계";
+
+      btn.append(labelSpan, countSpan);
+      groupRow.appendChild(btn);
+    }
+
+    for (const deck of otherDecks) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "deck-pill-btn";
+      btn.dataset.deck = deck.key;
+
+      const isActive = session.activeDeck === deck.key;
       btn.classList.toggle("is-active", isActive);
       btn.setAttribute("aria-pressed", String(isActive));
 
       const labelSpan = document.createElement("span");
-      labelSpan.textContent = entry.title;
+      labelSpan.textContent = deck.title;
 
       const countSpan = document.createElement("span");
       countSpan.className = "deck-pill-count";
-      countSpan.textContent = String(entry.count);
+      countSpan.textContent = String(deck.words.length);
 
       btn.append(labelSpan, countSpan);
-      fragment.appendChild(btn);
+      groupRow.appendChild(btn);
+    }
+
+    fragment.appendChild(groupRow);
+
+    // 2줄: 수능 선택 시 1~4단계 서브탭 표시
+    if (isSuneungActive && suneungDecks.length > 0) {
+      const subRow = document.createElement("div");
+      subRow.className = "deck-sub-row";
+
+      for (const deck of suneungDecks) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "deck-pill-btn";
+        btn.dataset.deck = deck.key;
+
+        const isActive = session.activeDeck === deck.key;
+        btn.classList.toggle("is-active", isActive);
+        btn.setAttribute("aria-pressed", String(isActive));
+
+        const labelSpan = document.createElement("span");
+        labelSpan.textContent = SUNEUNG_SHORT_LABELS[deck.key] || deck.title;
+
+        const countSpan = document.createElement("span");
+        countSpan.className = "deck-pill-count";
+        countSpan.textContent = String(deck.words.length);
+
+        btn.append(labelSpan, countSpan);
+        subRow.appendChild(btn);
+      }
+
+      fragment.appendChild(subRow);
     }
 
     dom.deckSelector.innerHTML = "";
@@ -2712,12 +2783,15 @@
   }
 
   function switchDeck(nextDeckKey) {
-    if (nextDeckKey !== "all" && !DECK_MAP.has(nextDeckKey)) return;
+    if (!DECK_MAP.has(nextDeckKey)) return;
     if (session.activeDeck === nextDeckKey) {
       return;
     }
 
     session.activeDeck = nextDeckKey;
+    if (isSuneungDeckKey(nextDeckKey)) {
+      session.lastSuneungDeck = nextDeckKey;
+    }
     persistedState.selectedDeck = nextDeckKey;
     savePersistedState({ markUpdated: false, syncCloud: false });
 
@@ -2731,11 +2805,7 @@
     }
 
     renderAll({ animateEnter: session.activeTab !== "wrong-archive" });
-    showToast(
-      nextDeckKey === "all"
-        ? "전체 단어장으로 전환했습니다."
-        : `${getActiveDeckTitle()} 단어장으로 전환했습니다.`,
-    );
+    showToast(`${getActiveDeckTitle()} 단어장으로 전환했습니다.`);
   }
 
   function switchTab(nextTab) {
@@ -2848,11 +2918,11 @@
         }
         if (
           typeof source.selectedDeck === "string" &&
-          (source.selectedDeck === "all" || DECK_MAP.has(source.selectedDeck))
+          DECK_MAP.has(source.selectedDeck)
         ) {
           nextState.selectedDeck = source.selectedDeck;
         } else {
-          nextState.selectedDeck = session.activeDeck;
+          nextState.selectedDeck = resolveValidDeckKey(session.activeDeck);
         }
         nextState.hideMeanings = Boolean(source.hideMeanings);
         nextState.randomOrder =
@@ -2994,7 +3064,10 @@
       immediateCloud: true,
     });
 
-    session.activeDeck = "all";
+    session.activeDeck = getDefaultDeckKey();
+    if (isSuneungDeckKey(session.activeDeck)) {
+      session.lastSuneungDeck = session.activeDeck;
+    }
     session.activeTab = "all";
     session.wrongStudyScope = "all";
     session.streamFilter = "smart-mix";
@@ -3300,11 +3373,10 @@
 
     savePersistedState({ markUpdated: false, syncCloud: false });
 
-    session.activeDeck =
-      persistedState.selectedDeck === "all" ||
-      DECK_MAP.has(persistedState.selectedDeck)
-        ? persistedState.selectedDeck
-        : "all";
+    session.activeDeck = resolveValidDeckKey(persistedState.selectedDeck);
+    if (isSuneungDeckKey(session.activeDeck)) {
+      session.lastSuneungDeck = session.activeDeck;
+    }
 
     if (dom.hideMeaningToggle) {
       dom.hideMeaningToggle.checked = Boolean(persistedState.hideMeanings);
@@ -4196,9 +4268,19 @@
       }
     });
 
-    // Dynamic Multi-Deck selector (event delegation)
+    // Dynamic 2-Tier Multi-Deck selector (event delegation)
     if (dom.deckSelector) {
       dom.deckSelector.addEventListener("click", (e) => {
+        const groupBtn = e.target.closest("button[data-deck-group]");
+        if (groupBtn && groupBtn.dataset.deckGroup === "suneung") {
+          if (!isSuneungDeckKey(session.activeDeck)) {
+            const target = DECK_MAP.has(session.lastSuneungDeck)
+              ? session.lastSuneungDeck
+              : getDefaultDeckKey();
+            switchDeck(target);
+          }
+          return;
+        }
         const deckBtn = e.target.closest("button[data-deck]");
         if (!deckBtn) return;
         switchDeck(deckBtn.dataset.deck);
@@ -4279,14 +4361,6 @@
           switchWrongStudyScope("all");
           return;
         }
-      }
-      if (
-        session.activeTab === "all" &&
-        session.streamFilter === "smart-mix" &&
-        session.activeDeck !== "all"
-      ) {
-        switchDeck("all");
-        return;
       }
       session.streamFilter = "smart-mix";
       session.activeTab = "all";
@@ -4383,11 +4457,10 @@
   function init() {
     loadDeckRegistry();
     persistedState = loadPersistedState();
-    session.activeDeck =
-      persistedState.selectedDeck === "all" ||
-      DECK_MAP.has(persistedState.selectedDeck)
-        ? persistedState.selectedDeck
-        : "all";
+    session.activeDeck = resolveValidDeckKey(persistedState.selectedDeck);
+    if (isSuneungDeckKey(session.activeDeck)) {
+      session.lastSuneungDeck = session.activeDeck;
+    }
 
     applyTheme(persistedState.theme);
     rebuildRandomOrderMap();

@@ -1,0 +1,751 @@
+﻿Rank,Word,LevelScore,CEFR_Levels,MatchType,Tier,Count,DocFreq,UnglossedDocs,GlossedDocs,POS,Forms
+1,people,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),459,42,42,0,NOUN,"people, peoples"
+2,use,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),431,42,42,0,VERB,"use, used, uses, using"
+3,work,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),375,42,42,0,NOUN,"work, worked, working, works"
+4,see,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),331,42,42,0,VERB,"saw, see, seeing, seen, sees"
+5,new,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),325,42,42,0,ADJ,"new, news"
+6,know,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),283,42,42,0,VERB,"knew, know, knowing, known, knows"
+7,social,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),258,42,41,1,ADJ,social
+8,get,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),255,41,41,0,VERB,"get, gets, getting, got, gotten"
+9,change,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),250,42,42,0,NOUN,"change, changed, changes, changing"
+10,find,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),244,42,42,0,VERB,"find, finding, finds, found"
+11,animal,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),243,39,39,0,NOUN,"animal, animals"
+12,become,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),242,42,42,0,VERB,"became, become, becomes, becoming"
+13,world,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),240,41,41,0,NOUN,"world, worlds"
+14,come,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),232,42,42,0,VERB,"came, come, comes, coming"
+15,give,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),232,42,41,1,VERB,"gave, give, given, gives, giving"
+16,information,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),232,42,42,0,NOUN,information
+17,think,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),226,42,42,0,VERB,"think, thinking, thinks, thought"
+18,often,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),220,41,41,0,ADV,often
+19,day,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),217,42,42,0,NOUN,"day, days"
+20,life,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),214,40,40,0,NOUN,"life, lifes, lives"
+21,year,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),210,42,42,0,NOUN,"year, years"
+22,long,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),201,42,42,0,ADJ,"long, longed, longer, longest, longs"
+23,different,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),201,40,40,0,ADJ,different
+24,show,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),200,42,42,0,VERB,"show, showed, showing, shown, shows"
+25,look,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),198,40,40,0,VERB,"look, looked, looking, looks"
+26,example,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),190,42,42,0,NOUN,"example, examples"
+27,great,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),187,41,41,0,ADJ,"great, greater, greatest"
+28,first,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),180,41,41,0,ADJ,first
+29,learn,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),177,39,39,0,VERB,"learn, learned, learning, learns, learnt"
+30,help,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),168,41,41,0,VERB,"help, helped, helping, helps"
+31,word,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),166,36,35,1,NOUN,"word, words"
+32,however,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),162,42,42,0,ADV,however
+33,problem,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),161,39,38,1,NOUN,"problem, problems"
+34,idea,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),161,36,36,0,NOUN,"idea, ideas"
+35,call,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),160,41,40,1,VERB,"call, called, calling, calls"
+36,large,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),157,40,40,0,ADJ,"large, larger, largest"
+37,student,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),153,34,34,0,NOUN,"student, students"
+38,create,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),146,40,40,0,VERB,"create, created, creates, creating"
+39,thing,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),146,40,40,0,NOUN,"thing, things"
+40,number,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),143,37,37,0,NOUN,"number, numbers"
+41,food,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),141,35,35,0,NOUN,"food, foods"
+42,right,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),140,40,40,0,ADJ,"right, rights"
+43,study,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),140,40,40,0,NOUN,"studied, studies, study, studying"
+44,child,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),139,35,35,0,NOUN,"child, children"
+45,start,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),136,40,40,0,VERB,"start, started, starting, starts"
+46,product,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),134,34,34,0,NOUN,"product, products"
+47,language,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),133,35,35,0,NOUN,"language, languages"
+48,let,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),132,40,39,1,VERB,"let, lets, letting"
+49,play,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),132,35,35,0,VERB,"play, played, playing, plays"
+50,brain,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),130,29,29,0,NOUN,"brain, brains"
+51,ask,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),129,42,42,0,VERB,"ask, asked, asking, asks"
+52,person,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),125,38,38,0,NOUN,"person, persons"
+53,music,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),125,28,28,0,NOUN,music
+54,fact,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),124,36,36,0,NOUN,"fact, facts"
+55,science,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),124,32,32,0,NOUN,"science, sciences"
+56,practice,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),121,39,39,0,NOUN,"practice, practiced, practices, practicing"
+57,important,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),121,38,38,0,ADJ,important
+58,understand,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),120,41,41,0,VERB,"understand, understanding, understands, understood"
+59,small,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),120,39,39,0,ADJ,"small, smaller, smallest"
+60,art,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),117,37,36,1,NOUN,"art, arts"
+61,event,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),113,38,38,0,NOUN,"event, events"
+62,never,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),113,38,38,0,ADV,never
+63,culture,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),112,32,32,0,NOUN,"culture, cultures"
+64,put,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),109,39,39,0,VERB,"put, puts, putting"
+65,begin,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),109,38,38,0,VERB,"began, begin, beginning, begins, begun"
+66,include,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),108,39,39,0,VERB,"include, included, includes, including"
+67,early,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),107,40,40,0,ADJ,"earlier, earliest, early"
+68,always,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),107,38,38,0,ADV,always
+69,keep,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),107,36,36,0,VERB,"keep, keeping, keeps, kept"
+70,case,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),106,39,39,0,NOUN,"case, cases"
+71,reason,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),106,39,39,0,NOUN,"reason, reasons"
+72,hour,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),106,38,38,0,NOUN,"hour, hours"
+73,school,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),106,35,35,0,NOUN,"school, schooled, schools"
+74,city,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),106,26,26,0,NOUN,"cities, city"
+75,write,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),105,39,39,0,VERB,"write, writes, writing, written, wrote"
+76,activity,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),105,38,38,0,NOUN,"activities, activity"
+77,mind,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),105,38,38,0,NOUN,"mind, minds"
+78,body,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),103,37,37,0,NOUN,"bodies, body"
+79,natural,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),101,38,38,0,ADJ,natural
+80,build,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),101,37,37,0,VERB,"build, building, builds, built"
+81,one,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),100,37,37,0,NOUN,"one, ones"
+82,old,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),99,30,30,0,ADJ,"old, older, oldest, olds"
+83,turn,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),96,39,39,0,VERB,"turn, turned, turning, turns"
+84,role,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),96,34,34,0,NOUN,"role, roles"
+85,history,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),96,33,33,0,NOUN,"histories, history"
+86,buy,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),94,32,32,0,VERB,"bought, buy, buying, buys"
+87,family,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),94,31,31,0,NOUN,"families, family"
+88,order,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),93,41,41,0,NOUN,"order, ordered, ordering, orders"
+89,bring,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),92,37,37,0,VERB,"bring, bringing, brings, brought"
+90,story,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),92,31,31,0,NOUN,"stories, story"
+91,tell,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),91,35,35,0,VERB,"tell, telling, tells, told"
+92,believe,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),91,32,32,0,VERB,"believe, believed, believes, believing"
+93,thank,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),89,38,38,0,VERB,"thank, thanked, thanks"
+94,eye,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),89,32,32,0,NOUN,"eye, eyes"
+95,grow,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),88,33,33,0,VERB,"grew, grow, growing, grown, grows"
+96,true,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),87,37,37,0,ADJ,true
+97,country,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),87,27,27,0,NOUN,"countries, country"
+98,action,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),86,31,31,0,NOUN,"action, actions"
+99,walk,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),86,31,31,0,VERB,"walk, walked, walking, walks"
+100,cost,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),85,33,33,0,NOUN,"cost, costing, costs"
+101,woman,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),84,42,42,0,NOUN,"woman, women"
+102,away,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),84,38,38,0,ADV,away
+103,car,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),84,27,27,0,NOUN,"car, cars"
+104,hard,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),83,35,35,0,ADJ,"hard, harder, hardest"
+105,happen,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),83,33,33,0,VERB,"happen, happened, happening, happens"
+106,possible,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),82,36,36,0,ADJ,possible
+107,really,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),82,36,36,0,ADV,really
+108,home,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),82,34,33,1,NOUN,"home, homes"
+109,enjoy,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),81,36,36,0,VERB,"enjoy, enjoyed, enjoying, enjoys"
+110,already,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),81,35,35,0,ADV,already
+111,situation,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),81,33,33,0,NOUN,"situation, situations"
+112,skill,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),80,33,33,0,NOUN,"skill, skills"
+113,company,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),80,30,30,0,NOUN,"companies, company"
+114,color,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),80,25,25,0,NOUN,"color, colored, coloring, colors"
+115,area,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),79,36,36,0,NOUN,"area, areas"
+116,space,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),79,29,29,0,NOUN,"space, spaces"
+117,personal,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),78,28,28,0,ADJ,personal
+118,follow,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),76,37,37,0,VERB,"follow, followed, following, follows"
+119,business,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),76,28,28,0,NOUN,"business, businesses"
+120,end,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),75,34,34,0,NOUN,"end, ended, ending, ends"
+121,hear,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),75,33,33,0,VERB,"hear, heard, hearing, hears"
+122,course,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),75,32,32,0,NOUN,"course, courses"
+123,dog,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),75,21,21,0,NOUN,"dog, dogs"
+124,read,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),74,30,30,0,VERB,"read, reading"
+125,goal,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),74,29,29,0,NOUN,"goal, goals"
+126,choose,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),72,34,34,0,VERB,"choose, chooses, choosing, chose, chosen"
+127,matter,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),72,34,34,0,NOUN,"matter, mattered, matters"
+128,game,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),72,25,25,0,NOUN,"game, games"
+129,technology,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),71,33,33,0,NOUN,"technologies, technology"
+130,friend,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),70,34,34,0,NOUN,"friend, friends"
+131,together,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),70,31,31,0,ADV,"together, togethers"
+132,online,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),69,32,32,0,ADJ,online
+133,bad,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),69,30,30,0,ADJ,"bad, worse, worst"
+134,enough,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),68,34,34,0,ADV,enough
+135,ever,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),68,32,32,0,ADV,ever
+136,easy,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),68,31,31,0,ADJ,"easier, easiest, easy"
+137,scientist,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),68,25,25,0,NOUN,"scientist, scientists"
+138,break,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),67,31,31,0,VERB,"break, breaking, breaks, broke, broken"
+139,today,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),66,34,34,0,NOUN,today
+140,difference,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),66,33,33,0,NOUN,"difference, differences"
+141,visit,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),66,32,32,0,VERB,"visit, visited, visiting, visits"
+142,watch,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),66,31,31,0,VERB,"watch, watched, watches, watching"
+143,century,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),65,32,32,0,NOUN,"centuries, century"
+144,spend,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),65,26,26,0,VERB,"spend, spending, spends, spent"
+145,news,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),65,21,21,0,NOUN,news
+146,difficult,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),64,33,33,0,ADJ,difficult
+147,real,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),64,31,31,0,ADJ,real
+148,pay,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),64,30,30,0,VERB,"paid, pay, paying, pays"
+149,team,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),64,26,26,0,NOUN,"team, teams"
+150,check,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),63,31,31,0,VERB,"check, checked, checking"
+151,job,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),62,31,31,0,NOUN,"job, jobs"
+152,send,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),62,31,31,0,VERB,"send, sending, sends, sent"
+153,open,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),62,29,29,0,VERB,"open, opened, opening, opens"
+154,common,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),62,28,27,1,ADJ,"common, commons"
+155,customer,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),62,26,26,0,NOUN,"customer, customers"
+156,again,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),60,35,35,0,ADV,again
+157,lose,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),60,32,32,0,VERB,"lose, loses, losing, lost"
+158,strong,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),60,31,31,0,ADJ,"strong, stronger, strongest"
+159,feeling,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),60,30,30,0,NOUN,"feeling, feelings"
+160,moment,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),60,30,30,0,NOUN,"moment, moments"
+161,run,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),60,29,29,0,VERB,"ran, run, running, runs"
+162,soon,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),60,27,27,0,ADV,"soon, sooner, soonest"
+163,love,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),59,30,30,0,VERB,"love, loved, loves, loving"
+164,tree,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),59,23,23,0,NOUN,"tree, trees"
+165,stop,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),58,30,30,0,VERB,"stop, stopped, stopping, stops"
+166,website,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),58,25,25,0,NOUN,"website, websites"
+167,memory,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),58,22,22,0,NOUN,"memories, memory"
+168,song,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),58,18,18,0,NOUN,"song, songs"
+169,remember,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),57,28,28,0,VERB,"remember, remembered, remembering"
+170,member,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),57,24,24,0,NOUN,"member, members"
+171,sport,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),57,19,19,0,NOUN,"sport, sports"
+172,answer,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),56,27,27,0,NOUN,"answer, answered, answering, answers"
+173,lot,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),56,26,26,0,NOUN,"lot, lots"
+174,message,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),56,22,22,0,NOUN,"message, messaged, messages, messaging"
+175,sure,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),55,34,34,0,ADJ,sure
+176,travel,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),55,28,28,0,VERB,"travel, traveled, traveling, travelled, travelling, travels"
+177,reader,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),55,25,25,0,NOUN,"reader, readers"
+178,parent,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),55,24,24,0,NOUN,"parent, parenting, parents"
+179,modern,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),54,28,28,0,ADJ,modern
+180,meaning,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),54,27,27,0,NOUN,"meaning, meanings"
+181,quickly,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),54,24,24,0,ADV,quickly
+182,big,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),53,30,30,0,ADJ,"big, bigger, biggest"
+183,success,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),53,30,30,0,NOUN,"success, successes"
+184,eat,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),53,29,29,0,VERB,"ate, eat, eaten, eating, eats"
+185,period,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),53,27,27,0,NOUN,"period, periods"
+186,describe,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),53,26,26,0,VERB,"describe, described, describes, describing"
+187,similar,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),53,26,26,0,ADJ,similar
+188,imagine,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),52,27,27,0,VERB,"imagine, imagined, imagining"
+189,tool,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),52,26,26,0,NOUN,"tool, tools"
+190,computer,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),52,19,19,0,NOUN,"computer, computers"
+191,almost,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),51,26,26,0,ADV,almost
+192,add,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),51,20,20,0,VERB,"add, added, adding, adds"
+193,decide,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),50,28,28,0,VERB,"decide, decided, decides, deciding"
+194,explain,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),50,26,26,0,VERB,"explain, explained, explaining, explains"
+195,full,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),50,26,26,0,ADJ,"full, fuller, fullest"
+196,building,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),50,22,22,0,NOUN,"building, buildings"
+197,field,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),50,22,22,0,NOUN,"field, fields"
+198,painting,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),50,21,21,0,NOUN,"painting, paintings"
+199,week,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),49,28,28,0,NOUN,"week, weeks"
+200,character,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),49,19,19,0,NOUN,"character, characters"
+201,improve,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),48,29,29,0,VERB,"improve, improved, improves, improving"
+202,teacher,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),48,25,25,0,NOUN,"teacher, teachers"
+203,side,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),48,22,21,1,NOUN,"side, sided, sides"
+204,short,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),47,27,27,0,ADJ,"short, shorter, shortest"
+205,else,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),47,25,25,0,ADV,else
+206,sell,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),47,24,24,0,VERB,"sell, selling, sells, sold"
+207,draw,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),46,29,29,0,VERB,"draw, drawing, drawn, draws, drew"
+208,join,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),45,28,28,0,VERB,"join, joined, joining, joins"
+209,return,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),45,26,26,0,VERB,"return, returned, returning, returns"
+210,speak,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),45,22,22,0,VERB,"speak, speaking, speaks, spoke, spoken"
+211,adult,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),45,21,21,0,NOUN,"adult, adults"
+212,worker,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),45,17,17,0,NOUN,"worker, workers"
+213,late,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),44,32,32,0,ADJ,"late, latest"
+214,month,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),44,25,25,0,NOUN,"month, months"
+215,piece,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),44,22,22,0,NOUN,"piece, pieces"
+216,agree,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),43,28,28,0,VERB,"agree, agreed, agreeing, agrees"
+217,meet,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),43,27,27,0,VERB,"meet, meeting, meets, met"
+218,carry,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),43,24,24,0,VERB,"carried, carries, carry, carrying"
+219,writing,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),43,17,17,0,NOUN,"writing, writings"
+220,miss,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),42,26,26,0,VERB,"miss, missed, misses, missing"
+221,arrive,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),42,25,25,0,VERB,"arrive, arrived, arrives, arriving"
+222,teach,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),41,25,25,0,VERB,"taught, teach, teaches, teaching"
+223,solve,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),41,23,23,0,VERB,"solve, solved, solves, solving"
+224,text,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),41,18,18,0,NOUN,"text, texts"
+225,sale,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),41,15,15,0,NOUN,"sale, sales"
+226,sit,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),40,24,24,0,VERB,"sat, sit, sits, sitting"
+227,size,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),40,24,24,0,NOUN,"size, sizes"
+228,health,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),40,23,23,0,NOUN,health
+229,heart,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),39,29,29,0,NOUN,"heart, hearts"
+230,table,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),39,21,21,0,NOUN,"table, tables"
+231,happy,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),38,28,28,0,ADJ,"happier, happy"
+232,fill,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),38,25,25,0,VERB,"fill, filled, filling, fills"
+233,money,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),38,21,21,0,NOUN,money
+234,successful,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),38,21,21,0,ADJ,successful
+235,writer,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),38,20,20,0,NOUN,"writer, writers"
+236,night,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),38,19,19,0,NOUN,"night, nights"
+237,conversation,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),38,16,16,0,NOUN,"conversation, conversations"
+238,popular,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),37,25,25,0,ADJ,popular
+239,forget,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),37,24,23,1,VERB,"forget, forgets, forgot, forgotten"
+240,sorry,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),37,24,24,0,ADJ,sorry
+241,special,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),37,23,23,0,ADJ,special
+242,front,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),37,22,22,0,NOUN,front
+243,train,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),37,18,18,0,NOUN,"train, trained, training, trains"
+244,road,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),37,16,16,0,NOUN,"road, roads"
+245,usually,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),36,28,28,0,ADV,usually
+246,famous,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),36,25,25,0,ADJ,famous
+247,video,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),36,19,19,0,NOUN,"video, videos"
+248,bus,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),36,11,11,0,NOUN,"bus, buses"
+249,finish,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),35,26,26,0,VERB,"finish, finished, finishing"
+250,fast,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),35,25,25,0,ADV,"fast, faster, fastest, fasting"
+251,useful,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),35,25,25,0,ADJ,useful
+252,post,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),35,13,13,0,NOUN,"post, posted, posting, posts"
+253,alone,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),34,25,25,0,ADV,alone
+254,compare,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),34,23,23,0,VERB,"compare, compared, compares, comparing"
+255,prefer,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),34,19,19,0,VERB,"prefer, preferred, prefers"
+256,style,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),34,19,19,0,NOUN,"style, styles"
+257,actor,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),34,17,17,0,NOUN,"actor, actors"
+258,club,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),34,14,14,0,NOUN,"club, clubs"
+259,father,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),34,14,14,0,NOUN,"father, fathers"
+260,email,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),33,19,19,0,NOUN,"email, emails"
+261,ticket,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),33,17,17,0,NOUN,"ticket, tickets"
+262,bird,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),33,10,10,0,NOUN,"bird, birding, birds"
+263,die,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),32,19,18,1,VERB,"die, died, dies, dying"
+264,air,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),32,14,14,0,NOUN,"air, aired"
+265,prepare,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),31,20,20,0,VERB,"prepare, prepared, prepares, preparing"
+266,machine,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),31,18,18,0,NOUN,"machine, machines"
+267,dream,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),31,17,17,0,NOUN,"dream, dreamed, dreaming, dreams"
+268,green,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),31,13,13,0,ADJ,green
+269,party,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),31,13,13,0,NOUN,"parties, party"
+270,collect,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),30,18,18,0,VERB,"collect, collected, collecting, collects"
+271,listen,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),30,18,18,0,VERB,"listen, listened, listening"
+272,save,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),30,18,18,0,VERB,"save, saved, saving"
+273,movie,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),30,14,14,0,NOUN,"movie, movies"
+274,mother,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),30,13,13,0,NOUN,"mother, mothers"
+275,around,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),29,22,22,0,ADV,around
+276,quite,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),29,22,22,0,ADV,quite
+277,meeting,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),29,21,21,0,NOUN,"meeting, meetings"
+278,item,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),29,18,18,0,NOUN,"item, items"
+279,introduce,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),28,20,20,0,VERB,"introduce, introduced, introduces, introducing"
+280,ready,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),28,18,18,0,ADJ,ready
+281,wear,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),28,17,17,0,VERB,"wear, wearing, wears, wore, worn"
+282,internet,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),28,16,16,0,NOUN,internet
+283,player,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),28,15,15,0,NOUN,"player, players"
+284,phone,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),28,14,14,0,NOUN,"phone, phoned, phones"
+285,red,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),28,13,13,0,ADJ,"red, reds"
+286,radio,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),28,7,7,0,NOUN,"radio, radios"
+287,ago,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),27,20,20,0,ADV,ago
+288,middle,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),27,18,18,0,NOUN,middle
+289,street,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),27,16,16,0,NOUN,"street, streets"
+290,hide,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),27,15,15,0,VERB,"hid, hidden, hide, hides, hiding"
+291,restaurant,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),27,9,9,0,NOUN,"restaurant, restaurants"
+292,wish,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),26,19,19,0,VERB,"wish, wished, wishes"
+293,bag,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),26,15,15,0,NOUN,"bag, bags"
+294,beautiful,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),26,15,15,0,ADJ,beautiful
+295,black,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),26,15,15,0,ADJ,"black, blacks"
+296,office,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),26,14,14,0,NOUN,"office, offices"
+297,topic,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),26,14,14,0,NOUN,"topic, topics"
+298,reading,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),26,13,13,0,NOUN,"reading, readings"
+299,flower,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),26,12,12,0,NOUN,"flower, flowering, flowers"
+300,boy,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),26,11,11,0,NOUN,"boy, boys"
+301,driver,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),26,10,10,0,NOUN,"driver, drivers"
+302,cat,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),26,9,9,0,NOUN,"cat, cats"
+303,paper,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),25,15,15,0,NOUN,"paper, papers"
+304,paint,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),25,14,14,0,VERB,"paint, painted, painting, paints"
+305,neighbor,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),25,11,11,0,NOUN,"neighbor, neighbors"
+306,sing,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),25,9,9,0,VERB,"sang, sing, singing, sung"
+307,card,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),25,8,8,0,NOUN,"card, cards"
+308,traffic,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),24,18,18,0,NOUN,traffic
+309,ride,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),24,17,17,0,NOUN,ride
+310,concert,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),24,16,16,0,NOUN,"concert, concerted, concerts"
+311,morning,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),24,16,16,0,NOUN,morning
+312,photo,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),24,16,16,0,NOUN,"photo, photos"
+313,habit,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),24,14,14,0,NOUN,"habit, habits"
+314,glass,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),24,11,11,0,NOUN,"glass, glasses"
+315,museum,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),24,11,11,0,NOUN,"museum, museums"
+316,garden,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),24,10,10,0,NOUN,"garden, gardening, gardens"
+317,leader,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),24,10,10,0,NOUN,"leader, leaders"
+318,speech,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),24,10,10,0,NOUN,"speech, speeches"
+319,interested,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),23,19,19,0,ADJ,interested
+320,probably,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),23,16,16,0,ADV,probably
+321,dark,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),23,15,15,0,ADJ,"dark, darker"
+322,white,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),23,14,14,0,ADJ,"white, whites"
+323,site,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),22,18,18,0,NOUN,"site, sites"
+324,weather,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),22,17,16,1,NOUN,weather
+325,gift,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),22,15,15,0,NOUN,"gift, gifted, gifts"
+326,interesting,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),22,15,15,0,ADJ,interesting
+327,bicycle,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),22,12,12,0,NOUN,"bicycle, bicycles"
+328,copy,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),22,11,11,0,VERB,"copied, copies, copy, copying"
+329,fan,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),22,11,11,0,NOUN,"fan, fans"
+330,farmer,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),22,11,11,0,NOUN,"farmer, farmers"
+331,fruit,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),22,11,11,0,NOUN,"fruit, fruits"
+332,careful,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),21,14,14,0,ADJ,careful
+333,opinion,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),21,13,13,0,NOUN,"opinion, opinions"
+334,shoe,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),21,12,12,0,NOUN,"shoe, shoes"
+335,tourist,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),21,11,11,0,NOUN,"tourist, tourists"
+336,baseball,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),21,9,9,0,NOUN,baseball
+337,park,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),21,9,9,0,NOUN,"park, parks"
+338,thousand,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),20,18,18,0,NOUN,thousands
+339,exercise,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),20,15,15,0,NOUN,"exercise, exercises, exercising"
+340,maybe,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),20,15,15,0,ADV,maybe
+341,summer,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),20,14,14,0,NOUN,"summer, summers"
+342,angry,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),20,13,13,0,ADJ,"angrier, angry"
+343,dress,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),20,10,10,0,NOUN,"dress, dressed, dresses, dressing"
+344,meal,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),20,10,10,0,NOUN,"meal, meals"
+345,code,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),20,9,9,0,NOUN,"code, codes"
+346,owner,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),20,9,9,0,NOUN,"owner, owners"
+347,ball,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),20,7,7,0,NOUN,ball
+348,clock,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),20,6,6,0,NOUN,"clock, clocking, clocks"
+349,milk,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),20,6,6,0,NOUN,"milk, milks"
+350,excited,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),19,16,16,0,ADJ,excited
+351,carefully,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),19,15,15,0,ADV,carefully
+352,library,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),19,15,15,0,NOUN,"libraries, library"
+353,hospital,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),19,14,14,0,NOUN,"hospital, hospitals"
+354,everyday,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),19,13,13,0,ADJ,everyday
+355,festival,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),19,13,13,0,NOUN,"festival, festivals"
+356,journey,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),19,13,13,0,NOUN,"journey, journeys"
+357,drink,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),19,12,12,0,NOUN,"drink, drinking, drinks"
+358,musician,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),19,9,9,0,NOUN,"musician, musicians"
+359,son,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),19,8,8,0,NOUN,son
+360,healthy,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),18,14,14,0,ADJ,"healthier, healthy"
+361,poor,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),18,14,14,0,ADJ,"poor, poorer, poorest"
+362,fly,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),18,13,13,0,VERB,"flew, flies, fly, flying"
+363,door,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),18,12,12,0,NOUN,"door, doors"
+364,statement,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),18,12,12,0,NOUN,"statement, statements"
+365,classroom,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),18,10,10,0,NOUN,"classroom, classrooms"
+366,clothe,1,A1,secondary(fix:clothes),Lv1 A1 (1.0~1.5 · 초등/입문),18,10,10,0,NOUN,clothes
+367,dollar,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),18,10,10,0,NOUN,"dollar, dollars"
+368,sister,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),18,6,6,0,NOUN,"sister, sisters"
+369,bored,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),17,16,16,0,ADJ,bored
+370,relax,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),17,15,15,0,VERB,"relax, relaxed, relaxing"
+371,heavy,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),17,14,14,0,ADJ,"heavier, heaviest, heavy"
+372,tomorrow,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),17,14,14,0,NOUN,tomorrow
+373,advice,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),17,13,13,0,NOUN,advice
+374,final,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),17,13,13,0,ADJ,"final, finals"
+375,fun,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),17,13,13,0,NOUN,fun
+376,false,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),17,12,12,0,ADJ,false
+377,throw,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),17,12,12,0,VERB,"threw, throw, throwing, thrown, throws"
+378,favorite,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),17,11,11,0,ADJ,"favorite, favorites"
+379,stone,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),17,11,11,0,NOUN,"stone, stones"
+380,band,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),17,9,9,0,NOUN,"band, bands"
+381,college,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),17,9,9,0,NOUN,"college, colleges"
+382,noise,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),17,9,9,0,NOUN,"noise, noises"
+383,daughter,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),17,8,8,0,NOUN,"daughter, daughters"
+384,birthday,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),17,7,7,0,NOUN,birthday
+385,cloud,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),17,7,7,0,NOUN,"cloud, clouds"
+386,dad,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),17,5,5,0,NOUN,dad
+387,third,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),16,15,15,0,ADJ,third
+388,afraid,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),16,14,14,0,ADJ,afraid
+389,medicine,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),16,13,13,0,NOUN,"medicine, medicines"
+390,town,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),16,12,12,0,NOUN,"town, towns"
+391,baby,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),16,11,11,0,NOUN,"babies, baby"
+392,blue,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),16,10,10,0,ADJ,"blue, blues"
+393,gold,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),16,10,10,0,NOUN,gold
+394,station,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),16,10,10,0,NOUN,"station, stations"
+395,sun,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),16,10,10,0,NOUN,sun
+396,visitor,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),16,10,10,0,NOUN,"visitor, visitors"
+397,bike,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),16,9,9,0,NOUN,"bike, bikes"
+398,wife,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),16,9,9,0,NOUN,"wife, wives"
+399,apple,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),16,8,8,0,NOUN,"apple, apples"
+400,hotel,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),16,8,8,0,NOUN,"hotel, hotels"
+401,factory,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),16,7,7,0,NOUN,"factories, factory"
+402,horse,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),16,7,7,0,NOUN,"horse, horses"
+403,pet,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),16,6,6,0,ADJ,"pet, pets"
+404,doctor,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),15,12,12,0,NOUN,"doctor, doctors"
+405,lunch,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),15,12,12,0,NOUN,lunch
+406,wall,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),15,12,12,0,NOUN,"wall, walls"
+407,cold,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),15,9,8,1,ADJ,"cold, colds"
+408,kill,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),15,9,9,0,VERB,"kill, killed, killing"
+409,pair,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),15,9,9,0,NOUN,"pair, pairs"
+410,box,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),15,8,8,0,NOUN,"box, boxes"
+411,newspaper,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),15,8,8,0,NOUN,"newspaper, newspapers"
+412,swimming,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),15,7,7,0,NOUN,swimming
+413,village,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),15,7,7,0,NOUN,"village, villages"
+414,brother,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),15,6,6,0,NOUN,"brother, brothers"
+415,corner,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),14,10,10,0,NOUN,"corner, corners"
+416,mouth,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),14,10,10,0,NOUN,mouth
+417,description,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),14,9,9,0,NOUN,"description, descriptions"
+418,capital,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),14,8,8,0,NOUN,capital
+419,dish,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),14,8,8,0,NOUN,"dish, dishes"
+420,leg,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),14,8,8,0,NOUN,"leg, legs"
+421,partner,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),14,8,8,0,NOUN,"partner, partners"
+422,sea,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),14,8,8,0,NOUN,sea
+423,dance,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),13,11,11,0,NOUN,"dance, dances, dancing"
+424,dangerous,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),13,11,11,0,ADJ,dangerous
+425,ear,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),13,11,11,0,NOUN,"ear, ears"
+426,wonderful,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),13,11,11,0,ADJ,wonderful
+427,bright,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),13,10,10,0,ADJ,"bright, brighter, brightest"
+428,clean,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),13,10,10,0,ADJ,"clean, cleaner, cleaning"
+429,section,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),13,10,10,0,NOUN,"section, sections"
+430,bank,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),13,9,9,0,NOUN,"bank, banks"
+431,rain,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),13,9,9,0,NOUN,rain
+432,camera,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),13,8,8,0,NOUN,"camera, cameras"
+433,sugar,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),13,8,8,0,NOUN,"sugar, sugars"
+434,toy,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),13,7,7,0,NOUN,"toy, toys"
+435,thick,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),13,6,6,0,ADJ,"thick, thicker"
+436,quick,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),12,11,11,0,ADJ,"quick, quicker"
+437,beginning,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),12,10,10,0,NOUN,"beginning, beginnings"
+438,celebrate,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),12,10,10,0,VERB,"celebrate, celebrated, celebrates, celebrating"
+439,diet,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),12,10,10,0,NOUN,"diet, diets"
+440,expensive,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),12,10,10,0,ADJ,expensive
+441,terrible,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),12,10,10,0,ADJ,terrible
+442,yesterday,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),12,10,10,0,NOUN,yesterday
+443,elephant,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),12,7,7,0,NOUN,"elephant, elephants"
+444,bone,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),12,6,6,0,NOUN,"bone, bones"
+445,hundred,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),11,10,10,0,NOUN,hundreds
+446,nice,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),11,9,9,0,ADJ,nice
+447,pretty,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),11,9,9,0,ADV,pretty
+448,shopping,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),11,9,9,0,NOUN,shopping
+449,weekend,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),11,9,9,0,NOUN,"weekend, weekends"
+450,yellow,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),11,9,9,0,ADJ,yellow
+451,sky,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),11,8,8,0,NOUN,sky
+452,strange,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),11,8,8,0,ADJ,strange
+453,television,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),11,8,8,0,NOUN,television
+454,million,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),11,7,7,0,NOUN,millions
+455,page,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),11,7,7,0,NOUN,"page, pages"
+456,article,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),11,6,6,0,NOUN,article
+457,hobby,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),11,6,6,0,NOUN,"hobbies, hobby"
+458,hole,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),11,6,6,0,NOUN,"hole, holes"
+459,river,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),11,6,6,0,NOUN,"river, rivers"
+460,tea,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),11,6,6,0,NOUN,"tea, teas"
+461,bread,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),11,5,4,1,NOUN,bread
+462,monkey,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),11,5,5,0,NOUN,"monkey, monkeys"
+463,mountain,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),11,5,5,0,NOUN,"mountain, mountains"
+464,pizza,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),11,5,5,0,NOUN,pizza
+465,football,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),11,4,4,0,NOUN,football
+466,husband,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),11,4,4,0,NOUN,husband
+467,bottom,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),10,9,9,0,NOUN,bottom
+468,clever,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),10,9,9,0,ADJ,clever
+469,drama,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),10,9,9,0,NOUN,drama
+470,luck,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),10,9,9,0,NOUN,luck
+471,birth,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),10,8,8,0,NOUN,birth
+472,excellent,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),10,8,8,0,ADJ,excellent
+473,hall,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),10,8,8,0,NOUN,"hall, halls"
+474,letter,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),10,8,8,0,NOUN,"letter, letters"
+475,bodily,1,A1,secondary(ly:body),Lv1 A1 (1.0~1.5 · 초등/입문),10,7,7,0,ADJ,bodily
+476,dinner,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),10,7,7,0,NOUN,dinner
+477,tv,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),10,7,7,0,NOUN,"tv, tvs"
+478,university,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),10,7,7,0,NOUN,"universities, university"
+479,wash,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),10,7,7,0,VERB,"wash, washed"
+480,girl,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),10,6,6,0,NOUN,"girl, girls"
+481,supermarket,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),10,5,5,0,NOUN,"supermarket, supermarkets"
+482,theater,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),10,5,5,0,NOUN,theater
+483,boat,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),10,4,4,0,NOUN,"boat, boats"
+484,chicken,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),10,4,4,0,NOUN,"chicken, chickens"
+485,wine,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),10,2,2,0,NOUN,"wine, wines"
+486,along,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,9,9,0,ADV,along
+487,cook,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,9,9,0,VERB,"cook, cooked, cooking"
+488,exciting,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,9,9,0,ADJ,exciting
+489,ice,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,9,9,0,NOUN,ice
+490,suggestion,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,9,9,0,NOUN,"suggestion, suggestions"
+491,foreign,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,8,8,0,ADJ,foreign
+492,cup,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,7,7,0,NOUN,"cup, cups"
+493,farm,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,7,7,0,NOUN,"farm, farmed, farming, farms"
+494,tooth,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,7,7,0,NOUN,"teeth, tooth"
+495,window,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,7,7,0,NOUN,"window, windows"
+496,bridge,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,6,6,0,NOUN,"bridge, bridges"
+497,button,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,6,6,0,NOUN,"button, buttons"
+498,cent,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,6,6,0,NOUN,"cent, cents"
+499,desk,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,6,6,0,NOUN,desk
+500,floor,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,6,6,0,NOUN,"floor, floors"
+501,guest,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,6,6,0,NOUN,"guest, guests"
+502,piano,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,6,6,0,NOUN,piano
+503,pool,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,6,6,0,NOUN,"pool, pools"
+504,winter,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,6,6,0,NOUN,winter
+505,jacket,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,5,5,0,NOUN,"jacket, jackets"
+506,poster,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,5,5,0,NOUN,"poster, posters"
+507,hill,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,4,4,0,NOUN,"hill, hills"
+508,hot,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,4,4,0,ADJ,hot
+509,grandfather,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,3,3,0,NOUN,grandfather
+510,rabbit,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,2,2,0,NOUN,rabbit
+511,teenager,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),9,2,2,0,NOUN,"teenager, teenagers"
+512,delicious,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),8,8,8,0,ADJ,delicious
+513,cooking,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),8,7,7,0,NOUN,cooking
+514,lesson,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),8,7,7,0,NOUN,"lesson, lessons"
+515,math,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),8,7,7,0,NOUN,"math, maths"
+516,tennis,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),8,7,7,0,NOUN,tennis
+517,camp,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),8,6,6,0,NOUN,camp
+518,discuss,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),8,6,6,0,VERB,"discuss, discussed, discusses"
+519,evening,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),8,6,6,0,NOUN,evening
+520,flight,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),8,6,6,0,NOUN,flight
+521,vegetable,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),8,6,6,0,NOUN,vegetables
+522,cake,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),8,5,5,0,NOUN,"cake, cakes"
+523,coffee,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),8,5,5,0,NOUN,coffee
+524,grass,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),8,5,5,0,NOUN,"grass, grasses"
+525,reporter,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),8,5,5,0,NOUN,"reporter, reporters"
+526,cheese,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),8,3,3,0,NOUN,cheese
+527,zoo,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),8,3,3,0,NOUN,"zoo, zoos"
+528,cafe,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),8,2,2,0,NOUN,"cafe, cafes"
+529,nose,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),8,2,2,0,NOUN,"nose, noses"
+530,vacation,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),8,2,2,0,NOUN,"vacation, vacations"
+531,carrot,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),8,1,1,0,NOUN,carrot
+532,okay,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),7,7,7,0,ADJ,okay
+533,sad,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),7,7,7,0,ADJ,sad
+534,afternoon,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),7,6,6,0,NOUN,"afternoon, afternoons"
+535,busy,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),7,6,6,0,ADJ,busy
+536,dry,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),7,6,6,0,ADJ,"dried, dry, drying"
+537,interestingly,1,A1,secondary(ly:interesting),Lv1 A1 (1.0~1.5 · 초등/입문),7,6,6,0,ADV,interestingly
+538,mobile,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),7,6,6,0,ADJ,mobile
+539,twice,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),7,6,6,0,ADV,twice
+540,wheel,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),7,6,5,1,NOUN,"wheel, wheels"
+541,basketball,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),7,5,5,0,NOUN,basketball
+542,dancing,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),7,5,5,0,NOUN,dancing
+543,exam,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),7,5,5,0,NOUN,"exam, exams"
+544,shirt,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),7,5,5,0,NOUN,"shirt, shirts"
+545,tonight,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),7,5,5,0,NOUN,tonight
+546,fishing,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),7,4,4,0,NOUN,fishing
+547,meat,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),7,4,4,0,NOUN,meat
+548,soccer,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),7,4,4,0,NOUN,soccer
+549,cinema,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),7,2,2,0,NOUN,cinema
+550,awake,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,6,6,0,ADJ,awake
+551,bed,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,6,6,0,NOUN,bed
+552,coat,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,6,6,0,NOUN,"coat, coating, coats"
+553,police,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,6,6,0,NOUN,"police, polices"
+554,pollution,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,6,6,0,NOUN,pollution
+555,straight,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,6,6,0,ADV,straight
+556,tall,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,6,6,0,ADJ,"tall, taller, tallest"
+557,tired,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,6,6,0,ADJ,tired
+558,everywhere,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,5,5,0,ADV,everywhere
+559,excite,1,A1,secondary(form:excited),Lv1 A1 (1.0~1.5 · 초등/입문),6,5,5,0,VERB,excited
+560,left,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,5,5,0,ADJ,left
+561,magazine,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,5,5,0,NOUN,"magazine, magazines"
+562,peace,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,5,5,0,NOUN,peace
+563,pink,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,5,5,0,ADJ,pink
+564,sick,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,5,5,0,ADJ,sick
+565,snake,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,5,5,0,NOUN,"snake, snakes"
+566,war,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,5,5,0,NOUN,war
+567,airport,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,4,4,0,NOUN,airport
+568,closed,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,4,4,0,ADJ,closed
+569,egg,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,4,4,0,NOUN,"egg, eggs"
+570,funny,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,4,4,0,ADJ,funny
+571,lion,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,4,4,0,NOUN,"lion, lions"
+572,snow,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,4,4,0,NOUN,snow
+573,truck,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,4,4,0,NOUN,"truck, trucks"
+574,beach,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,3,3,0,NOUN,"beach, beaches"
+575,moon,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,3,3,0,NOUN,"moon, moons"
+576,kite,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),6,1,1,0,NOUN,"kite, kites"
+577,boring,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),5,5,5,0,ADJ,boring
+578,borrow,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),5,5,5,0,VERB,"borrow, borrowed, borrowing"
+579,pencil,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),5,5,5,0,NOUN,"pencil, pencils"
+580,sheep,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),5,5,5,0,NOUN,sheep
+581,shoulder,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),5,5,5,0,NOUN,"shoulder, shoulders"
+582,starting,1.5,"A1, A2",secondary(ing:start),Lv1 A1 (1.0~1.5 · 초등/입문),5,5,5,0,NOUN,starting
+583,butterfly,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),5,4,4,0,NOUN,"butterflies, butterfly"
+584,drinking,1,A1,secondary(ing:drink),Lv1 A1 (1.0~1.5 · 초등/입문),5,4,4,0,NOUN,drinking
+585,greet,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),5,4,4,0,VERB,"greet, greeted, greeting, greets"
+586,orange,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),5,4,4,0,ADJ,orange
+587,potato,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),5,4,4,0,NOUN,"potato, potatoes"
+588,quarter,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),5,4,4,0,NOUN,"quarter, quarters"
+589,tower,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),5,4,4,0,NOUN,"tower, towering, towers"
+590,dirty,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),5,3,3,0,ADJ,dirty
+591,kitchen,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),5,3,3,0,NOUN,kitchen
+592,chocolate,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),4,4,4,0,NOUN,chocolate
+593,church,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),4,4,4,0,NOUN,"church, churches"
+594,cooky,1,A1,llm_merge(cookie),Lv1 A1 (1.0~1.5 · 초등/입문),4,4,4,0,NOUN,cookies
+595,eating,1,A1,secondary(ing:eat),Lv1 A1 (1.0~1.5 · 초등/입문),4,4,4,0,NOUN,eating
+596,gray,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),4,4,4,0,ADJ,gray
+597,hair,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),4,4,4,0,NOUN,"hair, hairs"
+598,holiday,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),4,4,4,0,NOUN,"holiday, holidays"
+599,island,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),4,4,4,0,NOUN,"island, islands"
+600,lazy,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),4,4,4,0,ADJ,lazy
+601,north,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),4,4,4,0,NOUN,north
+602,taxi,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),4,4,4,0,NOUN,"taxi, taxis"
+603,towel,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),4,4,4,0,NOUN,"towel, towels"
+604,colour,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),4,3,3,0,NOUN,"colour, colours"
+605,fantastic,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),4,3,3,0,ADJ,fantastic
+606,fourth,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),4,3,3,0,ADV,fourth
+607,guy,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),4,3,3,0,NOUN,guy
+608,ruler,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),4,3,3,0,NOUN,rulers
+609,subway,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),4,3,3,0,NOUN,subway
+610,candy,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),4,2,2,0,NOUN,"candies, candy"
+611,cd,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),4,2,2,0,NOUN,"cd, cds"
+612,garbage,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),4,2,2,0,NOUN,garbage
+613,hometown,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),4,2,2,0,NOUN,hometown
+614,playing,1,A1,secondary(ing:play),Lv1 A1 (1.0~1.5 · 초등/입문),4,2,2,0,NOUN,playing
+615,sofa,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),4,2,2,0,NOUN,"sofa, sofas"
+616,breakfast,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,3,3,0,NOUN,breakfast
+617,broken,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,3,3,0,ADJ,broken
+618,brown,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,3,3,0,ADJ,brown
+619,brush,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,3,3,0,NOUN,"brush, brushed, brushes"
+620,buying,1,A1,secondary(ing:buy),Lv1 A1 (1.0~1.5 · 초등/입문),3,3,3,0,NOUN,buying
+621,cousin,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,3,3,0,NOUN,"cousin, cousins"
+622,famously,1,A1,secondary(ly:famous),Lv1 A1 (1.0~1.5 · 초등/입문),3,3,3,0,ADV,famously
+623,forgot,1,A1,llm_merge(forget),Lv1 A1 (1.0~1.5 · 초등/입문),3,3,3,0,VERB,forgot
+624,guitar,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,3,3,0,NOUN,guitar
+625,lady,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,3,3,0,NOUN,"ladies, lady"
+626,listening,1,A1,secondary(ing:listen),Lv1 A1 (1.0~1.5 · 초등/입문),3,3,3,0,NOUN,listening
+627,lovely,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,3,3,0,ADJ,lovely
+628,mouse,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,3,3,0,NOUN,mouse
+629,neck,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,3,3,0,NOUN,"neck, necks"
+630,pen,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,3,3,0,NOUN,"pen, pens"
+631,poorly,1,A1,secondary(ly:poor),Lv1 A1 (1.0~1.5 · 초등/입문),3,3,3,0,ADV,poorly
+632,rainy,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,3,3,0,ADJ,rainy
+633,ring,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,3,3,0,NOUN,ring
+634,rude,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,3,3,0,ADJ,rude
+635,singer,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,3,3,0,NOUN,"singer, singers"
+636,south,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,3,3,0,NOUN,south
+637,ten,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,3,3,0,NOUN,tens
+638,tomato,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,3,3,0,NOUN,tomato
+639,apartment,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,2,2,0,NOUN,"apartment, apartments"
+640,bean,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,2,2,0,NOUN,beans
+641,blank,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,2,2,0,ADJ,"blank, blanks"
+642,butter,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,2,1,1,NOUN,butter
+643,copying,1.5,"A1, A2",secondary(ing:copy),Lv1 A1 (1.0~1.5 · 초등/입문),3,2,2,0,NOUN,copying
+644,grandmother,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,2,2,0,NOUN,grandmother
+645,grey,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,2,2,0,ADJ,grey
+646,jean,1,A1,secondary(form:jeans),Lv1 A1 (1.0~1.5 · 초등/입문),3,2,2,0,NOUN,jeans
+647,mom,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,2,2,0,NOUN,mom
+648,pant,1.5,"A1, A2",secondary(form:pants),Lv1 A1 (1.0~1.5 · 초등/입문),3,2,2,0,NOUN,pants
+649,smoke,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,2,2,0,NOUN,"smoke, smokes"
+650,soup,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,2,2,0,NOUN,soup
+651,sweet,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,2,2,0,ADJ,sweet
+652,telephone,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,2,2,0,NOUN,telephone
+653,dancer,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,1,1,0,NOUN,dancer
+654,jewelry,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),3,1,1,0,NOUN,jewelry
+655,bathroom,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,NOUN,bathroom
+656,bedroom,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,NOUN,bedroom
+657,bookstore,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,NOUN,bookstore
+658,borrowing,1.5,"A1, A2",secondary(ing:borrow),Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,NOUN,borrowing
+659,bucket,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,NOUN,bucket
+660,cleaning,1,A1,secondary(ing:clean),Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,NOUN,cleaning
+661,corn,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,NOUN,corn
+662,couch,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,VERB,"couch, couched"
+663,frog,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,NOUN,"frog, frogs"
+664,hat,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,NOUN,hat
+665,homework,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,NOUN,homework
+666,hungry,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,ADJ,hungry
+667,juice,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,NOUN,"juice, juices"
+668,married,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,ADJ,married
+669,menu,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,NOUN,menu
+670,officer,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,NOUN,"officer, officers"
+671,ok,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,ADJ,ok
+672,pairing,1,A1,secondary(ing:pair),Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,NOUN,"pairing, pairings"
+673,parenting,1,A1,secondary(ing:parent),Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,NOUN,parenting
+674,pig,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,NOUN,pigs
+675,pocket,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,NOUN,"pocket, pockets"
+676,posting,1.5,"A1, A2",secondary(ing:post),Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,NOUN,"posting, postings"
+677,purple,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,ADJ,purple
+678,selling,1,A1,secondary(ing:sell),Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,NOUN,selling
+679,styling,1.5,"A1, A2",secondary(ing:style),Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,NOUN,styling
+680,telling,1,A1,secondary(ing:tell),Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,ADJ,telling
+681,west,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,2,2,0,NOUN,west
+682,airplane,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,1,1,0,NOUN,airplanes
+683,aunt,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,1,1,0,NOUN,aunt
+684,bath,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,1,1,0,NOUN,bath
+685,beef,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,1,1,0,NOUN,beef
+686,cartoon,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,1,1,0,NOUN,cartoon
+687,grammar,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,1,1,0,NOUN,grammar
+688,messaging,1,A1,secondary(ing:message),Lv1 A1 (1.0~1.5 · 초등/입문),2,1,1,0,NOUN,messaging
+689,remembering,1,A1,secondary(ing:remember),Lv1 A1 (1.0~1.5 · 초등/입문),2,1,1,0,NOUN,remembering
+690,sunny,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),2,1,1,0,ADJ,sunny
+691,apron,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,apron
+692,autumn,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,autumn
+693,beer,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,beer
+694,bicycling,1,A1,secondary(ing:bicycle),Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,bicycling
+695,biscuit,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,biscuits
+696,blankly,1.5,"A1, A2",secondary(ly:blank),Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,ADV,blankly
+697,burger,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,burgers
+698,calling,1.5,"A1, A2",secondary(ing:call),Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,calling
+699,classmate,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,classmates
+700,collecting,1.5,"A1, A2",secondary(ing:collect),Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,collecting
+701,cow,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,cow
+702,daddy,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,daddy
+703,dictionary,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,ADJ,dictionary
+704,east,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,ADJ,east
+705,emailing,1.5,"A1, A2",secondary(ing:email),Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,emailing
+706,falsely,1,A1,secondary(ly:false),Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,ADV,falsely
+707,fatherly,1,A1,secondary(ly:father),Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,ADV,fatherly
+708,five,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,VERB,fived
+709,flowering,1,A1,secondary(ing:flower),Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,flowering
+710,forgetting,1,A1,secondary(ing:forget),Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,forgetting
+711,hiding,1.5,"A1, A2",secondary(ing:hide),Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,hiding
+712,interviewer,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,interviewers
+713,kilometre,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,kilometres
+714,king,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,kings
+715,knee,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,knees
+716,letting,1,A1,secondary(ing:let),Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,letting
+717,longing,1.5,"A1, A2",secondary(ing:long),Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,longing
+718,looking,1.5,"A1, A2",secondary(ing:look),Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,ADJ,looking
+719,lucky,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,ADJ,lucky
+720,merry,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,merry
+721,midnight,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,midnight
+722,numbering,1.5,"A1, A2",secondary(ing:number),Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,numbering
+723,onion,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,onions
+724,ordering,1.5,"A1, A2",secondary(ing:order),Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,ordering
+725,picnic,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,picnic
+726,practise,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,VERB,practised
+727,ringing,1.5,"A1, A2",secondary(ing:ring),Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,ringing
+728,salad,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,salad
+729,salting,1.5,"A1, A2",secondary(ing:salt),Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,salting
+730,schooling,1,A1,secondary(ing:school),Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,schooling
+731,singly,1,A1,secondary(ly:sing),Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,ADV,singly
+732,sir,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,sir
+733,sitting,1,A1,secondary(ing:sit),Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,sitting
+734,skirt,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,skirt
+735,smoking,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,smoking
+736,solving,1.5,"A1, A2",secondary(ing:solve),Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,solving
+737,storying,1,A1,secondary(ing:story),Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,storying
+738,sunshine,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,sunshine
+739,theatre,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,theatre
+740,thin,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,ADJ,thin
+741,thirsty,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,ADJ,thirsty
+742,toilet,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,toilet
+743,twelve,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,twelve
+744,uncle,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,uncle
+745,vase,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,vase
+746,wearing,1,A1,secondary(ing:wear),Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,wearing
+747,wednesday,1,A1,direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,NOUN,wednesdays
+748,without,1.5,"A1, A2",direct_cefr,Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,ADV,without
+749,wonderfully,1,A1,secondary(ly:wonderful),Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,ADV,wonderfully
+750,yearly,1,A1,secondary(ly:year),Lv1 A1 (1.0~1.5 · 초등/입문),1,1,1,0,ADJ,yearly

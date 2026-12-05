@@ -1,0 +1,800 @@
+﻿Rank,Word,LevelScore,CEFR_Levels,MatchType,Tier,Count,DocFreq,UnglossedDocs,GlossedDocs,POS,Forms
+1,cognitive,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),41,24,20,4,ADJ,cognitive
+2,evolutionary,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),30,15,15,0,ADJ,evolutionary
+3,representation,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),29,12,12,0,NOUN,"representation, representations"
+4,stimulus,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),26,16,15,1,NOUN,"stimuli, stimulus"
+5,collective,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),25,14,14,0,ADJ,"collective, collectives"
+6,predator,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),21,15,13,2,NOUN,"predator, predators"
+7,aesthetic,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),20,12,7,5,ADJ,"aesthetic, aesthetics"
+8,domain,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),20,9,9,0,NOUN,"domain, domains"
+9,processing,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),19,16,16,0,NOUN,processing
+10,boundary,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),19,15,15,0,NOUN,"boundaries, boundary"
+11,adaptation,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),19,11,11,0,NOUN,"adaptation, adaptations"
+12,productivity,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),18,13,13,0,NOUN,productivity
+13,precision,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),17,12,12,0,NOUN,precision
+14,diminish,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),16,13,13,0,VERB,"diminish, diminished, diminishes, diminishing"
+15,maximize,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),16,12,12,0,VERB,"maximize, maximizes, maximizing"
+16,reasoning,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),16,10,10,0,NOUN,reasoning
+17,autonomy,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),15,10,4,6,NOUN,autonomy
+18,offspring,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),15,8,4,4,NOUN,offspring
+19,prey,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),14,10,10,0,NOUN,prey
+20,patent,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),14,4,3,1,NOUN,patent
+21,cognition,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),13,11,10,1,NOUN,cognition
+22,thereby,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),13,11,11,0,ADV,thereby
+23,calorie,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),13,6,6,0,NOUN,"calorie, calories"
+24,landmark,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),13,6,6,0,NOUN,"landmark, landmarks"
+25,minimal,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),12,12,12,0,ADJ,minimal
+26,advocate,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),12,10,10,0,VERB,"advocate, advocated, advocates, advocating"
+27,collaboration,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),12,9,9,0,NOUN,"collaboration, collaborations"
+28,hypothesis,5,"B2, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),12,9,9,0,NOUN,"hypotheses, hypothesis"
+29,embed,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),12,7,4,3,VERB,"embedded, embedding"
+30,capitalism,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),12,5,5,0,NOUN,capitalism
+31,constraint,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),11,10,8,2,NOUN,constraints
+32,coordinate,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),11,9,9,0,VERB,"coordinate, coordinated, coordinating"
+33,underlie,5,C1,secondary(form:underlying),Lv5 C1 (4.5초과~5.5 · 수능 고난도),11,9,9,0,VERB,underlying
+34,undermine,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),11,9,9,0,VERB,"undermine, undermined, undermines, undermining"
+35,anthropologist,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),11,8,3,5,NOUN,"anthropologist, anthropologists"
+36,portray,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),11,8,8,0,VERB,"portray, portrayed, portraying, portrays"
+37,architectural,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),11,7,7,0,ADJ,architectural
+38,conform,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),11,6,6,0,VERB,"conform, conforming, conforms"
+39,foster,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),10,10,10,0,VERB,"foster, fostered, fostering, fosters"
+40,intervention,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),10,9,9,0,NOUN,"intervention, interventions"
+41,sacrifice,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),10,9,9,0,NOUN,"sacrifice, sacrifices, sacrificing"
+42,coordination,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),10,8,7,1,NOUN,coordination
+43,differentiate,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),10,8,8,0,VERB,"differentiate, differentiated, differentiates"
+44,inherent,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),10,8,7,1,ADJ,inherent
+45,utilize,5,"B2, C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),10,8,8,0,VERB,"utilize, utilized, utilizing"
+46,pathway,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),10,4,4,0,NOUN,"pathway, pathways"
+47,transit,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),10,4,4,0,NOUN,transit
+48,affective,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),10,3,3,0,NOUN,affective
+49,relevance,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),9,8,8,0,NOUN,relevance
+50,theoretical,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),9,8,8,0,ADJ,theoretical
+51,distinctive,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),9,7,7,0,ADJ,distinctive
+52,empirical,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),9,7,1,6,ADJ,empirical
+53,intensity,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),9,7,7,0,NOUN,intensity
+54,justification,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),9,7,7,0,NOUN,justification
+55,manipulation,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),9,7,7,0,NOUN,"manipulation, manipulations"
+56,nest,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),9,7,7,0,NOUN,"nest, nests"
+57,variable,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),9,7,7,0,NOUN,"variable, variables"
+58,vulnerable,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),9,7,5,2,ADJ,vulnerable
+59,facial,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),9,6,6,0,ADJ,facial
+60,perceptual,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),9,6,6,0,ADJ,perceptual
+61,reproduction,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),9,6,6,0,NOUN,"reproduction, reproductions"
+62,specialized,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),9,6,6,0,ADJ,specialized
+63,causal,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),9,5,5,0,ADJ,causal
+64,proposition,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),9,5,3,2,NOUN,"proposition, propositions"
+65,utility,5,"B2, C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),9,5,5,0,NOUN,"utilities, utility"
+66,allocate,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),9,2,2,0,VERB,"allocate, allocated"
+67,default,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),9,1,1,0,NOUN,default
+68,harsh,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),8,8,8,0,ADJ,"harsh, harshest"
+69,accelerate,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),8,7,7,0,VERB,"accelerate, accelerates, accelerating"
+70,entity,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),8,7,3,4,NOUN,"entities, entity"
+71,institutional,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),8,7,7,0,ADJ,institutional
+72,submission,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),8,7,7,0,NOUN,"submission, submissions"
+73,upcoming,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),8,7,7,0,ADJ,upcoming
+74,vocal,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),8,7,6,1,ADJ,vocal
+75,gut,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),8,5,5,0,NOUN,"gut, guts"
+76,subjectivity,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),8,5,5,0,NOUN,subjectivity
+77,experimental,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),8,4,4,0,ADJ,experimental
+78,ratio,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),8,4,4,0,NOUN,"ratio, ratios"
+79,ego,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),8,3,3,0,NOUN,ego
+80,plasticity,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),8,3,2,1,NOUN,plasticity
+81,inherently,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),7,7,7,0,ADV,inherently
+82,profound,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),7,7,7,0,ADJ,profound
+83,accessibility,5,"B2, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),7,6,6,0,NOUN,accessibility
+84,defensive,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),7,6,6,0,ADJ,defensive
+85,distort,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),7,6,6,0,VERB,"distort, distorted, distorting, distorts"
+86,integral,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),7,6,6,0,ADJ,integral
+87,niche,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),7,6,2,4,NOUN,niche
+88,personalize,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),7,6,6,0,VERB,"personalize, personalized, personalizing"
+89,refine,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),7,6,6,0,VERB,"refine, refined, refining"
+90,elaborate,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),7,5,5,0,ADJ,elaborate
+91,loop,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),7,5,3,2,NOUN,"loop, loops"
+92,namely,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),7,5,5,0,ADV,namely
+93,phase,5,"B2, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),7,5,5,0,NOUN,"phase, phases"
+94,selective,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),7,5,5,0,ADJ,selective
+95,spontaneously,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),7,5,4,1,ADV,spontaneously
+96,surplus,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),7,5,4,1,NOUN,"surplus, surpluses"
+97,cargo,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),7,4,4,0,NOUN,cargo
+98,explicitly,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),7,4,4,0,ADV,explicitly
+99,objectivity,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),7,4,4,0,NOUN,objectivity
+100,archive,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),7,3,0,3,NOUN,"archived, archives"
+101,craftsmanship,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),7,2,2,0,NOUN,craftsmanship
+102,correlate,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,6,6,0,VERB,"correlate, correlated, correlates, correlating"
+103,discourse,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,6,5,1,NOUN,discourse
+104,flourish,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,6,6,0,VERB,"flourish, flourished, flourishing"
+105,inhibit,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,6,6,0,VERB,"inhibit, inhibiting, inhibits"
+106,merit,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,6,6,0,NOUN,"merit, merits"
+107,orientation,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,6,6,0,NOUN,"orientation, orientations"
+108,superficial,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,6,6,0,ADJ,superficial
+109,unprecedented,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,6,6,0,ADJ,unprecedented
+110,validity,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,6,6,0,NOUN,validity
+111,venture,5,"B2, C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,6,6,0,NOUN,"venture, ventures"
+112,circulate,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,5,5,0,VERB,"circulate, circulated, circulating"
+113,dependence,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,5,5,0,NOUN,dependence
+114,disclose,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,5,5,0,VERB,"disclose, disclosed, disclosing"
+115,inequality,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,5,5,0,NOUN,inequality
+116,initiate,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,5,5,0,VERB,"initiate, initiated, initiates"
+117,intuitive,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,5,3,2,ADJ,intuitive
+118,irrelevant,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,5,5,0,ADJ,irrelevant
+119,thrive,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,5,5,0,VERB,"thrive, thrives, thriving"
+120,complementary,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,4,4,0,ADJ,complementary
+121,density,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,4,4,0,NOUN,density
+122,depict,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,4,2,2,VERB,"depict, depicted, depicts"
+123,escalate,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,4,4,0,VERB,"escalate, escalated, escalates, escalating"
+124,likelihood,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,4,4,0,NOUN,likelihood
+125,linear,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,4,4,0,ADJ,linear
+126,secrecy,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,4,4,0,NOUN,secrecy
+127,spectrum,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,4,4,0,NOUN,spectrum
+128,stabilize,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,4,4,0,VERB,"stabilize, stabilized, stabilizes, stabilizing"
+129,algorithmic,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,3,3,0,ADJ,"algorithmic, algorithmics"
+130,capitalist,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,3,3,0,ADJ,"capitalist, capitalists"
+131,cohesion,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,3,1,2,NOUN,cohesion
+132,forager,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,3,1,2,NOUN,"forager, foragers"
+133,genome,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,3,3,0,NOUN,"genome, genomes"
+134,octave,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,3,3,0,NOUN,"octave, octaves"
+135,pollinator,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,3,2,1,NOUN,pollinators
+136,antelope,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,2,1,1,NOUN,antelope
+137,mainstream,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),6,2,2,0,NOUN,mainstream
+138,align,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,5,5,0,VERB,"align, aligned, aligning"
+139,embody,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,5,5,0,VERB,"embodied, embody"
+140,envision,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,5,5,0,VERB,"envision, envisioned, envisions"
+141,formulate,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,5,5,0,VERB,"formulate, formulated"
+142,gathering,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,5,5,0,NOUN,"gathering, gatherings"
+143,handful,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,5,5,0,NOUN,handful
+144,intuition,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,5,4,1,NOUN,intuition
+145,metabolic,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,5,3,2,NOUN,metabolic
+146,notably,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,5,5,0,ADV,notably
+147,obscure,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,5,2,3,ADJ,"obscure, obscured"
+148,realm,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,5,5,0,NOUN,"realm, realms"
+149,respectively,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,5,5,0,ADV,respectively
+150,selectively,5,C1,secondary(ly:selective),Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,5,5,0,ADV,selectively
+151,structural,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,5,5,0,ADJ,structural
+152,stylistic,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,5,5,0,ADJ,stylistic
+153,accustomed,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,4,4,0,ADJ,accustomed
+154,appliance,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,4,4,0,NOUN,"appliance, appliances"
+155,circulation,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,4,4,0,NOUN,circulation
+156,critique,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,4,4,0,NOUN,"critique, critiqued"
+157,cutting,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,4,4,0,NOUN,cutting
+158,dispose,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,4,4,0,VERB,dispose
+159,facilitator,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,4,4,0,NOUN,"facilitator, facilitators"
+160,induce,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,4,4,0,VERB,"induce, induced"
+161,intervene,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,4,4,0,VERB,intervene
+162,machinery,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,4,4,0,NOUN,machinery
+163,mining,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,4,4,0,NOUN,mining
+164,premise,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,4,0,4,NOUN,"premise, premised, premises"
+165,premium,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,4,4,0,NOUN,"premium, premiums"
+166,realism,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,4,4,0,NOUN,realism
+167,regulatory,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,4,4,0,ADJ,regulatory
+168,sensitivity,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,4,4,0,NOUN,sensitivity
+169,tailor,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,4,4,0,VERB,"tailor, tailored"
+170,banner,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,3,3,0,NOUN,banner
+171,commodity,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,3,3,0,NOUN,"commodities, commodity"
+172,dominance,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,3,3,0,NOUN,dominance
+173,gravity,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,3,3,0,NOUN,gravity
+174,iteration,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,3,1,2,NOUN,"iteration, iterations"
+175,particularity,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,3,3,0,NOUN,"particularities, particularity"
+176,simulate,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,3,3,0,VERB,"simulate, simulated, simulating"
+177,synthetic,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,3,1,2,ADJ,synthetic
+178,tactile,5,"B2, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,3,1,2,NOUN,tactile
+179,closeness,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,2,2,0,NOUN,closeness
+180,disruption,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,2,2,0,NOUN,disruption
+181,interface,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,2,2,0,NOUN,"interface, interfaces"
+182,hydrogen,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,1,1,0,NOUN,hydrogen
+183,pendulum,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),5,1,0,1,NOUN,pendulum
+184,abundance,4.67,"B1, C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,NOUN,abundance
+185,applicable,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,ADJ,applicable
+186,authentic,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,ADJ,authentic
+187,clarity,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,NOUN,clarity
+188,commonality,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,NOUN,"commonalities, commonality"
+189,comparable,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,ADJ,comparable
+190,compel,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,VERB,"compel, compels"
+191,conserve,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,VERB,"conserve, conserving"
+192,cosmo,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,NOUN,cosmos
+193,cumulative,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,ADJ,cumulative
+194,dedicated,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,ADJ,dedicated
+195,deliberate,5,"B2, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,VERB,deliberate
+196,denial,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,NOUN,"denial, denials"
+197,distress,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,NOUN,distress
+198,encompass,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,2,2,VERB,"encompass, encompasses, encompassing"
+199,fixate,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,3,1,VERB,"fixate, fixated, fixating"
+200,forage,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,1,3,VERB,foraging
+201,heighten,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,VERB,"heightened, heightens"
+202,inclined,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,ADJ,inclined
+203,instinctive,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,ADJ,instinctive
+204,instrumental,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,ADJ,instrumental
+205,mere,4.67,"B1, C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,ADJ,mere
+206,methodology,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,NOUN,"methodologies, methodology"
+207,neurological,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,ADJ,neurological
+208,oblige,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,VERB,"oblige, obliged"
+209,organizational,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,ADJ,organizational
+210,partially,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,ADV,partially
+211,predominantly,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,ADV,predominantly
+212,predominate,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,VERB,"predominate, predominated, predominates"
+213,privileged,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,ADJ,privileged
+214,reflexive,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,ADJ,reflexive
+215,reliability,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,NOUN,reliability
+216,spotlight,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,NOUN,"spotlight, spotlights"
+217,tactic,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,3,1,NOUN,tactics
+218,voluntarily,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,4,0,ADV,voluntarily
+219,vulnerability,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,4,1,3,NOUN,vulnerability
+220,biomass,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,3,3,0,NOUN,biomass
+221,centric,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,3,3,0,ADJ,centric
+222,clash,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,3,3,0,VERB,"clash, clashed, clashes"
+223,clich,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,3,3,0,NOUN,clich
+224,deplete,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,3,2,1,VERB,"deplete, depleted, depletes, depleting"
+225,detection,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,3,3,0,NOUN,detection
+226,discern,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,3,2,1,VERB,"discern, discerning"
+227,domesticate,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,3,3,0,VERB,"domesticate, domesticated"
+228,individuality,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,3,3,0,NOUN,individuality
+229,intensify,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,3,3,0,VERB,"intensifies, intensify"
+230,layout,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,3,3,0,NOUN,layout
+231,offering,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,3,3,0,NOUN,"offering, offerings"
+232,pioneer,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,3,3,0,VERB,"pioneer, pioneering"
+233,portrayal,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,3,3,0,NOUN,"portrayal, portrayals"
+234,prospective,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,3,3,0,ADJ,prospective
+235,respective,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,3,3,0,ADJ,respective
+236,sentiment,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,3,3,0,NOUN,"sentiment, sentiments"
+237,socioeconomic,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,3,3,0,ADJ,socioeconomic
+238,subordinate,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,3,2,1,NOUN,"subordinate, subordinates"
+239,synchronize,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,3,2,1,VERB,"synchronize, synchronized, synchronizing"
+240,transaction,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,3,3,0,NOUN,"transaction, transactions"
+241,uniformity,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,3,3,0,NOUN,uniformity
+242,collaborative,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,2,2,0,ADJ,collaborative
+243,diagnose,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,2,2,0,VERB,"diagnose, diagnosed"
+244,disassociate,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,2,2,0,VERB,"disassociate, disassociated"
+245,elicit,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,2,1,1,VERB,"elicit, elicits"
+246,generality,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,2,2,0,NOUN,"generalities, generality"
+247,inclination,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,2,2,0,NOUN,"inclination, inclinations"
+248,intelligible,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,2,2,0,ADJ,intelligible
+249,metaphysical,5.5,"C1, C2",llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,2,2,0,ADJ,metaphysical
+250,pharmaceutical,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,2,1,1,NOUN,pharmaceutical
+251,remotely,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,2,2,0,ADV,remotely
+252,reputational,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,2,2,0,ADJ,reputational
+253,seamless,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,2,1,1,ADJ,seamless
+254,valuation,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,2,2,0,NOUN,"valuation, valuations"
+255,domination,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,1,1,0,NOUN,domination
+256,sprawl,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),4,1,0,1,NOUN,sprawl
+257,accumulation,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,NOUN,accumulation
+258,ally,5,"B2, C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,NOUN,"allies, ally"
+259,amateur,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,ADJ,amateur
+260,articulate,5,"B2, C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,2,1,VERB,articulate
+261,assertion,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,NOUN,"assertion, assertions"
+262,beforehand,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,ADV,beforehand
+263,canopy,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,2,1,NOUN,"canopied, canopy"
+264,canvas,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,NOUN,"canvas, canvases"
+265,clinical,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,ADJ,clinical
+266,cognitively,5.5,"C1, C2",secondary(ly:cognitive),Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,ADV,cognitively
+267,collaborate,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,VERB,"collaborate, collaborating"
+268,commentary,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,NOUN,commentary
+269,compliance,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,2,1,NOUN,compliance
+270,conformity,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,NOUN,conformity
+271,continuum,5.5,"C1, C2",llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,NOUN,continuum
+272,conviction,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,NOUN,conviction
+273,damaging,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,ADJ,damaging
+274,definitive,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,ADJ,definitive
+275,designate,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,VERB,designated
+276,devise,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,VERB,"devise, devised"
+277,elevate,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,VERB,elevated
+278,expend,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,VERB,"expend, expends"
+279,explicit,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,ADJ,explicit
+280,exploitation,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,1,2,NOUN,exploitation
+281,exploratory,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,ADJ,exploratory
+282,fragmentation,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,1,2,NOUN,fragmentation
+283,hallmark,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,2,1,NOUN,hallmark
+284,hierarchical,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,2,1,ADJ,hierarchical
+285,hierarchy,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,NOUN,hierarchy
+286,inappropriate,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,ADJ,inappropriate
+287,insecure,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,NOUN,insecure
+288,instinctively,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,ADV,instinctively
+289,institutionalize,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,VERB,"institutionalized, institutionalizes"
+290,integration,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,NOUN,integration
+291,integrity,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,NOUN,integrity
+292,leverage,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,2,1,VERB,leverage
+293,liken,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,VERB,"liken, likened"
+294,magnetic,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,ADJ,magnetic
+295,manifest,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,2,1,VERB,"manifest, manifests"
+296,marginalize,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,2,1,VERB,marginalized
+297,meaningless,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,ADJ,meaningless
+298,metaphorical,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,ADJ,metaphorical
+299,mold,5,"B2, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,1,2,VERB,"mold, molded, molds"
+300,monopoly,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,2,1,NOUN,"monopolies, monopoly"
+301,multitude,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,NOUN,multitude
+302,necessitate,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,VERB,"necessitate, necessitates"
+303,notify,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,VERB,"notified, notify"
+304,nuance,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,NOUN,"nuance, nuanced, nuances"
+305,nuanced,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,ADJ,nuanced
+306,offset,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,1,2,VERB,"offset, offsetting"
+307,operational,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,ADJ,operational
+308,override,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,VERB,"override, overrides"
+309,pheromone,5.5,"C1, C2",llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,NOUN,pheromones
+310,plurality,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,2,1,NOUN,plurality
+311,practitioner,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,NOUN,practitioners
+312,predetermine,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,VERB,"predetermined, predetermines"
+313,problematic,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,ADJ,problematic
+314,propel,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,VERB,"propel, propelled, propels"
+315,reassure,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,VERB,"reassured, reassuring"
+316,rediscover,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,VERB,"rediscover, rediscovered"
+317,refinement,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,NOUN,"refinement, refinements"
+318,renowned,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,ADJ,renowned
+319,representational,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,ADJ,representational
+320,resonate,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,0,3,VERB,resonates
+321,restoration,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,NOUN,"restoration, restorations"
+322,silhouette,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,NOUN,"silhouette, silhouettes"
+323,simplicity,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,NOUN,simplicity
+324,socialization,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,NOUN,socialization
+325,sole,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,ADJ,sole
+326,trench,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,NOUN,"trench, trenches"
+327,vacuum,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,3,3,0,NOUN,vacuum
+328,acoustic,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,ADJ,acoustic
+329,altruism,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,0,2,NOUN,altruism
+330,altruistic,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,0,2,ADJ,altruistic
+331,aura,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,NOUN,aura
+332,circularity,5.5,"C1, C2",llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,NOUN,circularity
+333,combat,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,NOUN,combat
+334,complication,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,NOUN,complications
+335,conceptualize,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,VERB,conceptualize
+336,contractor,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,NOUN,"contractor, contractors"
+337,credible,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,ADJ,credible
+338,disclosure,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,NOUN,disclosure
+339,diversification,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,NOUN,diversification
+340,donor,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,NOUN,"donor, donors"
+341,durable,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,ADJ,durable
+342,formalist,5.5,"C1, C2",llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,NOUN,formalist
+343,frustrating,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,ADJ,frustrating
+344,humanoid,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,1,1,ADJ,"humanoid, humanoids"
+345,immediacy,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,NOUN,immediacy
+346,indefinite,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,ADJ,indefinite
+347,indicator,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,NOUN,indicator
+348,interventionist,5.5,"C1, C2",llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,ADJ,interventionist
+349,multidimensional,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,ADJ,multidimensional
+350,nesting,5,C1,secondary(ing:nest),Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,ADJ,nesting
+351,occupant,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,NOUN,"occupant, occupants"
+352,predecessor,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,1,1,NOUN,"predecessor, predecessors"
+353,prevalent,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,ADJ,prevalent
+354,primate,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,1,1,NOUN,primates
+355,randomization,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,NOUN,randomization
+356,recipient,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,NOUN,"recipient, recipients"
+357,recognizable,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,ADJ,recognizable
+358,reluctantly,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,ADV,reluctantly
+359,reside,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,VERB,"reside, resides, residing"
+360,retention,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,1,1,NOUN,retention
+361,sensibility,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,NOUN,"sensibilities, sensibility"
+362,succession,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,NOUN,succession
+363,tangible,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,1,1,ADJ,tangible
+364,ubiquitous,5.5,"C1, C2",llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,ADJ,ubiquitous
+365,visionary,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,2,2,0,ADJ,visionary
+366,carrier,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,1,1,0,NOUN,carrier
+367,hazard,4.67,"B1, C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,1,1,0,NOUN,hazards
+368,inheritance,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,1,1,0,NOUN,inheritance
+369,peasant,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,1,1,0,NOUN,peasants
+370,saint,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,1,1,0,NOUN,saints
+371,seedling,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,1,1,0,NOUN,seedlings
+372,spine,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,1,0,1,NOUN,spines
+373,subsidy,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,1,1,0,NOUN,"subsidies, subsidy"
+374,synopsis,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,1,1,0,NOUN,synopsis
+375,threshold,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),3,1,0,1,NOUN,"threshold, thresholds"
+376,abstraction,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,"abstraction, abstractions"
+377,accomplishment,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,accomplishment
+378,accordance,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,accordance
+379,accountability,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,accountability
+380,adverse,5,"B2, C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,0,2,ADJ,adverse
+381,affirmation,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,affirmations
+382,afresh,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,afresh
+383,alienated,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,alienated
+384,arguably,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADV,arguably
+385,array,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,NOUN,array
+386,attainment,5,"B2, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,"attainment, attainments"
+387,attentional,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,attentional
+388,auditory,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,auditory
+389,automaton,5.5,"C1, C2",llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,NOUN,"automaton, automatons"
+390,avail,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,VERB,avail
+391,bass,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,bass
+392,biosphere,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,NOUN,biosphere
+393,bonobo,5.5,"C1, C2",llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,bonobos
+394,bouquet,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,bouquet
+395,brutally,5,C1,secondary(ly:brutal),Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADV,brutally
+396,bulky,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,bulky
+397,bureaucratic,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,bureaucratic
+398,causality,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,causality
+399,citizenry,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,citizenry
+400,civic,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,civic
+401,cluster,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,NOUN,clusters
+402,collaborator,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,collaborators
+403,collectively,5,C1,secondary(ly:collective),Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADV,collectively
+404,collision,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,collision
+405,compelling,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,ADJ,compelling
+406,comply,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,VERB,comply
+407,con,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,cons
+408,consistency,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,consistency
+409,constituent,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,constituent
+410,contaminant,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,contaminants
+411,continuity,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,continuity
+412,counterpart,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,"counterpart, counterparts"
+413,debut,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,debut
+414,defect,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,defects
+415,deficit,5,"B2, C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,NOUN,deficit
+416,degradation,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,degradation
+417,demographic,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,ADJ,"demographic, demographics"
+418,depiction,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,"depiction, depictions"
+419,deteriorate,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,VERB,"deteriorate, deteriorated"
+420,diagnosis,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,NOUN,diagnosis
+421,diminished,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,diminished
+422,downplay,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,VERB,"downplaying, downplays"
+423,draftsmanship,5.5,"C1, C2",llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,draftsmanship
+424,echo,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,"echo, echoes"
+425,effortlessly,5,C1,secondary(ly:effortless),Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADV,effortlessly
+426,elastic,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,0,2,ADJ,elastic
+427,empiricist,5.5,"C1, C2",llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,ADJ,empiricist
+428,enlightenment,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,enlightenment
+429,enormously,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADV,enormously
+430,entail,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,VERB,"entail, entails"
+431,epidemic,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,NOUN,epidemic
+432,estimation,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,"estimation, estimations"
+433,evaluative,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,evaluative
+434,evoke,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,VERB,"evoked, evokes"
+435,experiential,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,experiential
+436,exposition,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,NOUN,"exposition, expositions"
+437,fairness,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,fairness
+438,fallibility,5.5,"C1, C2",llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,NOUN,fallibility
+439,favorably,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADV,favorably
+440,fiercely,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADV,fiercely
+441,flawed,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,flawed
+442,flourishing,5,C1,secondary(ing:flourish),Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,flourishing
+443,fragile,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,fragile
+444,gaseous,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,gaseous
+445,geological,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,geological
+446,grind,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,VERB,"grind, ground"
+447,habituate,5.5,"C1, C2",llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,VERB,"habituate, habituated"
+448,handling,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,handling
+449,hardwired,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,hardwired
+450,harmonic,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,harmonic
+451,heuristic,5.5,"C1, C2",llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,NOUN,"heuristic, heuristics"
+452,hibernation,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,NOUN,"hibernation, hibernations"
+453,hostile,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,hostile
+454,illumination,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,illumination
+455,illustrative,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,illustrative
+456,immense,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,immense
+457,impartiality,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,impartiality
+458,implementation,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,implementation
+459,incline,5,C1,secondary(form:inclined),Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,NOUN,"incline, inclined"
+460,indistinguishable,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,indistinguishable
+461,innovate,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,VERB,innovate
+462,insofar,5.5,"C1, C2",llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADV,insofar
+463,instinctual,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,instinctual
+464,intake,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,intake
+465,intangible,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,ADJ,"intangible, intangibles"
+466,intellect,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,intellect
+467,intensifie,5,C1,llm_merge(intensify),Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,intensifies
+468,intentionality,5.5,"C1, C2",llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,intentionality
+469,interdisciplinary,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,interdisciplinary
+470,interplay,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,interplay
+471,intoxicate,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,VERB,"intoxicate, intoxicating"
+472,intuit,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,VERB,"intuit, intuits"
+473,intuitively,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADV,intuitively
+474,invariant,5.5,"C1, C2",llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,"invariant, invariants"
+475,lesser,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADV,lesser
+476,magnitude,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,0,2,NOUN,magnitude
+477,mandate,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,0,2,NOUN,"mandate, mandates"
+478,manifestation,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,NOUN,"manifestation, manifestations"
+479,misperception,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,"misperception, misperceptions"
+480,modernist,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,modernist
+481,modernity,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,modernity
+482,momentous,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,momentous
+483,mutually,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADV,mutually
+484,negligible,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,negligible
+485,notable,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,notable
+486,observance,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,observance
+487,obstruction,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,obstruction
+488,outcompete,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,VERB,"outcompete, outcompeted"
+489,outgrowth,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,"outgrowth, outgrowths"
+490,parameter,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,NOUN,parameters
+491,personalization,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,personalization
+492,petition,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,NOUN,petitions
+493,photosynthesize,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,VERB,photosynthesize
+494,physiology,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,NOUN,physiology
+495,pictorial,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,pictorial
+496,pitfall,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,VERB,pitfalls
+497,portable,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,portable
+498,precedent,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,"precedent, precedents"
+499,preconceive,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,VERB,preconceived
+500,prerequisite,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,NOUN,prerequisite
+501,probabilistic,5.5,"C1, C2",llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,probabilistic
+502,professionalism,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,professionalism
+503,prosecutor,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,0,2,NOUN,"prosecutor, prosecutors"
+504,protocol,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,protocols
+505,ranking,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,VERB,rankings
+506,rationalize,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,VERB,"rationalize, rationalizing"
+507,reassurance,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,reassurance
+508,receptive,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,receptive
+509,recess,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,NOUN,recess
+510,reciprocate,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,VERB,"reciprocate, reciprocated"
+511,redundant,5,"B2, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,ADJ,redundant
+512,referential,5.5,"C1, C2",llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,"referential, referentials"
+513,regress,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,VERB,"regress, regressed"
+514,resultant,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,resultant
+515,rotation,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,"rotation, rotations"
+516,salience,5.5,"C1, C2",llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,NOUN,salience
+517,screenplay,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,"screenplay, screenplays"
+518,seemingly,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADV,seemingly
+519,selfhood,5.5,"C1, C2",llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,selfhood
+520,sequential,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,sequential
+521,situate,5,C1,secondary(form:situated),Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,VERB,"situate, situated"
+522,spar,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,VERB,"spared, sparring"
+523,spontaneous,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,spontaneous
+524,statistical,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,statistical
+525,strap,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,VERB,"strap, strapped"
+526,substantive,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,ADJ,substantive
+527,subtly,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADV,subtly
+528,suburban,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,suburban
+529,surgical,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,surgical
+530,synonymous,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,ADJ,synonymous
+531,systematize,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,VERB,systematize
+532,systemic,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,systemic
+533,terrestrial,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,1,1,ADJ,terrestrial
+534,texture,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,"texture, textures"
+535,theatrical,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,theatrical
+536,theoretically,5,C1,secondary(ly:theoretical),Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADV,theoretically
+537,therapeutic,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,therapeutic
+538,tolerance,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,tolerance
+539,tonal,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,tonal
+540,toolmaking,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,toolmaking
+541,totality,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,totality
+542,trauma,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,trauma
+543,turnover,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,turnover
+544,unconventional,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,unconventional
+545,underlying,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADJ,underlying
+546,universality,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,universality
+547,unmove,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,VERB,unmoving
+548,violation,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,"violation, violations"
+549,vocalization,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,NOUN,vocalizations
+550,whatsoever,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADV,whatsoever
+551,wholly,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,ADV,wholly
+552,withhold,5,C1,llm_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,2,2,0,VERB,"withhold, withholding"
+553,activation,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,1,1,0,NOUN,activation
+554,anthropology,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,1,1,0,NOUN,anthropology
+555,blister,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,1,1,0,NOUN,blister
+556,charter,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,1,0,1,NOUN,charters
+557,chronic,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,1,0,1,ADJ,chronic
+558,circuit,5,"B2, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,1,1,0,NOUN,circuits
+559,correlation,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,1,1,0,NOUN,correlation
+560,crave,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,1,0,1,VERB,"crave, craved"
+561,darkroom,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,1,1,0,NOUN,darkroom
+562,documentation,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,1,1,0,NOUN,documentation
+563,ethically,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,1,1,0,ADV,ethically
+564,figurative,5,"B2, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,1,1,0,ADJ,figurative
+565,flick,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,1,1,0,VERB,flicking
+566,indefinitely,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,1,1,0,ADV,indefinitely
+567,insensitive,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,1,1,0,VERB,insensitive
+568,nocturnal,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,1,0,1,ADJ,nocturnal
+569,prevalence,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,1,1,0,NOUN,prevalence
+570,provoke,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,1,0,1,VERB,provoking
+571,quest,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,1,1,0,NOUN,quest
+572,rehabilitation,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,1,0,1,NOUN,rehabilitation
+573,restraint,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,1,0,1,NOUN,"restraint, restraints"
+574,rod,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,1,0,1,NOUN,"rod, rods"
+575,simulation,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,1,1,0,NOUN,"simulation, simulations"
+576,sketchbook,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,1,1,0,NOUN,sketchbook
+577,tenant,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),2,1,0,1,NOUN,"tenant, tenants"
+578,adhere,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,adhere
+579,adjacent,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,ADJ,adjacent
+580,adolescent,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,adolescents
+581,adorn,5,"B2, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,adorned
+582,adrenaline,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,adrenaline
+583,advantageous,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,advantageous
+584,adversary,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,adversaries
+585,adversely,5,"B2, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADV,adversely
+586,aesthetically,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,ADV,aesthetically
+587,aggression,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,aggression
+588,agreeable,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,agreeable
+589,alignment,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,alignment
+590,apparatus,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,apparatus
+591,appealing,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,appealing
+592,apprentice,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,apprentice
+593,apprenticeship,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,apprenticeship
+594,aquarium,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,aquarium
+595,arbitrary,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,ADJ,arbitrary
+596,artistically,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADV,artistically
+597,asylum,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,asylum
+598,attorney,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,attorney
+599,auto,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,autos
+600,backdrop,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,backdrops
+601,believably,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADV,believably
+602,blankness,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,blankness
+603,bulk,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,bulk
+604,canoe,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,canoe
+605,cater,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,catering
+606,chamber,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,chamber
+607,churn,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,VERB,churning
+608,cling,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,cling
+609,commentator,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,commentators
+610,commission,5,"B2, C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,commissioned
+611,concerto,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,concerto
+612,confer,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,confer
+613,configuration,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,configuration
+614,confrontation,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,confrontation
+615,consultation,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,consultation
+616,contend,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,contend
+617,contested,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,contested
+618,contextual,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,contextual
+619,contextually,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADV,contextually
+620,converse,5,"B2, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,converse
+621,craving,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,cravings
+622,credibility,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,credibility
+623,creep,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,creeping
+624,crude,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,ADJ,crude
+625,crumb,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,crumb
+626,crumble,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,VERB,crumbles
+627,crystal,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,crystals
+628,customary,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,customary
+629,daydream,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,daydreaming
+630,deploy,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,VERB,deploying
+631,deprivation,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,deprivation
+632,det,5,C1,secondary(form:detest),Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,detest
+633,discard,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,discarded
+634,dislodge,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,dislodge
+635,dismay,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,dismay
+636,dismissal,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,dismissal
+637,dispense,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,dispensing
+638,disquieting,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,disquieting
+639,disturbing,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,disturbing
+640,diverge,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,diverges
+641,divergence,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,divergence
+642,dominantly,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADV,dominantly
+643,drawback,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,drawbacks
+644,drift,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,drifted
+645,elaboration,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,elaboration
+646,elevation,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,elevation
+647,elusive,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,ADJ,elusive
+648,embe,5.5,"C1, C2",secondary(form:embed),Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,embed
+649,empower,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,empowered
+650,enact,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,enacted
+651,enforcement,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,enforcement
+652,engaging,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,engaging
+653,exert,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,VERB,exert
+654,expenditure,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,expenditure
+655,fanciful,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,fanciful
+656,fatigue,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,fatigue
+657,flashback,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADV,flashback
+658,flatter,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,flatter
+659,footage,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,footage
+660,frosty,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,frosty
+661,fusion,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,fusion
+662,gem,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,gems
+663,generic,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,ADJ,generic
+664,ghostly,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADV,ghostly
+665,glean,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,VERB,glean
+666,governance,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,governance
+667,halfway,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADV,halfway
+668,halt,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,halt
+669,harshly,5,C1,secondary(ly:harsh),Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADV,harshly
+670,ideologically,5,C1,secondary(ly:ideological),Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADV,ideologically
+671,idle,5,"B2, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,idling
+672,immensely,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADV,immensely
+673,imminent,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,ADJ,imminent
+674,impede,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,VERB,impedes
+675,impoverished,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,impoverished
+676,inability,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,inability
+677,inclusion,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,inclusion
+678,inclusive,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,inclusive
+679,indigenous,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,ADJ,indigenous
+680,inert,5,"B2, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,inert
+681,inexplicable,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,inexplicable
+682,inflict,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,inflicts
+683,ingenious,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,ingenious
+684,injustice,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,injustice
+685,insightful,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,insightful
+686,intact,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,ADJ,intact
+687,integrated,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,integrated
+688,interference,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,interference
+689,intriguing,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,intriguing
+690,junction,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,junctions
+691,juvenile,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,juveniles
+692,kidney,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,kidneys
+693,knowledgeable,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,knowledgeable
+694,lark,5,"B2, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,lark
+695,limitless,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,limitless
+696,listing,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,listing
+697,malfunction,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,malfunctions
+698,mandatory,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,ADJ,mandatory
+699,manuscript,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,manuscripts
+700,marketplace,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,marketplace
+701,maximizing,5,C1,secondary(ing:maximize),Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,maximizing
+702,methodically,5,C1,secondary(ly:methodical),Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADV,methodically
+703,minimally,5,C1,secondary(ly:minimal),Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADV,minimally
+704,molding,5,"B2, C2",secondary(ing:mold),Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,molding
+705,municipal,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,ADJ,municipal
+706,naive,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,naive
+707,neutralization,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,neutralization
+708,neutralize,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,neutralize
+709,newsletter,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,newsletter
+710,nominate,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,nominated
+711,notwithstanding,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADV,notwithstanding
+712,occupational,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,occupational
+713,opt,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,opted
+714,orchard,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,orchard
+715,ordinarily,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADV,ordinarily
+716,overseer,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,overseers
+717,peacock,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,peacock
+718,pedestrian,5,"B2, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,pedestrians
+719,persecution,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,persecution
+720,personalise,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,personalised
+721,plausible,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,ADJ,plausible
+722,plausibly,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,ADV,plausibly
+723,pleasurable,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,pleasurable
+724,plumbing,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,plumbing
+725,popularization,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,popularization
+726,posture,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,postures
+727,presume,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,presumed
+728,privatization,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,privatization
+729,processor,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,processors
+730,profoundly,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADV,profoundly
+731,proliferate,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,proliferate
+732,pronounced,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,pronounced
+733,propaganda,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,propaganda
+734,provocative,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,provocative
+735,quirk,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,quirks
+736,rarity,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,rarity
+737,readable,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,readable
+738,realist,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,realists
+739,reap,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,reap
+740,recount,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,recounts
+741,refreshing,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,refreshing
+742,regulator,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,regulator
+743,render,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,VERB,rendered
+744,rendering,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,renderings
+745,repel,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,repel
+746,reportedly,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADV,reportedly
+747,resilience,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,resilience
+748,resilient,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,ADJ,resilient
+749,restorative,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,restorative
+750,retrace,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,retraces
+751,robust,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,robust
+752,rotate,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,rotates
+753,salvation,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,salvation
+754,sanction,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,VERB,sanction
+755,sarcastic,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,sarcastic
+756,scorn,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,scorn
+757,sentient,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,sentient
+758,shareholder,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,shareholders
+759,snail,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,snail
+760,solely,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADV,solely
+761,sprout,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,VERB,sprout
+762,standing,5.5,"C1, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,standing
+763,staple,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,ADJ,staple
+764,stark,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,ADJ,stark
+765,statistically,5,C1,secondary(ly:statistical),Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADV,statistically
+766,subscriber,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,subscribers
+767,substantially,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADV,substantially
+768,substitution,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,substitution
+769,successor,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,successor
+770,suffice,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,VERB,suffice
+771,suspension,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,suspension
+772,thriving,5,C1,secondary(ing:thrive),Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,thriving
+773,timber,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,timber
+774,toughness,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,toughness
+775,transatlantic,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,transatlantic
+776,transparency,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,transparency
+777,traumatic,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,traumatic
+778,tribal,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,tribal
+779,trustee,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,trustees
+780,turmoil,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,turmoil
+781,twitch,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,NOUN,twitches
+782,unoccupied,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,unoccupied
+783,unsustainable,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,unsustainable
+784,unveil,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,unveil
+785,utter,5,"B2, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,uttering
+786,vegetation,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,vegetation
+787,versatile,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,ADJ,versatile
+788,vicious,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,vicious
+789,victorious,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,victorious
+790,violet,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,violet
+791,vitality,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,vitality
+792,vocalist,5,"B2, C2",direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,vocalists
+793,vocally,5,C1,secondary(ly:vocal),Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADV,vocally
+794,voracious,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,0,1,ADJ,voracious
+795,warfare,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,warfare
+796,wicked,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,ADJ,wicked
+797,woode,5,C1,secondary(form:wooded),Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,VERB,wooded
+798,wrench,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,wrench
+799,youngster,5,C1,direct_cefr,Lv5 C1 (4.5초과~5.5 · 수능 고난도),1,1,1,0,NOUN,youngsters

@@ -8,6 +8,7 @@ from __future__ import annotations
 import csv
 import json
 import re
+import unicodedata
 from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -162,6 +163,7 @@ class ExtractionConfig:
     exclude_stopwords: bool = True
     content_words_only: bool = True  # spaCy 사용 시 NOUN/VERB/ADJ/ADV만 추출
     dedupe_exam_forms: bool = True   # 수능 PDF에 홀수형+짝수형이 함께 있으면 1회분만 추출
+    strip_gloss_footnotes: bool = True  # '* word: 뜻' 각주 줄 제거 및 별표 출제 여부 추적
     custom_stopwords: set[str] = field(default_factory=set)
 
 
@@ -174,6 +176,8 @@ class WordStat:
     doc_freq: int
     pos: str
     forms: list[str]
+    glossed_doc_freq: int = 0
+    unglossed_doc_freq: int = 0
 
 
 def _dedupe_korean_exam_pages(pages: list[str]) -> tuple[list[str], int]:
@@ -252,15 +256,15 @@ def _expand_contractions(text: str) -> str:
         text = re.sub(pattern, repl, text, flags=re.IGNORECASE)
 
     # 일반 축약형
-    text = re.sub(r"\b([A-Za-z]+)n't\b", r"\1 not", text)
-    text = re.sub(r"\b([A-Za-z]+)'re\b", r"\1 are", text)
-    text = re.sub(r"\b([A-Za-z]+)'ve\b", r"\1 have", text)
-    text = re.sub(r"\b([A-Za-z]+)'ll\b", r"\1 will", text)
-    text = re.sub(r"\b([A-Za-z]+)'m\b", r"\1 am", text)
-    text = re.sub(r"\b([A-Za-z]+)'d\b", r"\1 would", text)
+    text = re.sub(r"\b([A-Za-z]+)n't\b", r"\1 not", text, flags=re.IGNORECASE)
+    text = re.sub(r"\b([A-Za-z]+)'re\b", r"\1 are", text, flags=re.IGNORECASE)
+    text = re.sub(r"\b([A-Za-z]+)'ve\b", r"\1 have", text, flags=re.IGNORECASE)
+    text = re.sub(r"\b([A-Za-z]+)'ll\b", r"\1 will", text, flags=re.IGNORECASE)
+    text = re.sub(r"\b([A-Za-z]+)'m\b", r"\1 am", text, flags=re.IGNORECASE)
+    text = re.sub(r"\b([A-Za-z]+)'d\b", r"\1 would", text, flags=re.IGNORECASE)
     # 소유격 및 it's / that's 등의 's 제거 (원 단어만 보존)
-    text = re.sub(r"\b([A-Za-z]+)'s\b", r"\1", text)
-    text = re.sub(r"\b([A-Za-z]+)s'\b", r"\1s", text)
+    text = re.sub(r"\b([A-Za-z]+)'s\b", r"\1", text, flags=re.IGNORECASE)
+    text = re.sub(r"\b([A-Za-z]+)s'\b", r"\1s", text, flags=re.IGNORECASE)
     return text
 
 
@@ -269,6 +273,11 @@ def clean_exam_text(text: str) -> str:
     기출 PDF/TXT 텍스트를 영어 NLP 분석에 적합하게 정제한다.
     문장 경계(. ? !)와 대소문자는 고유명사 판별을 위해 유지한다.
     """
+    # 0. 유니코드 정규화(합자 fi/fl, 전각 영문자 등) 및 제로폭 문자/소프트 하이픈 정리
+    text = unicodedata.normalize("NFKC", text)
+    text = text.replace("\u200b", "").replace("\ufeff", "")
+    text = text.replace("\u00ad", "-").replace("\u2010", "-").replace("\u2011", "-")
+
     # 1. PDF 줄바꿈 하이픈 복원 (예: "environ-\nment" -> "environment")
     text = re.sub(r"([A-Za-z])-\s*\n\s*([A-Za-z])", r"\1\2", text)
 
@@ -352,7 +361,7 @@ def _extract_with_spacy(
                 continue
 
             if config.exclude_stopwords and (
-                lemma in stopwords or surface in stopwords or token.is_stop
+                lemma in stopwords or surface in stopwords
             ):
                 continue
 
@@ -519,6 +528,51 @@ def collect_input_files(input_path: Path) -> list[Path]:
     return files
 
 
+# 수능/모의고사 하단 별표 각주 패턴 (예: '* recess: 오목한 곳에 두다  ** regress: 되돌아가다')
+_GLOSS_TERM_RE = re.compile(r"[\*＊]{1,3}\s*([A-Za-z][A-Za-z\-\'\s]{0,40}?)\s*:")
+_GLOSS_LINE_TAIL_RE = re.compile(r"[\*＊]{1,3}\s*[A-Za-z][A-Za-z\-\'\s]{0,40}?\s*:[^\n]*")
+
+
+def _extract_and_strip_glosses(raw_text: str) -> tuple[str, set[str]]:
+    """
+    시험지 원문에서 '* word: 뜻' 형태의 별표 각주 단어를 수집하고,
+    각주 텍스트 자체는 제거해 본문+각주 중복 카운트를 방지한다.
+    """
+    normalized = (
+        unicodedata.normalize("NFKC", raw_text)
+        .replace("\u200b", "")
+        .replace("\ufeff", "")
+        .replace("\u00ad", "-")
+        .replace("\u2010", "-")
+        .replace("\u2011", "-")
+    )
+
+    gloss_words: set[str] = set()
+    for m in _GLOSS_TERM_RE.finditer(normalized):
+        term = m.group(1).strip()
+        for w in re.findall(r"[A-Za-z]{2,}", term):
+            gloss_words.add(w.lower())
+
+    stripped = _GLOSS_LINE_TAIL_RE.sub(" ", normalized)
+    return stripped, gloss_words
+
+
+def _lemmatize_gloss_words(gloss_words: set[str], nlp) -> set[str]:
+    """수집된 별표 각주 단어들의 원형(lemma)과 원형을 모두 집합으로 반환한다."""
+    if not gloss_words:
+        return set()
+    lemmas = set(gloss_words)
+    if nlp is not None:
+        doc = nlp(" ".join(sorted(gloss_words)))
+        for tok in doc:
+            lemmas.add(tok.text.lower())
+            lemmas.add(tok.lemma_.lower())
+    else:
+        for w in gloss_words:
+            lemmas.add(_basic_lemmatize(w))
+    return lemmas
+
+
 def extract_word_frequencies(
     files: Iterable[Path],
     config: ExtractionConfig | None = None,
@@ -552,18 +606,29 @@ def extract_word_frequencies(
 
     total_counts: Counter[str] = Counter()
     doc_freqs: Counter[str] = Counter()
+    glossed_doc_freqs: Counter[str] = Counter()
+    unglossed_doc_freqs: Counter[str] = Counter()
     pos_counts: dict[str, Counter[str]] = defaultdict(Counter)
     surface_forms: dict[str, set[str]] = defaultdict(set)
 
     processed_files: list[str] = []
+    empty_files: list[str] = []
     file_details: list[dict] = []
     total_extracted_tokens = 0
+    total_gloss_words_seen: set[str] = set()
 
     for file_path in file_list:
         raw_text, load_info = load_text_from_file(
             file_path,
             dedupe_exam_forms=config.dedupe_exam_forms,
         )
+
+        file_gloss_lemmas: set[str] = set()
+        if config.strip_gloss_footnotes:
+            raw_text, raw_gloss_words = _extract_and_strip_glosses(raw_text)
+            file_gloss_lemmas = _lemmatize_gloss_words(raw_gloss_words, nlp)
+            total_gloss_words_seen |= file_gloss_lemmas
+
         cleaned = clean_exam_text(raw_text)
 
         if nlp is not None:
@@ -571,19 +636,40 @@ def extract_word_frequencies(
         else:
             tokens = _extract_with_basic(cleaned, config, stopwords)
 
+        if not tokens:
+            empty_files.append(file_path.name)
+
         seen_in_doc: set[str] = set()
+        seen_forms_in_doc: dict[str, set[str]] = defaultdict(set)
         for lemma, pos, surface in tokens:
             total_counts[lemma] += 1
             pos_counts[lemma][pos] += 1
-            surface_forms[lemma].add(surface.lower())
+            s_low = surface.lower()
+            surface_forms[lemma].add(s_low)
             seen_in_doc.add(lemma)
+            seen_forms_in_doc[lemma].add(s_low)
 
         for lemma in seen_in_doc:
             doc_freqs[lemma] += 1
+            is_glossed_here = (
+                lemma in file_gloss_lemmas
+                or any(fm in file_gloss_lemmas for fm in seen_forms_in_doc[lemma])
+            )
+            if is_glossed_here:
+                glossed_doc_freqs[lemma] += 1
+            else:
+                unglossed_doc_freqs[lemma] += 1
 
         total_extracted_tokens += len(tokens)
         processed_files.append(file_path.name)
-        file_details.append({"file": file_path.name, **load_info})
+        file_details.append(
+            {
+                "file": file_path.name,
+                "tokens": len(tokens),
+                "gloss_terms": len(file_gloss_lemmas),
+                **load_info,
+            }
+        )
 
     # 빈도 내림차순 -> 등장 파일 수 내림차순 -> 알파벳 오름차순 정렬
     stats: list[WordStat] = []
@@ -599,6 +685,8 @@ def extract_word_frequencies(
                 doc_freq=doc_freqs[word],
                 pos=dominant_pos,
                 forms=forms,
+                glossed_doc_freq=glossed_doc_freqs[word],
+                unglossed_doc_freq=unglossed_doc_freqs[word],
             )
         )
 
@@ -608,9 +696,11 @@ def extract_word_frequencies(
         "engine": used_engine,
         "files_processed": len(processed_files),
         "file_names": processed_files,
+        "empty_files": empty_files,
         "file_details": file_details,
         "total_tokens": total_extracted_tokens,
         "unique_words": len(stats),
+        "unique_gloss_lemmas": len(total_gloss_words_seen),
     }
     return stats, meta
 
@@ -631,13 +721,24 @@ def save_results(
     # 1. CSV (엑셀에서 한글/영문 깨짐 방지를 위해 utf-8-sig 사용)
     with csv_path.open("w", newline="", encoding="utf-8-sig") as f:
         writer = csv.writer(f)
-        writer.writerow(["Rank", "Word", "Count", "DocFreq", "POS", "Forms"])
+        writer.writerow([
+            "Rank",
+            "Word",
+            "Count",
+            "DocFreq",
+            "UnglossedDocs",
+            "GlossedDocs",
+            "POS",
+            "Forms",
+        ])
         for rank, item in enumerate(stats, start=1):
             writer.writerow([
                 rank,
                 item.word,
                 item.count,
                 item.doc_freq,
+                item.unglossed_doc_freq,
+                item.glossed_doc_freq,
                 item.pos,
                 ", ".join(item.forms),
             ])
@@ -651,6 +752,8 @@ def save_results(
                 "word": item.word,
                 "count": item.count,
                 "doc_freq": item.doc_freq,
+                "unglossed_doc_freq": item.unglossed_doc_freq,
+                "glossed_doc_freq": item.glossed_doc_freq,
                 "pos": item.pos,
                 "forms": item.forms,
             }

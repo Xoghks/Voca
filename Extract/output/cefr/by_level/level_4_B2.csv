@@ -1,0 +1,2136 @@
+﻿Rank,Word,LevelScore,CEFR_Levels,MatchType,Tier,Count,DocFreq,UnglossedDocs,GlossedDocs,POS,Forms
+1,specie,4,B2,secondary(fix:species),Lv4 B2 (3.5초과~4.5 · 수능 핵심),84,29,29,0,NOUN,species
+2,signal,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),66,26,26,0,NOUN,"signal, signaling, signalling, signals"
+3,perspective,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),64,26,25,1,NOUN,"perspective, perspectives"
+4,perception,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),61,24,24,0,NOUN,"perception, perceptions"
+5,perceive,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),55,30,30,0,VERB,"perceive, perceived, perceives, perceiving"
+6,innovation,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),51,21,21,0,NOUN,"innovation, innovations"
+7,respondent,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),50,11,11,0,NOUN,respondents
+8,content,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),48,22,22,0,NOUN,"content, contents"
+9,purchase,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),44,21,21,0,VERB,"purchase, purchased, purchases, purchasing"
+10,outcome,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),43,23,23,0,NOUN,"outcome, outcomes"
+11,evolve,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),42,25,25,0,VERB,"evolve, evolved, evolves, evolving"
+12,universal,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),34,16,15,1,ADJ,"universal, universals"
+13,indifferent,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),33,28,28,0,ADJ,indifferent
+14,enhance,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),33,23,23,0,VERB,"enhance, enhanced, enhances, enhancing"
+15,norm,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),32,17,17,0,NOUN,"norm, norms"
+16,feedback,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),32,14,14,0,NOUN,feedback
+17,relieve,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),31,26,26,0,VERB,"relieve, relieved"
+18,firm,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),31,13,13,0,NOUN,"firm, firms"
+19,trait,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),30,13,13,0,NOUN,"trait, traits"
+20,ethical,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),30,12,12,0,ADJ,ethical
+21,mechanism,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),29,19,19,0,NOUN,"mechanism, mechanisms"
+22,necessity,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),28,21,21,0,NOUN,"necessities, necessity"
+23,expectation,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),28,19,19,0,NOUN,"expectation, expectations"
+24,multiple,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),28,19,19,0,ADJ,multiple
+25,rational,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),28,13,13,0,ADJ,rational
+26,circumstance,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),27,20,20,0,NOUN,"circumstance, circumstances"
+27,evaluate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),27,18,18,0,VERB,"evaluate, evaluated, evaluates, evaluating"
+28,assumption,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),27,16,16,0,NOUN,"assumption, assumptions"
+29,bias,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),27,12,12,0,NOUN,"bias, biased, biases"
+30,discipline,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),26,19,19,0,NOUN,"discipline, disciplined, disciplines"
+31,actual,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),25,16,16,0,ADJ,actual
+32,total,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),25,15,15,0,ADJ,"total, totals"
+33,external,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),25,14,14,0,ADJ,external
+34,urban,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),25,11,11,0,ADJ,urban
+35,reinforce,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),24,19,19,0,VERB,"reinforce, reinforced, reinforces, reinforcing"
+36,interpretation,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),24,17,17,0,NOUN,"interpretation, interpretations"
+37,creation,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),24,15,15,0,NOUN,"creation, creations"
+38,evolution,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),24,13,13,0,NOUN,evolution
+39,landscape,3.67,"A2, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),23,19,19,0,NOUN,"landscape, landscapes"
+40,ultimately,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),23,16,16,0,ADV,ultimately
+41,ignorance,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),23,9,9,0,NOUN,ignorance
+42,emission,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),23,4,4,0,NOUN,emissions
+43,dynamic,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),22,19,19,0,ADJ,"dynamic, dynamics"
+44,consciousness,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),22,15,15,0,NOUN,consciousness
+45,investment,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),22,15,15,0,NOUN,"investment, investments"
+46,variation,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),22,15,15,0,NOUN,"variation, variations"
+47,algorithm,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),22,11,11,0,NOUN,"algorithm, algorithms"
+48,empathy,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),22,9,9,0,NOUN,empathy
+49,fundamental,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),21,17,17,0,ADJ,"fundamental, fundamentals"
+50,exhibit,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),21,14,14,0,VERB,"exhibit, exhibited, exhibiting, exhibits"
+51,sensory,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),21,12,12,0,ADJ,sensory
+52,input,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),21,11,11,0,NOUN,"input, inputs"
+53,sincerely,4,B2,secondary(ly:sincere),Lv4 B2 (3.5초과~4.5 · 수능 핵심),20,19,19,0,ADV,sincerely
+54,relevant,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),20,18,18,0,ADJ,relevant
+55,crucial,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),20,16,16,0,ADJ,crucial
+56,interpret,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),20,15,15,0,VERB,"interpret, interpreted, interpreting, interprets"
+57,making,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),20,14,14,0,NOUN,making
+58,subjective,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),20,13,13,0,ADJ,subjective
+59,alter,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),20,12,12,0,VERB,"alter, altered, altering, alters"
+60,ethic,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),20,9,9,0,NOUN,ethics
+61,infant,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),20,7,7,0,NOUN,"infant, infants"
+62,constant,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),19,15,15,0,ADJ,constant
+63,ownership,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),19,13,13,0,NOUN,ownership
+64,philosopher,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),19,12,12,0,NOUN,"philosopher, philosophers"
+65,mobility,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),19,7,7,0,NOUN,"mobilities, mobility"
+66,precisely,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),18,15,15,0,ADV,precisely
+67,detect,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),18,14,14,0,VERB,"detect, detected, detecting, detects"
+68,linguistic,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),18,14,14,0,ADJ,"linguistic, linguistics"
+69,intellectual,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),18,12,12,0,ADJ,intellectual
+70,mathematical,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),18,11,11,0,ADJ,mathematical
+71,regulate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),18,11,11,0,VERB,"regulate, regulated, regulates, regulating"
+72,carbon,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),18,8,8,0,NOUN,carbon
+73,complexity,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),17,15,15,0,NOUN,"complexities, complexity"
+74,exceed,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),17,13,13,0,VERB,"exceed, exceeded"
+75,incentive,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),17,13,13,0,NOUN,"incentive, incentives"
+76,cue,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),17,12,12,0,NOUN,"cue, cued, cues"
+77,master,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),17,12,12,0,NOUN,"master, mastered, mastering, masters"
+78,consistent,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),17,11,11,0,ADJ,consistent
+79,attribute,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),17,10,10,0,NOUN,"attribute, attributed, attributes, attributing"
+80,bind,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),17,10,10,0,VERB,"bind, binding, binds, bound"
+81,philosophical,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),17,9,9,0,ADJ,philosophical
+82,contemporary,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),16,15,15,0,ADJ,"contemporaries, contemporary"
+83,hopeful,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),16,14,14,0,ADJ,hopeful
+84,submit,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),16,14,14,0,VERB,"submit, submitted, submitting"
+85,succeed,4,"A2, C2",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),16,14,14,0,VERB,"succeed, succeeded, succeeding, succeeds"
+86,illusion,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),16,13,10,3,NOUN,"illusion, illusions"
+87,institution,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),16,13,13,0,NOUN,"institution, institutions"
+88,acceptance,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),16,12,12,0,NOUN,acceptance
+89,barrier,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),16,11,11,0,NOUN,"barrier, barriers"
+90,psychology,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),16,11,11,0,NOUN,psychology
+91,diversity,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),16,10,10,0,NOUN,diversity
+92,merely,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),15,14,14,0,ADV,merely
+93,thrill,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),15,14,14,0,VERB,"thrill, thrilled"
+94,distinction,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),15,13,13,0,NOUN,"distinction, distinctions"
+95,impose,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),15,13,12,1,VERB,"impose, imposed, imposes"
+96,prioritize,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),15,13,13,0,VERB,"prioritize, prioritized, prioritizes, prioritizing"
+97,beneficial,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),15,12,12,0,ADJ,beneficial
+98,distinct,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),15,12,12,0,ADJ,distinct
+99,flexibility,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),15,12,12,0,NOUN,flexibility
+100,sustain,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),15,12,12,0,VERB,"sustain, sustained, sustaining, sustains"
+101,threaten,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),15,12,12,0,VERB,"threaten, threatened, threatening"
+102,dependent,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),15,11,11,0,ADJ,dependent
+103,facilitate,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),15,11,11,0,VERB,"facilitate, facilitated, facilitates, facilitating"
+104,motion,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),15,11,11,0,NOUN,"motion, motions"
+105,tone,3.67,"A2, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),15,11,11,0,NOUN,"tone, tones"
+106,framework,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),15,10,10,0,NOUN,"framework, frameworks"
+107,regardless,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),15,9,9,0,ADV,regardless
+108,nonverbal,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),15,7,7,0,ADJ,"nonverbal, nonverbals"
+109,preservation,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),15,7,7,0,NOUN,preservation
+110,paradigm,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),15,6,6,0,NOUN,"paradigm, paradigms"
+111,anticipate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),14,13,13,0,VERB,"anticipate, anticipated, anticipates, anticipating"
+112,dominate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),14,12,12,0,VERB,"dominate, dominated, dominating"
+113,pursuit,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),14,12,12,0,NOUN,"pursuit, pursuits"
+114,hence,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),14,11,11,0,ADV,hence
+115,meaningful,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),14,10,10,0,ADJ,meaningful
+116,metaphor,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),14,10,10,0,NOUN,"metaphor, metaphors"
+117,assessment,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),14,9,9,0,NOUN,"assessment, assessments"
+118,priority,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),14,9,9,0,NOUN,"priorities, priority"
+119,territory,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),14,9,8,1,NOUN,"territories, territory"
+120,actively,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),14,7,7,0,ADV,actively
+121,melody,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),14,7,7,0,NOUN,"melodies, melody"
+122,pest,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),14,3,3,0,NOUN,"pest, pests"
+123,pumpkin,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),14,2,2,0,NOUN,"pumpkin, pumpkins"
+124,pose,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),13,13,13,0,VERB,"pose, posed, poses"
+125,weaken,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),13,13,13,0,VERB,"weaken, weakened, weakening, weakens"
+126,innovative,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),13,12,12,0,ADJ,innovative
+127,latter,3.67,"A2, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),13,12,12,0,ADJ,latter
+128,assess,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),13,11,11,0,VERB,"assess, assessed, assesses, assessing"
+129,behavioral,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),13,11,11,0,ADJ,behavioral
+130,extensive,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),13,11,11,0,ADJ,extensive
+131,participation,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),13,11,11,0,NOUN,participation
+132,cooperation,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),13,10,10,0,NOUN,cooperation
+133,minimize,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),13,10,10,0,VERB,"minimize, minimized, minimizes, minimizing"
+134,prior,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),13,10,10,0,ADJ,prior
+135,reproduce,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),13,10,10,0,VERB,"reproduce, reproduced"
+136,trigger,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),13,10,10,0,VERB,"trigger, triggered, triggering, triggers"
+137,essentially,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),13,9,9,0,ADV,essentially
+138,innate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),13,9,7,2,ADJ,innate
+139,rock,3.67,"A2, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),13,9,9,0,NOUN,"rock, rocks"
+140,automatic,3.67,"A2, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),13,8,8,0,ADJ,automatic
+141,desirable,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),13,8,8,0,ADJ,desirable
+142,colony,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),13,7,7,0,NOUN,"colonies, colony"
+143,fossil,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),13,4,3,1,NOUN,"fossil, fossils"
+144,wilderness,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),13,4,4,0,NOUN,wilderness
+145,sensation,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),13,3,3,0,NOUN,"sensation, sensations"
+146,sphere,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),13,3,3,0,NOUN,"sphere, spheres"
+147,regretful,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,12,12,0,ADJ,regretful
+148,sigh,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,12,12,0,NOUN,"sigh, sighed"
+149,delicate,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,11,11,0,ADJ,delicate
+150,efficiency,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,11,11,0,NOUN,efficiency
+151,manipulate,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,11,11,0,VERB,"manipulate, manipulated, manipulates, manipulating"
+152,potentially,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,11,11,0,ADV,potentially
+153,confront,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,10,10,0,VERB,"confront, confronted, confronts"
+154,manual,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,10,10,0,ADJ,"manual, manuals"
+155,dimension,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,9,9,0,NOUN,"dimension, dimensions"
+156,fade,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,9,9,0,VERB,"fade, faded, fades, fading"
+157,overall,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,9,9,0,ADJ,overall
+158,profitable,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,9,9,0,ADJ,profitable
+159,willing,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,9,9,0,ADJ,willing
+160,ecological,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,8,6,2,ADJ,ecological
+161,effectiveness,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,8,8,0,NOUN,effectiveness
+162,orient,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,8,8,0,VERB,"orient, oriented, orienting, orients"
+163,productive,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,8,8,0,ADJ,productive
+164,puzzle,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,8,8,0,NOUN,"puzzle, puzzled, puzzles, puzzling"
+165,recall,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,8,8,0,NOUN,"recall, recalled, recalling"
+166,recognition,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,8,8,0,NOUN,recognition
+167,skilled,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,8,8,0,ADJ,skilled
+168,trace,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,8,8,0,NOUN,"trace, traced, traces"
+169,economist,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,7,7,0,NOUN,"economist, economists"
+170,generalization,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,7,7,0,NOUN,"generalization, generalizations"
+171,genre,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,7,7,0,NOUN,"genre, genres"
+172,protective,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,7,7,0,ADJ,protective
+173,sector,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,7,7,0,NOUN,sector
+174,collector,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,6,6,0,NOUN,"collector, collectors"
+175,composition,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,6,6,0,NOUN,"composition, compositions"
+176,drone,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,5,5,0,NOUN,"drone, drones"
+177,stereotype,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,4,4,0,NOUN,"stereotype, stereotyped, stereotypes, stereotyping"
+178,merchant,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,3,3,0,NOUN,"merchant, merchants"
+179,neuron,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),12,3,3,0,NOUN,"neuron, neurons"
+180,constitute,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,11,11,0,VERB,"constitute, constituted, constitutes, constituting"
+181,cultivate,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,11,11,0,VERB,"cultivate, cultivated, cultivating"
+182,readily,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,11,11,0,ADV,readily
+183,relief,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,11,11,0,NOUN,relief
+184,alike,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,10,10,0,ADV,alike
+185,cast,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,10,10,0,VERB,"cast, casting, casts"
+186,core,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,10,10,0,NOUN,core
+187,frustration,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,10,10,0,NOUN,frustration
+188,illustrate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,10,10,0,VERB,"illustrate, illustrated, illustrates, illustrating"
+189,violate,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,10,10,0,VERB,"violate, violated, violates, violating"
+190,accumulate,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,9,9,0,VERB,"accumulate, accumulated, accumulates, accumulating"
+191,anticipation,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,9,9,0,NOUN,anticipation
+192,detailed,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,9,9,0,ADJ,detailed
+193,imply,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,9,9,0,VERB,"implied, implies, imply, implying"
+194,spark,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,9,9,0,VERB,"spark, sparked, sparking"
+195,adjustment,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,8,8,0,NOUN,"adjustment, adjustments"
+196,cooperate,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,8,8,0,VERB,"cooperate, cooperating"
+197,formation,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,8,8,0,NOUN,"formation, formations"
+198,overlook,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,8,8,0,VERB,"overlook, overlooked"
+199,storage,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,8,8,0,NOUN,storage
+200,capability,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,7,7,0,NOUN,"capabilities, capability"
+201,component,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,7,7,0,NOUN,"component, components"
+202,evaluation,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,7,7,0,NOUN,"evaluation, evaluations"
+203,classification,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,6,6,0,NOUN,classification
+204,compensate,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,6,6,0,VERB,"compensate, compensated, compensating"
+205,corporation,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,5,5,0,NOUN,"corporation, corporations"
+206,mutation,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,4,0,4,NOUN,"mutation, mutations"
+207,bundle,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,3,3,0,NOUN,"bundle, bundled, bundles"
+208,hormone,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),11,3,3,0,NOUN,"hormone, hormones"
+209,craft,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,10,10,0,NOUN,"craft, crafted, crafting, crafts"
+210,incorporate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,10,10,0,VERB,"incorporate, incorporated, incorporates, incorporating"
+211,accordingly,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,9,9,0,ADV,accordingly
+212,costly,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,9,9,0,ADJ,costly
+213,ease,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,9,9,0,NOUN,ease
+214,engagement,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,9,9,0,NOUN,engagement
+215,genuine,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,9,9,0,ADJ,genuine
+216,interfere,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,9,9,0,VERB,"interfere, interferes, interfering"
+217,span,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,9,9,0,NOUN,"span, spanned, spanning, spans"
+218,unfamiliar,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,9,9,0,ADJ,unfamiliar
+219,activate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,8,8,0,VERB,"activate, activated, activates, activating"
+220,adaptive,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,8,8,0,NOUN,adaptive
+221,alert,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,8,8,0,ADJ,"alert, alerts"
+222,biologist,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,8,8,0,NOUN,"biologist, biologists"
+223,conventional,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,8,8,0,ADJ,conventional
+224,correspond,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,8,8,0,VERB,"correspond, corresponded, corresponding, corresponds"
+225,exposure,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,8,8,0,NOUN,exposure
+226,infrastructure,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,8,8,0,NOUN,infrastructure
+227,lower,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,8,8,0,VERB,"lower, lowered, lowering"
+228,maintenance,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,8,8,0,NOUN,maintenance
+229,procedure,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,8,8,0,NOUN,"procedure, procedures"
+230,reverse,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,8,8,0,NOUN,"reverse, reversed, reversing"
+231,somewhat,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,8,8,0,ADV,somewhat
+232,vital,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,8,8,0,ADJ,vital
+233,boost,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,7,7,0,VERB,"boost, boosting"
+234,contract,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,7,7,0,NOUN,"contract, contracted, contracting, contracts"
+235,unconscious,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,6,6,0,ADJ,unconscious
+236,convention,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,5,5,0,NOUN,"convention, conventions"
+237,familiarity,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,5,5,0,NOUN,familiarity
+238,loyalty,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,5,5,0,NOUN,loyalty
+239,renewable,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,5,5,0,ADJ,"renewable, renewables"
+240,booth,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,4,4,0,NOUN,"booth, booths"
+241,toddler,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),10,4,2,2,NOUN,"toddler, toddlers"
+242,acquisition,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,9,9,0,NOUN,acquisition
+243,consistently,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,9,9,0,ADV,consistently
+244,distract,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,9,9,0,VERB,"distract, distracted, distracts"
+245,endure,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,9,9,0,VERB,"endure, endured, endures, enduring"
+246,exploit,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,9,6,3,VERB,"exploit, exploited, exploiting, exploits"
+247,frustrate,4,"B1, C1",secondary(form:frustrated),Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,9,9,0,VERB,"frustrate, frustrated"
+248,sensitive,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,9,9,0,ADJ,sensitive
+249,subsequently,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,9,9,0,ADV,subsequently
+250,tune,3.67,"A2, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,9,9,0,VERB,"tune, tuned, tunes, tuning"
+251,absence,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,8,8,0,NOUN,"absence, absences"
+252,blend,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,8,8,0,VERB,"blend, blended, blending, blends"
+253,considerably,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,8,8,0,ADV,considerably
+254,contrary,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,8,8,0,NOUN,contrary
+255,eager,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,8,8,0,ADJ,eager
+256,eagerly,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,8,8,0,ADV,eagerly
+257,frustrated,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,8,8,0,ADJ,frustrated
+258,identical,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,8,8,0,ADJ,identical
+259,independently,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,8,8,0,ADV,independently
+260,inevitably,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,8,8,0,ADV,inevitably
+261,navigate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,8,8,0,VERB,navigate
+262,prevail,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,8,6,2,VERB,"prevail, prevailed, prevailing"
+263,simultaneously,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,8,7,1,ADV,simultaneously
+264,valid,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,8,8,0,ADJ,valid
+265,accessible,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,7,7,0,ADJ,accessible
+266,accommodate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,7,7,0,VERB,"accommodate, accommodated, accommodating"
+267,agricultural,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,7,7,0,ADJ,agricultural
+268,artwork,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,7,7,0,NOUN,"artwork, artworks"
+269,automatically,3.67,"A2, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,7,7,0,ADV,automatically
+270,biological,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,7,7,0,ADJ,biological
+271,chaotic,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,7,7,0,ADJ,chaotic
+272,consensus,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,7,4,3,NOUN,consensus
+273,disrupt,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,7,7,0,VERB,"disrupt, disrupted, disrupting, disrupts"
+274,expansion,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,7,7,0,NOUN,expansion
+275,humanity,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,7,7,0,NOUN,"humanities, humanity"
+276,implement,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,7,7,0,VERB,"implement, implemented, implementing"
+277,likewise,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,7,7,0,ADV,likewise
+278,logic,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,7,7,0,NOUN,logic
+279,neglect,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,7,7,0,VERB,"neglect, neglected"
+280,nonetheless,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,7,7,0,ADV,nonetheless
+281,scenario,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,7,7,0,NOUN,"scenario, scenarios"
+282,transformation,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,7,7,0,NOUN,"transformation, transformations"
+283,verbal,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,7,7,0,ADJ,verbal
+284,analogy,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,6,4,2,NOUN,"analogies, analogy"
+285,conceptual,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,6,6,0,ADJ,conceptual
+286,manufacturer,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,6,6,0,NOUN,manufacturers
+287,ongoing,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,6,6,0,ADJ,ongoing
+288,passive,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,6,6,0,ADJ,passive
+289,pitch,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,6,6,0,NOUN,pitch
+290,reflection,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,6,6,0,NOUN,reflection
+291,shrink,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,6,6,0,VERB,"shrink, shrinking, shrinks"
+292,trial,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,6,6,0,NOUN,"trial, trials"
+293,dismiss,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,5,5,0,VERB,"dismiss, dismissed, dismissing"
+294,hunting,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,5,5,0,NOUN,hunting
+295,seller,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,5,5,0,NOUN,"seller, sellers"
+296,extended,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,4,4,0,ADJ,extended
+297,particle,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,4,4,0,NOUN,"particle, particles"
+298,burnout,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,2,2,0,NOUN,burnout
+299,operator,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,2,2,0,NOUN,"operator, operators"
+300,peach,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),9,2,2,0,NOUN,"peach, peaches"
+301,admission,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,8,8,0,NOUN,"admission, admissions"
+302,devote,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,8,8,0,VERB,"devote, devoted, devotes"
+303,dramatically,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,8,8,0,ADV,dramatically
+304,embrace,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,8,8,0,VERB,"embrace, embraced"
+305,envious,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,8,8,0,ADJ,envious
+306,exclaim,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,8,8,0,VERB,exclaimed
+307,fundamentally,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,8,8,0,ADV,fundamentally
+308,glance,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,8,8,0,VERB,"glance, glanced, glancing"
+309,guideline,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,8,8,0,NOUN,guidelines
+310,instinct,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,8,8,0,NOUN,"instinct, instincts"
+311,partial,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,8,8,0,ADJ,partial
+312,strive,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,8,6,2,VERB,"strive, strives, striving"
+313,sustainable,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,8,8,0,ADJ,sustainable
+314,conceal,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,7,7,0,VERB,"conceal, concealed, concealing, conceals"
+315,continually,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,7,7,0,ADV,continually
+316,creator,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,7,7,0,NOUN,"creator, creators"
+317,dominant,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,7,7,0,ADJ,dominant
+318,equip,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,7,7,0,VERB,"equip, equipped"
+319,exclude,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,7,7,0,VERB,"exclude, excluded, excludes"
+320,executive,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,7,7,0,NOUN,"executive, executives"
+321,forth,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,7,7,0,ADV,forth
+322,isolate,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,7,7,0,VERB,"isolated, isolating"
+323,justify,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,7,7,0,VERB,"justified, justifies, justify"
+324,lifetime,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,7,7,0,NOUN,lifetime
+325,originality,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,7,7,0,NOUN,originality
+326,overlap,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,7,7,0,VERB,"overlap, overlapped, overlapping"
+327,random,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,7,7,0,ADJ,random
+328,resemble,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,7,7,0,VERB,"resemble, resembles"
+329,revolution,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,7,7,0,NOUN,"revolution, revolutions"
+330,stem,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,7,7,0,NOUN,"stem, stems"
+331,subsequent,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,7,7,0,ADJ,subsequent
+332,substitute,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,7,7,0,NOUN,"substitute, substituted, substitutes"
+333,temporal,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,7,7,0,ADJ,temporal
+334,wipe,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,7,7,0,VERB,"wipe, wiped, wiping"
+335,yield,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,7,7,0,NOUN,"yield, yields"
+336,agency,4,"A2, B2, C2",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,6,5,1,NOUN,"agencies, agency"
+337,aspiration,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,6,6,0,NOUN,"aspiration, aspirations"
+338,availability,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,6,6,0,NOUN,availability
+339,commute,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,6,3,3,NOUN,"commute, commuting"
+340,convert,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,6,6,0,VERB,"convert, converted, converting"
+341,filter,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,6,6,0,VERB,"filter, filtered, filtering"
+342,flexible,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,6,6,0,ADJ,flexible
+343,fulfill,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,6,6,0,VERB,"fulfill, fulfills"
+344,grocery,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,6,6,0,NOUN,"groceries, grocery"
+345,identification,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,6,6,0,NOUN,"identification, identifications"
+346,influential,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,6,6,0,ADJ,influential
+347,involvement,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,6,6,0,NOUN,involvement
+348,mate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,6,6,0,NOUN,"mate, mates"
+349,novelty,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,6,6,0,NOUN,novelty
+350,pace,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,6,6,0,NOUN,"pace, paced"
+351,persist,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,6,6,0,VERB,"persisted, persisting, persists"
+352,regularity,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,6,6,0,NOUN,"regularities, regularity"
+353,revenue,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,6,6,0,NOUN,"revenue, revenues"
+354,rival,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,6,6,0,NOUN,"rival, rivals"
+355,tough,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,6,6,0,ADJ,"tough, tougher"
+356,bacteria,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,5,5,0,NOUN,bacteria
+357,coverage,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,5,5,0,NOUN,coverage
+358,marine,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,5,5,0,ADJ,marine
+359,mask,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,5,5,0,NOUN,"mask, masked, masks"
+360,microbe,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,5,4,1,NOUN,microbes
+361,perfection,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,5,5,0,NOUN,perfection
+362,randomly,4,B2,secondary(ly:random),Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,5,5,0,ADV,randomly
+363,deposit,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,4,3,1,NOUN,"deposit, deposited, deposits"
+364,fiber,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,4,4,0,NOUN,fibers
+365,observer,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,4,4,0,NOUN,"observer, observers"
+366,textile,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,4,3,1,NOUN,"textile, textiles"
+367,visibility,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,4,4,0,NOUN,visibility
+368,marathon,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,3,3,0,NOUN,"marathon, marathons"
+369,mentor,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,3,3,0,NOUN,"mentor, mentored, mentoring, mentors"
+370,receptor,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,3,3,0,NOUN,"receptor, receptors"
+371,tag,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,3,3,0,NOUN,"tag, tagging, tags"
+372,chatbot,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,2,2,0,NOUN,"chatbot, chatbots"
+373,lid,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,2,1,1,NOUN,lid
+374,spectacle,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,2,2,0,NOUN,"spectacle, spectacles"
+375,massage,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),8,1,1,0,NOUN,massage
+376,adequate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,7,7,0,ADJ,adequate
+377,appreciation,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,7,7,0,NOUN,appreciation
+378,countless,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,7,7,0,ADJ,countless
+379,dilemma,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,7,7,0,NOUN,"dilemma, dilemmas"
+380,endless,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,7,7,0,ADJ,endless
+381,imitation,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,7,7,0,NOUN,"imitation, imitations"
+382,interpersonal,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,7,7,0,ADJ,interpersonal
+383,magical,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,7,7,0,ADJ,magical
+384,manufacture,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,7,7,0,VERB,"manufacture, manufactured, manufacturing"
+385,overwhelm,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,7,6,1,VERB,"overwhelm, overwhelmed, overwhelming, overwhelms"
+386,prompt,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,7,7,0,VERB,"prompt, prompted, prompting"
+387,prospect,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,7,7,0,NOUN,"prospect, prospecting, prospects"
+388,resistance,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,7,7,0,NOUN,resistance
+389,resolution,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,7,7,0,NOUN,resolution
+390,species,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,7,7,0,NOUN,species
+391,advancement,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,6,6,0,NOUN,"advancement, advancements"
+392,certificate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,6,6,0,NOUN,"certificate, certificates"
+393,companion,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,6,6,0,NOUN,"companion, companions"
+394,constructive,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,6,6,0,ADJ,constructive
+395,distraction,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,6,6,0,NOUN,"distraction, distractions"
+396,emergence,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,6,6,0,NOUN,emergence
+397,expressive,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,6,6,0,ADJ,expressive
+398,fabric,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,6,6,0,NOUN,"fabric, fabrics"
+399,inferior,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,6,5,1,ADJ,inferior
+400,invisible,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,6,6,0,ADJ,invisible
+401,literally,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,6,6,0,ADV,literally
+402,mature,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,6,6,0,ADJ,"mature, maturer, matures"
+403,peak,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,6,6,0,NOUN,"peak, peaked, peaks"
+404,secure,4.33,"B1, B2, C2",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,6,6,0,ADJ,"secure, securing"
+405,significantly,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,6,6,0,ADV,significantly
+406,sophisticated,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,6,5,1,ADJ,sophisticated
+407,supplement,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,6,6,0,VERB,"supplement, supplemented"
+408,theorist,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,6,6,0,NOUN,"theorist, theorists"
+409,asset,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,5,5,0,NOUN,"asset, assets"
+410,audition,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,5,5,0,NOUN,"audition, auditioning"
+411,coincide,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,5,5,0,VERB,"coincide, coincided"
+412,communicative,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,5,5,0,ADJ,communicative
+413,correspondence,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,5,5,0,NOUN,"correspondence, correspondences"
+414,critically,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,5,5,0,ADV,critically
+415,exact,3.67,"A2, B1, C2",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,5,5,0,ADJ,"exact, exacting"
+416,implication,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,5,5,0,NOUN,"implication, implications"
+417,mixed,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,5,5,0,ADJ,mixed
+418,nod,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,5,5,0,VERB,"nodded, nodding, nods"
+419,repetitive,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,5,5,0,ADJ,repetitive
+420,saving,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,5,5,0,NOUN,"saving, savings"
+421,sufficiently,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,5,5,0,ADV,sufficiently
+422,unstable,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,5,5,0,ADJ,unstable
+423,validate,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,5,5,0,VERB,"validate, validated"
+424,wage,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,5,5,0,NOUN,"wage, wages"
+425,chaos,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,4,4,0,NOUN,chaos
+426,criticism,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,4,4,0,NOUN,"criticism, criticisms"
+427,disposal,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,4,4,0,NOUN,disposal
+428,famine,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,4,2,2,NOUN,"famine, famines"
+429,industrialization,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,4,4,0,NOUN,industrialization
+430,neuroscientist,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,4,4,0,NOUN,"neuroscientist, neuroscientists"
+431,rental,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,4,4,0,NOUN,"rental, rentals"
+432,sketch,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,4,4,0,NOUN,sketches
+433,thinker,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,4,4,0,NOUN,"thinker, thinkers"
+434,trunk,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,4,4,0,NOUN,"trunk, trunks"
+435,counselor,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,3,3,0,NOUN,counselor
+436,leap,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,3,3,0,NOUN,"leap, leaps"
+437,avatar,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,2,2,0,NOUN,"avatar, avatars"
+438,chimp,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,2,2,0,NOUN,"chimp, chimps"
+439,deforestation,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,2,2,0,NOUN,deforestation
+440,glacier,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,2,2,0,NOUN,"glacier, glaciers"
+441,landowner,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,2,2,0,NOUN,"landowner, landowners"
+442,moth,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,2,1,1,NOUN,moths
+443,pesticide,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,2,1,1,NOUN,pesticides
+444,copper,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),7,1,0,1,NOUN,copper
+445,angle,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,NOUN,"angle, angled, angles"
+446,biased,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,ADJ,biased
+447,characterize,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,VERB,"characterize, characterized, characterizes"
+448,cooperative,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,ADJ,cooperative
+449,corporate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,ADJ,corporate
+450,counter,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,VERB,"counter, countered"
+451,creatively,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,ADV,creatively
+452,distortion,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,NOUN,"distortion, distortions"
+453,efficiently,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,ADV,efficiently
+454,enforce,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,VERB,"enforce, enforced, enforcing"
+455,extension,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,NOUN,"extension, extensions"
+456,fearful,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,ADJ,fearful
+457,finite,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,NOUN,finite
+458,guilt,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,NOUN,guilt
+459,ideally,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,ADV,ideally
+460,indication,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,NOUN,"indication, indications"
+461,irritated,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,ADJ,irritated
+462,minded,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,ADJ,minded
+463,overestimate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,VERB,"overestimate, overestimated"
+464,peer,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,NOUN,"peer, peers"
+465,physician,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,NOUN,"physician, physicians"
+466,quantitative,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,ADJ,quantitative
+467,repertoire,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,NOUN,repertoire
+468,rural,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,ADJ,rural
+469,spite,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,NOUN,spite
+470,stimulate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,VERB,"stimulate, stimulated, stimulates, stimulating"
+471,superior,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,ADJ,superior
+472,transition,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,NOUN,"transition, transitioning, transitions"
+473,willingness,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,6,6,0,NOUN,willingness
+474,analytic,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,5,0,ADJ,"analytic, analytics"
+475,arena,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,5,0,NOUN,"arena, arenas"
+476,burden,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,5,0,NOUN,burden
+477,comprehensive,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,5,0,ADJ,comprehensive
+478,conception,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,5,0,NOUN,"conception, conceptions"
+479,criterion,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,4,1,NOUN,"criteria, criterion"
+480,curiosity,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,5,0,NOUN,"curiosities, curiosity"
+481,discrimination,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,5,0,NOUN,discrimination
+482,division,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,5,0,NOUN,division
+483,exception,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,5,0,NOUN,"exception, exceptions"
+484,exceptional,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,5,0,ADJ,exceptional
+485,gatherer,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,5,0,NOUN,"gatherer, gatherers"
+486,infinite,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,4,1,ADJ,infinite
+487,insert,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,5,0,VERB,"insert, inserted, inserting"
+488,integrate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,5,0,VERB,"integrated, integrating"
+489,mode,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,5,0,NOUN,"mode, modes"
+490,motivational,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,5,0,ADJ,motivational
+491,originate,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,5,0,VERB,"originated, originates, originating"
+492,plug,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,5,0,NOUN,plug
+493,principal,3.67,"A2, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,5,0,NOUN,principal
+494,privilege,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,3,2,NOUN,"privilege, privileges"
+495,resistant,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,5,0,ADJ,resistant
+496,ritual,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,5,0,ADJ,"ritual, rituals"
+497,sociologist,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,5,0,NOUN,"sociologist, sociologists"
+498,trading,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,5,0,NOUN,trading
+499,transmit,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,5,0,VERB,"transmitted, transmitting"
+500,virtually,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,5,5,0,ADV,virtually
+501,biography,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,4,4,0,NOUN,"biographies, biography"
+502,craftsman,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,4,4,0,NOUN,"craftsman, craftsmen"
+503,edit,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,4,4,0,VERB,"edited, editing"
+504,enrich,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,4,4,0,VERB,enrich
+505,fictional,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,4,4,0,ADJ,fictional
+506,gear,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,4,4,0,NOUN,"gear, gears"
+507,gently,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,4,4,0,ADV,gently
+508,ignorant,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,4,4,0,ADJ,ignorant
+509,immune,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,4,4,0,ADJ,immune
+510,mating,4,B2,secondary(ing:mate),Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,4,4,0,NOUN,mating
+511,metabolism,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,4,2,2,NOUN,metabolism
+512,rationality,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,4,4,0,NOUN,rationality
+513,reconstruct,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,4,4,0,VERB,"reconstruct, reconstructing, reconstructs"
+514,rehearsal,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,4,4,0,NOUN,"rehearsal, rehearsals"
+515,reproductive,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,4,4,0,ADJ,reproductive
+516,shooting,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,4,4,0,NOUN,shooting
+517,soak,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,4,4,0,VERB,"soak, soaked, soaks"
+518,sustainability,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,4,4,0,NOUN,"sustainabilities, sustainability"
+519,translator,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,4,4,0,NOUN,"translator, translators"
+520,unlimited,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,4,4,0,ADJ,unlimited
+521,wing,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,4,4,0,NOUN,"wing, winged, wings"
+522,beam,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,3,3,0,NOUN,"beam, beamed, beaming, beams"
+523,differential,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,3,2,1,ADJ,differential
+524,eclipse,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,3,1,2,NOUN,"eclipse, eclipses"
+525,equation,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,3,2,1,NOUN,"equation, equations"
+526,follower,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,3,3,0,NOUN,followers
+527,glow,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,3,3,0,VERB,"glow, glowing"
+528,grip,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,3,3,0,NOUN,"grip, gripped, gripping, grips"
+529,inference,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,3,3,0,NOUN,"inference, inferences"
+530,journalism,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,3,3,0,NOUN,journalism
+531,lifelong,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,3,3,0,ADJ,lifelong
+532,microorganism,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,3,3,0,NOUN,microorganisms
+533,narrator,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,3,3,0,NOUN,"narrator, narrators"
+534,navigation,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,3,3,0,NOUN,navigation
+535,programmer,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,3,3,0,NOUN,"programmer, programmers"
+536,workforce,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,3,3,0,NOUN,workforce
+537,categorization,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,2,2,0,NOUN,categorization
+538,lighting,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,2,2,0,NOUN,lighting
+539,pitcher,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,2,1,1,NOUN,"pitcher, pitchers"
+540,supervisor,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,2,2,0,NOUN,"supervisor, supervisors"
+541,telecommute,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,2,1,1,VERB,telecommuting
+542,vaccine,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,2,2,0,NOUN,vaccine
+543,mercury,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,1,1,0,NOUN,mercury
+544,retina,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),6,1,0,1,NOUN,retina
+545,absolute,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,ADJ,absolute
+546,adaptability,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,NOUN,adaptability
+547,ambiguous,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,ADJ,ambiguous
+548,appropriately,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,ADV,appropriately
+549,assert,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,VERB,"assert, asserted, asserts"
+550,attain,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,VERB,"attain, attained, attaining, attains"
+551,behalf,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,NOUN,behalf
+552,beverage,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,NOUN,"beverage, beverages"
+553,blindly,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,ADV,blindly
+554,competent,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,ADJ,competent
+555,concrete,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,ADJ,concrete
+556,confine,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,VERB,"confine, confined, confining"
+557,conversely,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,ADV,conversely
+558,doctoral,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,ADJ,doctoral
+559,educator,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,NOUN,"educator, educators"
+560,endlessly,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,ADV,endlessly
+561,enterprise,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,NOUN,"enterprise, enterprises, enterprising"
+562,equivalent,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,4,1,ADJ,equivalent
+563,fame,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,NOUN,fame
+564,fluid,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,NOUN,"fluid, fluids"
+565,found,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,VERB,"found, founded"
+566,fulfillment,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,NOUN,fulfillment
+567,generalize,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,VERB,"generalize, generalized"
+568,genius,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,NOUN,genius
+569,grasp,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,VERB,"grasp, grasped, grasping"
+570,guardian,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,NOUN,"guardian, guardians"
+571,impulse,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,4,1,NOUN,"impulse, impulses"
+572,index,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,NOUN,"index, indexed, indexes"
+573,insignificant,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,ADJ,insignificant
+574,intimate,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,ADJ,intimate
+575,isolation,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,NOUN,isolation
+576,migration,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,NOUN,"migration, migrations"
+577,morality,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,NOUN,morality
+578,nerve,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,NOUN,"nerve, nerves"
+579,nurture,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,VERB,"nurture, nurturing"
+580,output,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,NOUN,"output, outputs"
+581,paradox,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,NOUN,paradox
+582,physicist,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,NOUN,"physicist, physicists"
+583,popularity,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,NOUN,popularity
+584,prominent,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,ADJ,prominent
+585,provider,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,NOUN,"provider, providers"
+586,purely,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,ADV,purely
+587,repetition,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,NOUN,repetition
+588,scar,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,VERB,"scar, scared, scares, scaring"
+589,showcase,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,VERB,"showcase, showcased, showcasing"
+590,solar,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,ADJ,solar
+591,spare,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,ADJ,"spare, spares"
+592,suppress,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,4,1,VERB,"suppress, suppressing"
+593,sympathetic,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,ADJ,sympathetic
+594,systematic,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,ADJ,systematic
+595,systematically,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,ADV,systematically
+596,temptation,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,NOUN,"temptation, temptations"
+597,tempting,4,"B1, C1",secondary(ing:tempt),Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,ADJ,tempting
+598,thoroughly,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,ADV,thoroughly
+599,toxic,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,ADJ,toxic
+600,twist,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,NOUN,"twist, twisted, twists"
+601,underestimate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,VERB,"underestimate, underestimated, underestimates, underestimating"
+602,varied,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,5,5,0,ADJ,varied
+603,absorption,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,NOUN,absorption
+604,astronomy,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,NOUN,astronomy
+605,await,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,VERB,"await, awaited, awaiting"
+606,broaden,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,VERB,"broaden, broadened, broadening, broadens"
+607,caution,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,NOUN,caution
+608,cease,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,VERB,"cease, ceases"
+609,completion,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,NOUN,completion
+610,desperately,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,ADV,desperately
+611,disposition,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,3,1,NOUN,"disposition, dispositions"
+612,disregard,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,NOUN,"disregard, disregarded"
+613,exotic,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,ADJ,exotic
+614,faith,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,NOUN,faith
+615,formula,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,NOUN,"formula, formulas"
+616,fraction,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,NOUN,"fraction, fractions"
+617,fungus,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,3,1,NOUN,"fungi, fungus"
+618,imbalance,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,NOUN,"imbalance, imbalanced, imbalances"
+619,instantly,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,ADV,instantly
+620,intellectually,4.5,"B2, C1",secondary(ly:intellectual),Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,ADV,intellectually
+621,manufacturing,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,NOUN,manufacturing
+622,marker,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,NOUN,"marker, markers"
+623,mutual,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,ADJ,mutual
+624,navigational,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,ADJ,navigational
+625,obligation,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,NOUN,"obligation, obligations"
+626,outsider,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,NOUN,"outsider, outsiders"
+627,prescription,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,NOUN,prescription
+628,rehearse,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,VERB,"rehearse, rehearsed, rehearsing"
+629,renew,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,VERB,"renewed, renewing"
+630,replacement,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,NOUN,"replacement, replacements"
+631,risky,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,ADJ,risky
+632,roommate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,NOUN,"roommate, roommates"
+633,static,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,ADJ,static
+634,stimulation,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,NOUN,stimulation
+635,suffering,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,NOUN,suffering
+636,tribe,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,NOUN,"tribe, tribes"
+637,unity,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,NOUN,unity
+638,wealthy,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,ADJ,"wealthier, wealthy"
+639,worldview,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,NOUN,"worldview, worldviews"
+640,worthy,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,4,4,0,ADJ,worthy
+641,affection,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,3,3,0,NOUN,"affection, affections"
+642,broadly,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,3,3,0,ADV,broadly
+643,climatic,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,3,3,0,ADJ,climatic
+644,crush,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,3,3,0,VERB,"crush, crushed"
+645,dimensional,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,3,3,0,ADJ,dimensional
+646,drip,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,3,3,0,NOUN,drip
+647,economically,4,B2,secondary(ly:economical),Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,3,3,0,ADV,economically
+648,exhaustion,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,3,3,0,NOUN,exhaustion
+649,hint,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,3,3,0,NOUN,"hint, hints"
+650,impartial,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,3,3,0,ADJ,impartial
+651,misleading,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,3,3,0,ADJ,misleading
+652,prescribe,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,3,3,0,VERB,"prescribe, prescribed"
+653,receiver,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,3,3,0,NOUN,"receiver, receivers"
+654,segment,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,3,0,3,NOUN,"segment, segmented, segments"
+655,subtle,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,3,3,0,ADJ,subtle
+656,tech,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,3,3,0,NOUN,tech
+657,terminal,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,3,3,0,NOUN,terminal
+658,trader,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,3,3,0,NOUN,traders
+659,unconsciously,4,B2,secondary(ly:unconscious),Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,3,3,0,ADV,unconsciously
+660,vessel,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,3,3,0,NOUN,"vessel, vessels"
+661,aggressiveness,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,2,2,0,NOUN,aggressiveness
+662,blindness,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,2,2,0,NOUN,blindness
+663,conservationist,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,2,2,0,NOUN,conservationists
+664,consultant,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,2,2,0,NOUN,consultant
+665,dough,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,2,2,0,NOUN,dough
+666,empathize,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,2,2,0,VERB,"empathize, empathizing"
+667,freight,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,2,1,1,NOUN,freight
+668,goggle,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,2,2,0,NOUN,goggles
+669,negotiator,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,2,2,0,NOUN,negotiators
+670,webtoon,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,2,2,0,NOUN,webtoon
+671,newsworthy,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,1,1,0,ADJ,newsworthy
+672,semantic,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),5,1,0,1,ADJ,semantic
+673,absent,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADJ,absent
+674,additionally,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADV,additionally
+675,appoint,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,appointed
+676,awaken,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,"awaken, awakened, awakening"
+677,biodiversity,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,biodiversity
+678,communicator,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,"communicator, communicators"
+679,comprehend,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,"comprehend, comprehended"
+680,compromise,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,"compromise, compromising"
+681,conceive,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,conceived
+682,correctness,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,correctness
+683,corresponding,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADJ,corresponding
+684,deliberately,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADV,deliberately
+685,deprive,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,"deprived, depriving"
+686,destructive,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADJ,destructive
+687,detach,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,"detach, detached"
+688,displace,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,"displace, displaced"
+689,dive,4.33,"B1, B2, C2",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,"dive, diving"
+690,draft,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,3,1,VERB,draft
+691,duration,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,"duration, durations"
+692,enrol,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,enrolled
+693,enthusiast,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,enthusiasts
+694,exceptionally,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADV,exceptionally
+695,exclusion,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,"exclusion, exclusions"
+696,exclusive,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADJ,exclusive
+697,exclusively,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADV,exclusively
+698,exhaust,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,exhausted
+699,expertise,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,expertise
+700,faculty,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,"faculties, faculty"
+701,functional,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADJ,functional
+702,governmental,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADJ,governmental
+703,grand,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADJ,grand
+704,heroic,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADJ,heroic
+705,immerse,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,0,4,VERB,"immerse, immersed, immerses"
+706,inconvenience,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,inconvenience
+707,informed,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADJ,informed
+708,insufficient,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADJ,insufficient
+709,internship,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,internship
+710,invaluable,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADJ,invaluable
+711,lens,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,"lens, lenses"
+712,mammal,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,3,1,NOUN,mammals
+713,merge,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,"merge, merges"
+714,mindset,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,"mindset, mindsets"
+715,momentarily,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADV,momentarily
+716,motif,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,motives
+717,neuroscience,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,neuroscience
+718,obey,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,"obey, obeying, obeys"
+719,optimal,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADJ,optimal
+720,optimistic,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADJ,optimistic
+721,oral,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADJ,oral
+722,paralyze,4.5,"B1, C2",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,3,1,VERB,paralyzed
+723,parental,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADJ,parental
+724,partition,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,"partition, partitions"
+725,pinpoint,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,"pinpoint, pinpointing"
+726,planner,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,planners
+727,preferably,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADV,preferably
+728,prohibit,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,"prohibit, prohibited, prohibiting, prohibits"
+729,projection,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,"projection, projections"
+730,quantify,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,"quantified, quantify"
+731,reasonably,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADV,reasonably
+732,refresh,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,"refresh, refreshed"
+733,reliance,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,reliance
+734,remarkably,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADV,remarkably
+735,reschedule,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,reschedule
+736,rigid,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,3,1,ADJ,rigid
+737,severity,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,severity
+738,snap,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,"snap, snaps"
+739,socialize,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,"socialize, socialized"
+740,solidify,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,"solidified, solidify, solidifying"
+741,stability,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,stability
+742,stain,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,"stain, stained, stains"
+743,stake,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,3,1,NOUN,"stake, stakes"
+744,standardize,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,"standardize, standardized, standardizing"
+745,stock,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,stock
+746,straightforward,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADJ,straightforward
+747,strategic,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADJ,strategic
+748,strip,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,"stripped, strips"
+749,structured,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADJ,structured
+750,sweep,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,"sweep, swept"
+751,symbolize,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,"symbolize, symbolizes"
+752,taxation,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,taxation
+753,temporarily,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADV,temporarily
+754,tempt,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,"tempted, tempting"
+755,thrilled,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADJ,thrilled
+756,tolerate,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,3,1,VERB,"tolerate, tolerated"
+757,transplant,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,"transplant, transplanted, transplants"
+758,tremendous,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADJ,tremendous
+759,tunnel,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,"tunnel, tunnels"
+760,ultimate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADJ,ultimate
+761,unaware,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADJ,unaware
+762,variability,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,NOUN,variability
+763,vice,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,3,1,ADV,vice
+764,widen,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,VERB,widened
+765,worthwhile,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,4,4,0,ADJ,worthwhile
+766,abundant,4.5,"B1, C2",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,ADJ,abundant
+767,analog,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,NOUN,analog
+768,applicant,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,NOUN,"applicant, applicants"
+769,beetle,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,NOUN,"beetle, beetles"
+770,broadcaster,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,NOUN,broadcasters
+771,campaign,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,NOUN,"campaign, campaigns"
+772,coincidence,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,NOUN,coincidence
+773,confidently,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,ADV,confidently
+774,culturally,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,ADV,culturally
+775,deepen,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,VERB,"deepen, deepens"
+776,dispute,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,NOUN,"dispute, disputes"
+777,divert,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,2,1,VERB,"divert, diverting"
+778,downside,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,NOUN,"downside, downsides"
+779,editing,4,B2,secondary(ing:edit),Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,NOUN,editing
+780,equality,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,NOUN,equality
+781,excessive,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,ADJ,excessive
+782,flee,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,VERB,"flee, fleeing"
+783,funding,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,NOUN,funding
+784,gaze,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,NOUN,gaze
+785,geometric,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,1,2,ADJ,geometric
+786,grammatical,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,ADJ,grammatical
+787,hollow,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,1,2,ADJ,"hollow, hollowed"
+788,inaccurate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,ADJ,inaccurate
+789,infer,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,VERB,"infer, inferred, inferring"
+790,inherit,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,VERB,inherit
+791,laundry,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,NOUN,laundry
+792,log,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,VERB,"log, logging"
+793,measured,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,ADJ,measured
+794,memorization,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,NOUN,memorization
+795,mentality,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,NOUN,mentality
+796,miner,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,NOUN,"miner, miners"
+797,molecular,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,2,1,ADJ,molecular
+798,mortgage,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,1,2,NOUN,mortgage
+799,motivated,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,ADJ,motivated
+800,negatively,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,ADV,negatively
+801,nonlinear,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,ADJ,nonlinear
+802,normalize,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,VERB,"normalize, normalized"
+803,occasional,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,ADJ,occasional
+804,passionate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,ADJ,passionate
+805,precede,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,VERB,"preceded, precedes"
+806,prosper,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,VERB,prosper
+807,protein,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,NOUN,"protein, proteins"
+808,rejection,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,NOUN,rejection
+809,relativity,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,NOUN,relativity
+810,restrictive,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,ADJ,restrictive
+811,retreat,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,NOUN,"retreat, retreating"
+812,rhythmic,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,ADJ,rhythmic
+813,seldom,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,ADV,seldom
+814,shuttle,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,NOUN,shuttle
+815,skip,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,VERB,skip
+816,supposedly,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,ADV,supposedly
+817,tackle,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,VERB,"tackle, tackles, tackling"
+818,trustworthiness,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,NOUN,trustworthiness
+819,undesirable,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,ADJ,undesirable
+820,vibration,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,NOUN,"vibration, vibrations"
+821,welfare,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,3,3,0,NOUN,welfare
+822,aging,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,2,2,0,NOUN,aging
+823,attentive,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,2,2,0,ADJ,attentive
+824,biographer,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,2,2,0,NOUN,"biographer, biographers"
+825,bow,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,2,2,0,NOUN,"bow, bowed"
+826,calculation,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,2,2,0,NOUN,"calculation, calculations"
+827,consumerism,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,2,2,0,NOUN,consumerism
+828,dietary,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,2,2,0,ADJ,dietary
+829,discriminate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,2,2,0,VERB,discriminate
+830,factual,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,2,2,0,ADJ,factual
+831,geometry,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,2,2,0,NOUN,geometry
+832,hybrid,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,2,2,0,ADJ,hybrid
+833,inland,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,2,2,0,ADJ,inland
+834,nursing,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,2,2,0,NOUN,nursing
+835,pad,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,2,2,0,NOUN,"pad, pads"
+836,patch,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,2,2,0,NOUN,"patch, patches"
+837,portion,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,2,2,0,NOUN,"portion, portions"
+838,prehistoric,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,2,2,0,ADJ,prehistoric
+839,seal,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,2,2,0,NOUN,"seal, sealed"
+840,skull,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,2,1,1,NOUN,skull
+841,therapy,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,2,2,0,NOUN,"therapies, therapy"
+842,wavelength,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,2,2,0,NOUN,"wavelength, wavelengths"
+843,wheat,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,2,2,0,NOUN,wheat
+844,archaeologist,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,1,1,0,NOUN,archaeologists
+845,beagle,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,1,1,0,NOUN,"beagle, beagles"
+846,knot,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,1,1,0,NOUN,"knot, knots"
+847,mint,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,1,0,1,NOUN,mints
+848,multinational,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,1,1,0,ADJ,multinational
+849,sporting,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,1,1,0,NOUN,sporting
+850,thermal,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,1,0,1,ADJ,"thermal, thermals"
+851,treaty,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),4,1,1,0,NOUN,"treaties, treaty"
+852,administrative,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,administrative
+853,affordable,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,affordable
+854,alien,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,alien
+855,analyst,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,"analyst, analysts"
+856,animate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"animate, animated"
+857,appetite,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,"appetite, appetites"
+858,artefact,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,artefacts
+859,aspire,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"aspire, aspires, aspiring"
+860,assemble,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"assembled, assembles"
+861,associated,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,associated
+862,auction,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,"auction, auctions"
+863,ballet,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,ballet
+864,beloved,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,beloved
+865,breakdown,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,"breakdown, breakdowns"
+866,brief,4.5,"B1, B2, C1, C2",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,brief
+867,brilliantly,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADV,brilliantly
+868,caretaker,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,"caretaker, caretakers"
+869,cautious,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,cautious
+870,censor,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"censored, censoring, censors"
+871,cite,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"cite, cited, citing"
+872,clap,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"clapped, clapping"
+873,clarification,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,"clarification, clarifications"
+874,coherent,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,1,2,ADJ,coherent
+875,colonial,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,colonial
+876,comprehension,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,comprehension
+877,comprise,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"comprise, comprises"
+878,computerized,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,computerized
+879,computing,4.5,"B2, C1",secondary(ing:compute),Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,computing
+880,confirmation,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,confirmation
+881,consult,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"consult, consulted"
+882,contradictory,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,contradictory
+883,coordinated,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,coordinated
+884,cope,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,cope
+885,curriculum,4.33,"B1, B2, C2",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,curriculum
+886,deceive,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"deceive, deceives, deceiving"
+887,deed,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,2,1,NOUN,deeds
+888,disconnect,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"disconnect, disconnected"
+889,disgust,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,"disgust, disgusted"
+890,dishonesty,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,dishonesty
+891,distinguished,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,distinguished
+892,dna,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,dna
+893,domestic,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,domestic
+894,doubtful,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,doubtful
+895,drain,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"drained, draining"
+896,edible,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,edible
+897,elegant,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,elegant
+898,encode,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"encoded, encoding"
+899,encouragement,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,encouragement
+900,exaggerated,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,exaggerated
+901,excessively,4,B2,secondary(ly:excessive),Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADV,excessively
+902,execution,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,execution
+903,exhausting,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,exhausting
+904,extract,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,extract
+905,fascinated,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,fascinated
+906,fertilizer,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,1,2,NOUN,"fertilizer, fertilizers"
+907,fierce,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,fierce
+908,flaw,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,flaws
+909,flip,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"flip, flipped, flipping"
+910,foreseeable,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,foreseeable
+911,foundational,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,foundational
+912,frown,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"frown, frowned, frowning"
+913,galaxy,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,"galaxies, galaxy"
+914,gardener,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,"gardener, gardeners"
+915,globally,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADV,globally
+916,guidance,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,guidance
+917,harmonize,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"harmonize, harmonizing"
+918,horizon,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,horizon
+919,humankind,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,humankind
+920,improvise,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,2,1,VERB,"improvise, improvised"
+921,inadequate,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,inadequate
+922,inanimate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,inanimate
+923,inexperienced,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,inexperienced
+924,inhabit,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"inhabit, inhabited"
+925,initiative,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,"initiative, initiatives"
+926,inquire,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"inquire, inquired"
+927,instability,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,instability
+928,intentional,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,intentional
+929,interrelated,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,interrelated
+930,intimidate,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,2,1,VERB,"intimidated, intimidates"
+931,invader,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,"invader, invaders"
+932,inventive,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,inventive
+933,isolated,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,isolated
+934,lag,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,1,2,NOUN,"lag, lags"
+935,launch,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"launch, launched"
+936,leak,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,leak
+937,livelihood,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,"livelihood, livelihoods"
+938,lobby,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,"lobby, lobbying"
+939,measurable,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,measurable
+940,metric,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,2,1,NOUN,"metric, metrics"
+941,migrate,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"migrated, migrates"
+942,mindful,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,mindful
+943,misconception,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,"misconception, misconceptions"
+944,misinterpret,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,misinterpret
+945,moderate,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,"moderate, moderating"
+946,morally,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADV,morally
+947,obsession,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,2,1,NOUN,obsession
+948,openness,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,openness
+949,optimize,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"optimize, optimized, optimizing"
+950,outperform,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"outperform, outperformed"
+951,overly,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADV,overly
+952,overvalue,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"overvalue, overvaluing"
+953,parallel,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,parallel
+954,poetic,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,poetic
+955,pond,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,pond
+956,popularize,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"popularized, popularizes"
+957,postpone,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,postponed
+958,predictability,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,predictability
+959,predictive,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,predictive
+960,preparedness,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,preparedness
+961,presumably,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,2,1,ADV,presumably
+962,provision,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,provision
+963,radically,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADV,radically
+964,randomness,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,randomness
+965,recruit,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"recruit, recruited"
+966,redirect,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"redirect, redirecting"
+967,refined,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,refined
+968,reflective,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,reflective
+969,refundable,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,refundable
+970,regime,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,1,2,NOUN,"regime, regimes"
+971,relaxation,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,relaxation
+972,reluctant,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,reluctant
+973,reorganize,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"reorganize, reorganizing"
+974,reporting,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,reporting
+975,responsive,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,responsive
+976,revival,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,revival
+977,revolutionize,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,revolutionized
+978,richness,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,richness
+979,roar,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,roar
+980,scent,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,"scent, scents"
+981,scientifically,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADV,scientifically
+982,scope,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,scope
+983,seasonal,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,seasonal
+984,separately,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADV,separately
+985,separation,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,separation
+986,shed,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"shed, shedding"
+987,societal,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,societal
+988,sorrowful,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,sorrowful
+989,specialization,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,"specialization, specializations"
+990,stakeholder,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,1,2,NOUN,"stakeholder, stakeholders"
+991,substantial,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,substantial
+992,suited,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,suited
+993,ton,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,"ton, tons"
+994,trail,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,"trail, trails"
+995,triumph,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,triumph
+996,trivial,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,trivial
+997,unavailable,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,unavailable
+998,unconditional,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,unconditional
+999,undergraduate,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,"undergraduate, undergraduates"
+1000,unification,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,unification
+1001,unimaginable,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,unimaginable
+1002,unintentionally,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADV,unintentionally
+1003,universally,4,B2,secondary(ly:universal),Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADV,universally
+1004,unknowingly,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADV,unknowingly
+1005,unresolved,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,unresolved
+1006,unseen,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,unseen
+1007,unwilling,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,unwilling
+1008,veil,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,"veil, veiled, veils"
+1009,verse,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,NOUN,verse
+1010,visibly,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADV,visibly
+1011,visualize,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,VERB,visualize
+1012,willingly,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADV,willingly
+1013,worthless,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,3,3,0,ADJ,worthless
+1014,acute,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,ADJ,acute
+1015,afterlife,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,afterlife
+1016,aircraft,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,aircraft
+1017,allowance,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,allowance
+1018,analytical,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,ADJ,analytical
+1019,anchor,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,anchor
+1020,ceramic,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,ADJ,ceramic
+1021,colonize,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,VERB,"colonize, colonized"
+1022,commerce,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,commerce
+1023,compensation,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,compensation
+1024,contaminate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,1,1,VERB,contaminated
+1025,cortex,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,0,2,NOUN,cortex
+1026,crust,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,crust
+1027,dash,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,"dashed, dashes"
+1028,deceptive,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,ADJ,deceptive
+1029,deduction,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,0,2,NOUN,deduction
+1030,descendant,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,descendants
+1031,desirability,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,desirability
+1032,digest,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,ADJ,"digest, digests"
+1033,disadvantageous,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,ADJ,disadvantageous
+1034,disciplinary,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,ADJ,disciplinary
+1035,doorway,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,doorway
+1036,downstream,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,ADJ,downstream
+1037,ecologist,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,ecologists
+1038,economical,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,ADJ,economical
+1039,enclosure,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,1,1,NOUN,"enclosure, enclosures"
+1040,esteem,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,esteem
+1041,externally,4,B2,secondary(ly:external),Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,ADV,externally
+1042,fluency,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,fluency
+1043,globalization,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,globalization
+1044,hemisphere,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,hemisphere
+1045,illustrator,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,"illustrator, illustrators"
+1046,imperfect,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,imperfect
+1047,interactive,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,ADJ,interactive
+1048,introductory,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,ADJ,introductory
+1049,inventor,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,inventor
+1050,irrational,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,ADJ,irrational
+1051,landfill,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,landfill
+1052,lawn,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,lawn
+1053,locality,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,locality
+1054,lure,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,VERB,"lured, luring"
+1055,masterpiece,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,masterpiece
+1056,means,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,means
+1057,meditation,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,meditation
+1058,miracle,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,miracle
+1059,misinformation,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,misinformation
+1060,neighboring,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,neighboring
+1061,neural,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,ADJ,neural
+1062,neutrality,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,neutrality
+1063,obsess,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,VERB,"obsess, obsessed, obsessing"
+1064,opponent,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,opponent
+1065,paddle,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,1,1,VERB,"paddle, paddling"
+1066,panel,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,panel
+1067,petroleum,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,petroleum
+1068,pistol,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,pistol
+1069,polluter,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,"polluter, polluters"
+1070,preprogrammed,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,ADJ,preprogrammed
+1071,radar,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,radar
+1072,rainbow,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,"rainbow, rainbows"
+1073,reflex,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,reflexes
+1074,rosy,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,ADJ,rosy
+1075,settlement,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,"settlement, settlements"
+1076,shield,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,VERB,"shield, shielding, shields"
+1077,skillful,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,ADJ,skillful
+1078,slot,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,slot
+1079,soar,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,VERB,"soar, soaring"
+1080,sociology,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,sociology
+1081,spin,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,VERB,"spin, spinning"
+1082,stillness,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,stillness
+1083,storytelle,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,VERB,storytelling
+1084,strictly,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,ADV,strictly
+1085,stroke,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,stroke
+1086,temper,4.5,"B1, C2",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,temper
+1087,thesis,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,1,1,NOUN,thesis
+1088,unbiased,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,ADJ,unbiased
+1089,upstream,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,ADJ,upstream
+1090,uranium,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,uranium
+1091,vendor,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,"vendor, vendors"
+1092,virtue,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,virtue
+1093,warming,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,NOUN,warming
+1094,withdraw,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,2,2,0,VERB,"withdraw, withdrawn, withdraws"
+1095,barn,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,1,1,0,NOUN,barn
+1096,bolt,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,1,1,0,NOUN,"bolted, bolts"
+1097,brochure,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,1,1,0,NOUN,brochure
+1098,burial,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,1,1,0,NOUN,burials
+1099,calculus,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,1,0,1,NOUN,calculus
+1100,chromosome,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,1,0,1,NOUN,"chromosome, chromosomes"
+1101,conductor,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,1,1,0,NOUN,conductor
+1102,herb,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,1,1,0,NOUN,herbs
+1103,memorized,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,1,1,0,ADJ,memorized
+1104,monk,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,1,0,1,NOUN,monks
+1105,pupil,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,1,1,0,NOUN,pupils
+1106,purposefully,4,B2,secondary(ly:purposeful),Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,1,1,0,ADV,purposefully
+1107,rage,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,1,1,0,NOUN,rage
+1108,signify,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,1,1,0,VERB,"signified, signifies"
+1109,tickle,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,1,0,1,VERB,"tickle, tickled"
+1110,vitamin,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,1,1,0,NOUN,vitamin
+1111,worldly,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),3,1,1,0,ADV,worldly
+1112,addiction,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,addiction
+1113,adolescence,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,adolescence
+1114,affirm,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,affirms
+1115,affordability,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,affordability
+1116,aggregate,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,0,2,ADJ,"aggregate, aggregated"
+1117,alarmed,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,alarmed
+1118,alliance,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"alliance, alliances"
+1119,allowable,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,allowable
+1120,altered,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,altered
+1121,alternatively,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,alternatively
+1122,amazingly,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,amazingly
+1123,applied,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,applied
+1124,approachable,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,approachable
+1125,assurance,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,assurance
+1126,assure,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"assure, assured"
+1127,astonish,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,astonished
+1128,auditorium,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"auditorium, auditoriums"
+1129,authoritative,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,authoritative
+1130,autobiographical,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,autobiographical
+1131,automated,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,automated
+1132,backfire,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,backfire
+1133,backward,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,backward
+1134,backyard,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,backyard
+1135,balanced,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,balanced
+1136,banker,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"banker, bankers"
+1137,bare,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,bare
+1138,bearer,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,bearers
+1139,bearing,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,NOUN,bearing
+1140,beehive,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,beehive
+1141,benevolence,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,NOUN,benevolence
+1142,benevolently,4,B2,secondary(ly:benevolent),Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,benevolently
+1143,berry,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,berries
+1144,biologically,4,B2,secondary(ly:biological),Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,biologically
+1145,bizarre,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,0,2,ADJ,bizarre
+1146,blade,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,NOUN,"blade, blades"
+1147,blink,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"blink, blinking"
+1148,blueprint,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,blueprints
+1149,blunt,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,blunt
+1150,booster,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"booster, boosters"
+1151,breakthrough,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"breakthrough, breakthroughs"
+1152,breathtaking,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,breathtaking
+1153,browse,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"browse, browsing"
+1154,buddy,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"buddies, buddy"
+1155,burdensome,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,burdensome
+1156,cable,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,cable
+1157,caring,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,caring
+1158,catastrophe,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,0,2,NOUN,"catastrophe, catastrophes"
+1159,challenger,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,challenger
+1160,charitable,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,charitable
+1161,chop,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,chopping
+1162,citizenship,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,citizenship
+1163,clarify,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"clarified, clarify"
+1164,clay,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,clay
+1165,coexistence,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,coexistence
+1166,compassion,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,NOUN,compassion
+1167,complement,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,complement
+1168,compression,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,compression
+1169,concede,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,0,2,VERB,"concedes, conceding"
+1170,conflicted,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,conflicted
+1171,connective,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,connective
+1172,connectivity,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,connectivity
+1173,connector,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,connector
+1174,conqueror,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,conquerors
+1175,console,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"console, consoles"
+1176,contradict,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,contradicts
+1177,contradiction,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"contradiction, contradictions"
+1178,controversy,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,controversy
+1179,conveniently,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,conveniently
+1180,convinced,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,convinced
+1181,crack,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,crack
+1182,crucially,4,B2,secondary(ly:crucial),Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,crucially
+1183,curb,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"curb, curbs"
+1184,database,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,databases
+1185,daytime,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,daytime
+1186,debris,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,debris
+1187,decay,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,decay
+1188,decimal,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,NOUN,"decimal, decimals"
+1189,decisive,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,decisive
+1190,deck,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,deck
+1191,decode,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,decode
+1192,decoration,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,decorations
+1193,decorative,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,decorative
+1194,deduce,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,deduce
+1195,deficiency,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,deficiency
+1196,dense,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,dense
+1197,densely,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,densely
+1198,descriptive,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,descriptive
+1199,destine,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,destined
+1200,devalue,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,devalued
+1201,developmental,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,developmental
+1202,deviation,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,NOUN,"deviation, deviations"
+1203,differentiation,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"differentiation, differentiations"
+1204,diligent,4.5,"B1, C2",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,diligent
+1205,disapproval,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,disapproval
+1206,disastrous,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,disastrous
+1207,disbelief,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,disbelief
+1208,discharge,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,VERB,"discharges, discharging"
+1209,disconnected,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,disconnected
+1210,dispersed,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,dispersed
+1211,displacement,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"displacement, displacements"
+1212,dissatisfied,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,dissatisfied
+1213,distorted,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,distorted
+1214,distributor,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,distributors
+1215,drastically,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,drastically
+1216,earning,4.5,"B2, C1",secondary(form:earnings),Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,earnings
+1217,elect,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,elected
+1218,elimination,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,elimination
+1219,elite,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"elite, elites"
+1220,embarrassment,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,embarrassment
+1221,emit,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"emit, emitted"
+1222,emptiness,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,emptiness
+1223,endeavor,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"endeavor, endeavors"
+1224,entrepreneur,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,NOUN,entrepreneurs
+1225,environmentally,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,environmentally
+1226,enzyme,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,0,2,NOUN,enzymes
+1227,essence,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,essence
+1228,estate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,estate
+1229,eternal,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,eternal
+1230,evaporation,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,evaporation
+1231,evidently,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,evidently
+1232,evil,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,evil
+1233,exaggeration,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,exaggeration
+1234,excellence,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,excellence
+1235,fate,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,fate
+1236,faulty,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,faulty
+1237,feat,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,feats
+1238,federal,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,federal
+1239,finely,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,finely
+1240,fingertip,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"fingertip, fingertips"
+1241,flawlessly,4,B2,secondary(ly:flawless),Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,flawlessly
+1242,flesh,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,flesh
+1243,foresee,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,foresee
+1244,formulation,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,formulation
+1245,founder,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"founder, founders"
+1246,frankly,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,frankly
+1247,fruitful,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,fruitful
+1248,fulfil,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,fulfilled
+1249,fulfilment,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,fulfilment
+1250,futuristic,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,futuristic
+1251,genuinely,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,genuinely
+1252,geologist,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"geologist, geologists"
+1253,grassland,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,grasslands
+1254,grieve,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"grieved, grieving"
+1255,habitual,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,habitual
+1256,hardware,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,hardware
+1257,hazardous,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,hazardous
+1258,heartbreaking,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,heartbreaking
+1259,heritage,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,NOUN,heritage
+1260,hinge,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,NOUN,hinges
+1261,hook,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"hooked, hooks"
+1262,hum,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,humming
+1263,idealize,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"idealized, idealizing"
+1264,ideology,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"ideologies, ideology"
+1265,illiteracy,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"illiteracies, illiteracy"
+1266,imagery,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"imageries, imagery"
+1267,immobile,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,immobile
+1268,impressed,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,impressed
+1269,improved,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,improved
+1270,inaccessible,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,inaccessible
+1271,inaccuracy,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"inaccuracies, inaccuracy"
+1272,inactivity,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,inactivity
+1273,incomprehensible,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,incomprehensible
+1274,inconsistent,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,inconsistent
+1275,individualized,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,individualized
+1276,inefficient,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,inefficient
+1277,infancy,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,infancy
+1278,inflate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,VERB,"inflate, inflating"
+1279,informational,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,informational
+1280,innately,4,B2,secondary(ly:innate),Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,0,2,ADV,innately
+1281,inspect,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"inspected, inspects"
+1282,inspection,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,inspection
+1283,installation,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,installation
+1284,instruct,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,instructed
+1285,insure,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"insure, insured"
+1286,insurer,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"insurer, insurers"
+1287,intermediate,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"intermediate, intermediates"
+1288,intern,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"interned, interns"
+1289,intrigue,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"intrigued, intrigues"
+1290,invalid,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,invalid
+1291,invariably,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,invariably
+1292,inventiveness,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,inventiveness
+1293,investor,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,investors
+1294,involuntary,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,involuntary
+1295,ironically,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,ironically
+1296,irregularity,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"irregularities, irregularity"
+1297,jaw,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,jaws
+1298,jog,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,jog
+1299,journalistic,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,journalistic
+1300,known,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,known
+1301,lap,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,lap
+1302,lease,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,lease
+1303,lecturer,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,lecturer
+1304,legislature,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,legislature
+1305,leopard,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,leopards
+1306,lexical,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,ADJ,lexical
+1307,lifespan,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"lifespan, lifespans"
+1308,limb,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,0,2,ADJ,"limb, limbs"
+1309,livestock,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,livestock
+1310,localize,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,localized
+1311,locational,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,locational
+1312,lucrative,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,0,2,ADJ,lucrative
+1313,luxurious,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,luxurious
+1314,manageable,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,manageable
+1315,manually,4,B2,secondary(ly:manual),Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,manually
+1316,mastery,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,mastery
+1317,melodic,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,melodic
+1318,metallic,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,metallic
+1319,micro,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,micro
+1320,mileage,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,mileage
+1321,millennium,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,millennium
+1322,miserably,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,miserably
+1323,misinterpretation,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"misinterpretation, misinterpretations"
+1324,mismatch,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"mismatch, mismatches"
+1325,misstep,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,misstep
+1326,mistrust,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,mistrust
+1327,modernisation,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,modernisation
+1328,mortal,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,ADJ,mortal
+1329,mortality,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,mortality
+1330,motive,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,motive
+1331,motorize,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,motorized
+1332,multiply,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,multiplying
+1333,mythical,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,mythical
+1334,neat,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,"neat, neatest"
+1335,nickel,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,nickel
+1336,nightmare,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,nightmare
+1337,noble,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,noble
+1338,nonsense,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,nonsense
+1339,nutritional,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,nutritional
+1340,objection,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"objection, objections"
+1341,observed,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,observed
+1342,offender,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"offender, offenders"
+1343,omission,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,NOUN,omission
+1344,onward,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,onward
+1345,optional,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,optional
+1346,orchestral,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,orchestral
+1347,outdate,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,outdated
+1348,overlapping,4,B2,secondary(ing:overlap),Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,overlapping
+1349,overload,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,overload
+1350,overrun,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,overrun
+1351,overwhelming,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,overwhelming
+1352,palette,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"palette, palettes"
+1353,pancake,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,pancakes
+1354,panicked,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,panicked
+1355,parade,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,parade
+1356,passionately,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,passionately
+1357,pave,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,VERB,"pave, paved"
+1358,peacefully,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,peacefully
+1359,pedal,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,pedal
+1360,penguin,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,penguins
+1361,periodical,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,NOUN,periodicals
+1362,periodically,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,periodically
+1363,permanence,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,permanence
+1364,persistently,4.5,"B2, C1",secondary(ly:persistent),Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,persistently
+1365,personalized,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,personalized
+1366,personnel,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,personnel
+1367,persuasion,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,persuasion
+1368,photographic,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,photographic
+1369,planetary,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,planetary
+1370,playwright,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,playwrights
+1371,plow,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,VERB,"plow, plowing"
+1372,polar,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,polar
+1373,pole,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"pole, poles"
+1374,policymaker,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,policymakers
+1375,polish,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,polishing
+1376,porch,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,porch
+1377,potent,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,potent
+1378,powerfully,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,powerfully
+1379,predetermined,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,predetermined
+1380,predictable,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,predictable
+1381,predictably,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,predictably
+1382,prejudice,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"prejudice, prejudices"
+1383,prestigious,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,prestigious
+1384,prevention,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,prevention
+1385,prime,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,prime
+1386,proactive,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,proactive
+1387,proclaim,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"proclaim, proclaimed"
+1388,programming,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,programming
+1389,progression,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,progression
+1390,promising,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,promising
+1391,proudly,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,proudly
+1392,psychic,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,ADJ,psychic
+1393,purposeful,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,purposeful
+1394,puzzling,4,"B1, B2, C1",secondary(ing:puzzle),Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,puzzling
+1395,radioactive,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,ADJ,radioactive
+1396,reactive,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,reactive
+1397,readiness,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,readiness
+1398,realization,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,realization
+1399,rear,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"rear, rearing"
+1400,recollection,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"recollection, recollections"
+1401,recreate,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,recreate
+1402,rectangular,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,ADJ,rectangular
+1403,redefine,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"redefine, redefined"
+1404,reexamine,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,reexamine
+1405,reform,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,reform
+1406,regain,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"regained, regaining"
+1407,reliably,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,reliably
+1408,reliant,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,reliant
+1409,reminder,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"reminder, reminders"
+1410,replicate,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"replicate, replicating"
+1411,reprint,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,reprinted
+1412,reshape,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"reshaped, reshaping"
+1413,resign,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,resigned
+1414,resort,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,resort
+1415,restrain,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"restrain, restrains"
+1416,restriction,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,restrictions
+1417,restructure,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,restructure
+1418,retailer,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,retailers
+1419,rethink,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"rethink, rethinking"
+1420,retrain,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,retraining
+1421,retrieve,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,VERB,retrieving
+1422,revolutionary,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,revolutionary
+1423,revolve,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,revolves
+1424,rework,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"reworked, reworking"
+1425,rocket,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"rocket, rockets"
+1426,rocky,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,rocky
+1427,rooted,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,rooted
+1428,satisfactory,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,satisfactory
+1429,scratchy,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,scratchy
+1430,screening,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"screening, screenings"
+1431,seasoned,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,seasoned
+1432,secretive,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,secretive
+1433,seize,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,seized
+1434,selflessness,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,selflessness
+1435,sensitively,4,B2,secondary(ly:sensitive),Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,sensitively
+1436,sensor,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,sensors
+1437,sharpen,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"sharpen, sharpens"
+1438,sheer,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,ADJ,sheer
+1439,sideline,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,sidelines
+1440,signaling,4,"B1, C1",secondary(ing:signal),Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,signaling
+1441,silicone,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,silicone
+1442,simplification,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"simplification, simplifications"
+1443,simulated,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,simulated
+1444,spear,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,spear
+1445,specify,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"specified, specify"
+1446,speechless,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,speechless
+1447,stabilization,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,stabilization
+1448,stalk,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"stalk, stalking"
+1449,startle,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"startled, startles"
+1450,starve,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,NOUN,"starves, starving"
+1451,stationary,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,stationary
+1452,stereotypical,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,stereotypical
+1453,stir,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"stir, stirring"
+1454,striking,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,striking
+1455,strikingly,4.5,"B2, C1",secondary(ly:striking),Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,strikingly
+1456,subset,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,subset
+1457,suburb,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,suburbs
+1458,suggestive,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,suggestive
+1459,supernatural,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,supernatural
+1460,superpower,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"superpower, superpowers"
+1461,supervision,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,supervision
+1462,surpass,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,surpassing
+1463,surveillance,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,0,2,NOUN,surveillance
+1464,suspend,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"suspend, suspended"
+1465,suspicious,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,suspicious
+1466,sustained,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,sustained
+1467,swamp,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,VERB,"swamped, swamps"
+1468,swiftly,4,B2,secondary(ly:swift),Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,swiftly
+1469,swing,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"swings, swung"
+1470,symbolically,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,symbolically
+1471,taboo,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"taboo, taboos"
+1472,technically,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,technically
+1473,telescope,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,telescope
+1474,tempo,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,tempo
+1475,terrific,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,terrific
+1476,territorial,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,territorial
+1477,thereafter,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,thereafter
+1478,thrilling,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,thrilling
+1479,timing,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,timing
+1480,tiresome,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,tiresome
+1481,tolerant,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,tolerant
+1482,toxin,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,toxins
+1483,tracing,4,"B1, B2, C1",secondary(ing:trace),Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"tracing, tracings"
+1484,transmission,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,transmission
+1485,transparent,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,0,2,ADJ,transparent
+1486,tricky,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,tricky
+1487,twig,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,twigs
+1488,unanswered,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,unanswered
+1489,unchanging,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,unchanging
+1490,uncomfortably,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,uncomfortably
+1491,uncommon,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,uncommon
+1492,unconcerned,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,unconcerned
+1493,unconvinced,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,unconvinced
+1494,uncritically,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,uncritically
+1495,undeniable,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,undeniable
+1496,understandably,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,understandably
+1497,undeveloped,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,undeveloped
+1498,uneasily,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,uneasily
+1499,uneven,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,uneven
+1500,unforeseen,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,unforeseen
+1501,uniqueness,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,uniqueness
+1502,unlock,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,"unlock, unlocking"
+1503,unplanned,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,unplanned
+1504,unrealistic,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,unrealistic
+1505,unreality,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,unreality
+1506,unreliable,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,unreliable
+1507,unsatisfie,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,unsatisfied
+1508,unskille,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,unskilled
+1509,unspoken,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,unspoken
+1510,unsuccessful,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,unsuccessful
+1511,unsure,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,unsure
+1512,unsystematic,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,unsystematic
+1513,upcycled,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,upcycled
+1514,urbanization,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,urbanization
+1515,utilise,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"utilise, utilised"
+1516,vague,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADJ,vague
+1517,validation,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,validation
+1518,variant,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"variant, variants"
+1519,vend,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,vending
+1520,verbally,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,verbally
+1521,waist,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"waist, waists"
+1522,walnut,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,walnut
+1523,wax,4.5,"B1, C2",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,wax
+1524,weave,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,"weave, woven"
+1525,weaving,4.5,"B2, C1",secondary(ing:weave),Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,NOUN,weaving
+1526,wholeheartedly,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,ADV,wholeheartedly
+1527,width,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,width
+1528,wink,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,"wink, winked"
+1529,withstand,4.5,"B2, C1",llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,withstand
+1530,workload,4,B2,llm_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,NOUN,workload
+1531,worship,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,worship
+1532,yearn,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,1,1,VERB,"yearned, yearning"
+1533,yell,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,2,2,0,VERB,yelled
+1534,approximate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,ADJ,approximate
+1535,approximation,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,NOUN,approximation
+1536,axis,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,0,1,NOUN,axis
+1537,beak,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,NOUN,beaks
+1538,blurring,4,B2,secondary(ing:blur),Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,NOUN,blurring
+1539,bookmark,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,NOUN,"bookmark, bookmarks"
+1540,bounce,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,VERB,"bounce, bouncing"
+1541,browser,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,NOUN,browsers
+1542,chew,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,VERB,"chew, chewing"
+1543,compress,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,0,1,VERB,compressed
+1544,coward,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,ADJ,coward
+1545,dorm,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,NOUN,dorm
+1546,expedition,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,NOUN,expedition
+1547,foul,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,NOUN,fouls
+1548,frontier,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,NOUN,frontier
+1549,gaming,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,NOUN,gaming
+1550,horn,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,NOUN,horn
+1551,imperative,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,0,1,NOUN,imperative
+1552,inflation,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,NOUN,inflation
+1553,inject,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,VERB,"inject, injected"
+1554,interior,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,ADJ,interior
+1555,laser,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,NOUN,laser
+1556,legitimate,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,ADJ,legitimate
+1557,lengthen,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,VERB,"lengthen, lengthening"
+1558,mama,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,ADJ,mama
+1559,matching,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,NOUN,matching
+1560,monastery,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,0,1,NOUN,monasteries
+1561,nitrogen,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,0,1,NOUN,nitrogen
+1562,pandemic,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,ADJ,pandemic
+1563,peel,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,NOUN,peel
+1564,persistent,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,ADJ,persistent
+1565,promptly,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,ADV,promptly
+1566,proximity,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,0,1,NOUN,proximity
+1567,publicize,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,VERB,"publicize, publicizing"
+1568,pump,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,VERB,pumped
+1569,punch,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,NOUN,punch
+1570,quantum,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,0,1,ADJ,quantum
+1571,radius,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,0,1,NOUN,radius
+1572,ramp,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,0,1,NOUN,"ramp, ramps"
+1573,referent,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,ADJ,referent
+1574,regression,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,NOUN,regression
+1575,relay,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,VERB,relaying
+1576,rider,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,NOUN,riders
+1577,shedding,4.5,"B2, C1",secondary(ing:shed),Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,NOUN,shedding
+1578,skateboard,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,VERB,"skateboard, skateboarding"
+1579,squeeze,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,VERB,squeeze
+1580,steering,4.5,"B2, C1",secondary(ing:steer),Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,0,1,NOUN,steering
+1581,stool,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,NOUN,stool
+1582,successive,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,ADJ,successive
+1583,sympathize,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,VERB,sympathizing
+1584,synonym,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,NOUN,synonym
+1585,testimony,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,0,1,NOUN,testimony
+1586,tobacco,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,NOUN,tobacco
+1587,tropic,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,NOUN,tropics
+1588,unload,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,VERB,"unload, unloading"
+1589,utterance,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,NOUN,utterances
+1590,villager,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,NOUN,"villager, villagers"
+1591,woven,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,ADJ,woven
+1592,zip,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),2,1,1,0,VERB,zip
+1593,aboard,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,aboard
+1594,abruptly,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,abruptly
+1595,acceleration,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,acceleration
+1596,acid,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,acids
+1597,adequately,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,adequately
+1598,admittedly,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,admittedly
+1599,adoption,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,adoption
+1600,adventurous,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,adventurous
+1601,affectionately,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,affectionately
+1602,aggressively,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,aggressively
+1603,algorithms,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,algorithms
+1604,alternate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,alternate
+1605,alternately,4,B2,secondary(ly:alternate),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,alternately
+1606,altitude,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,altitude
+1607,aluminium,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,aluminium
+1608,aluminum,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,aluminum
+1609,amaze,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,amaze
+1610,amazement,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,amazement
+1611,ambassador,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,ambassador
+1612,ambiguity,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,ambiguities
+1613,amino,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,amino
+1614,analogie,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,analogies
+1615,anonymous,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,ADJ,anonymous
+1616,anonymously,4.5,"B2, C1",secondary(ly:anonymous),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,anonymously
+1617,antibiotic,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,antibiotics
+1618,appreciatively,4,B2,secondary(ly:appreciative),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,appreciatively
+1619,archaeology,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,archaeology
+1620,aristocracy,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,aristocracy
+1621,arouse,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,arouses
+1622,artistry,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,artistry
+1623,assembly,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,assembly
+1624,astonishing,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,astonishing
+1625,attainable,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,attainable
+1626,attendance,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,attendance
+1627,attractiveness,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,attractiveness
+1628,axe,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,axe
+1629,backup,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,backup
+1630,bacterial,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,bacterial
+1631,bankrupt,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,bankrupt
+1632,barren,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,barren
+1633,battlefield,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,battlefield
+1634,behavioural,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,behavioural
+1635,benevolent,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,benevolent
+1636,betray,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,betraying
+1637,binary,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,ADJ,binary
+1638,birthplace,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,birthplace
+1639,bless,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,blessed
+1640,bloodstream,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,bloodstream
+1641,bloody,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,bloody
+1642,blooming,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,blooming
+1643,blossom,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,blossoming
+1644,blossoming,4,B2,secondary(ing:blossom),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,blossoming
+1645,blur,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,blur
+1646,bomber,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,bomber
+1647,boom,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,boom
+1648,bravery,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,bravery
+1649,breakable,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,breakable
+1650,breathtake,4,B2,secondary(form:breathtaking),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,breathtaking
+1651,breed,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,VERB,breeding
+1652,breezy,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,breezy
+1653,burst,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,burst
+1654,cabinet,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,cabinet
+1655,captive,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,captive
+1656,cardboard,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,cardboard
+1657,catalyst,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,catalyst
+1658,catchy,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,catchy
+1659,cattle,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,cattle
+1660,cello,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,cello
+1661,certification,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,certification
+1662,certify,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,certified
+1663,charm,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,charm
+1664,charming,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,charming
+1665,chunk,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,chunk
+1666,clapping,4,B2,secondary(ing:clap),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,clapping
+1667,coaching,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,coaching
+1668,coarse,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,ADJ,coarse
+1669,coastal,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,coastal
+1670,coastline,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,coastline
+1671,cocktail,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,cocktail
+1672,coconut,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,coconuts
+1673,columnist,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,columnist
+1674,comfortably,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,comfortably
+1675,compact,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,ADJ,compact
+1676,compassionate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,compassionate
+1677,compatible,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,ADJ,compatible
+1678,competence,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,competence
+1679,competently,4.5,"B2, C1",secondary(ly:competent),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,competently
+1680,composite,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,composite
+1681,comprehensively,4,B2,secondary(ly:comprehensive),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,comprehensively
+1682,compromising,4,"B1, B2, C1",secondary(ing:compromise),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,compromising
+1683,conceit,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,conceit
+1684,conceivable,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,conceivable
+1685,conceiving,4.5,"B2, C1",secondary(ing:conceive),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,conceiving
+1686,confess,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,confessed
+1687,confession,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,confession
+1688,conquer,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,conquer
+1689,consent,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,consent
+1690,contracting,4.5,"B2, C1",secondary(ing:contract),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,contracting
+1691,conventionally,4,B2,secondary(ly:conventional),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,conventionally
+1692,converge,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,VERB,converge
+1693,convergence,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,convergence
+1694,conversion,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,conversion
+1695,cooperatively,4.5,"B2, C1",secondary(ly:cooperative),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,cooperatively
+1696,copyright,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,copyright
+1697,coral,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,coral
+1698,cornerstone,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,cornerstones
+1699,coronary,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,ADJ,coronary
+1700,correction,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,correction
+1701,corridor,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,corridors
+1702,crab,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,crabs
+1703,cripple,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,VERB,cripple
+1704,cruelly,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,cruelly
+1705,cruelty,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,cruelty
+1706,cube,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,cube
+1707,curl,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,curling
+1708,cursor,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,cursor
+1709,curved,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,curved
+1710,cyberspace,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,cyberspace
+1711,dairy,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,dairy
+1712,decent,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,decent
+1713,decisively,4.5,"B2, C1",secondary(ly:decisive),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,decisively
+1714,declaration,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,declaration
+1715,dedication,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,dedication
+1716,deer,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,deer
+1717,dependable,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,dependable
+1718,desktop,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,desktop
+1719,destiny,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,destiny
+1720,devil,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,devils
+1721,devoted,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,devoted
+1722,diffusion,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,diffusion
+1723,diluted,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,diluted
+1724,dim,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,dim
+1725,diplomat,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,diplomat
+1726,disadvantaged,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,disadvantaged
+1727,disorganize,4,B2,secondary(form:disorganized),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,disorganized
+1728,dissatisfaction,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,dissatisfaction
+1729,dissatisfy,4,B2,secondary(form:dissatisfied),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,dissatisfied
+1730,dissolve,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,dissolves
+1731,divided,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,divided
+1732,divine,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,divine
+1733,divorce,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,divorcing
+1734,dominating,4,B2,secondary(ing:dominate),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,dominating
+1735,donation,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,donation
+1736,dormitory,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,dormitory
+1737,doubtfully,4,B2,secondary(ly:doubtful),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,doubtfully
+1738,downfall,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,downfall
+1739,dread,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,dread
+1740,dreadful,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,dreadful
+1741,drought,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,drought
+1742,drown,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,drowning
+1743,ecologically,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,ecologically
+1744,editorial,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,editorial
+1745,electrician,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,electrician
+1746,eligible,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,eligible
+1747,endeavour,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,endeavours
+1748,endorse,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,VERB,endorse
+1749,enduring,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,enduring
+1750,enquire,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,enquire
+1751,enriching,4,"B1, C1",secondary(ing:enrich),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,enriching
+1752,enroll,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,enroll
+1753,entertaining,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,entertaining
+1754,entertainingly,4,B2,secondary(ly:entertaining),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,entertainingly
+1755,enthusiastically,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,enthusiastically
+1756,entitle,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,entitled
+1757,ethnic,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,ethnic
+1758,exaggerate,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,exaggerating
+1759,exalt,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,VERB,exalting
+1760,excel,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,excel
+1761,excess,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,excess
+1762,execute,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,executed
+1763,executing,4.5,"B2, C1",secondary(ing:execute),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,executing
+1764,exit,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,exits
+1765,explosive,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,explosive
+1766,expressively,4,B2,secondary(ly:expressive),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,expressively
+1767,fading,4,"B1, C1",secondary(ing:fade),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,fading
+1768,falter,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,VERB,falter
+1769,fascination,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,fascination
+1770,fatal,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,fatal
+1771,fatally,4.5,"B2, C1",secondary(ly:fatal),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,fatally
+1772,fatigued,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,fatigued
+1773,favourable,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,favourable
+1774,fibre,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,fibre
+1775,fin,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,fined
+1776,financially,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,financially
+1777,firmness,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,firmness
+1778,flap,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,flapping
+1779,flapping,4,B2,secondary(ing:flap),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,flapping
+1780,flawless,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,flawless
+1781,flax,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,flax
+1782,fleet,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,fleet
+1783,flexibly,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,flexibly
+1784,forestry,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,forestry
+1785,forum,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,forums
+1786,fracture,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,fracture
+1787,fraud,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,fraud
+1788,functionality,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,functionality
+1789,fungi,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,fungi
+1790,furious,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,furious
+1791,gateway,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,gateway
+1792,gauge,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,gauge
+1793,generosity,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,generosity
+1794,geographic,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,geographic
+1795,germ,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,germ
+1796,glimpse,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,glimpses
+1797,glorify,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,glorify
+1798,glorious,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,glorious
+1799,goodwill,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,goodwill
+1800,grave,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,grave
+1801,gravitation,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,gravitation
+1802,grief,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,grief
+1803,grin,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,grinning
+1804,harbour,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,harbours
+1805,harmless,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,harmless
+1806,hatre,4,"B1, C1",secondary(form:hatred),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,hatred
+1807,hatred,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,hatred
+1808,hawk,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,hawk
+1809,hay,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,hay
+1810,hedge,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,hedge
+1811,hell,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,hell
+1812,helper,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,helpers
+1813,hesitation,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,hesitation
+1814,holder,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,holder
+1815,hooking,4.5,"B2, C1",secondary(ing:hook),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,hooking
+1816,horizontal,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,horizontal
+1817,hourly,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,hourly
+1818,housewife,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,housewives
+1819,hugely,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,hugely
+1820,humanist,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,humanists
+1821,humble,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,humble
+1822,illustration,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,illustrations
+1823,immoral,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,immoral
+1824,impartially,4,B2,secondary(ly:impartial),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,impartially
+1825,imprison,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,imprisoned
+1826,improbable,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,improbable
+1827,improperly,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,improperly
+1828,impulsive,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,impulsive
+1829,inaccurately,4,B2,secondary(ly:inaccurate),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,inaccurately
+1830,incur,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,incur
+1831,indifference,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,indifference
+1832,industrialized,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,industrialized
+1833,infect,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,infected
+1834,inhibition,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,inhibitions
+1835,initiation,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,initiation
+1836,inseparable,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,inseparable
+1837,inspirational,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,inspirational
+1838,institute,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,instituted
+1839,intended,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,intended
+1840,intensive,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,intensive
+1841,intent,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,intent
+1842,interactively,4.5,"B2, C1",secondary(ly:interactive),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,interactively
+1843,interruption,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,interruption
+1844,intersection,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,intersection
+1845,invariable,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,invariable
+1846,invoke,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,VERB,invoked
+1847,irresistible,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,irresistible
+1848,irrigation,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,irrigation
+1849,jury,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,jury
+1850,kangaroo,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,kangaroos
+1851,keeper,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,keepers
+1852,knowingly,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,knowingly
+1853,laborer,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,laborers
+1854,landing,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,landing
+1855,landscaping,3.67,"A2, B2, C1",secondary(ing:landscape),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,landscaping
+1856,legislation,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,legislation
+1857,legislative,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,legislative
+1858,liberation,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,liberation
+1859,lifeless,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,lifeless
+1860,linger,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,lingered
+1861,literal,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,literal
+1862,litter,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,littered
+1863,loan,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,loan
+1864,lodge,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,lodging
+1865,logging,4,"B1, C1",secondary(ing:log),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,logging
+1866,loneliness,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,loneliness
+1867,loosely,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,loosely
+1868,magically,4,"B1, C1",secondary(ly:magical),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,magically
+1869,malaria,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,malaria
+1870,mango,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,mango
+1871,manipulating,4.5,"B2, C1",secondary(ing:manipulate),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,manipulating
+1872,mathematically,4.5,"B2, C1",secondary(ly:mathematical),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,mathematically
+1873,maximise,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,maximise
+1874,meaningfully,4,"B1, C1",secondary(ly:meaningful),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,meaningfully
+1875,mechanize,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,mechanized
+1876,membrane,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,membrane
+1877,merchandise,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,merchandise
+1878,messenger,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,messengers
+1879,microphone,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,microphone
+1880,mighty,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,mighty
+1881,minting,4,B2,secondary(ing:mint),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,minting
+1882,misery,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,misery
+1883,misleadingly,4.5,"B2, C1",secondary(ly:misleading),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,misleadingly
+1884,mistreat,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,mistreats
+1885,mock,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,mock
+1886,moderately,4,"B1, C1",secondary(ly:moderate),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,moderately
+1887,modernise,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,modernising
+1888,modernize,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,modernizing
+1889,modest,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,modest
+1890,momentary,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,momentary
+1891,monetary,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,monetary
+1892,motorist,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,motorist
+1893,mover,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,mover
+1894,moving,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,moving
+1895,mumble,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,mumbled
+1896,murmur,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,VERB,murmured
+1897,narcissistic,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,ADJ,narcissistic
+1898,narrowly,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,narrowly
+1899,needless,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,needless
+1900,needlessly,4,B2,secondary(ly:needless),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,needlessly
+1901,neo,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,neo
+1902,nicely,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,nicely
+1903,nonprofessional,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,nonprofessional
+1904,notation,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,notations
+1905,nourishment,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,nourishment
+1906,novice,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,novice
+1907,numerical,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,numerical
+1908,nursery,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,nurseries
+1909,obituary,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,obituary
+1910,obsessively,4,B2,secondary(ly:obsessive),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,obsessively
+1911,offence,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,offence
+1912,offend,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,offended
+1913,onwards,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,onwards
+1914,optimism,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,optimism
+1915,orchid,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,orchid
+1916,outbreak,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,outbreak
+1917,outdo,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,outdoing
+1918,outgrow,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,outgrow
+1919,outlook,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,outlook
+1920,outrage,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,outrages
+1921,overhear,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,overheard
+1922,oversize,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,oversize
+1923,overstep,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,overstep
+1924,overtake,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,overtaking
+1925,overwhelmingly,4,"B1, C1",secondary(ly:overwhelming),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,overwhelmingly
+1926,pacing,4,"B1, B2, C1",secondary(ing:pace),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,pacing
+1927,packet,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,packets
+1928,paintbrush,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,paintbrushes
+1929,paperwork,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,paperwork
+1930,paralyse,4.5,"B1, C2",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,VERB,paralysing
+1931,parliament,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,parliament
+1932,partisan,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,partisan
+1933,partitioning,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,partitioning
+1934,passively,4,"B1, C1",secondary(ly:passive),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,passively
+1935,patriotic,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,ADJ,patriotic
+1936,patron,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,patron
+1937,peculiar,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,ADJ,peculiar
+1938,peg,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,pegs
+1939,penalty,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,penalty
+1940,penetrate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,penetrates
+1941,penicillin,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,penicillin
+1942,pension,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,pension
+1943,periodic,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,periodic
+1944,permeate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,VERB,permeate
+1945,personify,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,personified
+1946,perspiration,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,perspiration
+1947,pessimistic,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,pessimistic
+1948,picky,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,picky
+1949,pine,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,pine
+1950,pirate,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,pirates
+1951,pit,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,pit
+1952,placement,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,placement
+1953,plumber,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,plumber
+1954,pneumonia,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,pneumonia
+1955,pointed,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,pointed
+1956,pointless,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,pointless
+1957,politically,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,politically
+1958,practicality,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,practicalities
+1959,pragmatic,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,ADJ,pragmatic
+1960,prawn,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,prawns
+1961,precipitate,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,VERB,precipitated
+1962,predicament,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,predicament
+1963,preferable,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,preferable
+1964,preindustrial,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,preindustrial
+1965,prestige,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,prestige
+1966,priceless,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,priceless
+1967,primer,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,primer
+1968,priming,4,B2,secondary(ing:prime),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,priming
+1969,privately,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,privately
+1970,probe,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,VERB,probing
+1971,productively,4,"B1, C1",secondary(ly:productive),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,productively
+1972,prominence,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,prominence
+1973,prosperity,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,prosperity
+1974,province,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,province
+1975,psychologically,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,psychologically
+1976,publication,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,publications
+1977,publicity,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,publicity
+1978,pulse,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,pulse
+1979,punching,4.5,"B2, C1",secondary(ing:punch),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,punching
+1980,purchasing,4,B2,secondary(ing:purchase),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,purchasing
+1981,quarrel,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,quarrel
+1982,radiate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,radiated
+1983,radical,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,radical
+1984,rationally,4,"B1, C1",secondary(ly:rational),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,rationally
+1985,rattle,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,VERB,rattled
+1986,reactor,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,reactors
+1987,rebel,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,rebel
+1988,recalling,4,"B1, B2, C1",secondary(ing:recall),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,recalling
+1989,recollect,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,recollected
+1990,reconsider,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,reconsider
+1991,recreation,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,recreation
+1992,reflectively,4,B2,secondary(ly:reflective),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,reflectively
+1993,refuge,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,refuge
+1994,refugee,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,refugees
+1995,refusal,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,refusal
+1996,refute,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,VERB,refuted
+1997,regulating,4,B2,secondary(ing:regulate),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,regulating
+1998,reinforcement,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,reinforcement
+1999,relieved,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,relieved
+2000,remainder,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,remainder
+2001,replication,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,replication
+2002,repress,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,repress
+2003,repression,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,repression
+2004,residence,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,residence
+2005,residential,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,residential
+2006,resignation,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,resignation
+2007,respiration,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,respiration
+2008,retirement,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,retirement
+2009,revelation,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,revelations
+2010,revive,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,revive
+2011,rhinoceros,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,rhinoceros
+2012,rhyme,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,rhyme
+2013,roam,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,roaming
+2014,royalty,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,royalties
+2015,rub,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,rubs
+2016,sacred,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,sacred
+2017,sage,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,sage
+2018,salesperson,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,salesperson
+2019,scarcely,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,scarcely
+2020,scarlet,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,scarlet
+2021,scheduled,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,scheduled
+2022,scheme,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,scheme
+2023,scholasticism,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,scholasticism
+2024,scribble,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,VERB,scribbled
+2025,scuba,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,scuba
+2026,securely,4.33,"B1, B2, C2",secondary(ly:secure),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,securely
+2027,selfless,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,selfless
+2028,seminar,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,seminar
+2029,setback,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,setback
+2030,shabby,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,shabby
+2031,shaky,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,shaky
+2032,shipping,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,shipping
+2033,simplifie,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,simplifies
+2034,simultaneous,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,ADJ,simultaneous
+2035,sincere,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,sincere
+2036,skillfully,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,skillfully
+2037,socializing,4,B2,secondary(ing:socialize),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,socializing
+2038,solo,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,solo
+2039,soundtrack,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,soundtrack
+2040,sparing,4.5,"B2, C1",secondary(ing:spare),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,sparing
+2041,specialty,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,specialty
+2042,splice,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,VERB,splice
+2043,sponsorship,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,sponsorship
+2044,spray,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,spray
+2045,sprint,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,sprint
+2046,squad,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,squad
+2047,stance,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,stance
+2048,standardise,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,standardised
+2049,standardized,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,standardized
+2050,stereotyped,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,stereotyped
+2051,stereotyping,4.5,"B2, C1",secondary(ing:stereotype),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,stereotyping
+2052,stimulant,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,stimulant
+2053,stink,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,stink
+2054,stitch,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,stitching
+2055,straighten,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,straighten
+2056,strain,4,"B1, B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,strain
+2057,subdivision,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,subdivision
+2058,successively,4.5,"B2, C1",secondary(ly:successive),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,successively
+2059,suck,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,suck
+2060,summit,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,summit
+2061,supportive,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,supportive
+2062,susceptible,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,ADJ,susceptible
+2063,suspicion,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,suspicion
+2064,suspiciously,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,suspiciously
+2065,sword,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,swords
+2066,symbolic,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,symbolic
+2067,tagging,4,B2,secondary(ing:tag),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,tagging
+2068,tattoo,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,tattoo
+2069,telescoping,4,B2,secondary(ing:telescope),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,telescoping
+2070,temperate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,temperate
+2071,tender,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,tenders
+2072,tenderness,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,tenderness
+2073,terrifying,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,terrifying
+2074,testing,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,testing
+2075,therapist,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,therapists
+2076,thread,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,thread
+2077,tide,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,tide
+2078,tighten,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,tightening
+2079,tightening,4,"B1, C1",secondary(ing:tighten),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,tightenings
+2080,timeless,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,timeless
+2081,timely,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,timely
+2082,toll,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,toll
+2083,tomb,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,tomb
+2084,toss,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,tossing
+2085,tossing,4,"B1, C1",secondary(ing:toss),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,tossing
+2086,traitor,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,traitors
+2087,trajectory,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,trajectory
+2088,traverse,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,VERB,traversed
+2089,tray,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,tray
+2090,trickily,4,B2,secondary(ly:tricky),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,trickily
+2091,troop,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,troops
+2092,troublesome,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,troublesome
+2093,truthfully,4,B2,secondary(ly:truthful),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,truthfully
+2094,tulip,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,tulips
+2095,tuning,3.67,"A2, B2, C1",secondary(ing:tune),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,tuning
+2096,twinkle,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,twinkle
+2097,unacceptable,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,unacceptable
+2098,unbearable,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,unbearable
+2099,uncommonly,4,B2,secondary(ly:uncommon),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,uncommonly
+2100,undoubtedly,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,undoubtedly
+2101,unease,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,unease
+2102,unfashionable,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,unfashionable
+2103,unloading,4,B2,secondary(ing:unload),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,unloading
+2104,unmistakably,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,unmistakably
+2105,unofficial,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,unofficial
+2106,unpopular,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,unpopular
+2107,unreasonable,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,unreasonable
+2108,unsuccessfully,4,B2,secondary(ly:unsuccessful),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,unsuccessfully
+2109,unsuitable,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,unsuitable
+2110,upright,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,upright
+2111,vanish,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,vanish
+2112,variance,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,variances
+2113,vector,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,vector
+2114,vertically,4.5,"B2, C1",secondary(ly:vertical),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADV,vertically
+2115,vibrate,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,vibrate
+2116,vigor,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,vigor
+2117,volition,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,volition
+2118,voluntary,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,voluntary
+2119,voter,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,voters
+2120,vow,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,vowed
+2121,walker,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,walkers
+2122,ward,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,VERB,warding
+2123,wasp,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,wasps
+2124,watershed,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,watersheds
+2125,weed,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,weed
+2126,winding,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,winding
+2127,wit,4.5,"B2, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,wit
+2128,workout,4,"B1, C1",direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,workout
+2129,worm,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,worms
+2130,worsen,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,VERB,worsens
+2131,yearning,4,B2,secondary(ing:yearn),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,yearning
+2132,yeast,4.5,NAWL(B2/C1),nawl_academic,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,0,1,NOUN,yeast
+2133,yielding,4.5,"B2, C1",secondary(ing:yield),Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,yielding
+2134,youthful,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,ADJ,youthful
+2135,zebra,4,B2,direct_cefr,Lv4 B2 (3.5초과~4.5 · 수능 핵심),1,1,1,0,NOUN,zebra

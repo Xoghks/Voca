@@ -148,6 +148,12 @@ def main() -> None:
                 f"  - {detail['file']}: 홀/짝 중복 {detail['skipped_pages']}페이지 자동 제외 "
                 f"({detail['used_pages']}/{detail['total_pages']}페이지 사용)"
             )
+    empty_files = meta.get("empty_files", [])
+    if empty_files:
+        print(
+            f"[경고] 텍스트가 추출되지 않은 파일 {len(empty_files)}개 (스캔본 PDF 가능성): "
+            f"{', '.join(empty_files)}"
+        )
     print(f"추출 총 토큰  : {meta['total_tokens']:,}개")
     print(f"고유 단어 수  : {meta['unique_words']:,}개")
     print("=" * 60)

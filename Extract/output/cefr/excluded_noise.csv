@@ -1,0 +1,40 @@
+﻿Rank,Word,LevelScore,CEFR_Levels,MatchType,Tier,Count,DocFreq,UnglossedDocs,GlossedDocs,POS,Forms
+1,accord,,,noise_excluded,Noise (접두사/약어 제외),52,27,26,1,VERB,"accorded, according"
+2,non,,,noise_excluded,Noise (접두사/약어 제외),34,22,22,0,ADJ,non
+3,co,,,noise_excluded,Noise (접두사/약어 제외),14,11,11,0,NOUN,co
+4,pre,,,noise_excluded,Noise (접두사/약어 제외),12,9,8,1,ADJ,pre
+5,km,,,noise_excluded,Noise (접두사/약어 제외),8,4,4,0,NOUN,km
+6,cm,,,noise_excluded,Noise (접두사/약어 제외),6,2,2,0,NOUN,cm
+7,min,,,llm_skip,Noise (고유명사/약어/조각 제외),6,2,2,0,NOUN,"min, mins"
+8,ml,,,noise_excluded,Noise (접두사/약어 제외),5,1,1,0,NOUN,ml
+9,emily,,,llm_skip,Noise (고유명사/약어/조각 제외),4,4,4,0,ADV,emily
+10,cyber,,,noise_excluded,Noise (접두사/약어 제외),4,1,1,0,ADJ,cyber
+11,kg,,,noise_excluded,Noise (접두사/약어 제외),4,1,1,0,NOUN,kg
+12,hyper,,,noise_excluded,Noise (접두사/약어 제외),3,3,3,0,ADJ,hyper
+13,qr,,,noise_excluded,Noise (접두사/약어 제외),3,3,3,0,NOUN,qr
+14,quo,,,llm_skip,Noise (고유명사/약어/조각 제외),3,3,1,2,NOUN,quo
+15,versa,,,llm_skip,Noise (고유명사/약어/조각 제외),3,3,2,1,ADV,versa
+16,gps,,,llm_skip,Noise (고유명사/약어/조각 제외),3,2,2,0,NOUN,gps
+17,homo,,,llm_skip,Noise (고유명사/약어/조각 제외),2,2,2,0,NOUN,homo
+18,intentione,,,llm_skip,Noise (고유명사/약어/조각 제외),2,2,2,0,VERB,intentioned
+19,inter,,,noise_excluded,Noise (접두사/약어 제외),2,2,2,0,ADJ,inter
+20,jake,,,llm_skip,Noise (고유명사/약어/조각 제외),2,2,2,0,NOUN,jake
+21,mb,,,noise_excluded,Noise (접두사/약어 제외),2,2,2,0,NOUN,mb
+22,sub,,,noise_excluded,Noise (접두사/약어 제외),2,2,2,0,NOUN,sub
+23,da,,,noise_excluded,Noise (접두사/약어 제외),2,1,1,0,NOUN,da
+24,meta,,,noise_excluded,Noise (접두사/약어 제외),2,1,1,0,ADJ,meta
+25,multi,,,noise_excluded,Noise (접두사/약어 제외),2,1,1,0,ADJ,multi
+26,socio,,,noise_excluded,Noise (접두사/약어 제외),2,1,1,0,NOUN,socio
+27,ao,,,noise_excluded,Noise (접두사/약어 제외),1,1,1,0,VERB,ao
+28,ar,,,noise_excluded,Noise (접두사/약어 제외),1,1,1,0,NOUN,ar
+29,de,,,noise_excluded,Noise (접두사/약어 제외),1,1,1,0,VERB,de
+30,fi,,,noise_excluded,Noise (접두사/약어 제외),1,1,1,0,NOUN,fi
+31,intra,,,noise_excluded,Noise (접두사/약어 제외),1,1,1,0,ADJ,intra
+32,la,,,noise_excluded,Noise (접두사/약어 제외),1,1,1,0,NOUN,la
+33,mi,,,noise_excluded,Noise (접두사/약어 제외),1,1,1,0,NOUN,mi
+34,mid,,,noise_excluded,Noise (접두사/약어 제외),1,1,1,0,ADJ,mid
+35,quasi,,,noise_excluded,Noise (접두사/약어 제외),1,1,0,1,ADJ,quasi
+36,sd,,,noise_excluded,Noise (접두사/약어 제외),1,1,1,0,NOUN,sd
+37,semi,,,noise_excluded,Noise (접두사/약어 제외),1,1,1,0,ADJ,semi
+38,vo,,,noise_excluded,Noise (접두사/약어 제외),1,1,1,0,NOUN,vo
+39,wi,,,noise_excluded,Noise (접두사/약어 제외),1,1,1,0,ADJ,wi

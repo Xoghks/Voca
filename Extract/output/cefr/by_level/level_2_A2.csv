@@ -1,0 +1,1058 @@
+﻿Rank,Word,LevelScore,CEFR_Levels,MatchType,Tier,Count,DocFreq,UnglossedDocs,GlossedDocs,POS,Forms
+1,make,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),619,42,42,0,VERB,"made, make, makes, making"
+2,time,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),494,42,42,0,NOUN,"time, timed, times"
+3,way,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),330,42,42,0,NOUN,"way, ways"
+4,human,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),328,42,42,0,ADJ,"human, humans"
+5,need,2.5,"A1, A2, B1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),317,41,41,0,VERB,"need, needed, needing, needs"
+6,take,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),306,42,41,1,VERB,"take, taken, takes, taking, took"
+7,go,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),296,42,42,0,VERB,"go, goes, going, gone, went"
+8,good,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),292,42,42,0,ADJ,"best, good, goods"
+9,group,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),231,39,39,0,NOUN,"group, grouping, groups"
+10,experience,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),224,39,39,0,NOUN,"experience, experienced, experiences, experiencing"
+11,feel,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),195,42,42,0,VERB,"feel, feeling, feels, felt"
+12,high,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),177,41,41,0,ADJ,"high, higher, highest"
+13,place,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),172,41,41,0,NOUN,"place, placed, places, placing"
+14,less,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),171,42,42,0,ADV,"less, lesser"
+15,system,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),163,38,36,2,NOUN,"system, systems"
+16,form,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),161,41,41,0,NOUN,"form, formed, forming, forms"
+17,plant,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),159,29,29,0,NOUN,"plant, planted, planting, plants"
+18,provide,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),154,37,37,0,VERB,"provide, provided, provides, providing"
+19,age,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),148,36,36,0,NOUN,"age, aged, ages, aging"
+20,part,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),139,39,39,0,NOUN,"part, parts"
+21,live,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),138,36,35,1,VERB,"live, lived, lives, living"
+22,want,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),135,40,40,0,VERB,"want, wanted, wanting, wants"
+23,share,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),130,36,36,0,VERB,"share, shared, shares, sharing"
+24,back,2.5,"A1, A2, B1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),129,38,38,0,ADV,"back, backed, backs"
+25,self,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),129,36,36,0,NOUN,"self, selves"
+26,mean,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),128,40,40,0,VERB,"mean, meaning, means, meant"
+27,move,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),128,40,40,0,VERB,"move, moved, moves, moving"
+28,result,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),127,40,40,0,NOUN,"result, resulted, resulting, results"
+29,rather,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),125,39,39,0,ADV,rather
+30,point,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),125,38,38,0,NOUN,"point, pointed, pointing, points"
+31,try,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),124,37,37,0,VERB,"tried, tries, try, trying"
+32,allow,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),122,40,40,0,VERB,"allow, allowed, allowing, allows"
+33,behavior,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),120,35,35,0,NOUN,"behavior, behaviors"
+34,knowledge,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),120,35,35,0,NOUN,knowledge
+35,seem,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),117,39,39,0,VERB,"seem, seemed, seeming, seems"
+36,increase,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),117,35,35,0,VERB,"increase, increased, increases, increasing"
+37,develop,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),116,37,37,0,VERB,"develop, developed, developing, develops"
+38,hand,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),116,37,37,0,NOUN,"hand, handed, handing, hands"
+39,face,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),116,34,34,0,NOUN,"face, faced, faces, facing"
+40,view,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),113,35,35,0,NOUN,"view, viewed, viewing, views"
+41,consider,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),109,37,37,0,VERB,"consider, considered, considering, considers"
+42,design,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),108,34,34,0,NOUN,"design, designed, designing, designs"
+43,base,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),105,36,36,0,VERB,"base, based, basing"
+44,ability,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),104,37,37,0,NOUN,"abilities, ability"
+45,future,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),104,30,30,0,NOUN,"future, futures"
+46,light,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),102,32,32,0,NOUN,"light, lighter, lightest, lights, lit"
+47,lead,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),101,38,38,0,VERB,"lead, leading, leads, led"
+48,control,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),101,30,30,0,NOUN,"control, controlled, controlling, controls"
+49,set,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),100,40,40,0,VERB,"set, sets, setting"
+50,book,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),100,34,34,0,NOUN,"book, booked, booking, books"
+51,next,2.5,"A1, A2, B1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),98,38,38,0,ADJ,next
+52,decision,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),97,33,33,0,NOUN,"decision, decisions"
+53,public,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),97,30,30,0,ADJ,"public, publics"
+54,question,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),96,35,35,0,NOUN,"question, questioned, questioning, questions"
+55,service,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),96,34,34,0,NOUN,"service, services"
+56,response,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),94,38,38,0,NOUN,"response, responses"
+57,far,2.5,"A1, A2, B1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),92,35,35,0,ADV,"far, farther, further"
+58,focus,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),87,35,35,0,VERB,"focus, focused, focuses, focusing"
+59,likely,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),86,37,37,0,ADJ,likely
+60,simply,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),86,36,36,0,ADV,simply
+61,present,2.5,"A1, A2, B1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),85,33,33,0,ADJ,"present, presented, presenting, presents"
+62,offer,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),82,39,39,0,VERB,"offer, offered, offering, offers"
+63,effect,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),82,34,34,0,NOUN,"effect, effects"
+64,relationship,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),81,31,31,0,NOUN,"relationship, relationships"
+65,society,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),81,31,31,0,NOUN,"societies, society"
+66,attention,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),81,30,30,0,NOUN,attention
+67,performance,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),81,29,29,0,NOUN,"performance, performances"
+68,worry,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),80,39,39,0,VERB,"worried, worries, worry, worrying"
+69,hold,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),80,35,35,0,VERB,"held, hold, holding, holds"
+70,free,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),80,32,32,0,ADJ,"free, freed, freeing, frees"
+71,able,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),79,33,33,0,ADJ,able
+72,close,2.5,"A1, A2, B1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),79,33,33,0,ADJ,"close, closed, closer, closes, closest"
+73,appear,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),78,34,34,0,VERB,"appear, appeared, appears"
+74,last,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),76,37,37,0,ADJ,"last, lasted, lasting, lasts"
+75,little,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),76,32,32,0,ADJ,little
+76,receive,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),76,31,31,0,VERB,"receive, received, receives, receiving"
+77,scientific,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),75,33,33,0,ADJ,scientific
+78,name,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),74,33,33,0,NOUN,"name, named, names, naming"
+79,quality,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),74,30,30,0,NOUN,"qualities, quality"
+80,young,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),73,33,33,0,ADJ,"young, younger, youngest"
+81,choice,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),73,29,29,0,NOUN,"choice, choices"
+82,communication,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),73,25,25,0,NOUN,"communication, communications"
+83,available,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),71,34,34,0,ADJ,available
+84,kind,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),71,32,32,0,NOUN,"kind, kinds"
+85,interest,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),71,30,30,0,NOUN,"interest, interests"
+86,instead,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),70,35,35,0,ADV,instead
+87,bear,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),69,36,35,1,VERB,"bear, bearing, bears, born, borne"
+88,later,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),69,35,35,0,ADV,later
+89,exist,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),69,34,34,0,VERB,"exist, existed, existing, exists"
+90,physical,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),69,27,27,0,ADJ,physical
+91,suggest,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),68,35,35,0,VERB,"suggest, suggested, suggesting, suggests"
+92,certain,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),68,34,34,0,ADJ,certain
+93,record,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),68,33,33,0,VERB,"record, recorded, recording, records"
+94,act,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),68,31,31,0,VERB,"act, acted, acting, acts"
+95,evidence,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),68,29,29,0,NOUN,"evidence, evidenced"
+96,room,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),68,28,28,0,NOUN,"room, rooms"
+97,involve,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),66,31,31,0,VERB,"involve, involved, involves, involving"
+98,subject,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),66,29,29,0,NOUN,"subject, subjects"
+99,project,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),65,24,24,0,NOUN,"project, projected, projects"
+100,effort,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),64,33,33,0,NOUN,"effort, efforts"
+101,remain,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),64,31,31,0,VERB,"remain, remained, remaining, remains"
+102,type,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),64,29,29,0,NOUN,"type, typed, types, typing"
+103,market,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),64,24,24,0,NOUN,"market, markets"
+104,actually,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),63,36,36,0,ADV,actually
+105,key,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),63,31,31,0,NOUN,"key, keys"
+106,sometimes,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),63,28,28,0,ADV,sometimes
+107,past,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),62,32,32,0,NOUN,past
+108,audience,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),62,24,24,0,NOUN,"audience, audiences"
+109,support,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),61,33,33,0,VERB,"support, supported, supporting, supports"
+110,stand,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),60,33,33,0,VERB,"stand, standing, stands, stood"
+111,therefore,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),60,33,33,0,ADV,therefore
+112,movement,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),60,28,28,0,NOUN,"movement, movements"
+113,avoid,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),57,27,27,0,VERB,"avoid, avoided, avoiding, avoids"
+114,artist,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),57,26,26,0,NOUN,"artist, artists"
+115,step,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),57,26,26,0,NOUN,"step, stepped, stepping, steps"
+116,source,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),57,25,25,0,NOUN,"source, sources, sourcing"
+117,image,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),57,23,23,0,NOUN,"image, images, imaging"
+118,generation,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),57,22,22,0,NOUN,"generation, generations"
+119,serve,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),56,30,30,0,VERB,"serve, served, serves, serving"
+120,pattern,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),56,29,29,0,NOUN,"pattern, patterned, patterns"
+121,note,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),56,28,28,0,NOUN,"note, noted, notes, noting"
+122,price,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),56,28,28,0,NOUN,"price, priced, prices"
+123,depend,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),56,26,26,0,VERB,"depend, depended, depending, depends"
+124,law,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),56,23,22,1,NOUN,"law, laws"
+125,claim,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),56,22,22,0,NOUN,"claim, claimed, claiming, claims"
+126,continue,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),55,29,29,0,VERB,"continue, continued, continues, continuing"
+127,picture,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),55,25,25,0,NOUN,"picture, pictures"
+128,search,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),55,24,24,0,VERB,"search, searched, searches, searching"
+129,sleep,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),55,19,19,0,NOUN,"sleep, sleeping, slept"
+130,line,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),54,30,29,1,NOUN,"line, lines"
+131,impact,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),53,29,29,0,NOUN,"impact, impacted, impacts"
+132,second,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),53,29,29,0,ADJ,"second, seconds"
+133,achieve,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),53,28,28,0,VERB,"achieve, achieved, achieves, achieving"
+134,respond,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),52,30,30,0,VERB,"respond, responded, responding, responds"
+135,perhaps,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),52,29,29,0,ADV,perhaps
+136,recognize,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),52,27,27,0,VERB,"recognize, recognized, recognizes, recognizing"
+137,single,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),52,27,27,0,ADJ,single
+138,researcher,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),52,24,24,0,NOUN,"researcher, researchers"
+139,population,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),52,20,20,0,NOUN,"population, populations"
+140,specific,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),51,33,33,0,ADJ,specific
+141,opportunity,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),51,30,30,0,NOUN,"opportunities, opportunity"
+142,expect,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),51,28,28,0,VERB,"expect, expected, expecting, expects"
+143,distance,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),51,19,19,0,NOUN,"distance, distanced, distances"
+144,accept,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),50,29,29,0,VERB,"accept, accepted, accepting, accepts"
+145,reduce,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),50,28,28,0,VERB,"reduce, reduced, reducing"
+146,thinking,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),50,25,25,0,NOUN,thinking
+147,plan,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),50,24,24,0,NOUN,"plan, planned, planning, plans"
+148,indeed,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),49,29,29,0,ADV,indeed
+149,rise,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),49,27,27,0,VERB,"rise, risen, rises, rising, rose"
+150,simple,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),49,27,27,0,ADJ,"simple, simpler, simplest"
+151,clear,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),49,25,25,0,ADJ,"clear, clearer"
+152,task,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),49,25,25,0,NOUN,"task, tasks"
+153,detail,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),49,24,24,0,NOUN,"detail, detailed, detailing, details"
+154,expression,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),49,24,24,0,NOUN,"expression, expressions"
+155,competition,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),49,22,22,0,NOUN,"competition, competitions"
+156,hope,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),47,28,28,0,VERB,"hope, hopes"
+157,store,2.5,"A1, A2, B1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),47,26,26,0,VERB,"store, stored, stores, storing"
+158,degree,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),47,24,24,0,NOUN,"degree, degrees"
+159,digital,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),47,23,23,0,ADJ,digital
+160,wait,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),46,33,33,0,VERB,"wait, waited, waiting, waits"
+161,argue,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),46,28,28,0,VERB,"argue, argued, argues, arguing"
+162,sign,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),46,27,27,0,VERB,"sign, signed, signing, signs"
+163,care,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),46,26,26,0,NOUN,"care, cared, cares, caring"
+164,contrast,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),46,25,25,0,NOUN,"contrast, contrasted, contrasting, contrasts"
+165,purpose,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),46,25,25,0,NOUN,"purpose, purposes"
+166,chance,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),45,26,26,0,NOUN,"chance, chances"
+167,wrong,2.5,"A1, A2, B1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),45,25,25,0,ADJ,wrong
+168,talk,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),45,21,21,0,VERB,"talk, talked, talking, talks"
+169,perform,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),44,23,23,0,VERB,"perform, performed, performing, performs"
+170,stage,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),44,23,23,0,NOUN,"stage, stages"
+171,local,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),44,22,22,0,ADJ,"local, locals"
+172,stay,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),44,22,22,0,VERB,"stay, stayed, staying, stays"
+173,easily,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),43,27,27,0,ADV,easily
+174,fail,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),43,27,27,0,VERB,"fail, failed, failing, fails"
+175,test,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),43,22,22,0,NOUN,"test, tested, testing, tests"
+176,context,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),43,21,21,0,NOUN,"context, contexts"
+177,thought,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),43,21,21,0,NOUN,"thought, thoughts"
+178,creative,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),43,20,20,0,ADJ,creative
+179,affect,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),42,27,27,0,VERB,"affect, affected, affecting, affects"
+180,finally,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),42,27,27,0,ADV,finally
+181,fall,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),42,24,24,0,VERB,"fall, fallen, falling, falls, fell"
+182,necessary,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),41,26,26,0,ADJ,necessary
+183,wonder,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),41,25,25,0,VERB,"wonder, wondered, wondering, wonders"
+184,advantage,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),41,23,23,0,NOUN,"advantage, advantages"
+185,discover,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),41,22,22,0,VERB,"discover, discovered, discovering, discovers"
+186,represent,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),41,21,21,0,VERB,"represent, represented, representing, represents"
+187,film,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),41,18,18,0,NOUN,"film, filmed, films"
+188,education,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),41,17,17,0,NOUN,education
+189,importance,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),40,28,28,0,NOUN,importance
+190,direct,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),40,27,27,0,ADJ,"direct, directed, directing, directs"
+191,strategy,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),40,22,22,0,NOUN,"strategies, strategy"
+192,training,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),40,22,22,0,NOUN,training
+193,trip,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),40,21,21,0,NOUN,"trip, trips"
+194,reply,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),39,25,25,0,VERB,"replied, reply, replying"
+195,guide,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),39,23,23,0,VERB,"guide, guided, guides, guiding"
+196,direction,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),39,21,21,0,NOUN,"direction, directions"
+197,protect,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),39,21,21,0,VERB,"protect, protected, protecting, protects"
+198,notice,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),38,27,27,0,VERB,"notice, noticed, noticing"
+199,method,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),38,25,25,0,NOUN,"method, methods"
+200,whole,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),38,25,25,0,ADJ,whole
+201,head,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),38,24,24,0,NOUN,"head, headed, heading, heads"
+202,industry,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),38,22,22,0,NOUN,"industries, industry"
+203,negative,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),38,22,21,1,ADJ,"negative, negatives"
+204,pass,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),38,20,20,0,VERB,"pass, passed, passes, passing"
+205,report,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),38,20,20,0,VERB,"report, reported, reporting, reports"
+206,program,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),38,18,18,0,NOUN,"program, programmed, programming, programs"
+207,encourage,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),37,24,24,0,VERB,"encourage, encouraged, encourages, encouraging"
+208,express,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),37,23,23,0,VERB,"express, expressed, expresses, expressing"
+209,political,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),37,21,21,0,ADJ,political
+210,variety,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),37,21,21,0,NOUN,"varieties, variety"
+211,manager,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),37,20,20,0,NOUN,"manager, managers"
+212,model,2.5,"A1, A2, B1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),37,20,20,0,NOUN,"model, models"
+213,smile,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),37,20,20,0,VERB,"smile, smiled, smiles, smiling"
+214,pick,2.5,"A1, A2, B1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),36,24,24,0,VERB,"pick, picked, picking, picks"
+215,complete,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),36,23,23,0,VERB,"complete, completed, completes, completing"
+216,organization,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),36,20,20,0,NOUN,"organization, organizations"
+217,survive,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),36,18,18,0,VERB,"survive, survived, survives, surviving"
+218,reflect,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),35,23,23,0,VERB,"reflect, reflected, reflecting, reflects"
+219,enter,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),35,21,21,0,VERB,"enter, entered, entering, enters"
+220,career,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),35,18,18,0,NOUN,"career, careers"
+221,apply,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),34,25,25,0,VERB,"applied, applies, apply, applying"
+222,prevent,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),34,24,24,0,VERB,"prevent, prevented, preventing, prevents"
+223,consequence,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),34,23,23,0,NOUN,"consequence, consequences"
+224,difficulty,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),34,22,22,0,NOUN,"difficulties, difficulty"
+225,invite,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),34,21,21,0,VERB,"invite, invited, invites, inviting"
+226,network,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),34,17,17,0,NOUN,"network, networking, networks"
+227,manage,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),33,22,22,0,VERB,"manage, managed, manages, managing"
+228,production,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),33,22,22,0,NOUN,production
+229,general,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),33,20,20,0,ADJ,general
+230,realize,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),33,20,20,0,VERB,"realize, realized, realizing"
+231,familiar,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),33,19,19,0,ADJ,familiar
+232,climate,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),33,18,18,0,NOUN,"climate, climates"
+233,disease,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),33,13,13,0,NOUN,"disease, diseases"
+234,deal,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),32,24,24,0,VERB,"deal, dealing, deals"
+235,slow,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),32,23,23,0,ADJ,"slow, slowed, slower, slowing, slows"
+236,connect,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),32,22,22,0,VERB,"connect, connected, connecting, connects"
+237,race,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),32,21,21,0,NOUN,"race, raced, races"
+238,several,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),32,19,19,0,ADJ,several
+239,path,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),32,16,16,0,NOUN,"path, paths"
+240,fashion,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),32,15,15,0,NOUN,fashion
+241,insect,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),32,13,13,0,NOUN,"insect, insects"
+242,clearly,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),31,22,22,0,ADV,clearly
+243,mistake,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),31,22,22,0,NOUN,"mistake, mistaken, mistakes"
+244,especially,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),31,21,21,0,ADV,especially
+245,bit,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),31,20,20,0,NOUN,"bit, bits"
+246,star,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),31,18,18,0,NOUN,"star, stared, staring, stars"
+247,forest,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),31,15,15,0,NOUN,"forest, forested, forests"
+248,fiction,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),31,12,12,0,NOUN,fiction
+249,wide,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),30,26,26,0,ADJ,"wide, wider"
+250,rest,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),30,24,24,0,NOUN,"rest, rested, rests"
+251,center,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),30,20,20,0,NOUN,"center, centered, centers"
+252,device,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),30,20,20,0,NOUN,"device, devices"
+253,chemical,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),30,19,19,0,NOUN,"chemical, chemicals"
+254,catch,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),30,18,18,0,VERB,"catch, catches, catching, caught"
+255,alternative,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),30,15,15,0,ADJ,"alternative, alternatives"
+256,touch,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),30,13,13,0,VERB,"touch, touched, touches, touching"
+257,addition,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),29,22,22,0,NOUN,addition
+258,judge,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),29,21,21,0,VERB,"judge, judged, judges, judging"
+259,push,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),29,21,21,0,VERB,"push, pushed, pushes, pushing"
+260,exactly,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),29,20,20,0,ADV,exactly
+261,explore,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),29,20,20,0,VERB,"explore, explored, exploring"
+262,gap,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),29,19,19,0,NOUN,"gap, gaps"
+263,cover,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),29,17,17,0,VERB,"cover, covered, covering, covers"
+264,discovery,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),29,17,17,0,NOUN,"discoveries, discovery"
+265,exhibition,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),29,16,16,0,NOUN,"exhibition, exhibitions"
+266,professor,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),29,14,14,0,NOUN,professor
+267,wind,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),29,9,9,0,NOUN,"wind, winds"
+268,contact,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),28,23,23,0,NOUN,"contact, contacted, contacts"
+269,certainly,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),28,20,20,0,ADV,certainly
+270,promise,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),28,19,19,0,VERB,"promise, promised, promises, promising"
+271,release,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),28,18,18,0,VERB,"release, released, releases, releasing"
+272,fresh,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),28,17,17,0,ADJ,fresh
+273,tour,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),28,17,17,0,NOUN,"tour, toured, tours"
+274,match,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),28,16,16,0,VERB,"match, matched, matches, matching"
+275,agent,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),28,10,10,0,NOUN,"agent, agents"
+276,daily,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),27,24,24,0,ADJ,daily
+277,basic,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),27,19,19,0,ADJ,"basic, basics"
+278,possibility,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),27,17,17,0,NOUN,"possibilities, possibility"
+279,refer,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),27,16,16,0,VERB,"refer, referred, referring, refers"
+280,review,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),27,16,16,0,NOUN,"review, reviewed, reviewing, reviews"
+281,land,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),27,15,15,0,NOUN,"land, landed, lands"
+282,author,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),27,14,14,0,NOUN,"author, authors"
+283,pleasure,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),27,11,11,0,NOUN,"pleasure, pleasures"
+284,completely,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),26,22,22,0,ADV,completely
+285,pull,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),26,20,20,0,VERB,"pull, pulled, pulling, pulls"
+286,solution,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),26,20,20,0,NOUN,"solution, solutions"
+287,manner,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),26,18,18,0,NOUN,"manner, manners"
+288,replace,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),26,18,18,0,VERB,"replace, replaced, replaces, replacing"
+289,attend,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),26,17,17,0,VERB,"attend, attended, attending"
+290,talent,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),26,16,16,0,NOUN,"talent, talents"
+291,explanation,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),26,14,14,0,NOUN,"explanation, explanations"
+292,behave,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),26,13,13,0,VERB,"behave, behaved, behaves, behaving"
+293,intelligence,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),26,13,13,0,NOUN,intelligence
+294,appreciate,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),25,18,18,0,VERB,"appreciate, appreciated, appreciating"
+295,graduate,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),25,18,18,0,VERB,"graduate, graduated, graduates, graduating"
+296,opposite,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),25,18,18,0,NOUN,opposite
+297,immediately,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),25,17,17,0,ADV,immediately
+298,medical,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),25,17,17,0,ADJ,medical
+299,tradition,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),25,16,16,0,NOUN,"tradition, traditions"
+300,architecture,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),25,15,15,0,NOUN,"architecture, architectures"
+301,escape,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),25,15,15,0,VERB,"escape, escaped, escapes, escaping"
+302,list,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),25,15,15,0,NOUN,"list, listed, lists"
+303,truth,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),25,14,14,0,NOUN,"truth, truths"
+304,private,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),25,13,13,0,ADJ,private
+305,leaf,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),25,12,12,0,NOUN,"leaf, leaves"
+306,lie,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),24,20,19,1,VERB,"lay, lie, lies, lying"
+307,nervous,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),24,20,20,0,ADJ,nervous
+308,correct,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),24,18,18,0,ADJ,"correct, corrected, corrects"
+309,active,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),24,17,17,0,ADJ,active
+310,predict,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),24,17,17,0,VERB,"predict, predicted, predicting, predicts"
+311,app,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),24,16,16,0,NOUN,"app, apps"
+312,option,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),24,16,16,0,NOUN,"option, options"
+313,outside,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),24,16,16,0,ADV,outside
+314,weight,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),24,16,16,0,NOUN,"weight, weighted"
+315,argument,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),24,15,15,0,NOUN,"argument, arguments"
+316,error,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),24,15,15,0,NOUN,"error, errors"
+317,region,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),24,15,15,0,NOUN,"region, regions"
+318,tie,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),24,14,14,0,NOUN,"tie, tied, ties"
+319,ancient,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),24,13,13,0,ADJ,"ancient, ancients"
+320,taste,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),24,11,11,0,VERB,"taste, tasted, tastes, tasting"
+321,gather,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),23,19,19,0,VERB,"gather, gathered, gathering"
+322,suddenly,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),23,18,18,0,ADV,suddenly
+323,communicate,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),23,17,17,0,VERB,"communicate, communicated, communicates, communicating"
+324,contain,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),23,17,17,0,VERB,"contain, contained, containing, contains"
+325,invent,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),23,15,15,0,VERB,"invent, invented, inventing, invents"
+326,photograph,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),23,15,15,0,NOUN,"photograph, photographed, photographing, photographs"
+327,traditional,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),23,15,15,0,ADJ,traditional
+328,warm,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),23,15,15,0,ADJ,"warm, warmed, warmer, warming, warms"
+329,collection,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),23,14,14,0,NOUN,"collection, collections"
+330,discussion,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),23,14,14,0,NOUN,"discussion, discussions"
+331,hit,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),23,13,13,0,VERB,"hit, hits, hitting"
+332,personality,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),23,13,13,0,NOUN,"personalities, personality"
+333,alive,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),23,11,11,0,ADJ,alive
+334,recommend,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),22,19,19,0,VERB,"recommend, recommended, recommends"
+335,confident,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),22,18,18,0,ADJ,confident
+336,organize,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),22,17,17,0,VERB,"organize, organized, organizing"
+337,remove,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),22,17,16,1,VERB,"remove, removed, removes, removing"
+338,independent,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),22,16,16,0,ADJ,independent
+339,raise,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),22,16,16,0,VERB,"raise, raised, raises, raising"
+340,cut,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),22,15,15,0,VERB,"cut, cuts, cutting"
+341,government,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),22,15,15,0,NOUN,"government, governments"
+342,death,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),22,14,14,0,NOUN,"death, deaths"
+343,block,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),22,13,13,0,VERB,"block, blocked, blocking, blocks"
+344,plastic,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),22,12,12,0,NOUN,"plastic, plastics"
+345,metal,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),22,9,9,0,NOUN,"metal, metals"
+346,mirror,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),22,9,9,0,NOUN,"mirror, mirrored, mirroring, mirrors"
+347,instrument,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),22,8,8,0,NOUN,"instrument, instruments"
+348,apart,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),21,18,18,0,ADV,apart
+349,powerful,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),21,17,17,0,ADJ,powerful
+350,nation,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),21,15,15,0,NOUN,"nation, nations"
+351,background,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),21,13,13,0,NOUN,"background, backgrounds"
+352,kid,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),21,12,12,0,NOUN,"kid, kids"
+353,wild,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),21,12,12,0,ADJ,"wild, wildest"
+354,vehicle,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),21,8,8,0,NOUN,"vehicle, vehicles"
+355,repeat,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),20,18,18,0,VERB,"repeat, repeated, repeating, repeats"
+356,impossible,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),20,17,17,0,ADJ,impossible
+357,recent,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),20,17,17,0,ADJ,recent
+358,drop,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),20,15,15,0,VERB,"drop, dropped, dropping, drops"
+359,shout,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),20,14,14,0,VERB,"shout, shouted, shouting"
+360,winner,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),20,14,14,0,NOUN,"winner, winners"
+361,attitude,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),20,13,13,0,NOUN,"attitude, attitudes"
+362,prize,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),20,13,13,0,NOUN,"prize, prizes"
+363,scene,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),20,13,13,0,NOUN,"scene, scenes"
+364,belong,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),20,12,12,0,VERB,"belong, belonged, belonging, belongs"
+365,exchange,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),20,12,12,0,VERB,"exchange, exchanged, exchanges, exchanging"
+366,labor,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),20,11,11,0,NOUN,"labor, labors"
+367,speaker,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),20,11,11,0,NOUN,"speaker, speakers"
+368,male,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),20,10,10,0,ADJ,"male, males"
+369,seed,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),20,5,5,0,NOUN,"seed, seeds"
+370,slowly,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),19,18,18,0,ADV,slowly
+371,publish,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),19,17,17,0,VERB,"published, publishing"
+372,disappear,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),19,16,16,0,VERB,"disappear, disappeared, disappearing, disappears"
+373,injury,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),19,16,16,0,NOUN,"injuries, injury"
+374,regularly,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),19,15,15,0,ADV,regularly
+375,seat,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),19,15,15,0,NOUN,"seat, seated, seats"
+376,earn,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),19,14,14,0,VERB,"earn, earned"
+377,season,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),19,14,14,0,NOUN,"season, seasons"
+378,attack,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),19,13,13,0,NOUN,"attack, attacked, attacking, attacks"
+379,link,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),19,13,13,0,NOUN,"link, linked, linking, links"
+380,ordinary,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),19,13,13,0,ADJ,ordinary
+381,surprise,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),19,13,13,0,NOUN,"surprise, surprised"
+382,suppose,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),19,12,12,0,VERB,"suppose, supposed"
+383,disaster,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),19,11,11,0,NOUN,"disaster, disasters"
+384,repair,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),19,11,11,0,NOUN,"repair, repairing, repairs"
+385,score,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),19,9,8,1,NOUN,"score, scored, scores, scoring"
+386,ship,2.5,"A1, A2, B1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),19,7,7,0,NOUN,"ship, ships"
+387,pressure,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),18,16,16,0,NOUN,"pressure, pressured, pressures"
+388,unfortunately,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),18,16,16,0,ADV,unfortunately
+389,welcome,2.5,"A1, A2, B1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),18,16,16,0,VERB,"welcome, welcomed, welcoming"
+390,ahead,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),18,14,13,1,ADV,ahead
+391,further,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),18,14,14,0,ADJ,further
+392,parking,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),18,14,14,0,NOUN,parking
+393,suit,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),18,14,14,0,VERB,"suit, suited, suits"
+394,wave,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),18,14,14,0,NOUN,"wave, waved, waves, waving"
+395,series,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),18,12,12,0,NOUN,series
+396,fight,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),18,11,11,0,VERB,"fight, fighting, fights, fought"
+397,indicate,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),18,11,11,0,VERB,"indicate, indicated, indicates, indicating"
+398,brand,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),18,10,10,0,NOUN,"brand, branded, brands"
+399,earth,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),18,10,10,0,NOUN,earth
+400,native,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),18,9,9,0,ADJ,"native, natives"
+401,glad,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),17,15,15,0,ADJ,glad
+402,recently,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),17,15,15,0,ADV,recently
+403,nearly,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),17,14,14,0,ADV,nearly
+404,strength,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),17,13,13,0,NOUN,"strength, strengths"
+405,feed,2.5,"A1, A2, B1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),17,12,12,0,VERB,"fed, feed, feeding, feeds"
+406,ideal,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),17,12,12,0,ADJ,"ideal, ideals"
+407,serious,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),17,12,12,0,ADJ,serious
+408,board,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),17,9,9,0,NOUN,"board, boarded, boards"
+409,bee,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),17,7,7,0,NOUN,"bee, bees"
+410,fish,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),17,6,6,0,NOUN,fish
+411,shop,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),16,13,13,0,NOUN,"shop, shopping, shops"
+412,cycle,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),16,11,11,0,NOUN,"cycle, cycles"
+413,main,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),16,10,10,0,ADJ,main
+414,painter,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),16,10,10,0,NOUN,"painter, painters"
+415,platform,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),16,10,10,0,NOUN,"platform, platforms"
+416,sentence,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),16,10,10,0,NOUN,"sentence, sentenced, sentences"
+417,lock,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),16,9,9,0,VERB,"lock, locked, locking, locks"
+418,planet,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),16,9,9,0,NOUN,"planet, planets"
+419,wood,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),16,9,9,0,NOUN,"wood, woods"
+420,advertising,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),16,7,7,0,NOUN,advertising
+421,recording,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),16,7,7,0,NOUN,"recording, recordings"
+422,skin,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),16,7,7,0,NOUN,"skin, skins"
+423,grateful,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),15,15,15,0,ADJ,grateful
+424,consist,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),15,14,14,0,VERB,"consist, consisted, consisting, consists"
+425,half,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),15,14,14,0,NOUN,"half, halves"
+426,helpful,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),15,12,12,0,ADJ,helpful
+427,safe,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),15,12,11,1,ADJ,"safe, safer"
+428,admit,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),15,11,11,0,VERB,"admit, admitted"
+429,formal,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),15,11,11,0,ADJ,formal
+430,react,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),15,11,11,0,VERB,"react, reacting, reacts"
+431,survey,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),15,11,11,0,NOUN,"survey, surveyed, surveying"
+432,teaching,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),15,11,11,0,NOUN,teaching
+433,childhood,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),15,10,10,0,NOUN,childhood
+434,map,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),15,10,10,0,NOUN,"map, maps"
+435,mark,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),15,10,10,0,VERB,"mark, marked, marks"
+436,surprised,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),15,10,10,0,ADJ,surprised
+437,unusual,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),15,10,10,0,ADJ,unusual
+438,athlete,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),15,8,8,0,NOUN,"athlete, athletes"
+439,smart,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),15,8,8,0,ADJ,"smart, smartest"
+440,dear,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),14,14,14,0,ADJ,dear
+441,temperature,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),14,13,13,0,NOUN,"temperature, temperatures"
+442,average,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),14,12,12,0,ADJ,average
+443,cheap,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),14,12,12,0,ADJ,"cheap, cheaper, cheapest"
+444,crowd,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),14,12,12,0,NOUN,"crowd, crowded, crowds"
+445,danger,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),14,11,11,0,NOUN,"danger, dangers"
+446,international,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),14,10,10,0,ADJ,international
+447,invention,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),14,10,10,0,NOUN,"invention, inventions"
+448,snack,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),14,10,10,0,NOUN,"snack, snacks"
+449,award,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),14,9,9,0,NOUN,"award, awarded, awarding, awards"
+450,wake,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),14,9,9,0,VERB,"wake, waking, woke, woken"
+451,unit,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),14,8,8,0,NOUN,"unit, units"
+452,pricing,2.5,"A1, B2",secondary(ing:price),Lv2 A2 (1.5초과~2.5 · 중학 기초),14,4,4,0,NOUN,pricing
+453,spider,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),14,4,4,0,NOUN,"spider, spiders"
+454,couple,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),13,12,12,0,NOUN,"couple, coupled, couples, coupling"
+455,extremely,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),13,12,12,0,ADV,extremely
+456,usual,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),13,12,12,0,ADJ,usual
+457,appearance,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),13,11,11,0,NOUN,"appearance, appearances"
+458,mile,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),13,11,11,0,NOUN,"mile, miles"
+459,regular,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),13,11,11,0,ADJ,regular
+460,favor,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),13,10,10,0,VERB,"favor, favored, favoring, favors"
+461,maker,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),13,10,10,0,NOUN,"maker, makers"
+462,prediction,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),13,10,10,0,NOUN,"prediction, predictions"
+463,proper,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),13,10,10,0,ADJ,proper
+464,seriously,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),13,10,10,0,ADV,seriously
+465,beginner,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),13,9,9,0,NOUN,"beginner, beginners"
+466,foot,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),13,9,9,0,NOUN,"feet, foot"
+467,quantity,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),13,9,9,0,NOUN,"quantities, quantity"
+468,fair,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),13,8,8,0,ADJ,fair
+469,gas,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),13,7,7,0,NOUN,"gas, gases"
+470,hunter,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),13,7,7,0,NOUN,"hunter, hunters"
+471,lecture,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),13,7,7,0,NOUN,"lecture, lectures"
+472,pain,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),13,7,7,0,NOUN,"pain, pains"
+473,square,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),13,7,7,0,NOUN,"square, squares"
+474,web,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),13,7,7,0,NOUN,web
+475,gallery,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),13,6,6,0,NOUN,"galleries, gallery"
+476,leather,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),13,6,6,0,NOUN,"leather, leathers"
+477,mood,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),13,6,6,0,NOUN,"mood, moods"
+478,comfortable,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),12,11,11,0,ADJ,comfortable
+479,disappointed,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),12,11,11,0,ADJ,disappointed
+480,extra,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),12,11,11,0,ADJ,extra
+481,possibly,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),12,11,11,0,ADV,possibly
+482,successfully,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),12,11,11,0,ADV,successfully
+483,typical,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),12,11,11,0,ADJ,typical
+484,advanced,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),12,10,10,0,ADJ,advanced
+485,compete,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),12,10,10,0,VERB,"compete, competed, competing"
+486,director,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),12,10,10,0,NOUN,"director, directors"
+487,normal,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),12,10,10,0,ADJ,normal
+488,shake,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),12,10,10,0,VERB,"shake, shakes, shaking, shook"
+489,behaviour,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),12,9,9,0,NOUN,"behaviour, behaviours"
+490,twentieth,2,A2,llm_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),12,9,9,0,ADJ,twentieth
+491,branch,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),12,8,8,0,NOUN,"branch, branches"
+492,coach,2.5,"A1, A2, B1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),12,8,8,0,NOUN,"coach, coaches"
+493,friendly,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),12,8,8,0,ADJ,friendly
+494,instructor,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),12,8,8,0,NOUN,"instructor, instructors"
+495,assistant,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),12,7,7,0,NOUN,"assistant, assistants"
+496,coin,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),12,7,7,0,NOUN,"coin, coined, coins"
+497,engine,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),12,7,7,0,NOUN,"engine, engines"
+498,farming,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),12,7,7,0,NOUN,farming
+499,climb,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),12,6,6,0,VERB,"climb, climbed, climbing"
+500,journalist,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),12,6,6,0,NOUN,"journalist, journalists"
+501,earthquake,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),12,3,3,0,NOUN,"earthquake, earthquakes"
+502,accident,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,11,11,0,NOUN,"accident, accidents"
+503,flood,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,11,11,0,NOUN,"flood, flooded, floods"
+504,definitely,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,10,10,0,ADV,definitely
+505,destroy,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,10,10,0,VERB,"destroy, destroyed, destroying"
+506,hurry,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,10,10,0,VERB,"hurried, hurry, hurrying"
+507,amazing,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,9,9,0,ADJ,amazing
+508,cross,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,9,9,0,VERB,"cross, crossed, crossing"
+509,drawing,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,9,9,0,NOUN,"drawing, drawings"
+510,due,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,9,9,0,ADJ,due
+511,equipment,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,9,9,0,NOUN,equipment
+512,huge,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,9,9,0,ADJ,huge
+513,instruction,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,9,9,0,NOUN,"instruction, instructions"
+514,laugh,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,9,9,0,VERB,"laugh, laughed, laughs"
+515,mention,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,9,9,0,VERB,"mention, mentioned, mentions"
+516,near,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,9,9,0,ADJ,"near, nearest"
+517,mathematic,2.5,"A2, B1",secondary(form:mathematics),Lv2 A2 (1.5초과~2.5 · 중학 기초),11,8,8,0,NOUN,mathematics
+518,ocean,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,8,8,0,NOUN,"ocean, oceans"
+519,perfectly,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,8,8,0,ADV,perfectly
+520,photography,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,8,8,0,NOUN,photography
+521,weak,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,8,8,0,ADJ,"weak, weaker"
+522,finger,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,7,7,0,NOUN,"finger, fingers"
+523,introduction,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,7,7,0,NOUN,introduction
+524,physics,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,7,7,0,NOUN,physics
+525,architect,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,6,6,0,NOUN,"architect, architects"
+526,gate,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,6,6,0,NOUN,"gate, gates"
+527,stranger,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,6,6,0,NOUN,"stranger, strangers"
+528,soft,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),11,5,5,0,ADJ,"soft, softer"
+529,confuse,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),10,10,10,0,VERB,"confuse, confused"
+530,request,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),10,10,10,0,VERB,"request, requested, requests"
+531,pleasant,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),10,9,9,0,ADJ,pleasant
+532,quiet,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),10,9,9,0,ADJ,"quiet, quieting"
+533,remind,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),10,9,9,0,VERB,"remind, reminded, reminds"
+534,remote,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),10,9,9,0,ADJ,remote
+535,secret,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),10,9,9,0,NOUN,"secret, secrets"
+536,beauty,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),10,8,8,0,NOUN,beauty
+537,container,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),10,8,8,0,NOUN,"container, containers"
+538,intelligent,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),10,8,8,0,ADJ,intelligent
+539,smartphone,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),10,8,8,0,NOUN,"smartphone, smartphones"
+540,sum,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),10,8,8,0,NOUN,sum
+541,circle,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),10,7,7,0,NOUN,"circle, circled, circles, circling"
+542,department,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),10,7,7,0,NOUN,"department, departments"
+543,emergency,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),10,7,7,0,NOUN,"emergencies, emergency"
+544,happiness,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),10,7,7,0,NOUN,happiness
+545,jump,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),10,7,7,0,VERB,"jump, jumped, jumping"
+546,normally,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),10,7,7,0,ADV,normally
+547,software,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),10,7,7,0,NOUN,software
+548,plate,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),10,6,6,0,NOUN,"plate, plates"
+549,electric,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),10,5,5,0,ADJ,electric
+550,leisure,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),10,3,3,0,NOUN,leisure
+551,duck,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),10,1,1,0,NOUN,"duck, ducks"
+552,following,2.5,"A1, A2, B1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,9,9,0,NOUN,following
+553,hardly,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,9,9,0,ADV,hardly
+554,strict,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,9,9,0,ADJ,strict
+555,electronic,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,8,8,0,ADJ,"electronic, electronics"
+556,guess,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,8,8,0,VERB,"guess, guesses, guessing"
+557,heavily,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,8,8,0,ADV,heavily
+558,incredible,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,8,8,0,ADJ,incredible
+559,physically,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,8,8,0,ADV,physically
+560,sight,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,8,8,0,NOUN,"sight, sights"
+561,surprising,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,8,8,0,ADJ,surprising
+562,uniform,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,8,8,0,ADJ,uniform
+563,attractive,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,7,7,0,ADJ,attractive
+564,chat,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,7,7,0,NOUN,"chat, chats, chatting"
+565,flat,2.5,"A1, A2, B1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,7,7,0,ADJ,flat
+566,lawyer,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,7,7,0,NOUN,"lawyer, lawyers"
+567,pack,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,7,7,0,VERB,"pack, packed, packs"
+568,sunlight,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,7,7,0,NOUN,sunlight
+569,symbol,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,7,7,0,NOUN,"symbol, symbols"
+570,bar,2.5,"A1, A2, B1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,6,6,0,NOUN,"bar, bars"
+571,chimpanzee,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,6,6,0,NOUN,"chimpanzee, chimpanzees"
+572,ill,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,6,6,0,ADV,"ill, ills"
+573,stomach,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,6,6,0,NOUN,"stomach, stomachs"
+574,waiting,2.33,"A1, A2, B2",secondary(ing:wait),Lv2 A2 (1.5초과~2.5 · 중학 기초),9,6,6,0,NOUN,waiting
+575,click,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,5,5,0,VERB,"click, clicking, clicks"
+576,possession,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,5,5,0,NOUN,"possession, possessions"
+577,string,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,5,5,0,NOUN,"string, strings"
+578,tourism,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,5,5,0,NOUN,tourism
+579,column,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,4,4,0,NOUN,"column, columns"
+580,cereal,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,2,2,0,NOUN,"cereal, cereals"
+581,honey,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,2,2,0,NOUN,"honey, honeys"
+582,racket,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),9,2,2,0,NOUN,racket
+583,concentrate,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,8,8,0,VERB,"concentrate, concentrated, concentrates, concentrating"
+584,confused,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,8,8,0,ADJ,confused
+585,forever,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,8,8,0,ADV,forever
+586,pleased,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,8,8,0,ADJ,pleased
+587,smooth,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,8,8,0,ADJ,"smooth, smooths"
+588,spring,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,8,8,0,NOUN,"spring, sprung"
+589,strongly,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,8,8,0,ADV,strongly
+590,chair,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,7,7,0,NOUN,"chair, chairs"
+591,differently,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,7,7,0,ADV,differently
+592,illness,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,7,7,0,NOUN,"illness, illnesses"
+593,lift,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,7,7,0,VERB,"lift, lifted, lifting, lifts"
+594,mostly,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,7,7,0,ADV,mostly
+595,quietly,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,7,7,0,ADV,quietly
+596,sink,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,7,7,0,VERB,"sank, sink, sinking, sunk"
+597,bury,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,6,6,0,VERB,"buried, bury"
+598,either,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,6,6,0,ADV,either
+599,loud,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,6,6,0,ADJ,"loud, loudest"
+600,staff,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,6,6,0,NOUN,"staff, staffed, staffing"
+601,vocabulary,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,6,6,0,NOUN,vocabulary
+602,vote,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,6,6,0,NOUN,"vote, votes, voting"
+603,mail,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,5,5,0,NOUN,"mail, mailed"
+604,script,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,5,5,0,NOUN,"script, scripts"
+605,smell,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,5,5,0,NOUN,"smell, smelled, smells"
+606,glove,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,4,4,0,NOUN,"glove, gloves"
+607,learner,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,4,4,0,NOUN,learners
+608,rat,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,4,4,0,NOUN,"rated, rats"
+609,elevator,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,3,3,0,NOUN,"elevator, elevators"
+610,weekday,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,3,3,0,NOUN,"weekday, weekdays"
+611,hiking,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,2,2,0,NOUN,hiking
+612,bookcase,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),8,1,1,0,NOUN,bookcase
+613,admire,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,7,7,0,VERB,"admire, admired, admiring"
+614,dead,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,7,7,0,ADJ,dead
+615,inside,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,7,7,0,ADV,inside
+616,interview,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,7,7,0,NOUN,"interview, interviewed, interviewing, interviews"
+617,uncertain,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,7,7,0,ADJ,uncertain
+618,advertise,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,6,6,0,VERB,"advertise, advertised, advertising"
+619,anyway,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,6,6,0,ADV,anyway
+620,apologize,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,6,6,0,VERB,"apologize, apologized"
+621,army,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,6,6,0,NOUN,"armies, army"
+622,arrange,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,6,6,0,VERB,"arrange, arranged, arranging"
+623,arrangement,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,6,6,0,NOUN,"arrangement, arrangements"
+624,blow,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,6,6,0,VERB,"blew, blow, blowing, blown"
+625,breathe,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,6,6,0,VERB,"breathe, breathes, breathing"
+626,classical,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,6,6,0,ADJ,classical
+627,entertainment,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,6,6,0,NOUN,entertainment
+628,fat,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,6,6,0,ADJ,fat
+629,hurt,2.5,"A1, A2, B1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,6,6,0,VERB,"hurt, hurting, hurts"
+630,invitation,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,6,6,0,NOUN,invitation
+631,nineteenth,2,A2,llm_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,6,6,0,ADJ,nineteenth
+632,poem,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,6,6,0,NOUN,"poem, poems"
+633,relaxed,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,6,6,0,ADJ,relaxed
+634,scared,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,6,6,0,ADJ,scared
+635,shelf,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,6,6,0,NOUN,"shelf, shelves"
+636,soldier,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,6,6,0,NOUN,"soldier, soldiers"
+637,blood,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,5,5,0,NOUN,blood
+638,chemistry,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,5,5,0,NOUN,chemistry
+639,court,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,5,5,0,NOUN,"court, courts"
+640,cry,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,5,5,0,NOUN,"cried, cries, cry"
+641,cycling,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,5,5,0,NOUN,cycling
+642,drug,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,5,5,0,NOUN,"drug, drugs"
+643,friendship,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,5,5,0,NOUN,"friendship, friendships"
+644,title,2.33,"A1, A2, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,5,5,0,NOUN,"title, titled, titles"
+645,atom,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,4,4,0,NOUN,"atom, atoms"
+646,diary,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,4,4,0,NOUN,"diaries, diary"
+647,geography,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,4,4,0,NOUN,geography
+648,hate,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,4,4,0,VERB,hate
+649,meter,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,4,4,0,NOUN,"meter, meters"
+650,recycle,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,4,4,0,VERB,"recycle, recycled, recycling"
+651,sharing,2,"A1, A2, B1",secondary(ing:share),Lv2 A2 (1.5초과~2.5 · 중학 기초),7,4,4,0,NOUN,sharing
+652,storm,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,4,4,0,NOUN,"storm, storms"
+653,tube,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,4,3,1,NOUN,"tube, tubes"
+654,nurse,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,3,3,0,NOUN,"nurse, nurses, nursing"
+655,rectangle,2,A2,llm_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,3,3,0,NOUN,"rectangle, rectangles"
+656,airline,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,2,2,0,NOUN,"airline, airlines"
+657,quiz,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,2,2,0,NOUN,quiz
+658,robin,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),7,1,0,1,NOUN,robins
+659,bill,2.5,"A1, A2, B1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,6,6,0,NOUN,"bill, billed, bills"
+660,biology,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,6,6,0,NOUN,biology
+661,bother,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,6,6,0,VERB,"bother, bothered"
+662,convenient,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,6,6,0,ADJ,convenient
+663,cream,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,6,6,0,NOUN,cream
+664,disagree,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,6,6,0,VERB,"disagree, disagrees"
+665,refrigerator,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,6,6,0,NOUN,"refrigerator, refrigerators"
+666,somewhere,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,6,6,0,ADV,somewhere
+667,sudden,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,6,6,0,ADJ,sudden
+668,suitable,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,6,6,0,ADJ,suitable
+669,uncomfortable,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,6,6,0,ADJ,uncomfortable
+670,advertisement,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,5,5,0,NOUN,"advertisement, advertisements"
+671,badly,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,5,5,0,ADV,badly
+672,bottle,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,5,5,0,NOUN,"bottle, bottles"
+673,contexts,2,A2,llm_merge(context),Lv2 A2 (1.5초과~2.5 · 중학 기초),6,5,5,0,NOUN,contexts
+674,educational,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,5,5,0,ADJ,educational
+675,empty,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,5,5,0,ADJ,empty
+676,fairly,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,5,5,0,ADV,fairly
+677,furniture,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,5,5,0,NOUN,furniture
+678,pour,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,5,5,0,VERB,"pour, poured, pouring"
+679,running,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,5,5,0,NOUN,running
+680,worried,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,5,5,0,ADJ,worried
+681,complain,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,4,4,0,VERB,"complain, complained, complaining"
+682,dinosaur,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,4,4,0,NOUN,"dinosaur, dinosaurs"
+683,gym,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,4,4,0,NOUN,gym
+684,hike,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,4,4,0,VERB,"hike, hiked, hiking"
+685,permission,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,4,4,0,NOUN,permission
+686,twin,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,4,4,0,NOUN,"twin, twins"
+687,continent,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,3,3,0,NOUN,"continent, continents"
+688,electricity,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,3,3,0,NOUN,electricity
+689,pasta,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,3,3,0,NOUN,pasta
+690,sheet,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,3,3,0,NOUN,"sheet, sheets"
+691,stadium,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,3,3,0,NOUN,"stadium, stadiums"
+692,violin,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,3,3,0,NOUN,"violin, violins"
+693,flea,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,2,2,0,NOUN,"flea, fleas"
+694,portrait,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,2,2,0,NOUN,"portrait, portraits"
+695,joke,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),6,1,1,0,NOUN,joke
+696,advise,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,5,5,0,VERB,"advise, advised"
+697,annoy,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,5,5,0,VERB,annoyed
+698,anymore,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,5,5,0,ADV,anymore
+699,anywhere,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,5,5,0,ADV,anywhere
+700,bake,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,5,5,0,VERB,"bake, baked, baking"
+701,correctly,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,5,5,0,ADV,correctly
+702,count,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,5,5,0,VERB,"count, counted, counts"
+703,elementary,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,5,5,0,ADJ,elementary
+704,fortunately,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,5,5,0,ADV,fortunately
+705,happily,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,5,5,0,ADV,happily
+706,hero,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,5,5,0,NOUN,"hero, heroes"
+707,kindly,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,5,5,0,ADV,kindly
+708,lab,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,5,5,0,NOUN,"lab, labs"
+709,mainly,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,5,5,0,ADV,mainly
+710,passenger,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,5,5,0,NOUN,"passenger, passengers"
+711,phrase,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,5,5,0,NOUN,"phrase, phrases"
+712,please,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,5,5,0,VERB,pleased
+713,refuse,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,5,5,0,VERB,"refuse, refused"
+714,retire,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,5,5,0,VERB,"retired, retiring"
+715,shut,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,5,5,0,VERB,shut
+716,silver,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,5,5,0,NOUN,silver
+717,weigh,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,5,5,0,VERB,"weigh, weighing"
+718,bowl,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,4,4,0,NOUN,"bowl, bowling, bowls"
+719,freeze,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,4,4,0,VERB,"freeze, freezing, froze, frozen"
+720,heat,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,4,4,0,NOUN,heat
+721,height,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,4,4,0,NOUN,height
+722,imaging,2,A2,secondary(ing:image),Lv2 A2 (1.5초과~2.5 · 중학 기초),5,4,4,0,NOUN,imaging
+723,lip,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,4,4,0,NOUN,"lip, lips"
+724,lover,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,4,4,0,NOUN,"lover, lovers"
+725,marry,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,4,4,0,VERB,"married, marrying"
+726,mystery,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,4,4,0,NOUN,"mysteries, mystery"
+727,photographer,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,4,4,0,NOUN,"photographer, photographers"
+728,romantic,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,4,4,0,ADJ,romantic
+729,unpleasant,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,4,4,0,ADJ,unpleasant
+730,celebrity,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,3,3,0,NOUN,"celebrities, celebrity"
+731,drum,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,3,3,0,NOUN,"drum, drumming, drums"
+732,electrical,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,3,3,0,ADJ,electrical
+733,enormous,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,3,3,0,ADJ,enormous
+734,magic,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,3,3,0,NOUN,magic
+735,runner,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,3,3,0,NOUN,"runner, runners"
+736,tablet,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,3,3,0,NOUN,"tablet, tablets"
+737,youth,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,3,3,0,NOUN,"youth, youths"
+738,dessert,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,2,2,0,NOUN,"dessert, desserts"
+739,cute,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,1,1,0,ADJ,cute
+740,prison,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),5,1,1,0,NOUN,prison
+741,adventure,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,4,4,0,NOUN,"adventure, adventures"
+742,businessman,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,4,4,0,NOUN,"businessman, businessmen"
+743,centre,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,4,4,0,NOUN,centres
+744,charity,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,4,4,0,NOUN,"charities, charity"
+745,crime,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,4,4,0,NOUN,crime
+746,editor,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,4,4,0,NOUN,"editor, editors"
+747,entrance,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,4,4,0,NOUN,entrance
+748,frightening,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,4,4,0,ADJ,frightening
+749,gladly,2,"A1, B1",secondary(ly:glad),Lv2 A2 (1.5초과~2.5 · 중학 기초),4,4,4,0,ADV,gladly
+750,glue,2,A2,llm_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,4,4,0,NOUN,"glue, glued"
+751,injure,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,4,4,0,VERB,injured
+752,knock,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,4,4,0,VERB,"knock, knocked, knocking"
+753,lifestyle,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,4,4,0,NOUN,"lifestyle, lifestyles"
+754,lonely,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,4,4,0,ADJ,lonely
+755,loudly,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,4,4,0,ADV,loudly
+756,plenty,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,4,4,0,NOUN,plenty
+757,president,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,4,4,0,NOUN,president
+758,shy,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,4,4,0,VERB,shy
+759,smoothly,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,4,4,0,ADV,smoothly
+760,swim,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,4,4,0,VERB,swim
+761,traveler,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,4,4,0,NOUN,"traveler, travelers"
+762,unnecessary,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,4,4,0,ADJ,unnecessary
+763,walking,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,4,4,0,NOUN,walking
+764,acting,2.5,"A2, B1",secondary(ing:act),Lv2 A2 (1.5초과~2.5 · 중학 기초),4,3,3,0,NOUN,acting
+765,appointment,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,3,3,0,NOUN,"appointment, appointments"
+766,boss,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,3,3,0,NOUN,boss
+767,chest,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,3,3,0,NOUN,chest
+768,dentist,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,3,3,0,NOUN,dentist
+769,dislike,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,3,3,0,VERB,"dislike, dislikes"
+770,eighteenth,2,A2,llm_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,3,3,0,ADJ,eighteenth
+771,importantly,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,3,3,0,ADV,importantly
+772,indoor,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,3,3,0,NOUN,"indoor, indoors"
+773,noun,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,3,3,0,NOUN,"noun, nouns"
+774,nowhere,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,3,3,0,ADV,nowhere
+775,pilot,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,3,3,0,NOUN,"pilot, pilots"
+776,rose,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,3,3,0,NOUN,"rose, roses"
+777,semester,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,3,3,0,NOUN,"semester, semesters"
+778,silly,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,3,3,0,ADJ,silly
+779,statue,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,3,3,0,NOUN,"statue, statues"
+780,taking,2,"A1, B1",secondary(ing:take),Lv2 A2 (1.5초과~2.5 · 중학 기초),4,3,3,0,NOUN,taking
+781,toe,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,3,3,0,NOUN,"toe, toes"
+782,yard,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,3,3,0,NOUN,"yard, yards"
+783,campus,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,2,2,0,NOUN,"campus, campuses"
+784,complaint,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,2,2,0,NOUN,"complaint, complaints"
+785,jazz,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,2,2,0,NOUN,jazz
+786,pan,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,2,2,0,NOUN,pan
+787,rent,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,2,2,0,VERB,"rent, rented"
+788,bell,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),4,1,1,0,NOUN,bell
+789,asleep,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,ADJ,asleep
+790,bite,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,NOUN,"bite, bites, bitten"
+791,brave,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,ADJ,brave
+792,brilliant,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,ADJ,brilliant
+793,cash,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,NOUN,cash
+794,celebration,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,NOUN,"celebration, celebrations"
+795,cricket,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,NOUN,"cricket, crickets"
+796,custom,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,NOUN,"custom, customs"
+797,essay,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,NOUN,"essay, essays"
+798,lake,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,NOUN,lake
+799,lamp,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,NOUN,lamp
+800,lend,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,VERB,"lend, lending, lent"
+801,lost,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,ADJ,lost
+802,luckily,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,ADV,luckily
+803,pronounce,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,VERB,"pronounce, pronounced"
+804,rope,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,NOUN,"rope, ropes"
+805,scary,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,ADJ,scary
+806,scenery,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,NOUN,scenery
+807,shine,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,VERB,shone
+808,skating,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,NOUN,skating
+809,softly,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,ADV,softly
+810,tape,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,NOUN,"tape, tapes"
+811,unhealthy,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,ADJ,unhealthy
+812,violent,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,ADJ,violent
+813,wooden,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,ADJ,wooden
+814,working,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,3,3,0,NOUN,working
+815,aisle,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,2,2,0,NOUN,"aisle, aisles"
+816,brainstorm,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,2,2,0,VERB,"brainstorm, brainstorming"
+817,captain,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,2,2,0,NOUN,captain
+818,dialogue,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,2,2,0,NOUN,dialogue
+819,digitally,2.5,"A2, B1",secondary(ly:digital),Lv2 A2 (1.5초과~2.5 · 중학 기초),3,2,2,0,ADV,digitally
+820,dust,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,2,2,0,NOUN,dust
+821,fence,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,2,2,0,NOUN,"fenced, fences"
+822,fifth,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,2,2,0,ADJ,fifth
+823,hairstyle,2,A2,llm_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,2,2,0,NOUN,hairstyle
+824,modeling,2.5,"A1, A2, B1, B2",secondary(ing:model),Lv2 A2 (1.5초과~2.5 · 중학 기초),3,2,2,0,NOUN,modeling
+825,physic,2.5,"A2, B1",secondary(form:physics),Lv2 A2 (1.5초과~2.5 · 중학 기초),3,2,2,0,NOUN,physics
+826,programme,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,2,2,0,NOUN,programmes
+827,sauce,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,2,2,0,NOUN,sauce
+828,sunflower,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,2,2,0,NOUN,sunflowers
+829,counting,2.5,"A2, B1",secondary(ing:count),Lv2 A2 (1.5초과~2.5 · 중학 기초),3,1,1,0,NOUN,counting
+830,fry,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,1,1,0,VERB,"fry, frying"
+831,illegal,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,1,1,0,ADJ,illegal
+832,planting,2,"A1, A2, B1",secondary(ing:plant),Lv2 A2 (1.5초과~2.5 · 중학 기초),3,1,1,0,NOUN,planting
+833,secretary,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),3,1,1,0,NOUN,secretary
+834,abroad,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADV,abroad
+835,adjective,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,1,1,NOUN,"adjective, adjectives"
+836,ageing,2,"A1, B1",secondary(ing:age),Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,ageing
+837,baking,2.5,"A2, B1",secondary(ing:bake),Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,baking
+838,banking,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,banking
+839,blog,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,blog
+840,boot,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,boots
+841,cafeteria,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,cafeteria
+842,cap,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,cap
+843,carpet,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,carpet
+844,chapter,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,"chapter, chapters"
+845,charger,2,A2,llm_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,charger
+846,cheaply,2,"A1, A2, B1",secondary(ly:cheap),Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADV,cheaply
+847,chef,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,chef
+848,cloth,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,cloth
+849,coast,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,coast
+850,colored,2,A2,llm_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADJ,colored
+851,colorful,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADJ,colorful
+852,connected,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADJ,connected
+853,countryside,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,countryside
+854,criticise,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,VERB,criticise
+855,crowded,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADJ,crowded
+856,daylight,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,daylight
+857,drawer,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,drawers
+858,embarrassing,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADJ,embarrassing
+859,failing,2,A2,secondary(ing:fail),Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,failings
+860,fancy,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADJ,"fancier, fancy"
+861,finished,2,A2,llm_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADJ,finished
+862,flying,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADJ,flying
+863,frighten,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,VERB,frightened
+864,frightened,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADJ,frightened
+865,garage,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,garage
+866,gun,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,gun
+867,horror,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,horror
+868,kick,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,VERB,"kick, kicks"
+869,kilogram,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,kilogram
+870,kindergarten,2,A2,llm_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,"kindergarten, kindergartens"
+871,laughter,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,laughter
+872,locally,2,"A1, A2, B1",secondary(ly:local),Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADV,locally
+873,louder,2.5,"A2, B1",llm_merge(loud),Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADV,louder
+874,mad,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADJ,mad
+875,marvelous,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADJ,marvelous
+876,mushroom,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,mushrooms
+877,noisy,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADV,noisy
+878,notebook,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,"notebook, notebooks"
+879,oak,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,oak
+880,oven,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,oven
+881,pardon,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,VERB,"pardon, pardoned"
+882,peaceful,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADJ,peaceful
+883,per,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,per
+884,perfume,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,"perfume, perfumes"
+885,plat,2,A2,llm_merge(plate),Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,VERB,plating
+886,playful,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADJ,playful
+887,playground,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,playground
+888,pro,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,pros
+889,questioning,2.33,"A1, A2, B2",secondary(ing:question),Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,questioning
+890,railway,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,railways
+891,roof,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,"roof, roofs"
+892,royal,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADJ,royal
+893,scarier,2.5,"A2, B1",llm_merge(scary),Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,VERB,scarier
+894,seating,2.33,"A1, A2, B2",secondary(ing:seat),Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,seating
+895,seventh,2,A2,llm_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADJ,seventh
+896,silently,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADV,silently
+897,singing,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,singing
+898,sixth,2,A2,llm_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADJ,sixth
+899,skater,2,A2,llm_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,"skater, skaters"
+900,ski,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,"ski, skis"
+901,sleepy,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADJ,sleepy
+902,spaghetti,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,spaghetti
+903,stag,2.33,"A1, A2, B2",llm_merge(stage),Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,VERB,"staged, stages"
+904,stair,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,stairs
+905,sweat,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,VERB,sweat
+906,symphony,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,symphony
+907,temple,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,temples
+908,tidy,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADJ,tidy
+909,unforgettable,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADJ,unforgettable
+910,uniformly,2,A2,secondary(ly:uniform),Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,ADV,uniformly
+911,valley,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,valley
+912,wallet,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,wallet
+913,washing,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,washing
+914,wool,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,2,2,0,NOUN,wool
+915,climbing,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,1,1,0,NOUN,climbing
+916,clue,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,1,1,0,NOUN,clues
+917,ending,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,1,1,0,NOUN,ending
+918,feeding,2.5,"A1, A2, B1, B2",secondary(ing:feed),Lv2 A2 (1.5초과~2.5 · 중학 기초),2,1,1,0,NOUN,feeding
+919,flour,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,1,1,0,NOUN,flour
+920,ghost,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,1,1,0,NOUN,ghost
+921,headphone,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,1,1,0,NOUN,headphones
+922,networking,2.5,"A2, B1",secondary(ing:network),Lv2 A2 (1.5초과~2.5 · 중학 기초),2,1,1,0,NOUN,networking
+923,organise,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,1,1,0,VERB,organising
+924,plating,2,A2,secondary(ing:plate),Lv2 A2 (1.5초과~2.5 · 중학 기초),2,1,1,0,NOUN,plating
+925,uneasy,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,1,1,0,ADJ,uneasy
+926,wedding,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),2,1,1,0,NOUN,wedding
+927,aged,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADJ,aged
+928,alright,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,alright
+929,ambition,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,ambition
+930,ankle,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,ankle
+931,annoying,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADJ,annoying
+932,astronaut,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,astronaut
+933,awful,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADJ,awful
+934,balcony,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,balconies
+935,barbecue,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,barbecue
+936,batch,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,batch
+937,belly,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,belly
+938,belonging,2,A2,secondary(ing:belong),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,belonging
+939,better,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,VERB,bettering
+940,bin,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,bin
+941,blackboard,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,blackboard
+942,boarding,2,"A1, A2, B1",secondary(ing:board),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,boarding
+943,boil,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,VERB,boils
+944,breeze,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,breezes
+945,bulb,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,bulbs
+946,calendar,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,calendar
+947,camping,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,camping
+948,chatting,2.5,"A2, B1",secondary(ing:chat),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,chatting
+949,chemically,2.5,"A2, B1",secondary(ly:chemical),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADV,chemically
+950,chess,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,chess
+951,clicking,2.5,"A2, B1",secondary(ing:click),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,clicking
+952,clone,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,clones
+953,courting,2.5,"A2, B1",secondary(ing:court),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,courting
+954,crazy,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADJ,crazy
+955,crisp,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,crisps
+956,curse,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,curse
+957,designing,2,"A1, B1",secondary(ing:design),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,designing
+958,detective,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,detective
+959,developed,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADJ,developed
+960,diamond,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,diamond
+961,disadvantage,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,disadvantages
+962,disappointing,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADJ,disappointing
+963,downstairs,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADV,downstairs
+964,drumming,2,"A1, B1",secondary(ing:drum),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,drumming
+965,electrically,2.5,"A2, B1",secondary(ly:electrical),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADV,electrically
+966,endangered,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADJ,endangered
+967,episode,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,episode
+968,escaping,2.5,"A2, B1",secondary(ing:escape),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,escaping
+969,fascinating,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADJ,fascinating
+970,fisherman,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,fishermen
+971,flu,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,flu
+972,fog,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,fog
+973,folder,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,folders
+974,freshly,2,A2,secondary(ly:fresh),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADV,freshly
+975,golf,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,golf
+976,grandson,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,grandson
+977,gratefully,2.5,"A2, B1",secondary(ly:grateful),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADV,gratefully
+978,hitting,2.5,"A2, B1",secondary(ing:hit),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,hitting
+979,hockey,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,hockey
+980,humanly,2.5,"A2, B1",secondary(ly:human),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADV,humanly
+981,inexpensively,2,A2,secondary(ly:inexpensive),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADV,inexpensively
+982,jet,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,jet
+983,judging,2,"A1, B1",secondary(ing:judge),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,judging
+984,jumping,2.33,"A1, A2, B2",secondary(ing:jump),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,jumping
+985,killer,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,killer
+986,laziness,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,laziness
+987,lemon,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,lemon
+988,liking,2,"A1, B1",secondary(ing:like),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,liking
+989,liter,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,liter
+990,lunchtime,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,VERB,lunchtime
+991,mall,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,mall
+992,mapping,2.5,"A1, B2",secondary(ing:map),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,mapping
+993,medically,2,A2,secondary(ly:medical),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADV,medically
+994,mirroring,2,A2,secondary(ing:mirror),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,mirroring
+995,mug,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,mug
+996,naming,2,"A1, B1",secondary(ing:name),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,naming
+997,oil,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,oil
+998,opera,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,opera
+999,organized,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADJ,organized
+1000,pea,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,peas
+1001,pleasing,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADJ,pleasing
+1002,plural,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,plural
+1003,pollute,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,VERB,pollutes
+1004,preventing,2,A2,secondary(ing:prevent),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,preventing
+1005,printer,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,printers
+1006,pub,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,pubs
+1007,rap,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,0,1,NOUN,rap
+1008,realise,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,VERB,realise
+1009,receipt,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,receipt
+1010,resting,2.5,"A2, B1",secondary(ing:rest),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,resting
+1011,roping,2.5,"A2, B1",secondary(ing:rope),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,roping
+1012,roundabout,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,roundabout
+1013,rugby,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,rugby
+1014,sadly,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADV,sadly
+1015,scripting,2.5,"A2, B1",secondary(ing:script),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,scripting
+1016,seafood,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,seafood
+1017,seeding,2.5,"A2, B1",secondary(ing:seed),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,seeding
+1018,sentencing,2.5,"A1, B2",secondary(ing:sentence),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,sentencing
+1019,serving,2,A2,secondary(ing:serve),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,serving
+1020,sew,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,VERB,sewing
+1021,shampoo,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,shampoo
+1022,sightseeing,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,sightseeing
+1023,singular,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,singular
+1024,skate,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,VERB,skating
+1025,skiing,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,skiing
+1026,sleeping,2,"A1, A2, B1",secondary(ing:sleep),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,sleeping
+1027,slim,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADJ,slim
+1028,snowboarding,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADJ,snowboarding
+1029,soap,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,soaps
+1030,soda,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,soda
+1031,someday,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADV,someday
+1032,spaceship,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,spaceships
+1033,staffing,2.5,"A2, B1",secondary(ing:staff),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,staffing
+1034,staying,2,"A1, A2, B1",secondary(ing:stay),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,staying
+1035,steal,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,VERB,stole
+1036,stepping,2.33,"A1, A2, B2",secondary(ing:step),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADJ,stepping
+1037,stupid,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADJ,stupid
+1038,sunglass,2,A2,secondary(form:sunglasses),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,sunglasses
+1039,super,2.5,"A1, B2",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,super
+1040,sweating,2.5,"A2, B1",secondary(ing:sweat),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,sweating
+1041,talking,2,"A1, A2, B1",secondary(ing:talk),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,talking
+1042,teenage,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADJ,teenage
+1043,thief,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,thieves
+1044,timetable,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,timetable
+1045,toothache,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,toothache
+1046,toothbrush,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,toothbrush
+1047,traveller,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,travellers
+1048,underline,2,"A1, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,VERB,underlined
+1049,unfair,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADJ,unfair
+1050,unhappy,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADJ,unhappy
+1051,upstairs,2,"A1, A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADV,upstairs
+1052,van,2.5,"A2, B1",direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,vans
+1053,verb,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,verb
+1054,viewing,2.5,"A2, B1",secondary(ing:view),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,viewing
+1055,weighting,2,A2,secondary(ing:weight),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,NOUN,weighting
+1056,welcoming,2.5,"A1, A2, B1, B2",secondary(ing:welcome),Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADJ,welcoming
+1057,wet,2,A2,direct_cefr,Lv2 A2 (1.5초과~2.5 · 중학 기초),1,1,1,0,ADJ,wet
