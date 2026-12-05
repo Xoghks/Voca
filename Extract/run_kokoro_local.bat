@@ -9,17 +9,36 @@ echo.
 
 cd /d "%~dp0\.."
 
-where python >nul 2>&1
-if errorlevel 1 (
-    echo [ERROR] Python is not installed or not in PATH.
+REM Pick a working Python (prefer 3.12 / 3.11 / 3.13 for prebuilt onnxruntime wheels, avoid Windows Store stub)
+set "PY_CMD="
+for %%P in ("py -3.12" "py -3.11" "py -3.13" "py -3" "python") do (
+    if not defined PY_CMD (
+        %%~P -c "import sys; print(sys.version)" >nul 2>&1
+        if not errorlevel 1 (
+            set "PY_CMD=%%~P"
+        )
+    )
+)
+
+if not defined PY_CMD (
+    echo [ERROR] Working Python not found.
+    echo Please run in PowerShell: winget install Python.Python.3.12
     pause
     exit /b 1
 )
 
+echo Using Python: %PY_CMD%
+%PY_CMD% --version
+echo.
+
 echo [1/4] Installing required Python packages (kokoro-onnx, lameenc, numpy)...
-python -m pip install --quiet --upgrade kokoro-onnx lameenc numpy
+%PY_CMD% -m pip install --upgrade kokoro-onnx lameenc numpy
 if errorlevel 1 (
+    echo.
     echo [ERROR] pip install failed.
+    echo If you are using Python 3.14, kokoro-onnx/onnxruntime requires Python 3.12.
+    echo Run this in PowerShell once, then re-run this script:
+    echo   winget install Python.Python.3.12
     pause
     exit /b 1
 )
@@ -56,7 +75,7 @@ echo.
 echo [3/4] Generating 5,844 word MP3s (af_heart US female, 48kbps, workers=%WORKERS%)...
 echo       (Safe to stop anytime - re-running will automatically resume!)
 echo.
-python -u Extract\generate_word_audio_kokoro.py --workers %WORKERS% --bitrate 48
+%PY_CMD% -u Extract\generate_word_audio_kokoro.py --workers %WORKERS% --bitrate 48
 if errorlevel 1 (
     echo [ERROR] Audio generation failed.
     pause
