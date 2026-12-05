@@ -23,7 +23,7 @@
     <link rel="icon" type="image/png" sizes="512x512" href="./icon-512.png" />
     <link rel="apple-touch-icon" sizes="192x192" href="./icon-192.png" />
     <link rel="apple-touch-icon" sizes="512x512" href="./icon-512.png" />
-    <link rel="stylesheet" href="style.css?v=31" />
+    <link rel="stylesheet" href="style.css?v=32" />
     <link rel="manifest" href="./manifest.json" />
   </head>
   <body>
@@ -776,6 +776,13 @@
                       <span id="cardDeckBadge" class="deck-pill">토익</span>
                       <span id="cardPos" class="pos-pill">adj.</span>
                       <span
+                        id="cardPolysemyBadge"
+                        class="polysemy-badge"
+                        hidden
+                        title="여러 뜻으로 출제되는 다의어"
+                        >다의어</span
+                      >
+                      <span
                         id="cardLeechBadge"
                         class="leech-badge"
                         hidden
@@ -881,6 +888,13 @@
                     >
                     <span id="cardBackPos" class="pos-pill">adj.</span>
                     <span
+                      id="cardBackPolysemyBadge"
+                      class="polysemy-badge"
+                      hidden
+                      title="여러 뜻으로 출제되는 다의어"
+                      >다의어</span
+                    >
+                    <span
                       id="cardBackLeechBadge"
                       class="leech-badge"
                       hidden
@@ -899,6 +913,7 @@
                 </div>
 
                 <div class="card-back-body">
+                  <span class="polysemy-check-notice">다른 뜻 확인</span>
                   <p id="cardMeaning" class="card-meaning">
                     어디에나 있는, 아주 흔한
                   </p>
@@ -950,6 +965,9 @@
                   >
                   <span class="hint-next"
                     >왼쪽(애매함) · 아래(모름)로 밀어 넘기기</span
+                  >
+                  <span class="hint-polysemy"
+                    >알고 있던 뜻이면 오른쪽 · 아니면 왼쪽/아래</span
                   >
                 </div>
               </div>
@@ -1144,6 +1162,6 @@
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
 
     <!-- 메인 앱 컨트롤러 (window.VOCAB_DECKS 를 자동 인식) -->
-    <script src="app.js?v=29" defer></script>
+    <script src="app.js?v=32" defer></script>
   </body>
 </html>
