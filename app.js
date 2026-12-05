@@ -865,10 +865,13 @@
     stopWordAudio();
     clearSpeakingIndicator();
 
-    const slug = String(text)
+    let slug = String(text)
       .trim()
       .toLowerCase()
       .replace(/[^a-z0-9-]/g, "_");
+    if (/^(con|prn|aux|nul|com[1-9]|lpt[1-9])$/.test(slug)) {
+      slug += "_";
+    }
     const audioUrl = `./audio/words/${slug}.mp3`;
 
     if (triggerButton) {
