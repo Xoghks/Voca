@@ -3159,22 +3159,26 @@ kbd {
     animation: menuSubpageIn 0.22s var(--ease-apple);
   }
 
-  .info-entry-btn {
-    width: 100%;
+  .menu-footer-meta {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 9px 12px;
-    border-radius: 12px;
-    background: var(--bg-elevated);
-    border: 1px solid var(--border-hairline);
-    color: var(--text-secondary);
-    font-size: 0.8rem;
-    font-weight: 600;
+    justify-content: center;
+    padding-top: 2px;
   }
 
-  .info-entry-btn:active {
-    transform: scale(0.985);
+  .info-footer-link {
+    padding: 4px 8px;
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: var(--text-tertiary);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-color: transparent;
+  }
+
+  .info-footer-link:hover,
+  .info-footer-link:active {
+    color: var(--text-secondary);
+    text-decoration-color: currentColor;
   }
 
   .info-card {
