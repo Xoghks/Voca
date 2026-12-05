@@ -382,7 +382,6 @@ kbd {
   left: 0;
   border-radius: var(--radius-pill);
   background: var(--accent-blue);
-  box-shadow: 0 4px 12px rgba(0, 122, 255, 0.28);
   pointer-events: none;
   z-index: 1;
   opacity: 0;
@@ -444,7 +443,6 @@ kbd {
 .deck-pill-btn.is-active {
   background: var(--accent-blue);
   color: #ffffff;
-  box-shadow: 0 4px 12px rgba(0, 122, 255, 0.26);
 }
 
 .has-indicator .deck-pill-btn.is-active,
@@ -3132,7 +3130,6 @@ kbd {
     background: var(--accent-blue);
     border-color: transparent;
     color: #ffffff;
-    box-shadow: 0 4px 12px rgba(0, 122, 255, 0.28);
   }
 
   .mobile-menu .has-indicator .deck-pill-btn.is-active,
