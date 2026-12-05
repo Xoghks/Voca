@@ -732,26 +732,10 @@
   /* ========================================================================
      5. Toast Feedback
      ======================================================================== */
-  function showToast(message, variant = "default") {
-    if (!dom.toast) return;
-    if (session.toastTimer) {
-      clearTimeout(session.toastTimer);
+  function showToast(_message, _variant = "default") {
+    if (dom.toast) {
+      dom.toast.classList.remove("is-success", "is-error", "is-visible");
     }
-
-    dom.toast.textContent = message;
-    dom.toast.classList.remove("is-success", "is-error", "is-visible");
-
-    if (variant === "success") dom.toast.classList.add("is-success");
-    if (variant === "error") dom.toast.classList.add("is-error");
-
-    // Force reflow so repeated toasts animate cleanly
-    void dom.toast.offsetWidth;
-    dom.toast.classList.add("is-visible");
-
-    session.toastTimer = setTimeout(() => {
-      dom.toast.classList.remove("is-visible");
-      session.toastTimer = null;
-    }, 2200);
   }
 
   /* ========================================================================
@@ -1956,7 +1940,7 @@
     }
 
     if (dom.mobileMenuDot) {
-      dom.mobileMenuDot.hidden = !isMenuFiltered;
+      dom.mobileMenuDot.hidden = true;
     }
 
     if (session.activeTab === "wrong-archive") {

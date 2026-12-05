@@ -2,7 +2,7 @@ window.VOCAB_DECKS = window.VOCAB_DECKS || [];
 
 window.VOCAB_DECKS.push({
   "key": "suneung_lv3",
-  "title": "수능 3단계 (2등급 · 수능 핵심)",
+  "title": "수능 Lv.3",
   "words": [
     {
       "id": 1,
