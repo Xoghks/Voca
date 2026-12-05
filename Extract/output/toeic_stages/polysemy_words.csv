@@ -1,0 +1,224 @@
+﻿Word,Stages,LevelScore,POS,Meaning,Example,ExampleKo
+will,"2,3",4.0,n.,"유언장, 의지",The attorney reviewed the late executive's will to settle the estate.,변호사는 유산을 정리하기 위해 고인이 된 임원의 유언장을 검토했습니다.
+well,1,2.5,"adj., adv.","잘, 충분히, 건강한",The new accounting software is well suited for small and medium-sized enterprises.,새로운 회계 소프트웨어는 중소기업에 매우 적합합니다.
+work,1,2.5,"n., v.","일, 근무, 작동하다, 효과가 있다",Please let me know if the proposed schedule does not work for your team.,제안된 일정이 귀하의 팀에 맞지 않으면 저에게 알려주시기 바랍니다.
+use,1,2.0,"n., v.","사용, 이용, 사용하다",Employees are reminded not to use company vehicles for personal errands.,직원들은 개인적인 용무로 회사 차량을 사용하지 않도록 주의해야 합니다.
+right,1,2.0,"adj., adv.","권리, 적절한, 바로, 오른쪽의",Management reserves the right to modify the employee handbook at any time.,경영진은 언제든지 직원 안내서를 수정할 권리를 보유합니다.
+mean,"1,2",3.0,"adj., n.","평균, 수단, 의미하다",The mean salary for entry-level engineers has risen by five percent this year.,신입 엔지니어의 평균 급여가 올해 5퍼센트 상승했습니다.
+even,1,2.5,"adj., adv.","심지어, 훨씬, 균등한, 짝수의",Our fourth-quarter revenue was even higher than the optimistic forecast.,우리의 4분기 수익은 낙관적인 예측보다도 훨씬 더 높았습니다.
+company,1,2.0,n.,"회사, 기업, 동행",The company plans to open three new regional offices next fiscal year.,그 회사는 다음 회계연도에 세 개의 새로운 지역 사무소를 열 계획입니다.
+show,1,2.0,"n., v.","전시회, 보여주다, 나타내다",Recent figures show a steady decline in manufacturing costs.,최근 수치는 제조 비용의 꾸준한 감소를 보여줍니다.
+place,"1,2",3.0,"n., v.","주문하다, 배치하다, 장소",Customers can place bulk orders directly through our online portal.,고객들은 온라인 포털을 통해 직접 대량 주문을 할 수 있습니다.
+leave,"1,2",3.0,"n., v.","휴가, 떠나다, 남기다",All requests for annual leave must be approved by a supervisor.,모든 연차 휴가 신청은 상사의 승인을 받아야 합니다.
+part,"1,2",3.0,"n., v.","부품, 부분, 역할",We had to delay assembly because a critical machine part was out of stock.,핵심 기계 부품이 품절되어 조립을 지연해야 했습니다.
+point,1,2.0,"n., v.","요점, 시점, 지적하다",The consultant raised an important point regarding our tax compliance strategy.,컨설턴트는 우리의 세금 준수 전략과 관련하여 중요한 요점을 제기했습니다.
+meet,1,2.5,v.,"충족하다, 만나다, 회의하다",All suppliers must meet strict quality standards before signing a contract.,모든 공급업체는 계약을 체결하기 전에 엄격한 품질 기준을 충족해야 합니다.
+interest,1,2.5,"n., v.","이자, 이해관계, ~의 관심을 끌다",The central bank decided to raise interest rates by 0.5 percent next month.,중앙은행은 다음 달 금리를 0.5% 인상하기로 결정했다.
+house,3,5.0,"n., v.","사옥, 수용하다, 보관하다",The new headquarters will house over five hundred employees from three divisions.,새 본사는 3개 부서의 500명 이상의 직원을 수용할 것입니다.
+report,1,2.5,"n., v.","보고서, 보고하다, 직속 상관에게 보고하다",All regional managers must report directly to the vice president of sales.,모든 지역 관리자는 영업 부사장에게 직접 보고해야 합니다.
+book,"1,2",3.0,"n., v.","예약하다, 장부",Please book your flight and hotel accommodations at least two weeks in advance.,항공편과 호텔 숙박은 최소 2주 전에 예약해 주시기 바랍니다.
+set,1,2.0,"n., v.","정하다, 설정하다, 세트",The committee has set a strict deadline for submitting annual expense reports.,위원회는 연간 경비 보고서 제출을 위한 엄격한 마감일을 정했습니다.
+run,1,2.5,"n., v.","운영하다, 경영하다, 가동하다",Ms. Davis has been running the marketing department efficiently for five years.,데이비스 씨는 5년 동안 마케팅 부서를 효율적으로 운영해 왔습니다.
+turn,1,2.5,"n., v.","전환, 차례, 바꾸다",The company expects to turn a profit by the end of the fourth quarter.,회사는 4분기 말까지 흑자로 전환할 것으로 예상합니다.
+state,"1,2",3.0,"adj., n.","주(州)의, 국가의, 상태",The state government announced new tax incentives for local manufacturers.,주 정부는 지역 제조업체들을 위한 새로운 세금 인센티브를 발표했습니다.
+move,1,2.0,"n., v.","조치, 이동, 이전하다",Relocating the distribution center was a strategic move to cut transportation costs.,물류 센터 이전은 운송 비용을 절감하기 위한 전략적 조치였습니다.
+open,1,2.5,"adj., v.","개업하다, 열려 있는, 공석인",The newly renovated flagship store will open to the public next Monday.,새롭게 단장한 플래그십 스토어는 다음 주 월요일에 대중에게 개장할 예정입니다.
+order,1,2.0,"n., v.","주문, 주문하다, 순서",We placed an order for fifty new ergonomic office chairs yesterday.,우리는 어제 인체공학적 사무용 의자 50개를 주문했습니다.
+issue,"1,2",3.0,"n., v.","발행하다, 발급하다, 사안",The human resources department will issue new security badges to all employees.,인사부는 모든 직원에게 새로운 보안 출입증을 발급할 것입니다.
+market,1,2.5,"n., v.","시장, 마케팅하다, 판매하다",We need to market our new software aggressively to small business owners.,우리는 소상공인들을 대상으로 새로운 소프트웨어를 적극적으로 마케팅해야 합니다.
+pay,1,2.5,"n., v.","급여, 임금, 지불하다",Employees are eligible for a pay raise after completing their first year.,직원들은 첫 해를 마친 후 급여 인상을 받을 자격이 있습니다.
+hold,1,2.0,"n., v.","개최하다, 보류, 보유하다",The board of directors will hold an emergency meeting tomorrow morning.,이사회는 내일 아침 긴급 회의를 개최할 것입니다.
+service,"1,2",3.0,"n., v.","서비스, 점검하다, 수리하다",Our technicians service all office printers on a quarterly basis.,우리 기술자들은 분기별로 모든 사무실 프린터를 점검합니다.
+second,1,2.5,"adj., adv.","두 번째의, 둘째로",This is the second consecutive quarter that our revenue has exceeded expectations.,이번 분기는 우리 수익이 기대치를 초과한 두 번째 연속 분기입니다.
+plan,"1,2",3.0,"n., v.","계획, 제도, 계획하다",The company offers a comprehensive health insurance plan for full-time staff.,회사는 정규직 직원을 위한 포괄적인 건강 보험 제도를 제공합니다.
+offer,1,2.0,"n., v.","제안, 제공, 제안하다",We are pleased to offer you the position of senior financial analyst.,귀하에게 선임 재무 분석가 직책을 제안하게 되어 기쁩니다.
+close,1,2.5,"adj., v.","마감하다, 폐점하다, 면밀한",Please submit your expense claims before we close the monthly accounts.,월간 회계를 마감하기 전에 경비 청구서를 제출해 주시기 바랍니다.
+lead,1,2.5,"adj., n.","선두의, 주도권, 단서",Our sales team generated over two hundred qualified leads at the trade show.,우리 영업팀은 무역 박람회에서 200개 이상의 유망한 잠재 고객 단서를 확보했습니다.
+room,"1,2",3.0,"n., v.","여지, 공간, 회의실",The latest sales report shows there is still room for improvement in our online marketing.,최신 매출 보고서는 우리의 온라인 마케팅에 여전히 개선의 여지가 있음을 보여준다.
+head,1,2.0,"n., v.","이끌다, 부서장, 대표",Ms. Kim was appointed to head the newly established international sales division.,김 여사는 신설된 해외 영업 부서를 이끌도록 임명되었다.
+support,1,2.5,"n., v.","지원하다, 후원하다, 지원",The technical team will provide 24-hour support during the system upgrade.,기술 팀은 시스템 업그레이드 기간 동안 24시간 지원을 제공할 것이다.
+line,"2,3",4.0,"n., v.","제품군, 업종, 노선",Apex Electronics plans to launch a new line of energy-efficient home appliances.,Apex Electronics는 에너지 효율이 높은 가전제품의 새 제품군을 출시할 계획이다.
+present,2,3.5,"adj., n.","참석한, 현재의, 제출하다",All department managers were present at the quarterly financial review yesterday.,모든 부서장들이 어제 분기별 재무 검토 회의에 참석했다.
+term,"1,2",3.0,n.,"조건, 기간, 임기",Both parties agreed to the terms of the lease agreement after brief negotiations.,양측은 짧은 협상 끝에 임대차 계약 조건에 합의했다.
+process,2,3.5,"n., v.","처리하다, 절차, 과정",It usually takes five business days to process a refund request.,환불 요청을 처리하는 데에는 보통 영업일 기준 5일이 소요된다.
+public,1,2.5,"adj., n.","대중의, 공공의, 일반 대중",The renovated convention center will be open to the public starting next Monday.,새 단장을 마친 컨벤션 센터는 다음 주 월요일부터 일반 대중에 개방될 것이다.
+train,1,2.0,"n., v.","교육하다, 훈련하다, 기차",The HR department will train all staff members on the new accounting software.,인사부는 모든 직원들에게 새 회계 소프트웨어에 대해 교육할 것이다.
+view,1,2.5,"n., v.","견해, 간주하다, 검토하다",You can view your monthly pay statements by logging into the employee portal.,직원 포털에 로그인하여 월별 급여 명세서를 확인하실 수 있습니다.
+stand,1,2.0,"n., v.","부스, 입장, 서다",Our company will set up an exhibition stand at the upcoming trade show in Chicago.,우리 회사는 다가오는 시카고 무역 박람회에 전시 부스를 설치할 예정이다.
+rate,"1,2",3.0,"n., v.","요금, 비율, 평가하다",Hotel guests who book in advance are eligible for a discounted corporate rate.,사전에 예약하는 호텔 투숙객은 할인된 기업 요금을 적용받을 자격이 있다.
+deal,1,2.5,"n., v.","거래, 계약, 처리하다",Our sales director successfully closed a major deal with an overseas client.,우리 영업 이사는 해외 고객과 주요 계약을 성공적으로 성사시켰습니다.
+watch,1,2.5,"n., v.","주시하다, 지켜보다, 경계",Analysts are closely watching market trends before making any investment decisions.,분석가들은 투자 결정을 내리기 전에 시장 동향을 면밀히 주시하고 있습니다.
+power,1,2.0,n.,"전력, 권한, 힘",A brief power outage interrupted operations at the manufacturing plant yesterday.,어제 짧은 정전으로 인해 제조 공장의 가동이 중단되었습니다.
+test,"2,3",4.0,"n., v.","검사하다, 시험, 테스트",All products must be thoroughly tested before they are shipped to retailers.,모든 제품은 소매업체로 배송되기 전에 철저히 검사되어야 합니다.
+return,1,2.0,"n., v.","반품하다, 수익, 복귀하다",Customers may return defective merchandise within thirty days for a full refund.,고객은 결함이 있는 상품을 30일 이내에 반품하여 전액 환불받을 수 있습니다.
+matter,1,2.0,"n., v.","문제, 사안, 중요하다",Please contact the human resources department regarding this urgent matter.,이 긴급한 사안과 관련하여 인사부에 연락해 주시기 바랍니다.
+mind,1,2.0,"n., v.","염두에 두다, 꺼리다, 의견",Please keep in mind that the deadline for expense reports is Friday.,경비 보고서 마감일이 금요일이라는 점을 염두에 두시기 바랍니다.
+value,"1,2",3.0,"n., v.","가치, 평가하다, 소중히 여기다",We greatly value your continued partnership and loyalty to our brand.,저희는 귀사의 지속적인 파트너십과 브랜드에 대한 충성도를 매우 소중히 여깁니다.
+record,1,2.5,"n., v.","기록, 장부, 기록하다",The accounting department must keep accurate records of all financial transactions.,회계 부서는 모든 금융 거래에 대한 정확한 기록을 유지해야 합니다.
+stay,"1,2",3.0,"n., v.","유지하다, 체류, 머무르다",Our company strives to stay competitive in the global market.,우리 회사는 글로벌 시장에서 경쟁력을 유지하기 위해 노력하고 있습니다.
+share,1,2.0,"n., v.","주식, 지분, 공유하다",Our company's market share has grown steadily over the past two years.,우리 회사의 시장 점유율은 지난 2년간 꾸준히 성장했습니다.
+figure,1,2.0,"n., v.","수치, 도표, 계산하다",The latest sales figures indicate a strong demand for our new product line.,최신 판매 수치는 우리 신제품 라인에 대한 강력한 수요를 보여줍니다.
+subject,1,2.5,n.,"주제, 대상, ~의 대상이 되는",All travel expenses are subject to approval by the department manager.,모든 출장 경비는 부서장의 승인을 받아야 합니다.
+minute,1,2.5,n.,"회의록, 분, 잠깐",Ms. Kim was asked to take the minutes during the quarterly board meeting.,김 씨는 분기별 이사회 회의 동안 회의록을 작성해 달라는 요청을 받았습니다.
+clear,1,2.5,"adj., v.","명확한, 승인하다, 치우다",The manager gave clear instructions on how to complete the audit.,매니저는 감사를 완료하는 방법에 대해 명확한 지침을 주었습니다.
+remain,1,2.0,v.,"남아 있다, 여전히 ~이다",Customer satisfaction remains our top priority in every project we undertake.,고객 만족은 우리가 수행하는 모든 프로젝트에서 여전히 최우선 과제입니다.
+top,"1,2",3.0,"adj., n.","최고의, 최우선의, 정상",She was promoted to a top executive position after ten years with the firm.,그녀는 회사에서 10년간 근무한 후 최고 임원직으로 승진했습니다.
+reach,1,2.5,"n., v.","도달하다, 연락하다, 범위",You can reach our customer service team by phone during business hours.,영업시간 중에 전화로 고객 서비스 팀에 연락하실 수 있습니다.
+note,1,2.5,"n., v.","주목하다, 언급하다, 메모",Please note that the deadline for submitting expense reports is Friday.,경비 보고서 제출 마감일이 금요일임을 유의하시기 바랍니다.
+type,"1,2",3.0,"n., v.","유형, 종류, 타이핑하다",Please specify the type of account you would like to open.,개설하고자 하는 계좌의 유형을 명시해 주십시오.
+sound,"1,2",3.0,"adj., n.","건전한, 타당한, 소리",The board approved the proposal based on its sound financial projections.,이사회는 타당한 재무 예측을 바탕으로 그 제안서를 승인했습니다.
+policy,"1,2",3.0,n.,"정책, 규정, 보험 증권",All employees must review the updated travel reimbursement policy.,모든 직원은 업데이트된 출장비 환급 규정을 검토해야 합니다.
+sale,1,2.5,n.,"판매, 매출, 할인 행사",The company reported a significant increase in online sales this quarter.,회사는 이번 분기 온라인 매출이 크게 증가했다고 보고했습니다.
+rule,"2,3",4.0,"n., v.","규칙, 규정, 지배하다",Employees must follow the safety rules when operating heavy machinery.,직원들은 중장비를 작동할 때 안전 규칙을 준수해야 합니다.
+pass,1,2.0,"n., v.","통과하다, 건네주다, 출입증",Visitors must wear a temporary security pass while inside the building.,방문객들은 건물 내부에 있는 동안 임시 보안 출입증을 착용해야 합니다.
+produce,1,2.0,v.,"생산하다, 제작하다, 제출하다",The factory can produce up to ten thousand units per month.,그 공장은 한 달에 최대 만 대의 제품을 생산할 수 있습니다.
+short,1,2.0,"adj., adv.","부족한, 짧은, 단기의",The department is currently short of staff due to recent resignations.,해당 부서는 최근의 사직들로 인해 현재 인력이 부족한 상태입니다.
+cover,1,2.0,"n., v.","비용을 충당하다, 다루다, 보상하다",The company will cover all travel expenses for the conference.,회사는 콘퍼런스에 소요되는 모든 출장 경비를 부담할 것입니다.
+paper,1,2.5,n.,"서류, 문서, 종이",Please sign the necessary papers and return them to the legal department.,필요한 서류에 서명하여 법무팀으로 반송해 주시기 바랍니다.
+position,1,2.0,n.,"직위, 일자리, 입장",We are currently accepting applications for the marketing coordinator position.,현재 마케팅 코디네이터 직위에 대한 지원서를 접수하고 있습니다.
+staff,1,2.0,n.,"직원, 인력",All staff members are invited to attend the annual company picnic.,모든 직원은 연례 회사 야유회에 참석하도록 초대되었습니다.
+account,1,2.5,"n., v.","계좌, 거래처, 설명하다",She manages several major corporate accounts for the advertising agency.,그녀는 그 광고 대행사의 여러 주요 기업 거래처를 관리합니다.
+major,"1,2",3.0,"adj., n.","주요한, 중대한, 전공",The company plans to make a major investment in renewable energy.,회사는 신재생 에너지에 대규모 투자를 할 계획입니다.
+table,1,2.5,"n., v.","표, 도표, (안건 등을) 보류하다",Please refer to the table below for a complete breakdown of our quarterly expenses.,분기별 지출의 전체 내역은 아래 표를 참조하시기 바랍니다.
+forward,1,2.0,"adv., v.","앞으로, (이메일·우편을) 전달하다, 기대하다",I will forward the updated contract to the legal department for their final review.,최종 검토를 위해 업데이트된 계약서를 법무팀에 전달하겠습니다.
+rise,"1,2",3.0,"n., v.","상승, 인상, 증가하다",A sudden rise in raw material costs has forced us to adjust our product prices.,원자재 비용의 급격한 상승으로 인해 제품 가격을 조정해야 했습니다.
+step,1,2.0,"n., v.","조치, 단계, 발걸음",Management is taking immediate steps to resolve the recent supply chain delays.,경영진은 최근의 공급망 지연을 해결하기 위해 즉각적인 조치를 취하고 있습니다.
+draw,1,2.0,"n., v.","끌어들이다, (결론을) 도출하다, 추첨",The new marketing campaign is expected to draw a large number of potential clients.,새로운 마케팅 캠페인이 많은 잠재 고객을 끌어들일 것으로 기대됩니다.
+model,1,2.5,"adj., n.","모델, 기종, 모범적인",The latest model of our flagship smartphone features an improved battery life.,당사 주력 스마트폰의 최신 모델은 향상된 배터리 수명을 특징으로 합니다.
+practice,1,2.5,"n., v.","관행, 실행, (전문직) 업무",It is standard practice to require two forms of identification when opening an account.,계좌를 개설할 때 두 가지 신분증을 요구하는 것이 표준 관행입니다.
+raise,1,2.0,v.,"(자금을) 모금하다, 인상하다, (문제를) 제기하다",The startup successfully raised five million dollars in its second round of funding.,그 스타트업은 2차 자금 조달 라운드에서 500만 달러를 성공적으로 모금했습니다.
+site,1,2.5,n.,"부지, 현장, 웹사이트",Construction on the new manufacturing site is scheduled to begin early next month.,새로운 제조 부지 건설은 다음 달 초에 시작될 예정입니다.
+charge,"1,2",3.0,"n., v.","요금, 청구하다, 책임",Customers will not be charged a cancellation fee if they notify us 24 hours in advance.,고객이 24시간 전에 미리 통지하면 취소 수수료가 청구되지 않습니다.
+claim,1,2.5,"n., v.","청구, 주장하다, (수하물 등을) 찾다",Employees must submit their travel expense claims by the end of each month.,직원들은 매월 말까지 출장비 청구서를 제출해야 합니다.
+sign,"1,2",3.0,"n., v.","서명하다, 표지판, 징후",Please sign and return the enclosed authorization form by Friday.,동봉된 승인 양식에 서명하여 금요일까지 반송해 주시기 바랍니다.
+regard,2,3.5,"n., v.","관심, 안부, ~로 여기다","With regard to your recent inquiry, our technical team is currently investigating the issue.","최근 문의하신 내용과 관련하여, 당사 기술팀이 현재 해당 문제를 조사하고 있습니다."
+range,"1,2",3.0,"n., v.","범위, 다양한 제품군, (범위가) ~에 이르다",Our catalog features a wide range of office furniture suitable for any workspace.,당사 카탈로그에는 모든 업무 공간에 적합한 다양한 사무용 가구가 수록되어 있습니다.
+project,"2,3",4.0,"n., v.","프로젝트, 기획하다, 예상하다",The marketing team is working on a new project to boost online sales.,마케팅 팀은 온라인 매출을 늘리기 위한 새로운 프로젝트를 진행 중이다.
+round,"1,2",3.0,"adj., adv.","둥근, 일련의, ~주위에",The company will hold another round of interviews next week.,회사는 다음 주에 또 다른 면접 라운드를 진행할 예정입니다.
+list,"2,3",4.0,"n., v.","목록, 명단, 기재하다",Please check the list of required documents before submitting your application.,지원서를 제출하기 전에 필수 서류 목록을 확인하시기 바랍니다.
+fund,"1,2",3.0,"n., v.","자금, 기금, 자금을 대다",The government agreed to fund the research project for three years.,정부는 그 연구 프로젝트에 3년간 자금을 지원하기로 합의했습니다.
+rest,"1,2",3.0,"n., v.","나머지, 휴식, 쉬다",We will discuss the rest of the agenda items at tomorrow's meeting.,나머지 안건들은 내일 회의에서 논의할 예정입니다.
+wear,1,2.5,v.,"착용하다, 입다, 닳다",All visitors must wear a security badge while inside the building.,모든 방문객은 건물 내부에 있는 동안 보안 배지를 착용해야 합니다.
+measure,"1,2",3.0,"n., v.","조치, 대책, 측정하다",Management has implemented strict measures to reduce workplace accidents.,경영진은 직장 내 사고를 줄이기 위해 엄격한 조치를 시행했습니다.
+serve,1,2.0,v.,"근무하다, 제공하다, 역할을 하다",Ms. Kim will serve as the interim director until a replacement is hired.,김 씨는 후임자가 채용될 때까지 임시 이사직을 맡을 것입니다.
+trade,"1,2",3.0,"n., v.","무역, 거래, 거래하다",International trade agreements have helped expand our export market.,국제 무역 협정은 우리의 수출 시장을 확대하는 데 도움이 되었습니다.
+standard,2,3.5,"adj., n.","표준의, 기준, 수준",All manufactured goods must meet our strict quality standards.,모든 제조된 상품은 우리의 엄격한 품질 기준을 충족해야 합니다.
+stage,1,2.5,n.,"단계, 무대",The construction project is currently in its final stage of completion.,그 건설 프로젝트는 현재 완공의 마지막 단계에 있습니다.
+space,1,2.0,n.,"공간, 자리",The company is looking for larger office space to accommodate new staff.,회사는 신규 직원을 수용할 수 있는 더 넓은 사무실 공간을 찾고 있습니다.
+address,"1,2",3.0,"n., v.","다루다, 해결하다, 주소",The CEO will address the employees' concerns at the town hall meeting.,CEO는 타운홀 미팅에서 직원들의 우려 사항을 다룰 것입니다.
+save,1,2.5,v.,"비용을 절감하다, 저축하다, 저장하다",Switching to energy-efficient lighting will help the company save thousands of dollars annually.,에너지 효율이 높은 조명으로 교체하면 회사가 매년 수천 달러를 절감하는 데 도움이 될 것입니다.
+total,"1,2",3.0,"adj., n.","총, 전체의, 합계",The total cost of the office renovation exceeded our initial budget by ten percent.,사무실 개보수의 총비용이 초기 예산을 10퍼센트 초과했습니다.
+due,1,2.5,adj.,"만기가 된, ~하기로 예정된, ~에 기인한",All quarterly tax payments are due by the fifteenth of next month.,모든 분기별 세금 납부 기한은 다음 달 15일까지입니다.
+check,1,2.0,"n., v.","수표, 확인하다, 점검하다",Please make the check payable to our corporate headquarters in New York.,수표의 수취인을 뉴욕에 있는 저희 본사로 지정해 주시기 바랍니다.
+ground,3,5.0,"n., v.","근거, 이유, 부지",The employee was dismissed on the grounds of repeated violations of company policy.,그 직원은 회사 정책을 반복적으로 위반했다는 근거로 해고되었습니다.
+current,"1,2",3.0,adj.,"현재의, 현행의, 통용되는","Under current regulations, all visitors must sign in at the front desk.",현행 규정에 따라 모든 방문객은 안내 데스크에서 서명해야 합니다.
+fine,2,3.5,"adj., adv.","미세한, 훌륭한, 잘",The fine print at the bottom of the contract outlines the cancellation fees.,계약서 하단의 작은 글씨에는 취소 수수료가 명시되어 있습니다.
+voice,2,3.5,"n., v.","표명하다, 의견을 말하다, 목소리",Employees are encouraged to voice their concerns during the monthly town hall meeting.,직원들은 월간 타운홀 미팅에서 우려 사항을 표명하도록 권장됩니다.
+store,"2,3",4.0,"n., v.","보관하다, 저장하다, 매장",Please store all confidential client files in the locked cabinet before leaving.,퇴근 전에 모든 기밀 고객 파일을 잠긴 캐비닛에 보관해 주시기 바랍니다.
+firm,"2,3",4.0,"n., adj.","회사, 법률 사무소, 확고한",Our law firm specializes in international corporate mergers and acquisitions.,저희 법률 사무소는 국제 기업 인수 합병을 전문으로 합니다.
+article,1,2.5,n.,"기사, 조항, 물품",The newspaper published an interesting article about our company's recent expansion.,그 신문은 우리 회사의 최근 확장에 관한 흥미로운 기사를 게재했습니다.
+feature,"1,2",3.0,"n., v.","특징, 기능, 특별히 포함하다",The updated software will feature an automated invoicing system for small businesses.,업데이트된 소프트웨어는 중소기업을 위한 자동 청구서 발행 기능을 포함할 것입니다.
+park,1,2.0,"v., n.","주차하다, 공원, 산업 단지",Visitors are asked to park their vehicles in the designated underground garage.,방문객들은 지정된 지하 주차장에 차량을 주차해 주시기 바랍니다.
+represent,1,2.0,v.,"대표하다, 대리하다, 나타내다",Mr. Park will represent our company at the international trade fair in Berlin.,박 씨가 베를린에서 열리는 국제 무역 박람회에서 우리 회사를 대표할 것입니다.
+notice,1,2.5,"n., v.","통지, 공고, 알아차리다",Employees must give two weeks' notice before resigning from their position.,직원은 직위에서 사임하기 전에 2주 전에 통지해야 합니다.
+section,1,2.5,n.,"부문, 구역, 조항",Please refer to the billing section of the contract for payment terms.,결제 조건은 계약서의 청구 조항을 참조하시기 바랍니다.
+plant,1,2.5,"n., v.","공장, 설비, 심다",The automotive plant will temporarily close next month for equipment upgrades.,그 자동차 공장은 설비 업그레이드를 위해 다음 달 일시적으로 문을 닫을 것입니다.
+press,"1,2",3.0,"n., v.","언론, 보도진, 누르다, 촉구하다",The company issued a press release announcing its new quarterly earnings.,그 회사는 새로운 분기별 수익을 발표하는 보도 자료를 냈다.
+stock,3,4.5,"n., v.","재고, 주식, 비축하다",We are currently out of stock of the black ink cartridges.,현재 검은색 잉크 카트리지의 재고가 소진되었습니다.
+size,1,2.5,n.,"규모, 크기, 치수",The size of the conference room is adequate for fifty attendees.,회의실의 규모는 50명의 참석자를 수용하기에 적절하다.
+station,1,2.5,n.,"역, 정거장, 방송국, 자리",The hotel is conveniently located just a five-minute walk from the train station.,그 호텔은 기차역에서 도보로 단 5분 거리에 편리하게 위치해 있다.
+contract,3,4.5,"n., v.","계약, 계약서, 계약하다",Both parties must sign the contract before the project can officially begin.,프로젝트가 공식적으로 시작되기 전에 양 당사자 모두 계약서에 서명해야 한다.
+enter,1,2.0,v.,"입력하다, 진출하다, 들어가다",Please enter your employee ID number to access the internal portal.,내부 포털에 접속하려면 사원 번호를 입력하십시오.
+direct,1,2.5,"adj., v.","직접적인, 지시하다, 안내하다",Please direct all inquiries regarding the contract to our legal department.,계약에 관한 모든 문의는 저희 법무팀으로 안내해 주시기 바랍니다.
+review,"2,3",4.0,"n., v.","검토, 평가, 검토하다",The committee will review the budget proposal at tomorrow's meeting.,위원회는 내일 회의에서 예산안을 검토할 것입니다.
+board,"1,2",3.0,"n., v.","이사회, 탑승하다, 판자",The board of directors will vote on the acquisition next week.,이사회는 다음 주에 인수 건에 대해 투표할 것입니다.
+mark,1,2.0,"n., v.","표시하다, 기념하다, 표시",Please mark the boxes containing fragile items before shipping.,배송 전에 깨지기 쉬운 물품이 담긴 상자에 표시를 해 주십시오.
+floor,1,2.5,n.,"층, 바닥",The conference room is located on the fifth floor of the main building.,회의실은 본관 5층에 위치해 있습니다.
+strike,1,2.5,"n., v.","파업, 파업하다, 타격을 주다",The factory workers threatened to go on strike unless their wages were increased.,공장 근로자들은 임금이 인상되지 않으면 파업에 돌입하겠다고 위협했습니다.
+unit,1,2.0,n.,"부서, 단위, 제품(한 개)",The sales unit exceeded its quarterly revenue goal by fifteen percent.,영업 부서는 분기별 수익 목표를 15% 초과 달성했습니다.
+release,1,2.5,"n., v.","출시하다, 발표하다, 출시, 보도 자료",The software firm will release the updated version of its program next month.,그 소프트웨어 회사는 다음 달에 프로그램의 업데이트 버전을 출시할 예정입니다.
+tax,"1,2",3.0,n.,"세금, 세율",All corporate tax returns must be filed before the April fifteenth deadline.,모든 법인세 신고서는 4월 15일 마감일 전에 제출되어야 합니다.
+capital,1,2.0,n.,"자본, 자금, 수도",The startup raised enough capital to expand its operations into international markets.,그 스타트업은 해외 시장으로 사업을 확장하기에 충분한 자본을 조달했습니다.
+target,1,2.0,n.,"목표, 대상, 표적",The sales team worked overtime to meet its monthly revenue target.,영업팀은 월간 수익 목표를 달성하기 위해 초과 근무를 했습니다.
+treat,2,3.5,"n., v.","대우하다, 처리하다, 대접",Our company strives to treat every client with fairness and professionalism.,우리 회사는 모든 고객을 공정하고 전문적으로 대우하기 위해 노력합니다.
+supply,2,3.5,"n., v.","공급하다, 비품, 공급",We need to order additional office supplies before the end of the month.,월말 전에 추가 사무용품을 주문해야 합니다.
+express,1,2.5,"n., v.","표현하다, 급행의, 특급 배송",The manager expressed her appreciation for the team's hard work on the project.,관리자는 프로젝트에 대한 팀의 노고에 감사를 표했습니다.
+worth,"1,2",3.0,adj.,"~의 가치가 있는, ~할 만한",The new software upgrade is well worth the investment for our growing business.,새 소프트웨어 업그레이드는 성장하는 우리 사업에 투자할 가치가 충분합니다.
+attend,"1,2",3.0,v.,"참석하다, 출석하다, 주의를 기울이다",All department managers are required to attend the annual budget meeting tomorrow morning.,모든 부서장은 내일 아침 연례 예산 회의에 참석해야 합니다.
+trip,"2,3",4.0,"n., v.","출장, 여행, 발을 헛디디다",Mr. Park is currently on a business trip to Tokyo to meet with potential clients.,박 과장은 현재 잠재 고객들을 만나기 위해 도쿄 출장 중입니다.
+file,"2,3",4.0,"n., v.","서류, 파일, (서류를) 제출하다",Employees must file their expense reports by the last business day of each month.,직원들은 매월 마지막 영업일까지 경비 보고서를 제출해야 합니다.
+touch,"1,2",3.0,"n., v.","연락, 접촉, 만지다",Please keep in touch with the client regarding any changes to the project schedule.,프로젝트 일정 변경 사항과 관련하여 고객과 계속 연락을 유지해 주시기 바랍니다.
+advance,2,3.5,"n., v.","사전, 발전, 선불금, 진전시키다",Hotel reservations should be made at least two weeks in advance to receive the corporate discount.,기업 할인을 받으려면 호텔 예약은 최소 2주 전에 미리 해야 합니다.
+match,"1,2",3.0,"n., v.","일치하다, 어울리다, 짝, 경기",The invoice amount does not match the total listed on the purchase order.,청구서 금액이 구매 주문서에 기재된 총액과 일치하지 않습니다.
+seat,1,2.5,n.,"좌석, 자리, 본부",Passengers are advised to remain in their seats until the aircraft comes to a complete stop.,승객 여러분께서는 항공기가 완전히 정지할 때까지 좌석에 앉아 계시기 바랍니다.
+task,1,2.0,n.,"업무, 과업, 일",The project manager assigned each team member a specific task to complete by Friday.,프로젝트 매니저는 각 팀원에게 금요일까지 완료해야 할 구체적인 업무를 배정했습니다.
+refer,1,2.0,v.,"참고하다, 언급하다, 문의하다",Please refer to the attached employee handbook for details on our vacation policy.,휴가 정책에 대한 자세한 내용은 첨부된 직원 안내서를 참고하시기 바랍니다.
+quarter,1,2.5,n.,"분기, 4분의 1, 25센트",The company's net profits increased by twelve percent in the third quarter.,회사의 순이익은 3분기에 12퍼센트 증가했습니다.
+bill,1,2.5,"n., v.","청구서, 지폐, 청구하다",We will bill your company directly for the consulting services provided last month.,지난달에 제공된 컨설팅 서비스 비용을 귀사에 직접 청구하겠습니다.
+profit,"2,3",4.0,n.,"수익, 이익, 이윤",The company reported a twenty percent increase in net profit for the third quarter.,그 회사는 3분기 순이익이 20퍼센트 증가했다고 보고했다.
+balance,2,3.5,"n., v.","잔액, 균형, 균형을 맞추다",Customers can check their current account balance online at any time.,고객들은 언제든지 온라인으로 현재 계좌 잔액을 확인할 수 있다.
+operate,1,2.0,v.,"운영하다, 가동하다, 작동하다",The factory will operate twenty-four hours a day to meet the holiday demand.,공장은 연휴 수요를 맞추기 위해 하루 24시간 가동될 것이다.
+property,"1,2",3.0,n.,"부동산, 재산, 소유물",The company is looking to purchase commercial property near the downtown area.,그 회사는 시내 중심가 근처의 상업용 부동산을 매입하고자 한다.
+post,1,2.0,"v., n.","게시하다, 발송하다, 직위",The human resources department will post the new job openings online.,인사부는 새로운 채용 공고를 온라인에 게시할 예정입니다.
+object,2,3.5,"v., n.","반대하다, 목표, 물건",Several committee members objected to the proposed budget cuts.,여러 위원회 위원들이 제안된 예산 삭감에 반대했습니다.
+credit,1,2.0,n.,"신용, 외상, 공로",Customers with good credit may qualify for a lower interest rate.,신용이 좋은 고객은 더 낮은 이자율 혜택을 받을 수 있습니다.
+facility,"1,2",3.0,n.,"시설, 설비, 편의",The manufacturing facility will undergo renovations next month.,제조 시설은 다음 달에 보수 공사를 거칠 예정입니다.
+screen,"1,2",3.0,"v., n.","심사하다, 선별하다, 화면",Human resources will screen all applicants before scheduling interviews.,인사부는 면접 일정을 잡기 전에 모든 지원자를 심사할 것입니다.
+track,"1,2",3.0,"v., n.","추적하다, 파악하다, 경로",Customers can track their shipments online using the tracking number.,고객은 운송장 번호를 사용하여 온라인으로 배송을 추적할 수 있습니다.
+handle,1,2.5,"n., v.","처리하다, 다루다, 손잡이",Ms. Park will handle all customer inquiries regarding the new billing system.,박 대리가 새로운 청구 시스템에 관한 모든 고객 문의를 처리할 것입니다.
+trial,"2,3",4.0,n.,"시범 사용, 시험, 재판",Customers can sign up for a thirty-day free trial of our cloud storage service.,고객들은 당사의 클라우드 저장 서비스 30일 무료 체험을 신청할 수 있습니다.
+conduct,2,3.5,"n., v.","수행하다, 실시하다, 행동",The marketing team will conduct a survey to gather feedback from recent buyers.,마케팅 팀은 최근 구매자들로부터 피드백을 수집하기 위해 설문조사를 실시할 것입니다.
+remove,"1,2",3.0,v.,"제거하다, 해임하다, 치우다",Technicians will remove the outdated servers from the data center this weekend.,기술자들이 이번 주말에 데이터 센터에서 구형 서버를 제거할 것입니다.
+title,1,2.0,n.,"직함, 제목, 소유권","Please include your name, job title, and department at the bottom of the form.","양식 하단에 성함, 직함, 부서명을 기재해 주시기 바랍니다."
+chair,1,2.5,n.,"의장, 위원장, 의자",Mr. Kim was appointed as the new chair of the board of directors.,김 대표가 이사회의 새로운 의장으로 임명되었습니다.
+deliver,"1,2",3.0,v.,"배달하다, (연설을) 하다, 제공하다",The keynote speaker will deliver a presentation on sustainable supply chains.,기조 연설자가 지속 가능한 공급망에 관한 발표를 할 예정입니다.
+collect,1,2.5,v.,"수집하다, 수금하다, 모으다",The agency will collect data on consumer spending habits over the next three months.,그 기관은 향후 3개월 동안 소비자 지출 습관에 관한 데이터를 수집할 것입니다.
+trust,"1,2",3.0,"n., v.","신뢰, 신탁, 신뢰하다",Building long-term trust with our clients is essential for sustainable growth.,고객과 장기적인 신뢰를 구축하는 것은 지속 가능한 성장을 위해 필수적입니다.
+flat,2,3.5,"adj., adv.","고정된, 균일한, 평평한",The courier service charges a flat rate of ten dollars for overnight delivery.,그 택배 회사는 익일 배송에 대해 10달러의 고정 요금을 부과합니다.
+ship,"1,2",3.0,"n., v.","발송하다, 선적하다, 선박",Your order will ship within two business days of payment confirmation.,주문하신 상품은 결제 확인 후 영업일 기준 2일 이내에 발송됩니다.
+observe,"1,2",3.0,v.,"준수하다, 관찰하다, 목격하다",All contractors must observe the strict safety regulations on the site.,모든 계약업체는 현장에서 엄격한 안전 규정을 준수해야 합니다.
+print,1,2.5,"n., v.","인쇄하다, 출판하다, 인쇄물",Please print out two copies of the financial report for the meeting.,회의를 위해 재무 보고서 사본 두 부를 인쇄해 주십시오.
+transfer,2,3.5,"n., v.","전근하다, 이체하다, 이동",Mr. Park will transfer to the Tokyo branch next month as regional director.,박 부장은 다음 달 지역 이사로 도쿄 지사로 전근할 예정입니다.
+regular,1,2.0,adj.,"정기적인, 정규의, 단골의",The committee holds regular meetings on the first Monday of every month.,위원회는 매월 첫째 주 월요일에 정기 회의를 엽니다.
+suit,1,2.0,"n., v.","적합하다, 맞추다, 소송, 정장",The flexible work schedule will suit employees who commute from outside the city.,유연 근무제는 시외에서 통근하는 직원들에게 적합할 것입니다.
+status,"1,2",3.0,n.,"진행 상황, 상태, 지위",Please check the online portal for the current status of your reimbursement request.,비용 환급 요청의 현재 진행 상황은 온라인 포털에서 확인해 주십시오.
+launch,"2,3",4.0,"v., n.","출시하다, 개시하다, 출시",The marketing team plans to launch the new accounting software next Monday.,마케팅 팀은 다음 주 월요일에 새로운 회계 소프트웨어를 출시할 계획입니다.
+spot,"2,3",4.0,"n., v.","장소, 지점, 발견하다",The quality control inspector managed to spot a minor defect in the packaging.,품질 관리 검사관이 포장에서 사소한 결함을 발견했습니다.
+grant,"1,2",3.0,"n., v.","보조금, 승인하다, 수여하다",The research team received a government grant to develop renewable energy solutions.,연구팀은 재생 에너지 솔루션을 개발하기 위해 정부 보조금을 받았습니다.
+shift,2,3.5,"n., v.","교대 근무, 변화, 옮기다",Factory workers on the night shift receive an additional hourly allowance.,야간 교대 근무를 하는 공장 근로자들은 추가 시간당 수당을 받는다.
+scale,1,2.0,n.,"규모, 등급, 저울",We plan to manufacture the new electric vehicle on a large scale next year.,우리는 내년에 새로운 전기 자동차를 대규모로 생산할 계획이다.
+spread,"1,2",3.0,"n., v.","확산, 퍼지다, 보급하다",News of the corporate merger spread quickly throughout the financial industry.,기업 합병 소식은 금융 업계 전반에 빠르게 퍼졌다.
+schedule,"1,2",3.0,"n., v.","일정, 시간표, 예정하다",The board meeting is scheduled for next Tuesday at 10 A.M.,이사회 회의는 다음 주 화요일 오전 10시로 예정되어 있다.
+ticket,1,2.5,n.,"입장권, 승차권, 벌금 딱지",Please present your ticket at the entrance to the conference hall.,컨퍼런스 홀 입구에서 입장권을 제시해 주십시오.
+duty,"1,2",3.0,n.,"의무, 직무, 관세",Her primary duties include managing client accounts and preparing reports.,그녀의 주요 직무에는 고객 계좌 관리와 보고서 작성이 포함된다.
+appreciate,1,2.0,v.,"감사하다, 가치를 인정하다, 시세가 오르다",We greatly appreciate your prompt response to our recent inquiry.,최근 저희의 문의에 신속하게 답변해 주셔서 대단히 감사합니다.
+promote,"1,2",3.0,v.,"승진시키다, 홍보하다, 촉진하다",The board decided to promote Mr. Kim to Vice President of Sales.,이사회는 김 씨를 영업 부사장으로 승진시키기로 결정했습니다.
+settle,"1,2",3.0,v.,"해결하다, 정산하다, 정착하다",Both companies agreed to settle the contract dispute out of court.,양사는 법정 밖에서 계약 분쟁을 해결하기로 합의했습니다.
+host,1,2.0,"n., v.","주최하다, 진행자, 다수",Our firm will host an international trade conference at the convention center.,우리 회사는 컨벤션 센터에서 국제 무역 회의를 주최할 것입니다.
+volume,"1,2",3.0,n.,"양, 거래량, 책(권)",The company experienced a high volume of customer inquiries following the new product launch.,그 회사는 신제품 출시 이후 많은 양의 고객 문의를 겪었다.
+monitor,"1,2",3.0,"n., v.","감시하다, 추적 관찰하다, 모니터",Managers must closely monitor production costs to ensure the project stays within budget.,관리자들은 프로젝트가 예산 내에서 유지되도록 생산 비용을 면밀히 감시해야 합니다.
+pack,1,2.0,"n., v.","포장하다, 꾸리다, 한 묶음(팩)",Warehouse staff must pack fragile items carefully to prevent damage during transit.,창고 직원들은 운송 중 파손을 방지하기 위해 깨지기 쉬운 물품들을 조심스럽게 포장해야 합니다.
+branch,1,2.5,"n., v.","지사, 지점, 분점",The bank plans to open a new branch in the business district next month.,그 은행은 다음 달 상업 지구에 새로운 지점을 열 계획이다.
+route,"2,3",4.0,n.,"노선, 경로, 배송로",The logistics team optimized the delivery route to reduce fuel consumption.,물류 팀은 연료 소비를 줄이기 위해 배송 경로를 최적화했다.
+quote,"2,3",4.0,"n., v.","견적(서), 견적을 내다, 인용하다",Please send us a formal quote for the office renovation project.,사무실 리모델링 프로젝트에 대한 공식 견적서를 보내주시기 바랍니다.
+load,"1,2",3.0,"n., v.","짐, 화물, 싣다, 부담",Workers are loading the shipment onto the delivery truck now.,직원들이 지금 배송 트럭에 화물을 싣고 있다.
+switch,"1,2",3.0,"n., v.","전환하다, 교체하다, 전환",The company decided to switch to a more cost-effective software provider.,그 회사는 더 비용 효율적인 소프트웨어 공급업체로 전환하기로 결정했다.
+register,"1,2",3.0,"n., v.","등록하다, 기재하다, 등록부",Attendees must register online before the conference deadline.,참석자들은 컨퍼런스 마감일 전에 온라인으로 등록해야 한다.
+tie,1,2.5,"n., v.","유대, 관계, 연결하다",Our company has maintained strong business ties with European suppliers.,우리 회사는 유럽 공급업체들과 강력한 비즈니스 관계를 유지해 왔습니다.
+secure,3,4.5,"adj., v.","확보하다, 안전한, 고정하다",We managed to secure a lucrative contract with a major client.,우리는 주요 고객사와 수익성 있는 계약을 확보하는 데 성공했습니다.
+rent,1,2.0,"n., v.","임대료, 임차하다, 임대하다",The monthly rent for the downtown office space includes utilities and maintenance fees.,시내 사무실 공간의 월 임대료에는 공과금과 관리비가 포함되어 있다.
+permit,"1,2",3.0,"v., n.","허가하다, 허용하다, 허가증",Employees are not permitted to share confidential client data with outside parties.,직원들은 기밀 고객 데이터를 외부 당사자와 공유하는 것이 허용되지 않습니다.
+mail,"1,2",3.0,"n., v.","우편, 우편물, 우편으로 보내다",Please mail the signed contract to our headquarters by Friday afternoon.,서명된 계약서를 금요일 오후까지 본사로 우편 발송해 주십시오.
+discount,"1,2",3.0,n.,"할인, 할인액",Customers who pay in cash are eligible for a ten percent discount on all items.,현금으로 결제하는 고객은 모든 품목에 대해 10% 할인을 받을 수 있습니다.
+reserve,"1,2",3.0,"n., v.","예약하다, 비축하다, 적립금",Please reserve a conference room for the client meeting next Tuesday.,다음 주 화요일 고객 회의를 위해 회의실을 예약해 주시기 바랍니다.
+yield,"2,3",4.0,v.,"수익을 내다, 산출하다, 양보하다",The new investment strategy is expected to yield higher returns next quarter.,새로운 투자 전략은 다음 분기에 더 높은 수익을 낼 것으로 예상된다.
+wage,"2,3",4.0,n.,"임금, 급료, (전쟁·캠페인 등을) 벌이다",The union negotiated a higher hourly wage for all warehouse workers.,노조는 모든 창고 직원들의 시간당 임금 인상을 협상했다.
+draft,"2,3",4.0,"n., v.","초안, (계약서 등의) 초안을 작성하다, 징병하다",Please submit the first draft of the quarterly report by Friday.,금요일까지 분기별 보고서의 첫 번째 초안을 제출해 주시기 바랍니다.
+panel,"2,3",4.0,n.,"전문가 위원회, 패널, 제어판",A panel of industry experts will evaluate all submitted proposals next week.,업계 전문가 위원회가 다음 주에 제출된 모든 제안서를 평가할 것입니다.
+wire,2,3.5,"n., v.","전신환으로 송금하다, 전선, 철사",Please wire the deposit to our corporate bank account by Friday.,금요일까지 우리 법인 은행 계좌로 보증금을 전신환으로 송금해 주시기 바랍니다.
+spare,"2,3",4.0,"adj., v.","여분의, 예비의, (시간·비용을) 내다, 아끼다",Please keep a spare set of keys in the reception desk drawer for emergencies.,비상시를 대비해 안내 데스크 서랍에 여분의 열쇠 세트를 보관해 주십시오.
+deposit,2,3.5,"n., v.","보증금, 예금, 입금하다, 예치하다",A refundable security deposit is required when signing the commercial lease agreement.,상업용 임대차 계약서에 서명할 때 환불 가능한 보증금이 필요합니다.
+seal,"2,3",4.0,n.,"직인, 도장, 봉인, 밀봉",Every official contract must bear the corporate seal and the director's signature.,모든 공식 계약서에는 회사 직인과 이사의 서명이 들어가야 합니다.
+custom,1,2.0,"n., adj.","관습, 관세, 주문 제작의",We offer custom packaging solutions tailored to your company's specific shipping needs.,저희는 귀사의 특정 배송 요구에 맞춘 주문 제작 포장 솔루션을 제공합니다.
+stamp,"1,2",3.0,"n., v.","우표, 도장, 소인을 찍다",Please attach a stamp to the return envelope before mailing the signed contract.,서명된 계약서를 우편으로 보내기 전에 회신용 봉투에 우표를 붙여 주십시오.
+tender,"2,3",4.0,"n., v., adj.","입찰, 제출하다, 부드러운",Several construction firms submitted a formal tender for the new airport expansion project.,여러 건설 회사들이 신공항 확장 프로젝트에 대한 공식 입찰서를 제출했습니다.

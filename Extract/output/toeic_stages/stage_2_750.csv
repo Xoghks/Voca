@@ -1,0 +1,2838 @@
+﻿Rank,Word,LevelScore,CEFR,Stages,Sources,TSLRank,BSLRank,NGSLRank,PolysemyProtected,Phonetic,POSHint
+1,goods,3,B1,"1,2",TSL+BSL,15,2,,,/gʊdz/,n.
+2,client,4,B2,"2,3",TSL+BSL,3,14,,,/klaɪənt/,n.
+3,dividend,4,TSL-High,"2,3",TSL+BSL,416,4,,,/ˈdɪvɪˌdɛnd/,
+4,portfolio,4,TSL-High,"2,3",TSL+BSL,507,5,,,/pɔrtˈfoʊliˌoʊ/,
+5,transaction,3.5,TSL-Mid,2,TSL+BSL,238,8,,,/trænˈzækʃən/,
+6,memo,3.5,TSL-Mid,2,TSL+BSL,6,1101,,,/ˈmɛˌmoʊ/,
+7,reservation,3,B1,"1,2",TSL+BSL,7,860,,,/ˌrɛzərˈveɪʃən/,n.
+8,fax,3,B1,"1,2",TSL+BSL,9,534,,,/fæks/,"n., v."
+9,inventory,3.5,TSL-Mid,2,TSL+BSL,60,7,,,/ˌɪnvənˈtɔri/,
+10,authority,3,B1,"1,2",TSL+BSL,224,16,,,/əˈθɔrəti/,n.
+11,distribution,3,B1,"1,2",TSL+BSL,215,12,,,/ˌdɪstrəˈbjuʃən/,n.
+12,lease,4,B2,"2,3",TSL+BSL,48,10,,,/lis/,n.
+13,premium,4,TSL-High,"2,3",TSL+BSL,584,13,,,/ˈprimiəm/,
+14,sincerely,3.5,TSL-Mid,2,TSL,11,,,,/sɪnˈsɪrli/,
+15,obtain,3,B1,"1,2",TSL+BSL,58,17,,,/əbˈteɪn/,v.
+16,sometime,3,B1,"1,2",TSL+BSL,12,20,,,/ˈsəmˌtaɪm/,adv.
+17,supervisor,4,B2,"2,3",TSL+BSL,13,338,,,/ˈsupərˌvaɪzər/,n.
+18,refund,3,B1,"1,2",TSL+BSL,14,756,,,/ˈriˌfənd/,n.
+19,workshop,3,B1,"1,2",TSL+BSL,16,1136,,,/ˈwərkˌʃɑp/,n.
+20,deadline,3,B1,"1,2",TSL+BSL,18,560,,,/ˈdɛˌdlaɪn/,n.
+21,media,4,B2,"2,3",TSL+BSL,92,22,,,/ˈmidiə/,n.
+22,brochure,4,B2,"2,3",TSL+BSL,20,1531,,,/broʊˈʃʊr/,n.
+23,economist,4,B2,"2,3",TSL+BSL,599,21,,,/ɪˈkɑnəmɪst/,n.
+24,accountant,3,B1,"1,2",TSL+BSL,22,90,,,/əˈkaʊntənt/,n.
+25,lobby,4,B2,"2,3",TSL+BSL,24,210,,,/ˈlɑbi/,n.
+26,enclose,3,B1,"1,2",TSL,27,,,,/ɪnˈkloʊz/,v.
+27,seller,4,B2,"2,3",TSL+BSL,323,24,,,/ˈsɛlər/,n.
+28,applicant,4,B2,"2,3",TSL+BSL,28,310,,,/ˈæplɪkənt/,n.
+29,seminar,4,B2,"2,3",TSL+BSL,29,1169,,,/ˈsɛməˌnɑr/,n.
+30,technician,3.5,TSL-Mid,2,TSL,30,,,,/tɛkˈnɪʃən/,
+31,consumption,3,B1,"1,2",TSL+BSL,758,28,,,/kənˈsəmʃən/,n.
+32,recession,4,B2,"2,3",TSL+BSL,1240,33,,,/ˌriˈsɛʃən/,n.
+33,strategic,3,B1,"1,2",TSL+BSL,876,31,,,/strəˈtiʤɪk/,adj.
+34,productivity,3.5,TSL-Mid,2,TSL+BSL,234,36,,,/ˌproʊdəkˈtɪvɪti/,
+35,caller,3,B1,"1,2",TSL,35,,,,/ˈkɔlər/,n.
+36,luggage,3,B1,"1,2",TSL,37,,,,/ˈləgɪʤ/,n.
+37,shipment,3.5,TSL-Mid,2,TSL+BSL,38,638,,,/ˈʃɪpmənt/,
+38,infer,4,B2,"2,3",TSL,39,,,,/ˌɪnˈfər/,v.
+39,rental,4,B2,"2,3",TSL+BSL,41,243,,,/ˈrɛntəl/,n.
+40,warranty,3,B1,"1,2",TSL+BSL,42,164,,,/ˈwɔrənti/,n.
+41,fiscal,4,B2,"2,3",TSL+BSL,980,44,,,/ˈfɪskəl/,adj.
+42,aspect,3,B1,"1,2",TSL+BSL,186,47,,,/ˈæˌspɛkt/,n.
+43,retailer,4,B2,"2,3",TSL+BSL,338,54,,,/ˈriˌteɪlər/,n.
+44,reception,3,B1,"1,2",TSL,46,,,,/rɪˈsɛpʃən/,n.
+45,resume,4,B2,"2,3",TSL+BSL,1007,903,,,/ˈrɛzəˌmeɪ/,v.
+46,calculation,3,B1,"1,2",TSL+BSL,459,48,,,/ˌkælkjəˈleɪʃən/,n.
+47,notify,3.5,TSL-Mid,2,TSL+BSL,50,843,,,/ˈnoʊtəˌfaɪ/,
+48,preview,3.5,TSL-Mid,2,TSL,51,,,,/ˈprivˌju/,
+49,attendant,3.5,TSL-Mid,2,TSL,52,,,,/əˈtɛndənt/,
+50,subscription,3.5,TSL-Mid,2,TSL+BSL,53,317,,,/səbˈskrɪpʃən/,
+51,manual,4,B2,"2,3",TSL+BSL,55,418,,,/ˈmænjuəl/,"adj., n."
+52,oval,4,B2,"2,3",TSL,59,,,,/ˈoʊvəl/,adj.
+53,payable,4,TSL-High,"2,3",TSL+BSL,686,45,,,/ˈpeɪəbəl/,
+54,outdoor,3,B1,"1,2",TSL,61,,,,/ˈaʊtˌdɔr/,adj.
+55,destination,3,B1,"1,2",TSL+BSL,63,585,,,/ˌdɛstɪˈneɪʃən/,n.
+56,postpone,4,B2,"2,3",TSL+BSL,65,951,,,/poʊstˈpoʊn/,v.
+57,contradict,4,B2,"2,3",TSL,66,,,,/ˌkɑntrəˈdɪkt/,v.
+58,incur,4,B2,"2,3",TSL+BSL,391,62,,,/ˌɪnˈkər/,v.
+59,inference,4,B2,"2,3",TSL+BSL,68,1576,,,/ˈɪnfərəns/,n.
+60,coupon,3.5,TSL-Mid,2,TSL+BSL,75,52,,,/ˈkuˌpɔn/,
+61,overhead,4,TSL-High,"2,3",TSL+BSL,506,38,,,/ˈoʊvərˈhɛd/,
+62,broker,3.5,TSL-Mid,2,TSL+BSL,379,69,,,/ˈbroʊkər/,
+63,outstanding,3,B1,"1,2",TSL+BSL,167,70,,,/ˌaʊtˈstændɪŋ/,adj.
+64,compact,3.5,TSL-Mid,2,TSL,70,,,,/ˈkɑmpækt/,
+65,merchandise,4,B2,"2,3",TSL+BSL,71,125,,,/ˈmərʧənˌdaɪz/,n.
+66,identification,4,B2,"2,3",TSL+BSL,74,416,,,/aɪˌdɛntəfəˈkeɪʃən/,n.
+67,depart,3,B1,"1,2",TSL+BSL,76,1428,,,/dɪˈpɑrt/,v.
+68,reschedule,3.5,TSL-Mid,2,TSL,77,,,,/riˈskɛʤul/,
+69,bankruptcy,4,B2,"2,3",TSL+BSL,1031,86,,,/ˈbæŋkrəptsi/,n.
+70,vendor,4,TSL-High,"2,3",TSL+BSL,454,80,,,/ˈvɛndər/,
+71,renovation,3.5,TSL-Mid,2,TSL,79,,,,/ˌrɛnəˈveɪʃən/,
+72,replacement,4,B2,"2,3",TSL+BSL,82,179,,,/rɪˈpleɪsmənt/,n.
+73,upgrade,4,B2,"2,3",TSL+BSL,80,409,,,/ˈəpˈgreɪd/,"n., v."
+74,profitable,4,B2,"2,3",TSL+BSL,373,97,,,/ˈprɑfətəbəl/,adj.
+75,allocate,4,TSL-High,"2,3",TSL+BSL,699,82,,,/ˈæləˌkeɪt/,
+76,maximize,4,TSL-High,"2,3",TSL+BSL,639,74,,,/ˈmæksəˌmaɪz/,
+77,precede,4,B2,"2,3",TSL+BSL,81,365,,,/prɪˈsid/,v.
+78,dine,3.5,TSL-Mid,2,TSL,83,,,,/daɪn/,
+79,passport,3,B1,"1,2",TSL+BSL,84,1701,,,/ˈpæˌspɔrt/,n.
+80,turnover,4,TSL-High,"2,3",TSL+BSL,620,89,,,/ˈtərˌnoʊvər/,
+81,coworker,3.5,TSL-Mid,2,TSL,85,,,,/ˈkoʊˈwərkər/,
+82,upcoming,3.5,TSL-Mid,2,TSL,86,,,,/ˈəpˌkəmɪŋ/,
+83,cabinet,4,B2,"2,3",TSL+BSL,87,227,,,/ˈkæbənət/,n.
+84,banker,4,B2,"2,3",TSL+BSL,316,101,,,/ˈbæŋkər/,n.
+85,keyboard,3,B1,"1,2",TSL,91,,,,/ˈkiˌbɔrd/,n.
+86,valid,4,B2,"2,3",TSL+BSL,94,280,,,/ˈvælɪd/,adj.
+87,instructor,3,B1,"1,2",TSL+BSL,90,1628,,,/ˌɪnˈstrəktər/,n.
+88,admission,3,B1,"1,2",TSL+BSL,95,986,,,/ədˈmɪʃən/,n.
+89,laptop,4,B2,"2,3",TSL+BSL,96,1270,,,/ˈlæpˌtɑp/,n.
+90,electrical,3,B1,"1,2",TSL+BSL,98,749,,,/ɪˈlɛktrɪkəl/,adj.
+91,patent,4,TSL-High,"2,3",TSL+BSL,685,106,,,/ˈpætənt/,
+92,assignment,3,B1,"1,2",TSL+BSL,100,174,,,/əˈsaɪnmənt/,n.
+93,exit,3,B1,"1,2",TSL+BSL,101,411,,,/ˈɛksət/,"n., v."
+94,attendee,3.5,TSL-Mid,2,TSL,102,,,,/əˈtɛnˈdi/,
+95,cruise,3,A2/B2,"1,2",TSL+BSL,103,1659,,,/kruz/,"n., v."
+96,provider,3.5,TSL-Mid,2,TSL+BSL,133,87,,,/prəˈvaɪdər/,
+97,comprehension,4,B2,"2,3",TSL,106,,,,/ˌkɑmpriˈhɛnʃən/,n.
+98,medication,4,B2,"2,3",TSL,108,,,,/ˌmɛdəˈkeɪʃən/,n.
+99,renew,3,B1,"1,2",TSL+BSL,110,457,,,/rɪˈnu/,v.
+100,tenant,3.5,TSL-Mid,2,TSL+BSL,111,181,,,/ˈtɛnənt/,
+101,takeover,4,TSL-High,"2,3",TSL+BSL,555,114,,,/ˈteɪˌkoʊvər/,
+102,departure,3,B1,"1,2",TSL+BSL,113,477,,,/dɪˈpɑrʧər/,n.
+103,fitness,3,B1,"1,2",TSL,115,,,,/ˈfɪtnəs/,n.
+104,inconvenience,3.5,TSL-Mid,2,TSL,116,,,,/ˌɪnkənˈvinjəns/,
+105,bound,3,B1,"1,2",TSL+BSL,1107,126,,,/baʊnd/,adj.
+106,banquet,3.5,TSL-Mid,2,TSL,117,,,,/ˈbæŋkwət/,
+107,closet,3.5,TSL-Mid,2,TSL,118,,,,/ˈklɑzət/,
+108,unreal,3.5,TSL-Mid,2,TSL,119,,,,/ənˈril/,
+109,photocopy,3,B1,"1,2",TSL,123,,,,/ˈfoʊtoʊˌkɑpi/,n.
+110,renovate,3.5,TSL-Mid,2,TSL,124,,,,/ˈrɛnəˌveɪt/,
+111,donation,4,B2,"2,3",TSL+BSL,127,1103,,,/doʊˈneɪʃən/,n.
+112,feedback,4,B2,"2,3",TSL+BSL,128,185,,,/ˈfidˌbæk/,n.
+113,shortly,3,B1,"1,2",TSL+BSL,129,553,,,/ˈʃɔrtli/,adv.
+114,warehouse,3.5,TSL-Mid,2,TSL+BSL,131,257,,,/ˈwɛˌrhaʊs/,
+115,statistics,4,B2,"2,3",TSL+BSL,510,129,,,/stəˈtɪstɪks/,n.
+116,respondent,3.5,TSL-Mid,2,TSL+BSL,162,112,,,/rɪˈspɑndənt/,
+117,copier,3.5,TSL-Mid,2,TSL,132,,,,/ˈkɑpiər/,
+118,classify,3,B1,"1,2",TSL+BSL,440,117,,,/ˈklæsəˌfaɪ/,v.
+119,beverage,3.5,TSL-Mid,2,TSL+BSL,134,1581,,,/ˈbɛvərɪʤ/,
+120,indicator,4,TSL-High,"2,3",TSL+BSL,826,116,,,/ˈɪndəˌkeɪtər/,
+121,bargain,3,A2/B2,"1,2",TSL+BSL,230,127,,,/ˈbɑrgɪn/,"n., v."
+122,inspection,3,B1,"1,2",TSL+BSL,136,325,,,/ˌɪnˈspɛkʃən/,n.
+123,recipient,3.5,TSL-Mid,2,TSL+BSL,137,621,,,/rɪˈsɪpiənt/,
+124,effectiveness,4,B2,"2,3",TSL+BSL,572,124,,,/ˈifɛktɪvnəs/,n.
+125,worldwide,3,A2/B2,"1,2",TSL+BSL,253,145,,,/ˈwərldˈwaɪd/,"adj., adv."
+126,inspect,4,B2,"2,3",TSL+BSL,139,1455,,,/ˌɪnˈspɛkt/,v.
+127,mechanic,3,B1,"1,2",TSL,140,,,,/mɪˈkænɪk/,n.
+128,flexibility,4,B2,"2,3",TSL+BSL,910,135,,,/ˌflɛksəˈbɪləti/,n.
+129,ingredient,3,B1,"1,2",TSL+BSL,144,704,,,/ˌɪnˈgridiənt/,n.
+130,rewrite,3,B1,"1,2",TSL+BSL,145,1551,,,/ˈriˌraɪt/,v.
+131,administrative,4,B2,"2,3",TSL+BSL,212,131,,,/ədˈmɪnɪˌstreɪtɪv/,adj.
+132,authorize,4,B2,"2,3",TSL+BSL,213,138,,,/ˈɔθərˌaɪz/,v.
+133,workplace,3,B1,"1,2",TSL+BSL,147,422,,,/ˈwərkˌpleɪs/,n.
+134,architect,3,B1,"1,2",TSL+BSL,148,935,,,/ˈɑrkəˌtɛkt/,n.
+135,eligible,4,B2,"2,3",TSL+BSL,150,361,,,/ˈɛlɪʤəbəl/,adj.
+136,gym,3,B1,"1,2",TSL,160,,,,/ʤɪm/,n.
+137,baggage,3,B1,"1,2",TSL,152,,,,/ˈbægɪʤ/,n.
+138,dial,3,B1,"1,2",TSL,153,,,,/daɪəl/,"n., v."
+139,minimize,3,B1,"1,2",TSL+BSL,318,134,,,/ˈmɪnəˌmaɪz/,v.
+140,lab,3,B1,"1,2",TSL+BSL,156,1615,,,/læb/,n.
+141,submission,3.5,TSL-Mid,2,TSL,157,,,,/səbˈmɪʃən/,
+142,debit,4,B2,"2,3",TSL+BSL,901,108,,,/ˈdɛbɪt/,"n., v."
+143,bulletin,3,B1,"1,2",TSL,158,,,,/ˈbʊlɪtən/,n.
+144,certificate,4,B2,"2,3",TSL+BSL,159,201,,,/sərˈtɪfɪkət/,n.
+145,expertise,3.5,TSL-Mid,2,TSL+BSL,311,161,,,/ˌɛkspərˈtiz/,
+146,overtime,4,B2,"2,3",TSL+BSL,164,1366,,,/ˈoʊvərˌtaɪm/,"adv., n."
+147,workforce,4,TSL-High,"2,3",TSL+BSL,561,177,,,/ˈwərkˌfɔrs/,
+148,battery,3.5,A2/C1,2,TSL+BSL,165,700,,,/ˈbætəri/,n.
+149,donate,4,B2,"2,3",TSL,166,,,,/ˈdoʊˌneɪt/,v.
+150,stockholder,4,TSL-High,"2,3",TSL+BSL,537,79,,,/ˈstɑˌkhoʊldər/,
+151,acceptance,3,B1,"1,2",TSL+BSL,698,160,,,/əkˈsɛptəns/,n.
+152,briefcase,3.5,TSL-Mid,2,TSL,169,,,,/ˈbrifˌkeɪs/,
+153,commuter,3.5,TSL-Mid,2,TSL,176,,,,/kəmˈjutər/,
+154,inquire,4,B2,"2,3",TSL,173,,,,/ˌɪnkˈwaɪr/,v.
+155,overnight,3,B1,"1,2",TSL+BSL,174,969,,,/ˈoʊvərˈnaɪt/,"adj., adv."
+156,venue,4,B2,"2,3",TSL,175,,,,/ˈvɛnju/,n.
+157,dynamic,4,B2,"2,3",TSL+BSL,862,167,,,/daɪˈnæmɪk/,adj.
+158,logo,3,B1,"1,2",TSL+BSL,177,901,,,/ˈloʊgoʊ/,n.
+159,newsletter,3.5,TSL-Mid,2,TSL+BSL,178,657,,,/ˈnuzˌlɛtər/,
+160,auction,4,TSL-High,"2,3",TSL+BSL,625,192,,,/ˈɔkʃən/,
+161,assembly,4,B2,"2,3",TSL+BSL,540,196,,,/əˈsɛmbli/,n.
+162,costly,4,B2,"2,3",TSL+BSL,461,197,,,/ˈkɔstli/,adj.
+163,advisor,3,B1,"1,2",TSL+BSL,179,486,,,/ædˈvaɪzər/,n.
+164,cartridge,3.5,TSL-Mid,2,TSL,180,,,,/ˈkɑrtrɪʤ/,
+165,shopper,3,B1,"1,2",TSL+BSL,183,668,,,/ˈʃɑpər/,n.
+166,tag,4,B2,"2,3",TSL+BSL,184,562,,,/tæg/,n.
+167,behalf,3,B1,"1,2",TSL+BSL,317,186,,,/bɪˈhæf/,n.
+168,announcer,3.5,TSL-Mid,2,TSL,185,,,,/əˈnaʊnsər/,
+169,download,3,A2/B2,"1,2",TSL+BSL,189,258,,,/ˈdaʊnˌloʊd/,"n., v."
+170,password,3,B1,"1,2",TSL,190,,,,/ˈpæsˌwərd/,n.
+171,prohibit,4,B2,"2,3",TSL+BSL,191,206,,,/proʊˈhɪbət/,v.
+172,terminal,3,B1,"1,2",TSL+BSL,193,557,,,/ˈtərmənəl/,n.
+173,shortage,3,B1,"1,2",TSL+BSL,398,202,,,/ˈʃɔrtɪʤ/,n.
+174,commerce,4,B2,"2,3",TSL+BSL,897,173,,,/ˈkɑmərs/,n.
+175,founder,4,TSL-High,"2,3",TSL+BSL,771,178,,,/ˈfaʊndər/,
+176,merge,4,B2,"2,3",TSL+BSL,469,215,,,/mərʤ/,v.
+177,cart,3.5,TSL-Mid,2,TSL,196,,,,/kɑrt/,
+178,ink,3,B1,"1,2",TSL+BSL,198,1605,,,/ɪŋk/,n.
+179,supervise,4,B2,"2,3",TSL+BSL,199,968,,,/ˈsupərˌvaɪz/,v.
+180,superior,3,B1,"1,2",TSL+BSL,492,199,,,/suˈpɪriər/,adj.
+181,accumulate,4,B2,"2,3",TSL+BSL,563,183,,,/əˈkjumjəˌleɪt/,v.
+182,compensate,4,B2,"2,3",TSL+BSL,569,214,,,/ˈkɑmpənˌseɪt/,v.
+183,developer,3.5,TSL-Mid,2,TSL+BSL,202,391,,,/dɪˈvɛləpər/,
+184,headquarter,3.5,TSL-Mid,2,TSL+BSL,203,241,,,/ˈhɛdˌkɔrtər/,
+185,shuttle,3.5,TSL-Mid,2,TSL,204,,,,/ˈʃətəl/,
+186,stationery,3.5,TSL-Mid,2,TSL,205,,,,/ˈsteɪʃəˌnɛri/,
+187,subscribe,3.5,TSL-Mid,2,TSL+BSL,206,1152,,,/səbˈskraɪb/,
+188,productive,3,B1,"1,2",TSL+BSL,271,221,,,/pərˈdəktɪv/,adj.
+189,alike,3,B1,"1,2",TSL+BSL,207,829,,,/əˈlaɪk/,"adj., adv."
+190,flavor,3,B1,"1,2",TSL+BSL,208,1161,,,/ˈfleɪvər/,n.
+191,recipe,4,B2,"2,3",TSL+BSL,210,1713,,,/ˈrɛsəpi/,n.
+192,refreshment,3.5,TSL-Mid,2,TSL,211,,,,/rəˈfrɛʃmənt/,
+193,indirect,3,B1,"1,2",TSL+BSL,1141,190,,,/ˌɪndərˈɛkt/,adj.
+194,commonly,3,B1,"1,2",TSL+BSL,214,198,,,/ˈkɑmənli/,adv.
+195,commute,4,B2,"2,3",TSL,220,,,,/kəmˈjut/,v.
+196,coordinate,3.5,TSL-Mid,2,TSL+BSL,221,490,,,/koʊˈɔrdəˌneɪt/,
+197,graph,3,B1,"1,2",TSL+BSL,312,171,,,/græf/,n.
+198,loyalty,3,B1,"1,2",TSL+BSL,994,237,,,/ˈlɔɪəlti/,n.
+199,accommodate,3.5,TSL-Mid,2,TSL+BSL,217,754,,,/əˈkɑməˌdeɪt/,
+200,affordable,4,B2,"2,3",TSL+BSL,218,1268,,,/əˈfɔrdəbəl/,adj.
+201,paperwork,4,B2,"2,3",TSL,222,,,,/ˈpeɪpərˌwərk/,n.
+202,quit,3,A2/B2,"1,2",TSL+BSL,223,713,,,/kwɪt/,"adj., v."
+203,flu,3,B1,"1,2",TSL,225,,,,/flu/,n.
+204,exclusive,3,B1,"1,2",TSL+BSL,256,240,,,/ɪkˈsklusɪv/,adj.
+205,installation,3.5,TSL-Mid,2,TSL+BSL,227,733,,,/ˌɪnstəˈleɪʃən/,
+206,trainer,4,B2,"2,3",TSL,228,,,,/ˈtreɪnər/,n.
+207,satellite,3,B1,"1,2",TSL+BSL,1173,228,,,/ˈsætəˌlaɪt/,n.
+208,tech,4,TSL-High,"2,3",TSL+BSL,588,245,,,/tɛk/,
+209,sharply,4,B2,"2,3",TSL+BSL,1081,212,,,/ˈʃɑrpli/,adv.
+210,availability,4,B2,"2,3",TSL+BSL,229,269,,,/əˌveɪləˈbɪlɪti/,n.
+211,completion,4,B2,"2,3",TSL+BSL,277,219,,,/kəmˈpliʃən/,n.
+212,relocate,3.5,TSL-Mid,2,TSL,236,,,,/ˌriˈloʊkeɪt/,
+213,trainee,4,B2,"2,3",TSL+BSL,237,1647,,,/ˈtreɪˈni/,n.
+214,verify,3.5,TSL-Mid,2,TSL+BSL,240,569,,,/ˈvɛrəˌfaɪ/,
+215,managerial,4,TSL-High,"2,3",TSL+BSL,526,222,,,/ˌmænɪˈʤɪriəl/,
+216,entrepreneur,4,B2,"2,3",TSL+BSL,676,272,,,/ˌɑntrəprəˈnʊr/,n.
+217,guidance,3,B1,"1,2",TSL+BSL,823,242,,,/ˈgaɪdəns/,n.
+218,automobile,3.5,TSL-Mid,2,TSL+BSL,241,373,,,/ˌɔtəmoʊˈbil/,
+219,courier,3.5,TSL-Mid,2,TSL,242,,,,/ˈkəriər/,
+220,incomplete,3.5,TSL-Mid,2,TSL+BSL,243,1565,,,/ˌɪnkəmˈplit/,
+221,questionnaire,3,B1,"1,2",TSL+BSL,244,637,,,/kˌwɛsʧəˈnɛr/,n.
+222,favorable,3,B1,"1,2",TSL+BSL,768,264,,,/ˈfeɪvərəbəl/,adj.
+223,payroll,4,TSL-High,"2,3",TSL+BSL,581,255,,,/ˈpeɪˌroʊl/,
+224,sue,4,B2,"2,3",TSL+BSL,1014,268,,,/su/,v.
+225,dock,4,B2,"2,3",TSL,246,,,,/dɑk/,n.
+226,lately,3,B1,"1,2",TSL+BSL,248,1694,,,/ˈleɪtli/,adv.
+227,machinery,3.5,TSL-Mid,2,TSL+BSL,249,284,,,/məˈʃinəri/,
+228,presenter,4,B2,"2,3",TSL,250,,,,/ˈprɛzəntər/,n.
+229,seldom,4,B2,"2,3",TSL+BSL,251,1298,,,/ˈsɛldəm/,adv.
+230,signature,3,B1,"1,2",TSL+BSL,252,439,,,/ˈsɪgnəʧər/,n.
+231,thorough,3,B1,"1,2",TSL+BSL,262,1361,,,/θəroʊ/,adj.
+232,diagram,3,B1,"1,2",TSL+BSL,1122,188,,,/ˈdaɪəˌgræm/,n.
+233,quarterly,4,TSL-High,"2,3",TSL+BSL,425,254,,,/kˈwɔrtərli/,
+234,reinforce,4,B2,"2,3",TSL+BSL,407,301,,,/ˌriɪnˈfɔrs/,v.
+235,cater,3.5,TSL-Mid,2,TSL+BSL,264,817,,,/ˈkeɪtər/,
+236,designate,3.5,TSL-Mid,2,TSL+BSL,255,387,,,/ˈdɛzɪgˌneɪt/,
+237,grocery,3.5,TSL-Mid,2,TSL+BSL,257,1261,,,/ˈgroʊsəri/,
+238,memorandum,3.5,TSL-Mid,2,TSL+BSL,259,1667,,,/ˌmɛmərˈændəm/,
+239,photocopier,3.5,TSL-Mid,2,TSL,260,,,,/ˈfoʊtoʊˌkɑpiər/,
+240,suite,3.5,TSL-Mid,2,TSL+BSL,261,1619,,,/swit/,
+241,facilitate,4,B2,"2,3",TSL+BSL,573,259,,,/fəˈsɪləˌteɪt/,v.
+242,dental,4,B2,"2,3",TSL,265,,,,/ˈdɛntəl/,adj.
+243,lounge,3.5,TSL-Mid,2,TSL,267,,,,/laʊnʤ/,
+244,patron,4,B2,"2,3",TSL,269,,,,/ˈpeɪtrən/,n.
+245,prescription,3,B1,"1,2",TSL+BSL,270,688,,,/prəˈskrɪpʃən/,n.
+246,stack,4,B2,"2,3",TSL+BSL,273,1712,,,/stæk/,n.
+247,annually,3,B1,"1,2",TSL+BSL,297,266,,,/ˈænjuəli/,adv.
+248,franchise,3.5,TSL-Mid,2,TSL+BSL,368,302,,,/ˈfrænˌʧaɪz/,
+249,spreadsheet,4,B2,"2,3",TSL+BSL,791,262,,,/ˈsprɛdˌʃit/,n.
+250,delegate,4,B2,"2,3",TSL+BSL,274,392,,,/ˈdɛləˌgeɪt/,n.
+251,salesperson,4,B2,"2,3",TSL+BSL,275,1090,,,/ˈseɪlzˌpərsən/,n.
+252,separately,4,B2,"2,3",TSL+BSL,619,313,,,/ˈsɛpərətli/,adv.
+253,calculator,3,B1,"1,2",TSL+BSL,276,471,,,/ˈkælkjəˌleɪtər/,n.
+254,defect,3.5,TSL-Mid,2,TSL+BSL,278,351,,,/ˈdifɛkt/,
+255,omit,3.5,TSL-Mid,2,TSL+BSL,280,1061,,,/oʊˈmɪt/,
+256,spite,4,B2,"2,3",TSL+BSL,281,1360,,,/spaɪt/,n.
+257,accuracy,3,B1,"1,2",TSL+BSL,1098,263,,,/ˈækjərəsi/,n.
+258,violation,4,TSL-High,"2,3",TSL+BSL,696,251,,,/vaɪəˈleɪʃən/,
+259,buffet,3.5,TSL-Mid,2,TSL,289,,,,/ˈbəfət/,
+260,correspondence,4,B2,"2,3",TSL,284,,,,/ˌkɔrəˈspɑndəns/,n.
+261,ladder,3,B1,"1,2",TSL,285,,,,/ˈlædər/,n.
+262,sculpture,3,B1,"1,2",TSL,287,,,,/ˈskəlpʧər/,n.
+263,usage,3,B1,"1,2",TSL+BSL,386,286,,,/ˈjusɪʤ/,n.
+264,applicable,4,TSL-High,"2,3",TSL+BSL,624,253,,,/ˈæpləkəbəl/,
+265,defective,3.5,TSL-Mid,2,TSL+BSL,290,1473,,,/dɪˈfɛktɪv/,
+266,downturn,4,TSL-High,"2,3",TSL+BSL,631,319,,,/ˈdaʊnˌtərn/,
+267,leak,4,B2,"2,3",TSL+BSL,292,779,,,/lik/,"n., v."
+268,occupancy,3.5,TSL-Mid,2,TSL,293,,,,/ˈɑkjəpənsi/,
+269,proficiency,3.5,TSL-Mid,2,TSL,294,,,,/prəˈfɪʃənsi/,
+270,renewal,3.5,TSL-Mid,2,TSL+BSL,295,1153,,,/rɪˈnuəl/,
+271,urgent,3,B1,"1,2",TSL+BSL,296,1267,,,/ˈərʤənt/,adj.
+272,disposal,4,B2,"2,3",TSL+BSL,343,324,,,/dɪˈspoʊzəl/,n.
+273,hardware,4,B2,"2,3",TSL+BSL,444,370,,,/ˈhɑrdˌwɛr/,n.
+274,partial,3,B1,"1,2",TSL+BSL,1067,352,,,/ˈpɑrʃəl/,adj.
+275,cabin,3,B1,"1,2",TSL,304,,,,/ˈkæbən/,n.
+276,delete,3,B1,"1,2",TSL+BSL,299,1468,,,/dɪˈlit/,v.
+277,desirable,4,B2,"2,3",TSL+BSL,969,360,,,/dɪˈzaɪərəbəl/,adj.
+278,illogical,3.5,TSL-Mid,2,TSL,300,,,,/ˌɪˈlɑʤɪkəl/,
+279,soar,4,B2,"2,3",TSL+BSL,1179,278,,,/sɔr/,v.
+280,simplify,3,B1,"1,2",TSL+BSL,586,366,,,/ˈsɪmpləˌfaɪ/,v.
+281,accurately,3,B1,"1,2",TSL+BSL,303,570,,,/ˈækjərətli/,adv.
+282,conductor,4,B2,"2,3",TSL,305,,,,/kənˈdəktər/,n.
+283,copyright,3,B1,"1,2",TSL+BSL,1115,354,,,/ˈkɑpiˌraɪt/,n.
+284,inspector,4,B2,"2,3",TSL+BSL,306,574,,,/ˌɪnˈspɛktər/,n.
+285,intern,3.5,TSL-Mid,2,TSL,307,,,,/ˈɪntərn/,
+286,reluctant,4,B2,"2,3",TSL+BSL,943,337,,,/rɪˈləktənt/,adj.
+287,popularity,4,B2,"2,3",TSL+BSL,335,358,,,/ˌpɑpjəˈlɛrəti/,n.
+288,efficiently,3.5,TSL-Mid,2,TSL+BSL,366,386,,,/ɪˈfɪʃəntli/,
+289,violate,4,B2,"2,3",TSL+BSL,1248,332,,,/ˈvaɪəleɪt/,v.
+290,consistently,4,TSL-High,"2,3",TSL+BSL,670,388,,,/kənˈsɪstəntli/,
+291,purchaser,4,TSL-High,"2,3",TSL+BSL,485,303,,,/ˈpərʧəsər/,
+292,informal,4,B2,"2,3",TSL+BSL,499,397,,,/ˌɪnˈfɔrməl/,adj.
+293,transmit,4,B2,"2,3",TSL+BSL,953,385,,,/trænzˈmɪt/,v.
+294,confirmation,3,B1,"1,2",TSL+BSL,309,1650,,,/ˌkɑnfərˈmeɪʃən/,n.
+295,congratulation,3.5,TSL-Mid,2,TSL,310,,,,/kənˌgræʧəˈleɪʃən/,
+296,taker,3.5,TSL-Mid,2,TSL,313,,,,/ˈteɪkər/,
+297,voucher,3.5,TSL-Mid,2,TSL+BSL,315,1166,,,/ˈvaʊʧər/,
+298,deduct,4,TSL-High,"2,3",TSL+BSL,518,336,,,/dɪˈdəkt/,
+299,traditionally,3,B1,"1,2",TSL+BSL,1016,410,,,/trəˈdɪʃənəli/,adv.
+300,optimistic,4,B2,"2,3",TSL+BSL,550,404,,,/ˌɑptɪˈmɪstɪk/,adj.
+301,mislead,3,B1,"1,2",TSL+BSL,503,423,,,/mɪsˈlid/,v.
+302,merchant,3,B1,"1,2",TSL+BSL,925,390,,,/ˈmərʧənt/,n.
+303,optional,4,B2,"2,3",TSL,319,,,,/ˈɔpʃənəl/,adj.
+304,paycheck,3.5,TSL-Mid,2,TSL,320,,,,/ˈpeɪˌʧɛk/,
+305,protective,3,B1,"1,2",TSL,322,,,,/prəˈtɛktɪv/,adj.
+306,sidewalk,3,B1,"1,2",TSL,324,,,,/ˈsaɪdˌwɔk/,n.
+307,sightsee,3.5,TSL-Mid,2,TSL,325,,,,/ˈsaɪtˈsi/,
+308,distributor,4,B2,"2,3",TSL+BSL,815,380,,,/dɪˈstrɪbjətər/,n.
+309,excessive,4,B2,"2,3",TSL+BSL,634,455,,,/ɪkˈsɛsɪv/,adj.
+310,strictly,4,B2,"2,3",TSL+BSL,451,432,,,/ˈstrɪktli/,adv.
+311,cashier,3.5,TSL-Mid,2,TSL,329,,,,/kæˈʃɪr/,
+312,casual,3,B1,"1,2",TSL+BSL,330,1441,,,/ˈkæʒəwəl/,adj.
+313,drill,3.5,A2/C1,2,TSL+BSL,331,819,,,/drɪl/,"n., v."
+314,fountain,3,B1,"1,2",TSL,332,,,,/ˈfaʊntən/,n.
+315,generous,3,B1,"1,2",TSL+BSL,369,376,,,/ˈʤɛnərəs/,adj.
+316,promptly,4,B2,"2,3",TSL+BSL,337,1050,,,/ˈprɑmptli/,adv.
+317,vacancy,3,B1,"1,2",TSL,339,,,,/ˈveɪkənsi/,n.
+318,absorb,3,B1,"1,2",TSL+BSL,801,461,,,/əbˈzɔrb/,v.
+319,assemble,4,B2,"2,3",TSL+BSL,435,456,,,/əˈsɛmbəl/,v.
+320,unexpected,3,B1,"1,2",TSL+BSL,589,476,,,/ˌənɪkˈspɛktɪd/,adj.
+321,cumulative,3.5,TSL-Mid,2,TSL+BSL,341,459,,,/ˈkjumjələtɪv/,
+322,directory,3.5,TSL-Mid,2,TSL+BSL,342,1146,,,/dɪˈrɛktəri/,
+323,housekeeper,4,B2,"2,3",TSL,344,,,,/ˈhaʊˌskipər/,n.
+324,internship,3.5,TSL-Mid,2,TSL,345,,,,/ˈɪntərnˌʃɪp/,
+325,organizer,4,B2,"2,3",TSL,347,,,,/ˈɔrgəˌnaɪzər/,n.
+326,overdue,3.5,TSL-Mid,2,TSL,348,,,,/ˈoʊvərˈdu/,
+327,subscriber,3.5,TSL-Mid,2,TSL+BSL,350,651,,,/səbˈskraɪbər/,
+328,consent,4,B2,"2,3",TSL+BSL,669,454,,,/kənˈsɛnt/,n.
+329,ongoing,4,TSL-High,"2,3",TSL+BSL,641,372,,,/ˈɔnˌgoʊɪŋ/,
+330,assurance,4,B2,"2,3",TSL+BSL,1027,450,,,/əˈʃʊrəns/,n.
+331,willingness,3,B1,"1,2",TSL+BSL,1193,492,,,/ˈwɪlɪŋnəs/,n.
+332,projection,4,B2,"2,3",TSL+BSL,552,462,,,/prɑˈʤɛkʃən/,n.
+333,appraisal,4,TSL-High,"2,3",TSL+BSL,564,403,,,/əˈpreɪzəl/,
+334,booklet,4,B2,"2,3",TSL,351,,,,/ˈbʊklɪt/,n.
+335,conditioner,3.5,TSL-Mid,2,TSL,352,,,,/kənˈdɪʃənər/,
+336,contrary,3,B1,"1,2",TSL+BSL,813,500,,,/ˈkɑntrɛri/,adj.
+337,enroll,4,B2,"2,3",TSL,353,,,,/ɪnˈroʊl/,v.
+338,frustrate,3.5,TSL-Mid,2,TSL+BSL,354,798,,,/ˈfrəˌstreɪt/,
+339,garment,3,B1,"1,2",TSL,355,,,,/ˈgɑrmənt/,n.
+340,orientation,3.5,TSL-Mid,2,TSL+BSL,356,762,,,/ˌɔriɛnˈteɪʃən/,
+341,outlet,4,B2,"2,3",TSL+BSL,357,566,,,/ˈaʊˌtlɛt/,n.
+342,packet,4,B2,"2,3",TSL+BSL,358,1060,,,/ˈpækɪt/,n.
+343,plumber,4,B2,"2,3",TSL,359,,,,/ˈpləmər/,n.
+344,railway,3,B1,"1,2",TSL+BSL,1164,289,,,/ˈreɪlˌweɪ/,n.
+345,pharmaceutical,4,TSL-High,"2,3",TSL+BSL,582,525,,,/ˌfɑrməˈsutɪkəl/,
+346,auto,3.5,TSL-Mid,2,TSL+BSL,361,448,,,/ˈɔtoʊ/,
+347,decorate,4,B2,"2,3",TSL,362,,,,/ˈdɛkərˌeɪt/,v.
+348,deduction,4,B2,"2,3",TSL+BSL,363,398,,,/dɪˈdəkʃən/,n.
+349,definite,3,B1,"1,2",TSL,364,,,,/ˈdɛfənət/,adj.
+350,economical,4,B2,"2,3",TSL,365,,,,/ˌɛkəˈnɑmɪkəl/,adj.
+351,flyer,3.5,TSL-Mid,2,TSL,367,,,,/flaɪər/,
+352,interrupt,3,B1,"1,2",TSL,370,,,,/ˌɪntərˈəpt/,v.
+353,pant,3.5,TSL-Mid,2,TSL,372,,,,/pænt/,
+354,reimburse,3.5,TSL-Mid,2,TSL,375,,,,/ˌriɪmˈbərs/,
+355,showroom,3.5,TSL-Mid,2,TSL,376,,,,/ˈʃoʊˌrʊm/,
+356,vegetarian,3,B1,"1,2",TSL,377,,,,/ˌvɛʤəˈtɛˌriən/,"adj., n."
+357,actively,4,B2,"2,3",TSL+BSL,1196,503,,,/ˈæktɪvli/,adv.
+358,administer,4,TSL-High,"2,3",TSL+BSL,802,526,,,/ədˈmɪnɪstər/,
+359,opt,4,TSL-High,"2,3",TSL+BSL,609,512,,,/ɑpt/,
+360,overview,3.5,TSL-Mid,2,TSL+BSL,396,535,,,/ˈoʊvərvˌju/,
+361,wireless,4,TSL-High,"2,3",TSL+BSL,410,436,,,/ˈwaɪrlɪs/,
+362,administrator,3.5,TSL-Mid,2,TSL+BSL,378,627,,,/ədˈmɪnɪˌstreɪtər/,
+363,cancellation,3.5,TSL-Mid,2,TSL+BSL,380,1677,,,/ˌkænsəˈleɪʃən/,
+364,confidential,3.5,TSL-Mid,2,TSL+BSL,381,1334,,,/ˌkɑnfəˈdɛnʃəl/,
+365,realistic,3,B1,"1,2",TSL+BSL,383,556,,,/ˌriəˈlɪstɪk/,adj.
+366,thoroughly,4,B2,"2,3",TSL+BSL,384,1518,,,/ˈθəroʊli/,adv.
+367,trash,3,B1,"1,2",TSL,385,,,,/træʃ/,n.
+368,landlord,3,B1,"1,2",TSL+BSL,578,445,,,/ˈlænˌdlɔrd/,n.
+369,tempt,3,B1,"1,2",TSL+BSL,879,493,,,/tɛmpt/,v.
+370,attorney,4,TSL-High,"2,3",TSL+BSL,660,425,,,/əˈtərni/,
+371,duplicate,4,B2,"2,3",TSL+BSL,597,339,,,/ˈdupləˌkeɪt/,n.
+372,prominent,3,B1,"1,2",TSL+BSL,1072,497,,,/ˈprɑmənənt/,adj.
+373,enthusiasm,3,B1,"1,2",TSL+BSL,907,468,,,/ɪnˈθuziˌæzəm/,n.
+374,ferry,3,B1,"1,2",TSL,389,,,,/ˈfɛri/,n.
+375,finalize,3.5,TSL-Mid,2,TSL,390,,,,/ˈfaɪnəˌlaɪz/,
+376,instruct,4,B2,"2,3",TSL+BSL,392,1629,,,/ˌɪnˈstrəkt/,v.
+377,loyal,3,B1,"1,2",TSL+BSL,393,641,,,/lɔɪəl/,adj.
+378,luncheon,3.5,TSL-Mid,2,TSL,394,,,,/ˈlənʧən/,
+379,microphone,4,B2,"2,3",TSL,395,,,,/ˈmaɪkrəˌfoʊn/,n.
+380,projector,3.5,TSL-Mid,2,TSL,397,,,,/prɑˈʤɛktər/,
+381,engagement,4,B2,"2,3",TSL+BSL,1130,542,,,/ɛnˈgeɪʤmənt/,n.
+382,terminate,4,TSL-High,"2,3",TSL+BSL,475,485,,,/ˈtərməˌneɪt/,
+383,automatic,3.5,A2/C1,2,TSL+BSL,436,563,,,/ˌɔtəˈmætɪk/,"adj., v."
+384,flaw,4,B2,"2,3",TSL+BSL,1049,508,,,/flɔ/,n.
+385,outlook,4,B2,"2,3",TSL+BSL,834,510,,,/ˈaʊˌtlʊk/,n.
+386,transmission,4,B2,"2,3",TSL+BSL,952,587,,,/trænzˈmɪʃən/,n.
+387,accomplishment,3.5,TSL-Mid,2,TSL+BSL,400,1664,,,/əˈkɑmplɪʃmənt/,
+388,accustom,3,B1,"1,2",TSL,401,,,,/əˈkəstəm/,v.
+389,clinic,3,B1,"1,2",TSL+BSL,402,1585,,,/ˈklɪnɪk/,n.
+390,desktop,4,B2,"2,3",TSL+BSL,403,1066,,,/ˈdɛskˌtɑp/,n.
+391,jog,4,B1/B2/C1,"2,3",TSL,404,,,,/ʤɑg/,"n., v."
+392,nap,3,B1,"1,2",TSL,406,,,,/næp/,n.
+393,residential,3,B1,"1,2",TSL+BSL,426,748,,,/ˌrɛzɪˈdɛnʃəl/,adj.
+394,sender,4,TSL-High,"2,3",TSL,408,,,,/ˈsɛndər/,
+395,vacuum,4,TSL-High,"2,3",TSL,409,,,,/ˈvækjum/,
+396,yearly,4,TSL-High,"2,3",TSL+BSL,411,1434,,,/ˈjɪrli/,
+397,reproduce,3,B1,"1,2",TSL+BSL,873,548,,,/ˌriprəˈdus/,v.
+398,exemption,4,TSL-High,"2,3",TSL+BSL,417,515,,,/ɪgˈzɛmpʃən/,
+399,ambitious,3,B1,"1,2",TSL+BSL,700,435,,,/æmˈbɪʃəs/,adj.
+400,appreciation,3,B1,"1,2",TSL+BSL,412,613,,,/əˌpriʃiˈeɪʃən/,n.
+401,cargo,4,TSL-High,"2,3",TSL+BSL,413,1481,,,/ˈkɑrˌgoʊ/,
+402,cooperate,4,B2,"2,3",TSL,414,,,,/kˈwɑpərˌeɪt/,v.
+403,distract,4,B2,"2,3",TSL,415,,,,/dɪˈstrækt/,v.
+404,furnish,3,B1,"1,2",TSL+BSL,418,1408,,,/ˈfərnɪʃ/,v.
+405,hourly,4,B2,"2,3",TSL,419,,,,/ˈaʊrli/,adj.
+406,influential,4,B2,"2,3",TSL+BSL,778,612,,,/ˌɪnfluˈɛnʃəl/,adj.
+407,laundry,4,B2,"2,3",TSL,420,,,,/ˈlɔndri/,n.
+408,mandatory,4,TSL-High,"2,3",TSL+BSL,421,911,,,/ˈmændəˌtɔri/,
+409,mechanical,3,B1,"1,2",TSL+BSL,422,1386,,,/məˈkænɪkəl/,adj.
+410,pharmacy,3,B1,"1,2",TSL,423,,,,/ˈfɑrməsi/,n.
+411,promotional,4,TSL-High,"2,3",TSL+BSL,424,998,,,/pərˈmoʊʃənəl/,
+412,scholarship,3,B1,"1,2",TSL,427,,,,/ˈskɑlərˌʃɪp/,n.
+413,seeker,4,TSL-High,"2,3",TSL+BSL,428,1663,,,/ˈsikər/,
+414,temporarily,4,B2,"2,3",TSL+BSL,429,915,,,/ˌtɛmpərˈɛrəli/,adv.
+415,unattended,4,TSL-High,"2,3",TSL,431,,,,/ənəˈtɛndɪd/,
+416,formally,3,B1,"1,2",TSL+BSL,984,620,,,/ˈfɔrməli/,adv.
+417,lifetime,4,B2,"2,3",TSL+BSL,637,652,,,/ˈlaɪfˌtaɪm/,n.
+418,accessible,3,B1,"1,2",TSL+BSL,432,1131,,,/ækˈsɛsəbəl/,adj.
+419,afterward,3,B1,"1,2",TSL+BSL,433,1144,,,/ˈæftərwərd/,adv.
+420,apology,3,B1,"1,2",TSL,434,,,,/əˈpɑləˌʤi/,n.
+421,boardroom,4,TSL-High,"2,3",TSL,437,,,,/ˈbɔrˌdrum/,
+422,caterer,4,TSL-High,"2,3",TSL,439,,,,/ˈkeɪtərər/,
+423,inexperience,4,TSL-High,"2,3",TSL,465,,,,/ˌɪnɪkˈspɪriəns/,
+424,outdated,4,TSL-High,"2,3",TSL,446,,,,/ˈaʊtˌdeɪtɪd/,
+425,patience,3,B1,"1,2",TSL,447,,,,/ˈpeɪʃəns/,n.
+426,postcard,3,B1,"1,2",TSL,448,,,,/ˈpoʊˌskɑrd/,n.
+427,revision,3,B1,"1,2",TSL+BSL,450,970,,,/riˈvɪʒən/,n.
+428,tray,4,B2,"2,3",TSL,453,,,,/treɪ/,n.
+429,generic,4,TSL-High,"2,3",TSL+BSL,635,635,,,/ʤəˈnɛrɪk/,
+430,correction,3,B1,"1,2",TSL+BSL,706,618,,,/kərˈɛkʃən/,n.
+431,equip,4,B2,"2,3",TSL+BSL,462,685,,,/ɪkˈwɪp/,v.
+432,anytime,4,TSL-High,"2,3",TSL,456,,,,/ˈɛniˌtaɪm/,
+433,badge,4,B2,"2,3",TSL,457,,,,/bæʤ/,n.
+434,brake,3,A2/B2,"1,2",TSL,458,,,,/breɪk/,"n., v."
+435,coordinator,4,TSL-High,"2,3",TSL,460,,,,/koʊˈɔrdəˌneɪtər/,
+436,excursion,4,B2,"2,3",TSL,463,,,,/ɪkˈskərʒən/,n.
+437,graphic,3,B1,"1,2",TSL,464,,,,/ˈgræfɪk/,adj.
+438,lengthy,4,B2,"2,3",TSL,466,,,,/ˈlɛŋθi/,adj.
+439,librarian,3,B1,"1,2",TSL,467,,,,/laɪˈbrɛˌriən/,n.
+440,meantime,4,TSL-High,"2,3",TSL+BSL,468,1445,,,/ˈminˌtaɪm/,
+441,performer,3,B1,"1,2",TSL+BSL,470,1179,,,/pərˈfɔrmər/,n.
+442,pharmacist,4,B2,"2,3",TSL,471,,,,/ˈfɑrməsɪst/,n.
+443,resignation,4,B2,"2,3",TSL+BSL,473,1049,,,/ˌrɛzɪgˈneɪʃən/,n.
+444,reviewer,4,TSL-High,"2,3",TSL,474,,,,/rivˈjuər/,
+445,translation,4,B2,"2,3",TSL+BSL,476,696,,,/trænzˈleɪʃən/,n.
+446,unfamiliar,4,B2,"2,3",TSL,477,,,,/ˌənfəˈmɪljər/,adj.
+447,unemployed,3,B1,"1,2",TSL+BSL,1190,605,,,/ˌənɛmˈplɔɪd/,adj.
+448,convey,3,B1,"1,2",TSL+BSL,898,702,,,/kənˈveɪ/,v.
+449,documentation,4,TSL-High,"2,3",TSL+BSL,675,603,,,/ˌdɑkjəmɛnˈteɪʃən/,
+450,steer,4,B2,"2,3",TSL+BSL,1013,738,,,/stɪr/,v.
+451,timely,3,B1,"1,2",TSL+BSL,843,596,,,/ˈtaɪmli/,adj.
+452,actress,3,B1,"1,2",TSL,478,,,,/ˈæktrəs/,n.
+453,adjacent,4,TSL-High,"2,3",TSL,479,,,,/əˈʤeɪsənt/,
+454,alternate,4,B2,"2,3",TSL,480,,,,/ˈɔltərˌneɪt/,v.
+455,congratulate,3,B1,"1,2",TSL,481,,,,/kənˈgræʧəˌleɪt/,v.
+456,considerably,4,B2,"2,3",TSL+BSL,496,717,,,/kənˈsɪdərəbli/,adv.
+457,escort,4,TSL-High,"2,3",TSL,482,,,,/ˈɛskɔrt/,
+458,faulty,4,B2,"2,3",TSL,497,,,,/ˈfɔlti/,adj.
+459,mask,4,B2,"2,3",TSL,484,,,,/mæsk/,n.
+460,purse,3,B1,"1,2",TSL,486,,,,/pərs/,n.
+461,realtor,4,TSL-High,"2,3",TSL,487,,,,/ˈriəltər/,
+462,rearrange,3,B1,"1,2",TSL,488,,,,/riəreɪnʤ/,v.
+463,reopen,4,TSL-High,"2,3",TSL,489,,,,/riˈoʊpən/,
+464,spokesperson,4,TSL-High,"2,3",TSL,491,,,,/ˈspoʊkspərsən/,
+465,theft,3,B1,"1,2",TSL+BSL,950,712,,,/θɛft/,n.
+466,meaningful,3,B1,"1,2",TSL+BSL,923,658,,,/ˈminɪŋfəl/,adj.
+467,toll,4,B2,"2,3",TSL+BSL,797,682,,,/toʊl/,n.
+468,modification,4,B2,"2,3",TSL+BSL,926,701,,,/ˌmɑdəfəˈkeɪʃən/,n.
+469,preliminary,4,B2,"2,3",TSL+BSL,687,755,,,/prɪˈlɪməˌnɛri/,adj.
+470,ton,4,B2,"2,3",TSL+BSL,747,707,,,/tən/,n.
+471,layout,4,TSL-High,"2,3",TSL+BSL,579,642,,,/leɪaʊt/,
+472,steadily,3,B1,"1,2",TSL+BSL,536,771,,,/ˈstɛdəli/,adv.
+473,airfare,4,TSL-High,"2,3",TSL,493,,,,/ˈɛrˌfɛr/,
+474,businessperson,4,TSL-High,"2,3",TSL,495,,,,/ˈbɪznəˈspərsən/,
+475,lawn,4,B2,"2,3",TSL,501,,,,/lɔn/,n.
+476,microscope,4,B2,"2,3",TSL,502,,,,/ˈmaɪkrəˌskoʊp/,n.
+477,newsstand,4,TSL-High,"2,3",TSL,505,,,,/ˈnuzˌstænd/,
+478,rack,4,B2,"2,3",TSL,508,,,,/ræk/,n.
+479,remodel,4,TSL-High,"2,3",TSL,509,,,,/riˈmɑdəl/,
+480,tunnel,4,B2,"2,3",TSL+BSL,511,1584,,,/ˈtənəl/,n.
+481,unlimited,4,B2,"2,3",TSL+BSL,512,1093,,,/ənˈlɪmɪtɪd/,adj.
+482,vitamin,4,B2,"2,3",TSL,513,,,,/ˈvaɪtəmən/,n.
+483,beneficial,4,B2,"2,3",TSL+BSL,1105,739,,,/ˌbɛnəˈfɪʃəl/,adj.
+484,gallon,3,B1,"1,2",TSL+BSL,718,716,,,/ˈgælən/,n.
+485,prescribe,4,B2,"2,3",TSL+BSL,1070,767,,,/prəˈskraɪb/,v.
+486,advertiser,4,TSL-High,"2,3",TSL+BSL,657,827,,,/ˈædvərˌtaɪzər/,
+487,expiration,4,TSL-High,"2,3",TSL+BSL,546,402,,,/ˌɛkspərˈeɪʃən/,
+488,accordingly,4,B2,"2,3",TSL+BSL,622,765,,,/əˈkɔrdɪŋli/,adv.
+489,publicity,4,B2,"2,3",TSL+BSL,784,734,,,/pəˈblɪsɪti/,n.
+490,planner,4,TSL-High,"2,3",TSL+BSL,530,828,,,/ˈplænər/,
+491,alert,4,B2,"2,3",TSL+BSL,515,825,,,/əˈlərt/,v.
+492,auditorium,4,TSL-High,"2,3",TSL,516,,,,/ˌɔdəˈtɔriəm/,
+493,celebrity,3,B1,"1,2",TSL+BSL,517,1156,,,/səˈlɛbrɪti/,n.
+494,disruption,4,TSL-High,"2,3",TSL+BSL,519,1349,,,/dɪsˈrəpʃən/,
+495,electrician,4,B2,"2,3",TSL,520,,,,/ɪlɛkˈtrɪʃən/,n.
+496,enthusiastic,3,B1,"1,2",TSL+BSL,521,1640,,,/ɪnˌθuziˈæstɪk/,adj.
+497,graduation,3,B1,"1,2",TSL,522,,,,/ˌgræʤəˈweɪʃən/,n.
+498,icy,4,B2,"2,3",TSL,523,,,,/ˈaɪsi/,adj.
+499,irregular,3,B1,"1,2",TSL,524,,,,/ˌɪˈrɛgjələr/,adj.
+500,login,4,TSL-High,"2,3",TSL,525,,,,,
+501,mineral,3,B1,"1,2",TSL+BSL,527,1096,,,/ˈmɪnərəl/,n.
+502,motorcycle,3,B1,"1,2",TSL,528,,,,/ˈmoʊtərˌsaɪkəl/,n.
+503,necessity,4,B2,"2,3",TSL+BSL,529,974,,,/nəˈsɛsɪti/,n.
+504,programmer,4,B2,"2,3",TSL+BSL,531,1690,,,/ˈproʊˌgræmər/,n.
+505,proofread,4,TSL-High,"2,3",TSL,532,,,,/ˈpruˌfrid/,
+506,recruiter,4,TSL-High,"2,3",TSL,533,,,,/rɪˈkrutər/,
+507,remainder,3,B1,"1,2",TSL+BSL,534,822,,,/rɪˈmeɪndər/,n.
+508,vacant,4,B2,"2,3",TSL,538,,,,/ˈveɪkənt/,adj.
+509,evident,3,B1,"1,2",TSL+BSL,909,858,,,/ˈɛvədənt/,adj.
+510,subtract,4,B2,"2,3",TSL+BSL,745,622,,,/səbˈtrækt/,v.
+511,puzzle,4,B1/C1,"2,3",TSL+BSL,837,824,,,/ˈpəzəl/,"n., v."
+512,caution,3,B1,"1,2",TSL+BSL,593,859,,,/ˈkɔʃən/,n.
+513,clarify,4,B2,"2,3",TSL+BSL,703,847,,,/ˈklɛrəˌfaɪ/,v.
+514,bankrupt,4,B2,"2,3",TSL+BSL,592,865,,,/ˈbæŋkrəpt/,v.
+515,customize,4,TSL-High,"2,3",TSL+BSL,707,703,,,/ˈkəstəˌmaɪz/,
+516,institute,4,B1/C1,"2,3",TSL+BSL,604,880,,,/ˈɪnstɪˌtut/,"n., v."
+517,accessory,3,B1,"1,2",TSL,539,,,,/ækˈsɛsəri/,n.
+518,certification,4,B2,"2,3",TSL+BSL,542,1112,,,/ˌsərtəfəˈkeɪʃən/,n.
+519,closure,4,B2,"2,3",TSL+BSL,543,888,,,/ˈkloʊʒər/,n.
+520,jam,3,A2/B2,"1,2",TSL,548,,,,/ʤæm/,"n., v."
+521,nail,3,B1,"1,2",TSL,549,,,,/neɪl/,n.
+522,overlook,4,B2,"2,3",TSL+BSL,684,890,,,/ˈoʊvərˌlʊk/,v.
+523,sleeve,3,B1,"1,2",TSL,553,,,,/sliv/,n.
+524,suburb,4,B2,"2,3",TSL+BSL,554,882,,,/ˈsəbərb/,n.
+525,unsure,4,B2,"2,3",TSL,556,,,,/ənˈʃʊr/,adj.
+526,verbal,4,B2,"2,3",TSL+BSL,558,1722,,,/ˈvərbəl/,adj.
+527,visa,3,B1,"1,2",TSL+BSL,559,1247,,,/ˈvizə/,n.
+528,wildlife,3,B1,"1,2",TSL,560,,,,/ˈwaɪlˌdlaɪf/,n.
+529,fleet,4,B2,"2,3",TSL+BSL,981,893,,,/flit/,n.
+530,absent,3,B1,"1,2",TSL,562,,,,/ˈæbsənt/,adj.
+531,cautious,3,B1,"1,2",TSL+BSL,894,869,,,/ˈkɔʃəs/,adj.
+532,ceiling,4,B2,"2,3",TSL+BSL,567,925,,,/ˈsilɪŋ/,n.
+533,costume,4,B2,"2,3",TSL,570,,,,/ˈkɑstum/,n.
+534,editorial,4,B2,"2,3",TSL+BSL,571,1610,,,/ˌɛdəˈtɔriəl/,n.
+535,firefighter,3,B1,"1,2",TSL,574,,,,/ˈfaɪrˌfaɪtər/,n.
+536,gasoline,4,TSL-High,"2,3",TSL,575,,,,/ˈgæsəˌlin/,
+537,inappropriate,4,TSL-High,"2,3",TSL+BSL,576,1313,,,/ˌɪnəˈproʊpriɪt/,
+538,safely,3,B1,"1,2",TSL,585,,,,/ˈseɪfli/,adv.
+539,seasonal,4,B2,"2,3",TSL+BSL,618,878,,,/ˈsizənəl/,adj.
+540,specialty,4,B2,"2,3",TSL+BSL,587,1437,,,/ˈspɛʃəlti/,n.
+541,unspecified,4,TSL-High,"2,3",TSL,590,,,,/ənˈspɛsəˌfaɪd/,
+542,repeatedly,3,B1,"1,2",TSL+BSL,787,851,,,/rɪˈpitɪdli/,adv.
+543,certify,4,B2,"2,3",TSL+BSL,664,898,,,/ˈsərtəˌfaɪ/,v.
+544,officially,3,B1,"1,2",TSL+BSL,999,788,,,/əˈfɪʃəli/,adv.
+545,probable,4,B2,"2,3",TSL+BSL,1071,939,,,/ˈprɑbəbəl/,adj.
+546,freight,4,TSL-High,"2,3",TSL+BSL,716,960,,,/freɪt/,
+547,forum,4,TSL-High,"2,3",TSL+BSL,770,967,,,/ˈfɔrəm/,
+548,plug,3.5,B1/B2,2,TSL+BSL,644,928,,,/pləg/,"n., v."
+549,clip,3,B1,"1,2",TSL+BSL,594,1613,,,/klɪp/,n.
+550,diner,4,TSL-High,"2,3",TSL,596,,,,/ˈdaɪnər/,
+551,eager,3,B1,"1,2",TSL+BSL,598,877,,,/ˈigər/,adj.
+552,embassy,4,B2,"2,3",TSL,600,,,,/ˈɛmbəsi/,n.
+553,fasten,3,B1,"1,2",TSL,601,,,,/ˈfæsən/,v.
+554,informative,3,B1,"1,2",TSL,603,,,,/ˌɪnˈfɔrmətɪv/,adj.
+555,locally,4,TSL-High,"2,3",TSL+BSL,606,1328,,,/ˈloʊkəli/,
+556,mentor,4,B2,"2,3",TSL+BSL,607,1426,,,/ˈmɛnˌtɔr/,n.
+557,nominate,4,TSL-High,"2,3",TSL+BSL,608,1390,,,/ˈnɑməˌneɪt/,
+558,parade,4,B2,"2,3",TSL,610,,,,/pəreɪd/,n.
+559,physician,4,B2,"2,3",TSL+BSL,611,1682,,,/fəˈzɪʃən/,n.
+560,polish,4,B2,"2,3",TSL,612,,,,/ˈpɑlɪʃ/,n.
+561,postage,4,TSL-High,"2,3",TSL,613,,,,/ˈpoʊstɪʤ/,
+562,recreational,4,TSL-High,"2,3",TSL,614,,,,/ˌrɛkriˈeɪʃənəl/,
+563,rehearse,4,TSL-High,"2,3",TSL,615,,,,/riˈhərs/,
+564,removal,4,TSL-High,"2,3",TSL+BSL,616,1051,,,/rɪˈmuvəl/,
+565,satisfactory,4,B2,"2,3",TSL+BSL,617,1262,,,/ˌsætɪsˈfæktəri/,adj.
+566,compile,4,B2,"2,3",TSL+BSL,705,1004,,,/kəmˈpaɪl/,v.
+567,similarity,3,B1,"1,2",TSL+BSL,1082,983,,,/ˌsɪməˈlɛrəti/,n.
+568,exclusively,4,B2,"2,3",TSL+BSL,977,977,,,/ɪkˈsklusɪvli/,adv.
+569,unusually,3,B1,"1,2",TSL+BSL,882,831,,,/ənˈjuˌʒuəli/,adv.
+570,alternatively,4,B2,"2,3",TSL,658,,,,/ɔlˈtərnətɪvli/,adv.
+571,basement,3,B1,"1,2",TSL,627,,,,/ˈbeɪsmənt/,n.
+572,culinary,4,TSL-High,"2,3",TSL,629,,,,/ˈkjulɪˌnɛri/,
+573,documentary,3,B1,"1,2",TSL,630,,,,/ˌdɑkjəˈmɛnəri/,n.
+574,elegant,4,B2,"2,3",TSL,633,,,,/ˈɛləgənt/,adj.
+575,jazz,3,B1,"1,2",TSL,636,,,,/ʤæz/,n.
+576,massage,4,B2,"2,3",TSL,638,,,,/məˈsɑʒ/,n.
+577,mild,3,B1,"1,2",TSL+BSL,640,1337,,,/maɪld/,adj.
+578,periodically,4,TSL-High,"2,3",TSL+BSL,642,1219,,,/ˌpiriˈɑdɪkəli/,
+579,pie,3,B1,"1,2",TSL,643,,,,/paɪ/,n.
+580,recruitment,4,TSL-High,"2,3",TSL+BSL,645,924,,,/rɪˈkrutmənt/,
+581,referee,3,B1,"1,2",TSL,646,,,,/ˌrɛfərˈi/,n.
+582,referral,4,TSL-High,"2,3",TSL+BSL,647,1586,,,/rɪˈfərəl/,
+583,spam,4,TSL-High,"2,3",TSL,651,,,,/spæm/,
+584,likewise,4,B2,"2,3",TSL+BSL,830,1076,,,/ˈlaɪkˌwaɪz/,adv.
+585,resemble,3,B1,"1,2",TSL+BSL,1246,1024,,,/rɪˈzɛmbəl/,v.
+586,internationally,3,B1,"1,2",TSL+BSL,867,1105,,,/ˌɪnərˈnæʃənɑli/,adv.
+587,telecommunication,4,TSL-High,"2,3",TSL+BSL,842,1067,,,/ˌtɛləkəmˌjunɪˈkeɪʃən/,
+588,await,4,B2,"2,3",TSL+BSL,847,978,,,/əˈweɪt/,v.
+589,aboard,4,B1/C1,"2,3",TSL,655,,,,/əˈbɔrd/,adv.
+590,advancement,4,B2,"2,3",TSL,656,,,,/ədˈvænsmənt/,n.
+591,amuse,4,B2,"2,3",TSL,659,,,,/əmˈjuz/,v.
+592,authorization,4,TSL-High,"2,3",TSL+BSL,661,1485,,,/ˌɔθərəˈzeɪʃən/,
+593,checkout,3,B1,"1,2",TSL,665,,,,/ˈʧɛˌkaʊt/,n.
+594,chemistry,3,B1,"1,2",TSL,666,,,,/ˈkɛmɪstri/,n.
+595,concierge,4,TSL-High,"2,3",TSL,668,,,,/ˌkɑnsiˈɛrʒ/,
+596,deck,4,B2,"2,3",TSL,672,,,,/dɛk/,n.
+597,descriptive,4,B2,"2,3",TSL,673,,,,/dɪˈskrɪptɪv/,adj.
+598,detach,4,B2,"2,3",TSL,674,,,,/ˈdɪˌtæʧ/,v.
+599,exceptional,4,B2,"2,3",TSL+BSL,677,1055,,,/ɪkˈsɛpʃənəl/,adj.
+600,hotline,4,TSL-High,"2,3",TSL,679,,,,/ˈhɑˌtlaɪn/,
+601,intonation,4,TSL-High,"2,3",TSL,680,,,,/ˌɪntəˈneɪʃən/,
+602,irritate,3,B1,"1,2",TSL,682,,,,/ˈɪrɪˌteɪt/,v.
+603,locker,4,TSL-High,"2,3",TSL,683,,,,/ˈlɑkər/,
+604,salesman,3,B1,"1,2",TSL,688,,,,/ˈseɪlzmən/,n.
+605,tow,4,TSL-High,"2,3",TSL,692,,,,/toʊ/,
+606,translator,4,B2,"2,3",TSL,693,,,,/trænzˈleɪtər/,n.
+607,tuition,4,B2,"2,3",TSL,694,,,,/tjuˈɪʃən/,n.
+608,unavailable,4,B2,"2,3",TSL,695,,,,/ˌənəˈveɪləbəl/,adj.
+609,webpage,4,TSL-High,"2,3",TSL,697,,,,,
+610,placement,4,TSL-High,"2,3",TSL+BSL,782,1065,,,/ˈpleɪsmənt/,
+611,attain,3,B1,"1,2",TSL+BSL,890,1069,,,/əˈteɪn/,v.
+612,inflate,4,B2,"2,3",TSL+BSL,920,1094,,,/ɪnˈfleɪt/,v.
+613,individually,4,TSL-High,"2,3",TSL+BSL,827,1109,,,/ˌɪndɪˈvɪʤəli/,
+614,appendix,4,TSL-High,"2,3",TSL,701,,,,/əˈpɛndɪks/,
+615,booth,4,B2,"2,3",TSL,702,,,,/buθ/,n.
+616,dedication,4,B2,"2,3",TSL,708,,,,/ˌdɛdəˈkeɪʃən/,n.
+617,diagnose,4,TSL-High,"2,3",TSL,709,,,,/ˌdaɪəgˈnoʊs/,
+618,discontinue,4,TSL-High,"2,3",TSL+BSL,710,1524,,,/dɪskənˈtɪnju/,
+619,dishwasher,3,B1,"1,2",TSL,711,,,,/ˈdɪʃˌwɑʃər/,n.
+620,drought,4,B2,"2,3",TSL,712,,,,/draʊt/,n.
+621,entree,4,TSL-High,"2,3",TSL,714,,,,/ˈɑnˌtreɪ/,
+622,firework,3,B1,"1,2",TSL,715,,,,/ˈfaɪrˌwərk/,n.
+623,gardener,4,B2,"2,3",TSL,719,,,,/ˈgɑrdənər/,n.
+624,ideally,4,B2,"2,3",TSL+BSL,720,1440,,,/aɪˈdili/,adv.
+625,insufficient,4,B2,"2,3",TSL+BSL,722,1159,,,/ˌɪnsəˈfɪʃənt/,adj.
+626,introductory,4,TSL-High,"2,3",TSL,723,,,,/ˌɪntrəˈdəktəri/,
+627,mileage,4,TSL-High,"2,3",TSL,726,,,,/ˈmaɪlɪʤ/,
+628,parcel,3,B1,"1,2",TSL,729,,,,/ˈpɑrsəl/,n.
+629,periodical,4,TSL-High,"2,3",TSL,731,,,,/ˌpɪriˈɑdɪkəl/,
+630,recreation,4,B2,"2,3",TSL,735,,,,/ˌrɛkriˈeɪʃən/,n.
+631,relieve,4,B2,"2,3",TSL+BSL,736,1352,,,/rɪˈliv/,v.
+632,reminder,4,B2,"2,3",TSL+BSL,737,1433,,,/riˈmaɪndər/,n.
+633,shorten,4,TSL-High,"2,3",TSL,741,,,,/ˈʃɔrtən/,
+634,specially,3,B1,"1,2",TSL,742,,,,/ˈspɛʃəli/,adv.
+635,spouse,4,TSL-High,"2,3",TSL+BSL,744,1147,,,/spaʊs/,
+636,tablet,3,B1,"1,2",TSL,746,,,,/ˈtæblət/,n.
+637,vend,4,TSL-High,"2,3",TSL,748,,,,,
+638,yoga,3,B1,"1,2",TSL,749,,,,/ˈjoʊgə/,n.
+639,retrieve,4,B2,"2,3",TSL+BSL,1076,1108,,,/rɪˈtriv/,v.
+640,interfere,4,B2,"2,3",TSL+BSL,1058,1237,,,/ˌɪnərˈfɪr/,v.
+641,approximate,4,B2,"2,3",TSL+BSL,846,1018,,,/əˈprɑksəˌmeɪt/,adj.
+642,accent,3,B1,"1,2",TSL,750,,,,/ˈækˌsɛnt/,n.
+643,authentic,4,TSL-High,"2,3",TSL,753,,,,/əˈθɛnɪk/,
+644,bakery,3,B1,"1,2",TSL,754,,,,/ˈbeɪkəri/,n.
+645,carton,3,B1,"1,2",TSL,755,,,,/ˈkɑrtən/,n.
+646,compartment,4,TSL-High,"2,3",TSL,756,,,,/kəmˈpɑrtmənt/,
+647,compatible,4,B2,"2,3",TSL+BSL,757,1574,,,/kəmˈpætəbəl/,adj.
+648,conveniently,4,B2,"2,3",TSL,759,,,,/kənˈvinjəntli/,adv.
+649,cosmetic,4,TSL-High,"2,3",TSL,760,,,,/kɑzˈmɛtɪk/,
+650,courtesy,4,B2,"2,3",TSL,761,,,,/ˈkərtəsi/,n.
+651,disagreement,3,B1,"1,2",TSL+BSL,763,1248,,,/dɪsəˈgrimənt/,n.
+652,disappointment,3,B1,"1,2",TSL,764,,,,/ˌdɪsəˈpɔɪntmənt/,n.
+653,dissatisfy,4,TSL-High,"2,3",TSL,765,,,,/dɪˈsætəsˌfaɪ/,
+654,enjoyable,3,B1,"1,2",TSL,766,,,,/ˌɛnˈʤɔɪəbəl/,adj.
+655,faculty,4,B2,"2,3",TSL+BSL,767,1486,,,/ˈfækəlti/,n.
+656,foreman,4,B2,"2,3",TSL,769,,,,/ˈfɔrmən/,n.
+657,fundraise,4,TSL-High,"2,3",TSL,772,,,,,
+658,graphics,3,B1,"1,2",TSL+BSL,773,1301,,,/ˈgræfɪks/,n.
+659,handy,3,B1,"1,2",TSL,774,,,,/ˈhændi/,adj.
+660,hazardous,4,B2,"2,3",TSL,775,,,,/ˈhæzərdəs/,adj.
+661,healthcare,4,TSL-High,"2,3",TSL+BSL,776,1447,,,/ˈhɛlθˌkɛr/,
+662,humidity,4,TSL-High,"2,3",TSL,777,,,,/hjuˈmɪdəti/,
+663,nationwide,4,B2,"2,3",TSL+BSL,779,1387,,,/ˈneɪʃənˈwaɪd/,"adj., adv."
+664,pad,4,B2,"2,3",TSL,780,,,,/pæd/,n.
+665,paraphrase,4,TSL-High,"2,3",TSL,781,,,,/ˈpɛrəˌfreɪz/,
+666,physics,3,B1,"1,2",TSL+BSL,835,1282,,,/ˈfɪzɪks/,n.
+667,postal,4,B2,"2,3",TSL,783,,,,/ˈpoʊstəl/,adj.
+668,renter,4,TSL-High,"2,3",TSL,785,,,,/ˈrɛntər/,
+669,repairperson,4,TSL-High,"2,3",TSL,786,,,,,
+670,restroom,4,TSL-High,"2,3",TSL,788,,,,/ˈrɛˌstrum/,
+671,spa,4,B2,"2,3",TSL,790,,,,/spɑ/,n.
+672,stapler,4,TSL-High,"2,3",TSL,792,,,,/ˈsteɪpələr/,
+673,streamline,4,TSL-High,"2,3",TSL+BSL,793,1511,,,/ˈstrimˌlaɪn/,
+674,teller,3,B1,"1,2",TSL,795,,,,/ˈtɛlər/,n.
+675,toner,4,TSL-High,"2,3",TSL,798,,,,/ˈtoʊnər/,
+676,urgently,4,B2,"2,3",TSL,799,,,,/ˈərʤəntli/,adv.
+677,walkway,4,TSL-High,"2,3",TSL,800,,,,/ˈwɔkˌweɪ/,
+678,retreat,4,B2,"2,3",TSL+BSL,1171,1033,,,/riˈtrit/,"n., v."
+679,morale,4,TSL-High,"2,3",TSL+BSL,831,1316,,,/məræl/,
+680,slot,3,B1,"1,2",TSL+BSL,1012,1335,,,/slɑt/,n.
+681,desperate,3,B1,"1,2",TSL+BSL,1119,980,,,/ˈdɛspərɪt/,adj.
+682,ample,4,B2,"2,3",TSL,803,,,,/ˈæmpəl/,adj.
+683,antique,3.5,B1/B2,2,TSL,804,,,,/ænˈtik/,"adj., n."
+684,browse,4,B2,"2,3",TSL,806,,,,/braʊz/,v.
+685,careless,3,B1,"1,2",TSL,808,,,,/ˈkɛrlɛs/,adj.
+686,collector,4,B2,"2,3",TSL,809,,,,/kəˈlɛktər/,n.
+687,congestion,4,TSL-High,"2,3",TSL,811,,,,/kənˈʤɛsʧən/,
+688,contradiction,4,B2,"2,3",TSL,812,,,,/ˌkɑntrəˈdɪkʃən/,n.
+689,diploma,4,B2,"2,3",TSL,814,,,,/dɪˈploʊmɑ/,n.
+690,environmentally,4,B2,"2,3",TSL,818,,,,/ɪnˌvaɪrənˈmɛnəli/,adv.
+691,fabric,4,B2,"2,3",TSL,821,,,,/ˈfæbrɪk/,n.
+692,generalization,4,B2,"2,3",TSL,822,,,,/ˌʤɛnərəlɪˈzeɪʃən/,n.
+693,gum,4,B2,"2,3",TSL,824,,,,/gəm/,n.
+694,hesitant,4,TSL-High,"2,3",TSL,825,,,,/ˈhɛzɪtənt/,
+695,orchestra,3,B1,"1,2",TSL,832,,,,/ˈɔrkəstrə/,n.
+696,pole,3,B1,"1,2",TSL,836,,,,/poʊl/,n.
+697,reflexive,4,TSL-High,"2,3",TSL,838,,,,/rəˈflɛksɪv/,
+698,sticker,3,B1,"1,2",TSL,841,,,,/ˈstɪkər/,n.
+699,disrupt,4,B2,"2,3",TSL+BSL,861,1333,,,/dɪsˈrəpt/,v.
+700,interactive,4,B2,"2,3",TSL+BSL,1057,1310,,,/ˌɪnərˈæktɪv/,adj.
+701,underground,4,B2,"2,3",TSL+BSL,1091,1289,,,/ˈəndərˌgraʊnd/,"adj., adv."
+702,worthwhile,3,B1,"1,2",TSL+BSL,1022,1413,,,/ˈwərθˈwaɪl/,adj.
+703,tremendous,3,B1,"1,2",TSL+BSL,1017,1418,,,/trɪˈmɛndəs/,adj.
+704,amenity,4,TSL-High,"2,3",TSL,845,,,,/əˈmɛnəti/,
+705,biology,3,B1,"1,2",TSL,850,,,,/baɪˈɑləʤi/,n.
+706,dependable,4,B2,"2,3",TSL,858,,,,/dɪˈpɛndəbəl/,adj.
+707,disconnect,4,B2,"2,3",TSL,859,,,,/dɪskəˈnɛkt/,v.
+708,enthusiastically,4,B2,"2,3",TSL,863,,,,/ɪnˌθuziˈæstɪkli/,adv.
+709,grill,3,B1,"1,2",TSL,865,,,,/grɪl/,"n., v."
+710,messenger,4,B2,"2,3",TSL,869,,,,/ˈmɛsɪnʤər/,n.
+711,spray,4,B2,"2,3",TSL,874,,,,/spreɪ/,"n., v."
+712,stripe,3,B1,"1,2",TSL,877,,,,/straɪp/,n.
+713,teen,3,B1,"1,2",TSL,878,,,,/tin/,n.
+714,unload,4,B2,"2,3",TSL,881,,,,/ənˈloʊd/,v.
+715,whale,3,B1,"1,2",TSL,884,,,,/weɪl/,n.
+716,excellence,3,B1,"1,2",TSL+BSL,976,1517,,,/ˈɛksələns/,n.
+717,disable,3,B1,"1,2",TSL+BSL,1124,1469,,,/dɪˈseɪbəl/,v.
+718,broaden,4,B2,"2,3",TSL+BSL,1201,1552,,,/ˈbrɔdən/,v.
+719,permanently,3,B1,"1,2",TSL+BSL,1161,1560,,,/ˈpərmɑˌnɛnˌtli/,adv.
+720,outfit,4,B2,"2,3",TSL+BSL,1000,1017,,,/ˈaʊtˌfɪt/,n.
+721,suspicious,4,B2,"2,3",TSL+BSL,1088,1431,,,/səˈspɪʃəs/,adj.
+722,ambassador,4,B2,"2,3",TSL+BSL,887,1038,,,/æmˈbæsədər/,n.
+723,clap,4,B2,"2,3",TSL,896,,,,/klæp/,v.
+724,delicate,3,B1,"1,2",TSL,902,,,,/ˈdɛləkət/,adj.
+725,distraction,4,B2,"2,3",TSL,904,,,,/dɪˈstrækʃən/,n.
+726,downsize,4,B2,"2,3",TSL,905,,,,/ˈdaʊnˌsaɪz/,v.
+727,enthusiast,3,B1,"1,2",TSL,908,,,,/ɛnˈθuziˌæst/,n.
+728,helmet,3,B1,"1,2",TSL,989,,,,/ˈhɛlmət/,n.
+729,lecturer,4,B2,"2,3",TSL,922,,,,/ˈlɛkʧərər/,n.
+730,memorize,3,B1,"1,2",TSL,924,,,,/ˈmɛmərˌaɪz/,v.
+731,pillow,3,B1,"1,2",TSL,931,,,,/ˈpɪloʊ/,n.
+732,popcorn,3,B1,"1,2",TSL,932,,,,/ˈpɑpˌkɔrn/,n.
+733,pottery,3,B1,"1,2",TSL,933,,,,/ˈpɑtəri/,n.
+734,publicize,4,B2,"2,3",TSL,935,,,,/ˈpəblɪˌsaɪz/,v.
+735,refinery,4,B2,"2,3",TSL,938,,,,/rɪˈfaɪnəri/,n.
+736,skateboard,4,B2,"2,3",TSL,946,,,,/ˈskeɪtˌbɔrd/,n.
+737,residence,4,B2,"2,3",TSL+BSL,1075,1590,,,/ˈrɛzɪdəns/,n.
+738,devastate,3,B1,"1,2",TSL+BSL,1120,1507,,,/ˈdɛvəˌsteɪt/,v.
+739,dose,4,B2,"2,3",TSL+BSL,1042,1519,,,/doʊs/,n.
+740,additionally,4,B2,"2,3",TSL,958,,,,/əˈdɪʃəˌnəli/,adv.
+741,baker,3,B1,"1,2",TSL,960,,,,/ˈbeɪkər/,n.
+742,cage,3,B1,"1,2",TSL,962,,,,/keɪʤ/,n.
+743,dull,3,B1,"1,2",TSL,973,,,,/dəl/,adj.
+744,evenly,3,B1,"1,2",TSL,975,,,,/ˈivənli/,adv.
+745,farewell,3,B1,"1,2",TSL,978,,,,/ˌfɛrˈwɛl/,n.
+746,heater,3,B1,"1,2",TSL,988,,,,/ˈhitər/,n.
+747,homeless,3,B1,"1,2",TSL,991,,,,/ˈhoʊmləs/,adj.
+748,lighter,3,B1,"1,2",TSL,992,,,,/ˈlaɪtər/,n.
+749,microwave,4,B2,"2,3",TSL,995,,,,/ˈmaɪkrəˌweɪv/,n.
+750,neat,4,B2,"2,3",TSL,997,,,,/nit/,adj.
+751,nomination,4,B2,"2,3",TSL+BSL,998,1324,,,/ˌnɑməˈneɪʃən/,n.
+752,prestigious,4,B2,"2,3",TSL,1004,,,,/pərˈstiʤəs/,adj.
+753,revolutionize,4,B2,"2,3",TSL,1009,,,,/ˌrɛvəˈluʃəˌnaɪz/,v.
+754,signify,4,B2,"2,3",TSL,1011,,,,/ˈsɪgnəˌfaɪ/,v.
+755,superb,4,B2,"2,3",TSL,1015,,,,/sʊˈpərb/,adj.
+756,ward,3,B1,"1,2",TSL,1021,,,,/wɔrd/,n.
+757,serial,4,B2,"2,3",TSL+BSL,1175,1717,,,/ˈsɪˌriəl/,adj.
+758,artistic,3,B1,"1,2",TSL,1026,,,,/ɑrˈtɪstɪk/,adj.
+759,athletic,3,B1,"1,2",TSL,1028,,,,/æθˈlɛtɪk/,adj.
+760,comb,3,A2/B2,"1,2",TSL,1036,,,,/koʊm/,"n., v."
+761,comfortably,4,B2,"2,3",TSL,1037,,,,/ˈkəmfərtəbli/,adv.
+762,cushion,3,B1,"1,2",TSL,1041,,,,/ˈkʊʃən/,n.
+763,evacuate,4,B2,"2,3",TSL,1045,,,,/ɪˈvækjəˌeɪt/,v.
+764,fluent,3,B1,"1,2",TSL,1051,,,,/fluənt/,adj.
+765,honestly,3,B1,"1,2",TSL,1052,,,,/ˈɑnəstli/,adv.
+766,hygiene,4,B2,"2,3",TSL,1055,,,,/ˈhaɪˌʤin/,n.
+767,necklace,3,B1,"1,2",TSL,1063,,,,/ˈnɛkləs/,n.
+768,needy,4,B2,"2,3",TSL,1064,,,,/ˈnidi/,adj.
+769,penalize,4,B2,"2,3",TSL,1068,,,,/ˈpɛnəˌlaɪz/,v.
+770,rainfall,3,B1,"1,2",TSL,1073,,,,/ˈreɪnˌfɔl/,n.
+771,rider,4,B2,"2,3",TSL,1077,,,,/ˈraɪdər/,n.
+772,rubber,3,B1,"1,2",TSL,1078,,,,/ˈrəbər/,n.
+773,rug,4,B2,"2,3",TSL,1079,,,,/rəg/,n.
+774,spectator,3,B1,"1,2",TSL,1084,,,,/ˈspɛkteɪtər/,n.
+775,tasty,3,B1,"1,2",TSL,1089,,,,/ˈteɪsti/,adj.
+776,terrific,3,B1,"1,2",TSL,1090,,,,/tərˈɪfɪk/,adj.
+777,anyhow,3,B1,"1,2",TSL,1099,,,,/ˈɛniˌhaʊ/,adv.
+778,audition,4,B2,"2,3",TSL,1102,,,,/ɑˈdɪʃən/,n.
+779,backpack,3,B1,"1,2",TSL,1103,,,,/ˈbækˌpæk/,n.
+780,biography,3,B1,"1,2",TSL+BSL,1106,1716,,,/baɪˈɑgrəfi/,n.
+781,circus,3,B1,"1,2",TSL,1111,,,,/ˈsərkəs/,n.
+782,compliment,3,B1,"1,2",TSL,1112,,,,/ˈkɑmpləmɛnt/,n.
+783,demolish,4,B2,"2,3",TSL,1117,,,,/dɪˈmɑlɪʃ/,v.
+784,electronically,4,B2,"2,3",TSL,1128,,,,/ˌɪˌlɛkˈtrɑnɪkəˌli/,adv.
+785,getaway,4,B2,"2,3",TSL,1136,,,,/ˈgɛtəˌweɪ/,n.
+786,gossip,3.5,B1/B2,2,TSL,1137,,,,/ˈgɑsəp/,"n., v."
+787,interpreter,4,B2,"2,3",TSL,1142,,,,/ˌɪnˈtərprətər/,n.
+788,intersection,4,B2,"2,3",TSL,1143,,,,/ˌɪntərˈsɛkʃən/,n.
+789,journalism,4,B2,"2,3",TSL,1146,,,,/ˈʤərnəˌlɪzəm/,n.
+790,lifeguard,3,B1,"1,2",TSL,1148,,,,/ˈlaɪfˌgɑrd/,n.
+791,modem,3,B1,"1,2",TSL,1149,,,,/ˈmoʊdəm/,n.
+792,monument,3,B1,"1,2",TSL,1150,,,,/ˈmɑnjəmənt/,n.
+793,mosquito,3,B1,"1,2",TSL,1151,,,,/məˈskitoʊ/,n.
+794,reconsider,4,B2,"2,3",TSL,1166,,,,/ˌrikənˈsɪdər/,v.
+795,rehearsal,4,B2,"2,3",TSL,1168,,,,/rɪˈhərsəl/,n.
+796,relaxation,4,B2,"2,3",TSL,1169,,,,/ˌrilækˈseɪʃən/,n.
+797,repetition,4,B2,"2,3",TSL,1170,,,,/ˌrɛpəˈtɪʃən/,n.
+798,salon,4,B2,"2,3",TSL,1172,,,,/səˈlɑn/,n.
+799,tablecloth,4,B2,"2,3",TSL,1182,,,,/ˈteɪbəlˌklɔθ/,n.
+800,thrill,4,B2,"2,3",TSL,1184,,,,/θrɪl/,n.
+801,tile,3,B1,"1,2",TSL,1185,,,,/taɪl/,n.
+802,tropical,3,B1,"1,2",TSL,1188,,,,/ˈtrɑpɪkəl/,adj.
+803,tuna,3,B1,"1,2",TSL,1189,,,,/ˈtunə/,n.
+804,wristwatch,3,B1,"1,2",TSL,1194,,,,/ˈrɪstˌwɑʧ/,n.
+805,daytime,4,B2,"2,3",TSL,1207,,,,/ˈdeɪˌtaɪm/,n.
+806,decoration,4,B2,"2,3",TSL,1208,,,,/ˌdɛkərˈeɪʃən/,n.
+807,explorer,4,B2,"2,3",TSL,1212,,,,/ɪkˈsplɔrər/,n.
+808,genre,4,B2,"2,3",TSL,1216,,,,/ˈʒɑnrə/,n.
+809,hesitation,4,B2,"2,3",TSL,1219,,,,/ˌhɛzəˈteɪʃən/,n.
+810,hospitality,4,B2,"2,3",TSL,1221,,,,/ˌhɑspəˈtæləti/,n.
+811,nutrition,3,B1,"1,2",TSL,1227,,,,/nuˈtrɪʃən/,n.
+812,unreliable,4,B2,"2,3",TSL,1242,,,,/ˌənrɪˈlaɪəbəl/,adj.
+813,unauthorized,4,B2,"2,3",TSL,1247,,,,/əˈnɔθərˌaɪzd/,adj.
+814,equity,4,B2,"2,3",BSL,,3,,,/ˈɛkwəti/,n.
+815,hedge,4,B2,"2,3",BSL,,11,,,/hɛʤ/,n.
+816,maturity,3.5,BSL-B1,2,BSL,,18,,,/məˈʧʊrəti/,
+817,monetary,3.5,BSL-B1,2,BSL,,41,,,/ˈmɑnəˌtɛri/,
+818,entity,3.5,BSL-B1,2,BSL,,34,,,/ˈɛntɪti/,
+819,depreciation,3.5,BSL-B1,2,BSL,,30,,,/dɪˌpriʃiˈeɪʃən/,
+820,subsidiary,3.5,BSL-B1,2,BSL,,49,,,/səbˈsɪdiˌɛri/,
+821,valuation,3.5,BSL-B1,2,BSL,,43,,,/væljuˈeɪʃən/,
+822,aggregate,3.5,BSL-B1,2,BSL,,42,,,/ˈægrəgət/,
+823,default,3.5,BSL-B1,2,BSL,,46,,,/dɪˈfɔlt/,
+824,creditor,3.5,BSL-B1,2,BSL,,59,,,/ˈkrɛdɪtər/,
+825,surplus,3.5,BSL-B1,2,BSL,,63,,,/ˈsərpləs/,
+826,variance,3.5,BSL-B1,2,BSL,,29,,,/ˈvɛriəns/,
+827,allocation,3.5,BSL-B1,2,BSL,,51,,,/ˌæləˈkeɪʃən/,
+828,derivative,3.5,BSL-B1,2,BSL,,60,,,/dərˈɪvɪtɪv/,
+829,disclosure,3.5,BSL-B1,2,BSL,,65,,,/dɪˈskloʊʒər/,
+830,risky,4,B2,"2,3",BSL,,67,,,/ˈrɪski/,adj.
+831,volatility,3.5,BSL-B1,2,BSL,,53,,,/ˌvɑləˈtɪləti/,
+832,lender,3.5,BSL-B1,2,BSL,,76,,,/ˈlɛndər/,
+833,liquidity,3.5,BSL-B1,2,BSL,,78,,,/lɪkˈwɪdɪti/,
+834,fraud,4,B2,"2,3",BSL,,81,,,/frɔd/,n.
+835,deviation,3.5,BSL-B1,2,BSL,,55,,,/ˌdiviˈeɪʃən/,
+836,regime,4,B2,"2,3",BSL,,66,,,/rəˈʒim/,n.
+837,gross,4,B2,"2,3",BSL,,77,,,/groʊs/,adj.
+838,leverage,3.5,BSL-B1,2,BSL,,68,,,/ˈlɛvərɪʤ/,
+839,monopoly,3.5,BSL-B1,2,BSL,,93,,,/məˈnɑpəli/,
+840,trader,4,B2,"2,3",BSL,,92,,,/ˈtreɪdər/,n.
+841,borrower,3.5,BSL-B1,2,BSL,,104,,,/ˈbɑroʊər/,
+842,breach,3.5,BSL-B1,2,BSL,,98,,,/briʧ/,
+843,receivable,3.5,BSL-B1,2,BSL,,56,,,/rɪˈsivəbəl/,
+844,regulator,3.5,BSL-B1,2,BSL,,83,,,/ˈrɛgjəˌleɪtər/,
+845,insurer,3.5,BSL-B1,2,BSL,,105,,,/ˌɪnˈʃʊrər/,
+846,disclose,3.5,BSL-B1,2,BSL,,122,,,/dɪˈskloʊz/,
+847,offset,3.5,BSL-B1,2,BSL,,123,,,/ˈɔfˌsɛt/,
+848,infrastructure,3.5,BSL-B1,2,BSL,,121,,,/ˌɪnfrəˈstrəkʧər/,
+849,annuity,3.5,BSL-B1,2,BSL,,64,,,/əˈnuɪti/,
+850,nominal,3.5,BSL-B1,2,BSL,,120,,,/ˈnɑmənəl/,
+851,issuer,3.5,BSL-B1,2,BSL,,103,,,/ˈɪʃuər/,
+852,coalition,4,B2,"2,3",BSL,,73,,,/ˌkoʊəˈlɪʃən/,n.
+853,publicly,3,B1,"1,2",BSL,,148,,,/ˈpəblɪkli/,adv.
+854,regression,3.5,BSL-B1,2,BSL,,88,,,/rəˈgrɛʃən/,
+855,restructure,3.5,BSL-B1,2,BSL,,156,,,/riˈstrəkʧər/,
+856,optimal,3.5,BSL-B1,2,BSL,,119,,,/ˈɑptɪməl/,
+857,parliament,4,B2,"2,3",BSL,,72,,,/ˈpɑrləmɛnt/,n.
+858,taxpayer,3.5,BSL-B1,2,BSL,,132,,,/ˈtækˌspeɪər/,
+859,conversion,4,B2,"2,3",BSL,,128,,,/kənˈvərʒən/,n.
+860,liable,3.5,BSL-B1,2,BSL,,137,,,/ˈlaɪəbəl/,
+861,alliance,4,B2,"2,3",BSL,,133,,,/əˈlaɪəns/,n.
+862,governance,3.5,BSL-B1,2,BSL,,150,,,/ˈgəvərnəns/,
+863,coefficient,3.5,BSL-B1,2,BSL,,115,,,/ˌkoʊəˈfɪʃənt/,
+864,deem,4,B2,"2,3",BSL,,166,,,/dim/,v.
+865,defer,3.5,BSL-B1,2,BSL,,143,,,/dɪˈfər/,
+866,enforce,4,B2,"2,3",BSL,,175,,,/ɛnˈfɔrs/,v.
+867,constitution,3,B1,"1,2",BSL,,91,,,/ˌkɑnstəˈtuʃən/,n.
+868,debtor,3.5,BSL-B1,2,BSL,,136,,,/ˈdɛtər/,
+869,sophisticate,3.5,BSL-B1,2,BSL,,193,,,/səˈfɪstəˌkeɪt/,
+870,execute,4,B2,"2,3",BSL,,162,,,/ˈɛksəˌkjut/,v.
+871,technological,3,B1,"1,2",BSL,,203,,,/ˌtɛknəˈlɑʤɪkəl/,adj.
+872,warrant,3.5,BSL-B1,2,BSL,,180,,,/ˈwɔrənt/,
+873,emission,3.5,BSL-B1,2,BSL,,176,,,/ɪˈmɪʃən/,
+874,statistical,3.5,BSL-B1,2,BSL,,169,,,/stəˈtɪstɪkəl/,
+875,interval,3,B1,"1,2",BSL,,142,,,/ˈɪntərvəl/,n.
+876,allowance,3,B1,"1,2",BSL,,172,,,/əˈlaʊəns/,n.
+877,corruption,4,B2,"2,3",BSL,,102,,,/kərˈəpʃən/,n.
+878,multinational,3.5,BSL-B1,2,BSL,,204,,,/ˌməlˌtiˈnæʃənəl/,
+879,benchmark,3.5,BSL-B1,2,BSL,,153,,,/ˈbɛnʧˌmɑrk/,
+880,diversify,3.5,BSL-B1,2,BSL,,184,,,/dɪˈvərsəˌfaɪ/,
+881,defendant,3.5,BSL-B1,2,BSL,,168,,,/dɪˈfɛndənt/,
+882,arbitrage,3.5,BSL-B1,2,BSL,,159,,,/ˈɑrbɪˌtrɑʒ/,
+883,stakeholder,3.5,BSL-B1,2,BSL,,130,,,/ˈsteɪˌkhoʊldər/,
+884,stockmarket,3.5,BSL-B1,2,BSL,,95,,,/ˈstɑkˌmɑrkɪt/,
+885,consolidate,3.5,BSL-B1,2,BSL,,217,,,/kənˈsɑlɪˌdeɪt/,
+886,taxation,3.5,BSL-B1,2,BSL,,200,,,/tækˈseɪʃən/,
+887,bubble,3,B1,"1,2",BSL,,158,,,/ˈbəbəl/,n.
+888,statute,3.5,BSL-B1,2,BSL,,155,,,/ˈstæʧut/,
+889,tariff,3.5,BSL-B1,2,BSL,,209,,,/ˈtɛrəf/,
+890,repay,3,B1,"1,2",BSL,,236,,,/riˈpeɪ/,v.
+891,matrix,3.5,BSL-B1,2,BSL,,170,,,/ˈmeɪtrɪks/,
+892,consensus,4,B2,"2,3",BSL,,246,,,/kənˈsɛnsəs/,n.
+893,essentially,4,B2,"2,3",BSL,,247,,,/ɛˈsɛnʃəli/,adv.
+894,scandal,4,B2,"2,3",BSL,,141,,,/ˈskændəl/,n.
+895,pledge,3.5,BSL-B1,2,BSL,,226,,,/plɛʤ/,
+896,plaintiff,3.5,BSL-B1,2,BSL,,205,,,/ˈpleɪnəf/,
+897,modest,4,B2,"2,3",BSL,,230,,,/ˈmɑdəst/,adj.
+898,shrink,4,B2,"2,3",BSL,,211,,,/ʃrɪŋk/,"n., v."
+899,rational,3,B1,"1,2",BSL,,249,,,/ˈræʃənəl/,adj.
+900,payoff,3.5,BSL-B1,2,BSL,,146,,,/peɪɔf/,
+901,terrorism,3,B1,"1,2",BSL,,111,,,/ˈtɛrəˌrɪzəm/,n.
+902,collateral,3.5,BSL-B1,2,BSL,,229,,,/kəˈlætərəl/,
+903,inflow,3.5,BSL-B1,2,BSL,,225,,,/ˈɪnˌfloʊ/,
+904,marketer,3.5,BSL-B1,2,BSL,,152,,,/ˈmɑrkətər/,
+905,identical,4,B2,"2,3",BSL,,256,,,/aɪˈdɛntɪkəl/,adj.
+906,treaty,4,B2,"2,3",BSL,,191,,,/ˈtriti/,n.
+907,convertible,3.5,BSL-B1,2,BSL,,231,,,/kənˈvərtəbəl/,
+908,sole,3.5,BSL-B1,2,BSL,,270,,,/soʊl/,
+909,multiply,4,B2,"2,3",BSL,,239,,,/ˈməltəˌplaɪ/,v.
+910,discrimination,3,B1,"1,2",BSL,,277,,,/dɪˌskrɪməˈneɪʃən/,n.
+911,remedy,3,B1,"1,2",BSL,,296,,,/ˈrɛmədi/,n.
+912,widespread,3,B1,"1,2",BSL,,279,,,/ˈwaɪdˈsprɛd/,adj.
+913,telecom,3.5,BSL-B1,2,BSL,,182,,,/ˈtɛləkɑm/,
+914,insider,3.5,BSL-B1,2,BSL,,288,,,/ˌɪnˈsaɪdər/,
+915,undermine,3.5,BSL-B1,2,BSL,,252,,,/ˈəndərˌmaɪn/,
+916,upward,3,B1,"1,2",BSL,,311,,,/ˈəpwərd/,adj.
+917,orient,3.5,BSL-B1,2,BSL,,285,,,/ˈɔriˌɛnt/,
+918,execution,4,B2,"2,3",BSL,,323,,,/ˌɛksəˈkjuʃən/,n.
+919,outsource,3.5,BSL-B1,2,BSL,,271,,,/ˌaʊtˈsɔrs/,
+920,lawsuit,4,B2,"2,3",BSL,,274,,,/ˈlɔˌsut/,n.
+921,prevail,4,B2,"2,3",BSL,,349,,,/prɪˈveɪl/,v.
+922,goodwill,4,B2,"2,3",BSL,,281,,,/ˈgʊdˈwɪl/,n.
+923,taxable,3.5,BSL-B1,2,BSL,,218,,,/ˈtæksəbəl/,
+924,interim,3.5,BSL-B1,2,BSL,,340,,,/ˈɪnərəm/,
+925,vulnerable,3.5,BSL-B1,2,BSL,,314,,,/ˈvəlnərəbəl/,
+926,notably,3.5,BSL-B1,2,BSL,,275,,,/ˈnoʊtəbli/,
+927,diversification,3.5,BSL-B1,2,BSL,,282,,,/dɪˌvərsəfəˈkeɪʃən/,
+928,accordance,3.5,BSL-B1,2,BSL,,298,,,/əˈkɔrdəns/,
+929,virtual,3,B1,"1,2",BSL,,350,,,/ˈvərʧuəl/,adj.
+930,collective,3.5,BSL-B1,2,BSL,,364,,,/kəˈlɛktɪv/,
+931,offshore,4,B2,"2,3",BSL,,368,,,/ˈɔfˈʃɔr/,adj.
+932,exempt,3.5,BSL-B1,2,BSL,,330,,,/ɪgˈzɛmpt/,
+933,weaken,4,B2,"2,3",BSL,,334,,,/ˈwikən/,v.
+934,accelerate,3.5,BSL-B1,2,BSL,,384,,,/ækˈsɛlərˌeɪt/,
+935,sensitivity,3.5,BSL-B1,2,BSL,,326,,,/ˌsɛnsɪˈtɪvɪti/,
+936,ultimate,4,B2,"2,3",BSL,,406,,,/ˈəltəmət/,adj.
+937,comparable,3.5,BSL-B1,2,BSL,,371,,,/ˈkɑmprəbəl/,
+938,systematic,3,B1,"1,2",BSL,,347,,,/ˌsɪstəˈmætɪk/,adj.
+939,counterpart,3.5,BSL-B1,2,BSL,,362,,,/ˈkaʊntərˌpɑrt/,
+940,horizon,3,B1,"1,2",BSL,,357,,,/hərˈaɪzən/,n.
+941,privatization,3.5,BSL-B1,2,BSL,,292,,,/ˈpraɪvətəˈzeɪʃən/,
+942,proxy,3.5,BSL-B1,2,BSL,,374,,,/ˈprɑksi/,
+943,classification,4,B2,"2,3",BSL,,307,,,/ˌklæsəfəˈkeɪʃən/,n.
+944,amend,3.5,BSL-B1,2,BSL,,400,,,/əˈmɛnd/,
+945,ministry,3.5,BSL-B1,2,BSL,,238,,,/ˈmɪnɪstri/,
+946,norm,3.5,BSL-B1,2,BSL,,396,,,/nɔrm/,
+947,observer,4,B2,"2,3",BSL,,353,,,/əbˈzərvər/,n.
+948,ledger,3.5,BSL-B1,2,BSL,,233,,,/ˈlɛʤər/,
+949,repayment,3.5,BSL-B1,2,BSL,,367,,,/riˈpeɪmənt/,
+950,mandate,3.5,BSL-B1,2,BSL,,389,,,/ˈmænˌdeɪt/,
+951,quota,3.5,BSL-B1,2,BSL,,421,,,/kˈwoʊtə/,
+952,readily,4,B2,"2,3",BSL,,433,,,/ˈrɛdəli/,adv.
+953,barrel,3,B1,"1,2",BSL,,383,,,/ˈbɛrəl/,n.
+954,neutral,3,B1,"1,2",BSL,,407,,,/ˈnutrəl/,adj.
+955,successor,3.5,BSL-B1,2,BSL,,329,,,/səkˈsɛsər/,
+956,activist,3.5,BSL-B1,2,BSL,,304,,,/ˈæktɪvɪst/,
+957,globalization,3.5,BSL-B1,2,BSL,,331,,,/ˌgloʊbəlɪˈzeɪʃən/,
+958,rebel,4,B2,"2,3",BSL,,154,,,/ˈrɛbəl/,"n., v."
+959,marketplace,3.5,BSL-B1,2,BSL,,369,,,/ˈmɑrkɪtˌpleɪs/,
+960,gamble,3.5,BSL-B1,2,BSL,,395,,,/ˈgæmbəl/,
+961,constitutional,3.5,BSL-B1,2,BSL,,291,,,/ˌkɑnstəˈtuʃənəl/,
+962,lag,3.5,BSL-B1,2,BSL,,464,,,/læg/,
+963,referendum,3.5,BSL-B1,2,BSL,,189,,,/ˌrɛfərˈɛndəm/,
+964,scrap,3.5,BSL-B1,2,BSL,,413,,,/skræp/,
+965,frontier,4,B2,"2,3",BSL,,427,,,/frənˈtɪr/,n.
+966,tonne,3.5,BSL-B1,2,BSL,,379,,,/tən/,
+967,enforcement,3.5,BSL-B1,2,BSL,,466,,,/ɛnˈfɔrsmənt/,
+968,intent,4,B2,"2,3",BSL,,447,,,/ˌɪnˈtɛnt/,adj.
+969,intangible,3.5,BSL-B1,2,BSL,,328,,,/ˌɪnˈtænʤəbəl/,
+970,outsider,4,B2,"2,3",BSL,,348,,,/aʊtˈsaɪdər/,n.
+971,pipeline,3.5,BSL-B1,2,BSL,,417,,,/ˈpaɪˌplaɪn/,
+972,axis,4,B2,"2,3",BSL,,408,,,/ˈæksəs/,n.
+973,exporter,3.5,BSL-B1,2,BSL,,458,,,/ɪkˈspɔrtər/,
+974,deputy,4,B2,"2,3",BSL,,267,,,/ˈdɛpjəti/,n.
+975,bust,3,B1,"1,2",BSL,,321,,,/bəst/,v.
+976,endorse,4,B2,"2,3",BSL,,443,,,/ɛnˈdɔrs/,v.
+977,quantitative,3.5,BSL-B1,2,BSL,,359,,,/kˈwɑntɪˌteɪtɪv/,
+978,capitalist,3.5,BSL-B1,2,BSL,,479,,,/ˈkæpətəlɪst/,
+979,volatile,3.5,BSL-B1,2,BSL,,465,,,/ˈvɑlətəl/,
+980,solely,3.5,BSL-B1,2,BSL,,437,,,/ˈsoʊəli/,
+981,tighten,3,B1,"1,2",BSL,,399,,,/ˈtaɪtən/,v.
+982,consolidation,3.5,BSL-B1,2,BSL,,511,,,/kənˌsɑləˈdeɪʃən/,
+983,simultaneously,3,B1,"1,2",BSL,,494,,,/ˌsaɪməlˈteɪniəsli/,adv.
+984,capitalism,3.5,BSL-B1,2,BSL,,431,,,/ˈkæpɪtəˌlɪzəm/,
+985,capitalization,3.5,BSL-B1,2,BSL,,438,,,/ˌkæpɪtəlɪˈzeɪʃən/,
+986,payout,3.5,BSL-B1,2,BSL,,341,,,/peɪaʊt/,
+987,trustee,3.5,BSL-B1,2,BSL,,424,,,/ˌtrəˈsti/,
+988,inter,3.5,BSL-B1,2,BSL,,487,,,/ˌɪnˈtər/,
+989,broadly,4,B2,"2,3",BSL,,495,,,/ˈbrɔdli/,adv.
+990,initiate,3.5,BSL-B1,2,BSL,,470,,,/ˌɪˈnɪʃiˌeɪt/,
+991,adoption,4,B2,"2,3",BSL,,507,,,/əˈdɑpʃən/,n.
+992,obstacle,3,B1,"1,2",BSL,,472,,,/ˈɑbstəkəl/,n.
+993,algorithm,3.5,BSL-B1,2,BSL,,356,,,/ˈælgərˌɪðəm/,
+994,intensive,3,B1,"1,2",BSL,,532,,,/ˌɪnˈtɛnsɪv/,adj.
+995,municipal,3.5,BSL-B1,2,BSL,,377,,,/mjuˈnɪsəpəl/,
+996,node,3.5,BSL-B1,2,BSL,,305,,,/noʊd/,
+997,bundle,3.5,BSL-B1,2,BSL,,475,,,/ˈbəndəl/,
+998,communist,3.5,BSL-B1,2,BSL,,320,,,/ˈkɑmjənəst/,
+999,squeeze,4,B2,"2,3",BSL,,401,,,/skwiz/,v.
+1000,metric,4,B2,"2,3",BSL,,287,,,/ˈmɛtrɪk/,adj.
+1001,privately,4,B2,"2,3",BSL,,523,,,/ˈpraɪvətli/,adv.
+1002,legally,3,B1,"1,2",BSL,,538,,,/ˈligəli/,adv.
+1003,macroeconomic,3.5,BSL-B1,2,BSL,,517,,,/ˌmækroʊɛkəˈnɑmɪk/,
+1004,capitalize,3.5,BSL-B1,2,BSL,,480,,,/ˈkæpətəˌlaɪz/,
+1005,diverse,3,B1,"1,2",BSL,,521,,,/dɪˈvərs/,adj.
+1006,inequality,3.5,BSL-B1,2,BSL,,530,,,/ˌɪnɪkˈwɑləti/,
+1007,donor,3.5,BSL-B1,2,BSL,,394,,,/ˈdoʊnər/,
+1008,politically,4,B2,"2,3",BSL,,375,,,/ˈplɪtɪkli/,adv.
+1009,headline,3,B1,"1,2",BSL,,514,,,/ˈhɛˌdlaɪn/,n.
+1010,suppress,4,B2,"2,3",BSL,,342,,,/səˈprɛs/,v.
+1011,periodic,3.5,BSL-B1,2,BSL,,382,,,/ˌpɪriˈɑdɪk/,
+1012,differential,3.5,BSL-B1,2,BSL,,482,,,/ˌdɪfərˈɛnʃəl/,
+1013,discourage,3,B1,"1,2",BSL,,551,,,/dɪˈskərɪʤ/,v.
+1014,seize,3,B1,"1,2",BSL,,428,,,/siz/,v.
+1015,summit,3,B1,"1,2",BSL,,235,,,/ˈsəmɪt/,n.
+1016,nonetheless,3,B1,"1,2",BSL,,533,,,/ˌnənðəˈlɛs/,adv.
+1017,slump,3.5,BSL-B1,2,BSL,,463,,,/sləmp/,
+1018,transformation,3,B1,"1,2",BSL,,558,,,/ˌtrænsfərˈmeɪʃən/,n.
+1019,treasury,3.5,BSL-B1,2,BSL,,546,,,/ˈtrɛʒəri/,
+1020,hierarchy,3.5,BSL-B1,2,BSL,,552,,,/ˈhaɪˌrɑrki/,
+1021,contingent,3.5,BSL-B1,2,BSL,,520,,,/kənˈtɪnʤənt/,
+1022,lessee,3.5,BSL-B1,2,BSL,,318,,,/lɛˈsi/,
+1023,assert,4,B2,"2,3",BSL,,580,,,/əˈsərt/,v.
+1024,deploy,3.5,BSL-B1,2,BSL,,516,,,/dɪˈplɔɪ/,
+1025,standardize,3.5,BSL-B1,2,BSL,,509,,,/ˈstændərˌdaɪz/,
+1026,domain,3.5,BSL-B1,2,BSL,,426,,,/doʊˈmeɪn/,
+1027,legitimate,4,B2,"2,3",BSL,,598,,,/ləˈʤɪtəmət/,adj.
+1028,wholesale,4,BSL-B2,"2,3",BSL,,597,,,/ˈhoʊlˌseɪl/,
+1029,devise,3.5,BSL-B1,2,BSL,,572,,,/dɪˈvaɪz/,
+1030,affiliate,3.5,BSL-B1,2,BSL,,452,,,/əˈfɪliˌeɪt/,
+1031,sensible,4,B2,"2,3",BSL,,513,,,/ˈsɛnsəbəl/,adj.
+1032,statutory,3.5,BSL-B1,2,BSL,,453,,,/ˈstæʧəˌtɔri/,
+1033,concession,4,B2,"2,3",BSL,,518,,,/kənˈsɛʃən/,n.
+1034,explicit,4,BSL-B2,"2,3",BSL,,607,,,/ɪkˈsplɪsət/,
+1035,widen,4,B2,"2,3",BSL,,555,,,/ˈwaɪdən/,v.
+1036,inevitable,3,B1,"1,2",BSL,,543,,,/ˌɪˈnɛvətəbəl/,adj.
+1037,missile,4,B2,"2,3",BSL,,294,,,/ˈmɪsəl/,n.
+1038,underwrite,3.5,BSL-B1,2,BSL,,581,,,/ˈəndərˌraɪt/,
+1039,issuance,3.5,BSL-B1,2,BSL,,478,,,/ˈɪʃuəns/,
+1040,span,4,B2,"2,3",BSL,,609,,,/spæn/,v.
+1041,threshold,4,BSL-B2,"2,3",BSL,,595,,,/θˈrɛˌʃoʊld/,
+1042,breakdown,4,B2,"2,3",BSL,,608,,,/ˈbreɪkˌdaʊn/,n.
+1043,certainty,3,B1,"1,2",BSL,,625,,,/ˈsərtənti/,n.
+1044,installment,3.5,BSL-B1,2,BSL,,539,,,/ˌɪnˈstɔlmənt/,
+1045,litigation,4,BSL-B2,"2,3",BSL,,633,,,/ˌlɪtəˈgeɪʃən/,
+1046,virtue,4,B2,"2,3",BSL,,592,,,/ˈvərʧu/,n.
+1047,array,3.5,BSL-B1,2,BSL,,544,,,/əreɪ/,
+1048,parliamentary,3.5,BSL-B1,2,BSL,,299,,,/ˌpɑrləˈmɛntəri/,
+1049,integrity,4,BSL-B2,"2,3",BSL,,631,,,/ˌɪnˈtɛgrəti/,
+1050,unchanged,4,B2,"2,3",BSL,,643,,,/ənˈʧeɪnʤd/,adj.
+1051,agriculture,3,B1,"1,2",BSL,,586,,,/ˈægrɪˌkəlʧər/,n.
+1052,empirical,3.5,BSL-B1,2,BSL,,540,,,/ˌɛmˈpɪrɪkəl/,
+1053,presidency,4,B2,"2,3",BSL,,248,,,/ˈprɛzɪdənsi/,n.
+1054,straightforward,4,B2,"2,3",BSL,,639,,,/ˈstreɪtˈfɔrwərd/,adj.
+1055,differentiate,4,BSL-B2,"2,3",BSL,,582,,,/ˌdɪfərˈɛnʧiˌeɪt/,
+1056,dump,3,B1,"1,2",BSL,,602,,,/dəmp/,"n., v."
+1057,privacy,3,B1,"1,2",BSL,,599,,,/ˈpraɪvəsi/,n.
+1058,chancellor,4,B2,"2,3",BSL,,273,,,/ˈʧænsələr/,n.
+1059,grid,4,BSL-B2,"2,3",BSL,,656,,,/grɪd/,
+1060,mathematical,4,B2,"2,3",BSL,,579,,,/ˌmæθəˈmætɪkəl/,adj.
+1061,essence,3,B1,"1,2",BSL,,687,,,/ˈɛsəns/,n.
+1062,tangible,4,BSL-B2,"2,3",BSL,,601,,,/ˈtænʤəbəl/,
+1063,tolerance,3.5,BSL-B1,2,BSL,,571,,,/ˈtɑlərəns/,
+1064,judicial,4,BSL-B2,"2,3",BSL,,624,,,/ʤuˈdɪʃəl/,
+1065,odds,4,BSL-B2,"2,3",BSL,,650,,,/ɑdz/,
+1066,bidder,4,BSL-B2,"2,3",BSL,,645,,,/ˈbɪdər/,
+1067,bureaucracy,4,B2,"2,3",BSL,,594,,,/bjʊˈrɑkrəsi/,n.
+1068,cease,4,B2,"2,3",BSL,,674,,,/sis/,v.
+1069,distress,4,BSL-B2,"2,3",BSL,,675,,,/dɪˈstrɛs/,
+1070,simulation,3.5,BSL-B1,2,BSL,,505,,,/ˌsɪmjəˈleɪʃən/,
+1071,withhold,4,BSL-B2,"2,3",BSL,,676,,,/wɪθˈhoʊld/,
+1072,behavioral,4,BSL-B2,"2,3",BSL,,600,,,/bɪˈheɪvjərəl/,
+1073,queue,3.5,B1/B2,2,BSL,,644,,,/kju/,"n., v."
+1074,downward,3,B1,"1,2",BSL,,655,,,/ˈdaʊnwərd/,adj.
+1075,dilemma,4,B2,"2,3",BSL,,669,,,/dɪˈlɛmə/,n.
+1076,horizontal,3.5,BSL-B1,2,BSL,,537,,,/ˌhɔrəˈzɑntəl/,
+1077,slowdown,4,BSL-B2,"2,3",BSL,,589,,,/sˈloʊˌdaʊn/,
+1078,formerly,4,B2,"2,3",BSL,,705,,,/ˈfɔrmərli/,adv.
+1079,interface,4,BSL-B2,"2,3",BSL,,660,,,/ˈɪnərˌfeɪs/,
+1080,respective,4,BSL-B2,"2,3",BSL,,646,,,/rɪˈspɛktɪv/,
+1081,hybrid,4,B2,"2,3",BSL,,664,,,/ˈhaɪbrɪd/,adj.
+1082,discharge,4,B2,"2,3",BSL,,606,,,/ˈdɪsˌʧɑrʤ/,n.
+1083,lessor,3.5,BSL-B1,2,BSL,,449,,,/ˈlɛsər/,
+1084,constrain,4,BSL-B2,"2,3",BSL,,732,,,/kənˈstreɪn/,
+1085,incremental,3.5,BSL-B1,2,BSL,,575,,,/ˌɪnkrəˈmɛntəl/,
+1086,mainstream,4,BSL-B2,"2,3",BSL,,626,,,/ˈmeɪnˌstrim/,
+1087,motive,3,B1,"1,2",BSL,,723,,,/ˈmoʊtɪv/,n.
+1088,predictable,4,B2,"2,3",BSL,,741,,,/prɪˈdɪktəbəl/,adj.
+1089,elite,4,B2,"2,3",BSL,,489,,,/ɪˈlit/,n.
+1090,digit,4,BSL-B2,"2,3",BSL,,661,,,/ˈdɪʤɪt/,
+1091,surrender,4,B2,"2,3",BSL,,623,,,/sərˈɛndər/,v.
+1092,autonomy,4,BSL-B2,"2,3",BSL,,680,,,/əˈtɑnəmi/,
+1093,contingency,4,BSL-B2,"2,3",BSL,,619,,,/kənˈtɪnʤənsi/,
+1094,sack,4,B2,"2,3",BSL,,467,,,/sæk/,v.
+1095,electoral,3.5,BSL-B1,2,BSL,,344,,,/ɪˈlɛktərəl/,
+1096,rebuild,3,B1,"1,2",BSL,,629,,,/riˈbɪld/,v.
+1097,bold,3.5,B1/B2,2,BSL,,636,,,/boʊld/,"adj., n."
+1098,whereby,4,BSL-B2,"2,3",BSL,,724,,,/wɛrˈbaɪ/,
+1099,sufficiently,4,B2,"2,3",BSL,,730,,,/səˈfɪʃəntli/,adv.
+1100,curb,3.5,BSL-B1,2,BSL,,565,,,/kərb/,
+1101,gang,4,B2,"2,3",BSL,,561,,,/gæŋ/,n.
+1102,spectrum,4,BSL-B2,"2,3",BSL,,709,,,/ˈspɛktrəm/,
+1103,thrive,4,BSL-B2,"2,3",BSL,,679,,,/θraɪv/,
+1104,inevitably,4,BSL-B2,"2,3",BSL,,667,,,/ˌɪˈnɛvətəbli/,
+1105,albeit,4,BSL-B2,"2,3",BSL,,615,,,/ɔlˈbiɪt/,
+1106,intervene,4,BSL-B2,"2,3",BSL,,718,,,/ˌɪntərˈvin/,
+1107,explicitly,4,BSL-B2,"2,3",BSL,,769,,,/ɪkˈsplɪsətli/,
+1108,multiplier,4,BSL-B2,"2,3",BSL,,588,,,/ˈməltəˌplaɪər/,
+1109,redemption,4,BSL-B2,"2,3",BSL,,654,,,/rɪˈdɛmʃən/,
+1110,boast,4,B1/C1,"2,3",BSL,,549,,,/boʊst/,"v., n."
+1111,reliance,4,BSL-B2,"2,3",BSL,,786,,,/rɪˈlaɪəns/,
+1112,harvest,3.5,A2/C1,2,BSL,,746,,,/ˈhɑrvəst/,"n., v."
+1113,inadequate,4,B2,"2,3",BSL,,782,,,/ˌɪˈnædəkˌweɪt/,adj.
+1114,interact,3,B1,"1,2",BSL,,715,,,/ˌɪnərˈækt/,v.
+1115,ballot,4,B2,"2,3",BSL,,545,,,/ˈbælət/,n.
+1116,confront,4,B2,"2,3",BSL,,758,,,/kənˈfrənt/,v.
+1117,freely,3,B1,"1,2",BSL,,785,,,/ˈfrili/,adv.
+1118,tier,4,BSL-B2,"2,3",BSL,,780,,,/tir/,
+1119,punishment,3,B1,"1,2",BSL,,759,,,/ˈpənɪʃmənt/,n.
+1120,manipulate,4,B2,"2,3",BSL,,807,,,/məˈnɪpjəˌleɪt/,v.
+1121,protocol,4,BSL-B2,"2,3",BSL,,731,,,/ˈproʊtəˌkɔl/,
+1122,outflow,4,BSL-B2,"2,3",BSL,,614,,,/ˈaʊtˌfloʊ/,
+1123,repurchase,3.5,BSL-B1,2,BSL,,528,,,/riˈpərʧəs/,
+1124,median,4,BSL-B2,"2,3",BSL,,725,,,/ˈmidiən/,
+1125,refine,4,BSL-B2,"2,3",BSL,,810,,,/rɪˈfaɪn/,
+1126,distort,4,BSL-B2,"2,3",BSL,,803,,,/dɪˈstɔrt/,
+1127,handful,4,BSL-B2,"2,3",BSL,,640,,,/ˈhændˌfʊl/,
+1128,levy,4,BSL-B2,"2,3",BSL,,784,,,/ˈlɛvi/,
+1129,bail,4,BSL-B2,"2,3",BSL,,610,,,/beɪl/,
+1130,validity,4,BSL-B2,"2,3",BSL,,714,,,/vəˈlɪdɪti/,
+1131,fate,4,B2,"2,3",BSL,,554,,,/feɪt/,n.
+1132,doctrine,4,BSL-B2,"2,3",BSL,,802,,,/ˈdɔktərɪn/,
+1133,centralize,4,BSL-B2,"2,3",BSL,,844,,,/ˈsɛntrəˌlaɪz/,
+1134,feasible,4,BSL-B2,"2,3",BSL,,775,,,/ˈfizəbəl/,
+1135,grip,4,B2,"2,3",BSL,,578,,,/grɪp/,"n., v."
+1136,amortization,3.5,BSL-B1,2,BSL,,483,,,/ˌæmərtɪˈzeɪʃən/,
+1137,revive,4,B2,"2,3",BSL,,541,,,/rɪˈvaɪv/,v.
+1138,brokerage,3.5,BSL-B1,2,BSL,,568,,,/ˈbroʊkərɪʤ/,
+1139,controversy,4,B2,"2,3",BSL,,830,,,/ˈkɑntrəˌvərsi/,n.
+1140,implicit,4,BSL-B2,"2,3",BSL,,811,,,/ˌɪmˈplɪsət/,
+1141,suicide,3,B1,"1,2",BSL,,419,,,/ˈsuɪˌsaɪd/,n.
+1142,bondholder,4,BSL-B2,"2,3",BSL,,692,,,/ˈbɑnˌdhoʊldər/,
+1143,depreciate,4,BSL-B2,"2,3",BSL,,659,,,/dɪˈpriʃiˌeɪt/,
+1144,transparency,4,BSL-B2,"2,3",BSL,,781,,,/trænˈspɛrənsi/,
+1145,triple,4,BSL-B2,"2,3",BSL,,804,,,/ˈtrɪpəl/,
+1146,liquidation,4,BSL-B2,"2,3",BSL,,742,,,/ˌlɪkwɪˈdeɪʃən/,
+1147,objection,3,B1,"1,2",BSL,,752,,,/əˈbʤɛkʃən/,n.
+1148,procurement,4,BSL-B2,"2,3",BSL,,792,,,/proʊˈkjʊrmənt/,
+1149,magnitude,4,BSL-B2,"2,3",BSL,,711,,,/ˈmægnəˌtud/,
+1150,strive,4,B2,"2,3",BSL,,854,,,/straɪv/,v.
+1151,tricky,4,B2,"2,3",BSL,,616,,,/ˈtrɪki/,adj.
+1152,vest,4,BSL-B2,"2,3",BSL,,838,,,/vɛst/,
+1153,passive,3,B1,"1,2",BSL,,760,,,/ˈpæsɪv/,adj.
+1154,deter,4,BSL-B2,"2,3",BSL,,794,,,/dɪˈtər/,
+1155,dictate,4,BSL-B2,"2,3",BSL,,872,,,/ˈdɪkˌteɪt/,
+1156,punish,3,B1,"1,2",BSL,,740,,,/ˈpənɪʃ/,v.
+1157,antitrust,4,BSL-B2,"2,3",BSL,,813,,,/ˌæntaɪˈtrəst/,
+1158,continuously,3,B1,"1,2",BSL,,777,,,/kənˈtɪnjuəsli/,adv.
+1159,cure,3.5,B1/B2,2,BSL,,855,,,/kjʊr/,"n., v."
+1160,textile,4,BSL-B2,"2,3",BSL,,805,,,/ˈtɛkˌstaɪl/,
+1161,purely,4,BSL-B2,"2,3",BSL,,873,,,/ˈpjʊrli/,
+1162,supervision,4,B2,"2,3",BSL,,870,,,/ˌsupərˈvɪʒən/,n.
+1163,spokesman,4,B2,"2,3",BSL,,617,,,/ˈspoʊksmən/,n.
+1164,sovereign,4,BSL-B2,"2,3",BSL,,845,,,/ˈsɑvrən/,
+1165,covenant,4,BSL-B2,"2,3",BSL,,787,,,/ˈkəvənənt/,
+1166,scarce,4,BSL-B2,"2,3",BSL,,892,,,/skɛrs/,
+1167,enact,4,BSL-B2,"2,3",BSL,,863,,,/ɪˈnækt/,
+1168,endowment,4,BSL-B2,"2,3",BSL,,881,,,/ɛnˈdaʊmənt/,
+1169,halt,4,BSL-B2,"2,3",BSL,,720,,,/hɔlt/,
+1170,overlap,4,B2,"2,3",BSL,,902,,,/ˈoʊvərˌlæp/,n.
+1171,pursuit,4,B2,"2,3",BSL,,875,,,/pərˈsut/,n.
+1172,suspicion,3,B1,"1,2",BSL,,591,,,/səˈspɪʃən/,n.
+1173,discretion,4,BSL-B2,"2,3",BSL,,868,,,/dɪˈskrɛʃən/,
+1174,prosperity,3,B1,"1,2",BSL,,815,,,/prɑˈspɛrəti/,n.
+1175,competence,4,B2,"2,3",BSL,,887,,,/ˈkɑmpətɪns/,n.
+1176,controller,4,BSL-B2,"2,3",BSL,,864,,,/kənˈtroʊlər/,
+1177,combat,4,BSL-B2,"2,3",BSL,,841,,,/ˈkɑmbæt/,
+1178,chaos,3,B1,"1,2",BSL,,743,,,/keɪɑs/,n.
+1179,indirectly,3,B1,"1,2",BSL,,910,,,/ˌɪndərˈɛkˌtli/,adv.
+1180,minimal,4,BSL-B2,"2,3",BSL,,876,,,/ˈmɪnəməl/,
+1181,governmental,4,B2,"2,3",BSL,,884,,,/ˌgəvərnˈmɛntəl/,adj.
+1182,probe,4,B2,"2,3",BSL,,907,,,/proʊb/,n.
+1183,lump,4,BSL-B2,"2,3",BSL,,905,,,/ləmp/,
+1184,prosecute,4,B2,"2,3",BSL,,789,,,/ˈprɑsəˌkjut/,v.
+1185,parity,4,BSL-B2,"2,3",BSL,,842,,,/ˈpɛrəti/,
+1186,gauge,4,BSL-B2,"2,3",BSL,,927,,,/geɪʤ/,
+1187,unveil,4,BSL-B2,"2,3",BSL,,693,,,/ənˈveɪl/,
+1188,endure,3,B1,"1,2",BSL,,801,,,/ɪnˈdʊr/,v.
+1189,unity,4,BSL-B2,"2,3",BSL,,808,,,/ˈjunɪti/,
+1190,persist,4,B2,"2,3",BSL,,926,,,/pərˈsɪst/,v.
+1191,prosecution,4,BSL-B2,"2,3",BSL,,795,,,/ˌprɑsəˈkjuʃən/,
+1192,steep,3,B1,"1,2",BSL,,944,,,/stip/,adj.
+1193,tobacco,3,B1,"1,2",BSL,,919,,,/təˈbæˌkoʊ/,n.
+1194,momentum,4,BSL-B2,"2,3",BSL,,906,,,/moʊˈmɛntəm/,
+1195,namely,4,BSL-B2,"2,3",BSL,,913,,,/ˈneɪmli/,
+1196,prosecutor,3.5,BSL-B1,2,BSL,,460,,,/ˈprɑsɪˌkjutər/,
+1197,legislative,4,B2,"2,3",BSL,,931,,,/ˈlɛʤəsˌleɪtɪv/,adj.
+1198,deflation,4,BSL-B2,"2,3",BSL,,812,,,/dɪˈfleɪʃən/,
+1199,accountable,4,BSL-B2,"2,3",BSL,,962,,,/əˈkaʊntəbəl/,
+1200,shield,4,B2,"2,3",BSL,,866,,,/ʃild/,n.
+1201,follower,4,B2,"2,3",BSL,,895,,,/ˈfɑloʊər/,n.
+1202,contemplate,4,BSL-B2,"2,3",BSL,,984,,,/ˈkɑntəmˌpleɪt/,
+1203,independently,4,B2,"2,3",BSL,,932,,,/ˌɪndɪˈpɛndəntli/,adv.
+1204,receiver,4,BSL-B2,"2,3",BSL,,899,,,/rɪˈsivər/,
+1205,safeguard,3.5,B1/B2,2,BSL,,947,,,/ˈseɪfˌgɑrd/,"n., v."
+1206,lucrative,4,B2,"2,3",BSL,,849,,,/ˈlukrətɪv/,adj.
+1207,socially,3,B1,"1,2",BSL,,985,,,/ˈsoʊʃəli/,adv.
+1208,logistics,4,BSL-B2,"2,3",BSL,,891,,,/ləˈʤɪstɪks/,
+1209,accrual,4,BSL-B2,"2,3",BSL,,757,,,/əˈkruəl/,
+1210,collar,3,B1,"1,2",BSL,,993,,,/ˈkɑlər/,n.
+1211,computation,4,BSL-B2,"2,3",BSL,,697,,,/ˌkɑmpjəˈteɪʃən/,
+1212,confine,4,B2,"2,3",BSL,,921,,,/kənˈfaɪn/,v.
+1213,invasion,3,B1,"1,2",BSL,,691,,,/ˌɪnˈveɪʒən/,n.
+1214,incorporation,4,BSL-B2,"2,3",BSL,,684,,,/ˌɪnˌkɔrpərˈeɪʃən/,
+1215,privatize,4,BSL-B2,"2,3",BSL,,800,,,/ˈprɪvəˌtaɪz/,
+1216,terror,3,B1,"1,2",BSL,,420,,,/ˈtɛrər/,n.
+1217,legislature,4,B2,"2,3",BSL,,737,,,/ˈlɛʤəsˌleɪʧər/,n.
+1218,commissioner,4,BSL-B2,"2,3",BSL,,729,,,/kəˈmɪʃənər/,
+1219,equality,3,B1,"1,2",BSL,,1002,,,/ɪkˈwɑləti/,n.
+1220,entail,4,BSL-B2,"2,3",BSL,,1003,,,/ɛnˈteɪl/,
+1221,viable,4,BSL-B2,"2,3",BSL,,1014,,,/ˈvaɪəbəl/,
+1222,acid,4,B2,"2,3",BSL,,946,,,/ˈæsəd/,n.
+1223,fiber,4,B2,"2,3",BSL,,975,,,/ˈfaɪbər/,n.
+1224,historically,4,BSL-B2,"2,3",BSL,,1023,,,/hɪˈstɔrɪkəli/,
+1225,corrupt,4,B2,"2,3",BSL,,630,,,/kərəpt/,adj.
+1226,coup,3.5,BSL-B1,2,BSL,,474,,,/ku/,
+1227,forge,4,BSL-B2,"2,3",BSL,,959,,,/fɔrʤ/,
+1228,mill,4,B2,"2,3",BSL,,1028,,,/mɪl/,n.
+1229,optimism,4,B2,"2,3",BSL,,954,,,/ˈɑptɪˌmɪzəm/,n.
+1230,quantify,4,B2,"2,3",BSL,,923,,,/kˈwɑntɪˌfaɪ/,v.
+1231,declaration,3,B1,"1,2",BSL,,1042,,,/ˌdɛklərˈeɪʃən/,n.
+1232,intermediate,3,B1,"1,2",BSL,,943,,,/ˌɪnərˈmidiɪt/,adj.
+1233,backward,4,B2,"2,3",BSL,,1036,,,/ˈbækwərd/,adv.
+1234,deliberately,4,B2,"2,3",BSL,,1027,,,/dɪˈlɪbərətli/,adv.
+1235,jointly,4,BSL-B2,"2,3",BSL,,1048,,,/ˈʤɔɪntli/,
+1236,restraint,4,BSL-B2,"2,3",BSL,,894,,,/rɪˈstreɪnt/,
+1237,exploration,3,B1,"1,2",BSL,,1026,,,/ˌɛksplərˈeɪʃən/,n.
+1238,directive,4,BSL-B2,"2,3",BSL,,1012,,,/dɪˈrɛktɪv/,
+1239,disability,3,B1,"1,2",BSL,,883,,,/ˌdɪsəˈbɪlɪti/,n.
+1240,slash,4,B2,"2,3",BSL,,889,,,/slæʃ/,n.
+1241,inherit,4,B2,"2,3",BSL,,966,,,/ˌɪnˈhɛrət/,v.
+1242,supposedly,3,B1,"1,2",BSL,,727,,,/səˈpoʊzədli/,adv.
+1243,conscious,3,B1,"1,2",BSL,,1063,,,/ˈkɑnʃəs/,adj.
+1244,discretionary,4,BSL-B2,"2,3",BSL,,1010,,,/dɪˈskrɛʃəˌnɛri/,
+1245,overwhelm,3,B1,"1,2",BSL,,1039,,,/ˌoʊvərˈwɛlm/,v.
+1246,refusal,3,B1,"1,2",BSL,,1016,,,/rɪfˈjuzəl/,n.
+1247,contend,4,BSL-B2,"2,3",BSL,,1046,,,/kənˈtɛnd/,
+1248,guerrilla,4,B2,"2,3",BSL,,524,,,/gərˈɪlə/,n.
+1249,appetite,3,B1,"1,2",BSL,,918,,,/ˈæpəˌtaɪt/,n.
+1250,decent,4,B2,"2,3",BSL,,916,,,/ˈdisənt/,adj.
+1251,dot,3,B1,"1,2",BSL,,1087,,,/dɑt/,n.
+1252,determinant,4,BSL-B2,"2,3",BSL,,936,,,/dɪˈtərmənənt/,
+1253,cyclical,4,BSL-B2,"2,3",BSL,,1074,,,/ˈsɪklɪkəl/,
+1254,loser,4,BSL-B2,"2,3",BSL,,1029,,,/ˈluzər/,
+1255,operative,4,BSL-B2,"2,3",BSL,,799,,,/ˈɑpərətɪv/,
+1256,diplomat,4,B2,"2,3",BSL,,441,,,/ˈdɪpləˌmæt/,n.
+1257,flee,4,B2,"2,3",BSL,,593,,,/fli/,v.
+1258,inflationary,4,BSL-B2,"2,3",BSL,,1089,,,/ˌɪnˈfleɪʃəˌnɛri/,
+1259,redeem,4,BSL-B2,"2,3",BSL,,937,,,/rɪˈdim/,
+1260,reinvest,4,BSL-B2,"2,3",BSL,,821,,,/ˌriɪnˈvɛst/,
+1261,distinctive,4,BSL-B2,"2,3",BSL,,1088,,,/dɪˈstɪŋktɪv/,
+1262,icon,4,B2,"2,3",BSL,,942,,,/ˈaɪkɑn/,n.
+1263,substitution,4,BSL-B2,"2,3",BSL,,874,,,/ˌsəbstɪˈtuʃən/,
+1264,counterparty,4,BSL-B2,"2,3",BSL,,1037,,,/ˈkaʊntərˌpɑrti/,
+1265,fringe,4,BSL-B2,"2,3",BSL,,1121,,,/frɪnʤ/,
+1266,robot,3,B1,"1,2",BSL,,1064,,,/ˈroʊˌbət/,n.
+1267,justification,4,BSL-B2,"2,3",BSL,,1118,,,/ˌʤəstəfəˈkeɪʃən/,
+1268,materially,4,BSL-B2,"2,3",BSL,,790,,,/məˈtɪriəli/,
+1269,nationalist,3,B1,"1,2",BSL,,491,,,/ˈnæʃənəlɪst/,n.
+1270,separation,3,B1,"1,2",BSL,,1100,,,/ˌsɛpərˈeɪʃən/,n.
+1271,optimization,4,BSL-B2,"2,3",BSL,,706,,,/ɑptɪmɪˈzeɪʃən/,
+1272,concede,4,B2,"2,3",BSL,,826,,,/kənˈsid/,v.
+1273,lesser,4,BSL-B2,"2,3",BSL,,1128,,,/ˈlɛsər/,
+1274,rationale,4,BSL-B2,"2,3",BSL,,1079,,,/ˌræʃəˈnæl/,
+1275,divert,4,B2,"2,3",BSL,,1081,,,/dɪˈvərt/,v.
+1276,condemn,4,B2,"2,3",BSL,,797,,,/kənˈdɛm/,v.
+1277,delegation,4,BSL-B2,"2,3",BSL,,1082,,,/ˌdɛləˈgeɪʃən/,
+1278,competitiveness,4,BSL-B2,"2,3",BSL,,1114,,,/kəmˈpɛtɪtɪvnɪs/,
+1279,positively,3,B1,"1,2",BSL,,1092,,,/ˈpɑzətɪvli/,adv.
+1280,revolutionary,4,B2,"2,3",BSL,,1008,,,/ˌrɛvəˈluʃəˌnɛri/,adj.
+1281,spur,4,B2,"2,3",BSL,,1057,,,/spər/,n.
+1282,crunch,4,BSL-B2,"2,3",BSL,,897,,,/krənʧ/,
+1283,dissolve,3,B1,"1,2",BSL,,1102,,,/dɪˈzɑlv/,v.
+1284,attributable,4,BSL-B2,"2,3",BSL,,1007,,,/əˈtrɪbjətəbəl/,
+1285,liquidate,4,BSL-B2,"2,3",BSL,,989,,,/ˈlɪkwɪˌdeɪt/,
+1286,processor,4,BSL-B2,"2,3",BSL,,1080,,,/ˈprɑˌsɛsər/,
+1287,consistency,4,BSL-B2,"2,3",BSL,,1040,,,/kənˈsɪstənsi/,
+1288,viewer,4,B2,"2,3",BSL,,1056,,,/vjuər/,n.
+1289,wheat,4,B2,"2,3",BSL,,1123,,,/wit/,n.
+1290,clash,4,BSL-B2,"2,3",BSL,,793,,,/klæʃ/,
+1291,skeptical,4,BSL-B2,"2,3",BSL,,930,,,/ˈskɛptɪkəl/,
+1292,subjective,4,BSL-B2,"2,3",BSL,,1030,,,/səˈbʤɛktɪv/,
+1293,builder,3,B1,"1,2",BSL,,1031,,,/ˈbɪldər/,n.
+1294,molecule,3,B1,"1,2",BSL,,852,,,/ˈmɑləˌkjul/,n.
+1295,cartel,4,BSL-B2,"2,3",BSL,,1077,,,/kɑrˈtɛl/,
+1296,outperform,4,BSL-B2,"2,3",BSL,,994,,,/ˈaʊtpərˌfɔrm/,
+1297,analytical,4,BSL-B2,"2,3",BSL,,971,,,/ˌænəˈlɪtɪkəl/,
+1298,distortion,4,B2,"2,3",BSL,,1149,,,/dɪˈstɔrʃən/,n.
+1299,financially,4,B2,"2,3",BSL,,1141,,,/ˌfaɪˈnænʃəli/,adv.
+1300,sterling,4,BSL-B2,"2,3",BSL,,677,,,/ˈstərlɪŋ/,
+1301,rig,4,BSL-B2,"2,3",BSL,,961,,,/rɪg/,
+1302,buyout,4,BSL-B2,"2,3",BSL,,1099,,,/baɪaʊt/,
+1303,chunk,4,B2,"2,3",BSL,,940,,,/ʧəŋk/,n.
+1304,negligence,4,BSL-B2,"2,3",BSL,,934,,,/ˈnɛglɪʤəns/,
+1305,rejection,4,B2,"2,3",BSL,,1174,,,/rɪˈʤɛkʃən/,n.
+1306,conceptual,4,BSL-B2,"2,3",BSL,,952,,,/kənˈsɛpʧuəl/,
+1307,emergence,4,B2,"2,3",BSL,,1162,,,/ˈimərʤəns/,n.
+1308,fierce,4,B2,"2,3",BSL,,832,,,/fɪrs/,adj.
+1309,dip,4,B2,"2,3",BSL,,1111,,,/dɪp/,v.
+1310,veto,4,BSL-B2,"2,3",BSL,,833,,,/ˈviˌtoʊ/,
+1311,handset,4,BSL-B2,"2,3",BSL,,836,,,/ˈhændˌsɛt/,
+1312,impairment,4,BSL-B2,"2,3",BSL,,745,,,/ˌɪmˈpɛrmənt/,
+1313,outright,4,BSL-B2,"2,3",BSL,,1119,,,/ˈaʊˈtraɪt/,
+1314,royalty,4,B2,"2,3",BSL,,1185,,,/ˈrɔɪəlti/,n.
+1315,unprecedented,4,BSL-B2,"2,3",BSL,,1041,,,/ənˈprɛsɪˌdɛntɪd/,
+1316,successive,4,B2,"2,3",BSL,,1177,,,/səkˈsɛsɪv/,adj.
+1317,technically,4,B2,"2,3",BSL,,1200,,,/ˈtɛknɪkəli/,adv.
+1318,uncover,3,B1,"1,2",BSL,,1170,,,/ənˈkəvər/,v.
+1319,blend,3.5,B1/B2,2,BSL,,1178,,,/blɛnd/,"n., v."
+1320,casualty,4,BSL-B2,"2,3",BSL,,1085,,,/ˈkæʒəwəlti/,
+1321,geographical,3,B1,"1,2",BSL,,1165,,,/ˌʤiəˈgræfɪkəl/,adj.
+1322,stall,3,B1,"1,2",BSL,,976,,,/stɔl/,n.
+1323,variability,4,BSL-B2,"2,3",BSL,,853,,,/vɛriəˈbɪlɪti/,
+1324,forthcoming,4,B2,"2,3",BSL,,1130,,,/ˈfɔrθˈkəmɪŋ/,adj.
+1325,macroeconomics,4,BSL-B2,"2,3",BSL,,753,,,/ˌmækroʊɛkəˈnɑmɪks/,
+1326,deliverable,4,BSL-B2,"2,3",BSL,,647,,,/dɪˈlɪvərəbəl/,
+1327,drift,4,BSL-B2,"2,3",BSL,,1157,,,/drɪft/,
+1328,senator,4,B2,"2,3",BSL,,506,,,/ˈsɛnətər/,n.
+1329,trim,3,B1,"1,2",BSL,,1127,,,/trɪm/,n.
+1330,aversion,4,BSL-B2,"2,3",BSL,,908,,,/əˈvərʒən/,
+1331,copper,4,B2,"2,3",BSL,,1116,,,/ˈkɑpər/,n.
+1332,explosion,3,B1,"1,2",BSL,,1097,,,/ɪkˈsploʊʒən/,n.
+1333,trait,4,B2,"2,3",BSL,,1135,,,/treɪt/,n.
+1334,brick,3,B1,"1,2",BSL,,1227,,,/brɪk/,n.
+1335,consortium,4,BSL-B2,"2,3",BSL,,1020,,,/kənˈsɔrʃjəm/,
+1336,haul,4,BSL-B2,"2,3",BSL,,1140,,,/hɔl/,
+1337,lure,4,BSL-B2,"2,3",BSL,,979,,,/lʊr/,
+1338,organ,3,B1,"1,2",BSL,,1201,,,/ˈɔrgən/,n.
+1339,slogan,3,B1,"1,2",BSL,,1113,,,/sˈloʊgən/,n.
+1340,subprime,4,BSL-B2,"2,3",BSL,,1015,,,,
+1341,complement,3,B1,"1,2",BSL,,1193,,,/ˈkɑmpləmənt/,n.
+1342,continually,3,B1,"1,2",BSL,,1150,,,/kənˈtɪnjuəli/,adv.
+1343,vector,4,BSL-B2,"2,3",BSL,,879,,,/ˈvɛktər/,
+1344,arguably,4,BSL-B2,"2,3",BSL,,1083,,,/ˈɑrgjuəbli/,
+1345,commander,4,B2,"2,3",BSL,,681,,,/kəˈmændər/,n.
+1346,socialist,4,BSL-B2,"2,3",BSL,,1072,,,/ˈsoʊʃəlɪst/,
+1347,mobility,4,B2,"2,3",BSL,,1255,,,/moʊˈbɪlɪti/,n.
+1348,painful,3,B1,"1,2",BSL,,955,,,/ˈpeɪnfəl/,adj.
+1349,stance,4,BSL-B2,"2,3",BSL,,1120,,,/stæns/,
+1350,cheat,4,B2,"2,3",BSL,,1202,,,/ʧit/,v.
+1351,prevention,4,B2,"2,3",BSL,,1223,,,/priˈvɛnʃən/,n.
+1352,militant,3.5,BSL-B1,2,BSL,,550,,,/ˈmɪlətənt/,
+1353,originate,4,B2,"2,3",BSL,,1217,,,/ərˈɪʤəˌneɪt/,v.
+1354,yuan,4,BSL-B2,"2,3",BSL,,912,,,/juɑn/,
+1355,hub,4,BSL-B2,"2,3",BSL,,1126,,,/həb/,
+1356,injection,4,B2,"2,3",BSL,,1311,,,/ˌɪnˈʤɛkʃən/,n.
+1357,geographic,4,B2,"2,3",BSL,,1019,,,/ˌʤiəˈgræfɪk/,adj.
+1358,payback,4,BSL-B2,"2,3",BSL,,772,,,/ˈpeɪˌbæk/,
+1359,peg,4,B2,"2,3",BSL,,1265,,,/pɛg/,n.
+1360,predetermine,4,BSL-B2,"2,3",BSL,,965,,,/ˌpridɪˈtərmən/,
+1361,underestimate,4,B2,"2,3",BSL,,1279,,,/ˈəndərˈɛstəˌmeɪt/,v.
+1362,harsh,4,BSL-B2,"2,3",BSL,,1045,,,/hɑrʃ/,
+1363,nasty,3,B1,"1,2",BSL,,796,,,/ˈnæsti/,adj.
+1364,thereafter,4,B2,"2,3",BSL,,1293,,,/ðɛˈræftər/,adv.
+1365,constituency,4,BSL-B2,"2,3",BSL,,1095,,,/kənˈstɪʧuənsi/,
+1366,exclusion,4,B2,"2,3",BSL,,1052,,,/ɪkˈskluʒən/,n.
+1367,assault,4,B2,"2,3",BSL,,953,,,/əˈsɔlt/,n.
+1368,oral,3.5,B1/B2,2,BSL,,1194,,,/ˈɔrəl/,"adj., n."
+1369,ordinate,4,BSL-B2,"2,3",BSL,,1084,,,,
+1370,discriminate,4,B2,"2,3",BSL,,1343,,,/dɪˈskrɪməˌneɪt/,v.
+1371,reprint,4,B2,"2,3",BSL,,1259,,,/riˈprɪnt/,n.
+1372,tribunal,4,BSL-B2,"2,3",BSL,,938,,,/trəˈbjunəl/,
+1373,debenture,4,BSL-B2,"2,3",BSL,,992,,,/dəˈbɛnʧər/,
+1374,exaggerate,4,B2,"2,3",BSL,,1075,,,/ɪgˈzæʤərˌeɪt/,n.
+1375,ration,3,B1,"1,2",BSL,,1338,,,/ˈræʃən/,n.
+1376,riot,4,BSL-B2,"2,3",BSL,,816,,,/raɪət/,
+1377,spark,4,B2,"2,3",BSL,,1106,,,/spɑrk/,n.
+1378,subtle,4,B2,"2,3",BSL,,1287,,,/ˈsətəl/,adj.
+1379,coincide,4,B2,"2,3",BSL,,1317,,,/ˌkoʊɪnˈsaɪd/,v.
+1380,alpha,4,BSL-B2,"2,3",BSL,,809,,,/ˈælfə/,
+1381,bracket,4,B2,"2,3",BSL,,1312,,,/ˈbrækɪt/,n.
+1382,bull,3,B1,"1,2",BSL,,1260,,,/bʊl/,n.
+1383,transparent,4,B2,"2,3",BSL,,1235,,,/trænˈspɛrənt/,adj.
+1384,cotton,3,B1,"1,2",BSL,,1249,,,/ˈkɔtən/,n.
+1385,poison,3.5,B1/B2,2,BSL,,1117,,,/ˈpɔɪzən/,"n., v."
+1386,remarkably,4,B2,"2,3",BSL,,1104,,,/rɪˈmɑrkəbli/,adv.
+1387,deductible,4,BSL-B2,"2,3",BSL,,950,,,/dɪˈdəktəbəl/,
+1388,diplomatic,4,BSL-B2,"2,3",BSL,,698,,,/ˌdɪpləˈmætɪk/,
+1389,tolerate,4,B2,"2,3",BSL,,1280,,,/ˈtɑlərˌeɪt/,v.
+1390,optimize,4,BSL-B2,"2,3",BSL,,997,,,/ˈɑptɪˌmaɪz/,
+1391,worsen,4,B2,"2,3",BSL,,1173,,,/ˈwərsən/,v.
+1392,grasp,4,B2,"2,3",BSL,,1309,,,/græsp/,n.
+1393,migration,4,B2,"2,3",BSL,,1107,,,/maɪˈgreɪʃən/,n.
+1394,breakthrough,3,B1,"1,2",BSL,,1295,,,/ˈbreɪkθˌru/,n.
+1395,competent,4,B2,"2,3",BSL,,1384,,,/ˈkɑmpətɪnt/,adj.
+1396,displace,4,B2,"2,3",BSL,,1252,,,/dɪˈspleɪs/,v.
+1397,liberalization,4,BSL-B2,"2,3",BSL,,1098,,,/ˌlɪˌbərəlɪˈzeɪʃən/,
+1398,unpopular,4,B2,"2,3",BSL,,920,,,/ˌənˈpɑpjələr/,adj.
+1399,isolation,3,B1,"1,2",BSL,,1394,,,/ˌaɪsəˈleɪʃən/,n.
+1400,numerical,4,B2,"2,3",BSL,,1198,,,/nuˈmɛrɪkəl/,adj.
+1401,precious,3,B1,"1,2",BSL,,1379,,,/ˈprɛʃəs/,adj.
+1402,unpredictable,3,B1,"1,2",BSL,,1412,,,/ˌənprɪˈdɪktəbəl/,adj.
+1403,conjunction,4,B2,"2,3",BSL,,1302,,,/kənˈʤəŋkʃən/,n.
+1404,migrant,4,BSL-B2,"2,3",BSL,,751,,,/ˈmaɪgrənt/,
+1405,outweigh,3,B1,"1,2",BSL,,1432,,,/ˈaʊtˌweɪ/,v.
+1406,coordination,4,BSL-B2,"2,3",BSL,,1151,,,/koʊˌɔrdəˈneɪʃən/,
+1407,deed,3,B1,"1,2",BSL,,1383,,,/did/,n.
+1408,particle,4,B2,"2,3",BSL,,1160,,,/ˈpɑrtɪkəl/,n.
+1409,spectacular,3,B1,"1,2",BSL,,1187,,,/spɛkˈtækjələr/,adj.
+1410,micro,4,B2,"2,3",BSL,,1439,,,/ˈmaɪˌkroʊ/,n.
+1411,covariance,4,BSL-B2,"2,3",BSL,,1047,,,,
+1412,cattle,3,B1,"1,2",BSL,,1365,,,/ˈkætəl/,n.
+1413,petty,4,B2,"2,3",BSL,,1171,,,/ˈpɛˌti/,adj.
+1414,prospectus,4,BSL-B2,"2,3",BSL,,1062,,,/prəˈspɛktəs/,
+1415,browser,4,B2,"2,3",BSL,,1073,,,/ˈbraʊzər/,n.
+1416,doubtful,4,B2,"2,3",BSL,,1306,,,/ˈdaʊtfəl/,adj.
+1417,rocket,4,B2,"2,3",BSL,,991,,,/ˈrɑkət/,n.
+1418,drain,4,B2,"2,3",BSL,,1424,,,/dreɪn/,"n., v."
+1419,occasional,3,B1,"1,2",BSL,,1388,,,/ɔˈkeɪʒənəl/,adj.
+1420,investigator,4,B2,"2,3",BSL,,1401,,,/ˌɪnˈvɛstəˌgeɪtər/,n.
+1421,thumb,3,B1,"1,2",BSL,,1483,,,/θəm/,n.
+1422,infect,4,B2,"2,3",BSL,,1070,,,/ˌɪnˈfɛkt/,v.
+1423,appropriately,4,B2,"2,3",BSL,,1371,,,/əˈproʊpriɪtli/,adv.
+1424,broadband,4,B2,"2,3",BSL,,999,,,/ˈbrɔdˌbænd/,n.
+1425,reactor,4,BSL-B2,"2,3",BSL,,1000,,,/riˈæktər/,
+1426,deprive,3,B1,"1,2",BSL,,1399,,,/dɪˈpraɪv/,v.
+1427,unwilling,4,B2,"2,3",BSL,,1476,,,/ənˈwɪlɪŋ/,adj.
+1428,aluminum,4,B2,"2,3",BSL,,1497,,,/əˈlumənəm/,n.
+1429,frustration,3,B1,"1,2",BSL,,1425,,,/frəˈstreɪʃən/,n.
+1430,mainland,4,BSL-B2,"2,3",BSL,,1032,,,/ˈmeɪnˌlænd/,
+1431,plead,4,B2,"2,3",BSL,,1356,,,/plid/,v.
+1432,undoubtedly,4,B2,"2,3",BSL,,1435,,,/ənˈdaʊtɪdli/,adv.
+1433,myth,3,B1,"1,2",BSL,,1453,,,/mɪθ/,n.
+1434,tumble,3,B1,"1,2",BSL,,1204,,,/ˈtəmbəl/,v.
+1435,ineffective,4,B2,"2,3",BSL,,1504,,,/ˌɪnɪˈfɛktɪv/,adj.
+1436,pact,4,BSL-B2,"2,3",BSL,,867,,,/pækt/,
+1437,vague,3,B1,"1,2",BSL,,1449,,,/veɪg/,adj.
+1438,tort,4,BSL-B2,"2,3",BSL,,1091,,,/tɔrt/,
+1439,psychology,4,B2,"2,3",BSL,,1404,,,/saɪˈkɑləʤi/,n.
+1440,deficiency,3,B1,"1,2",BSL,,1458,,,/dɪˈfɪʃənsi/,n.
+1441,raid,4,BSL-B2,"2,3",BSL,,987,,,/reɪd/,
+1442,regain,3,B1,"1,2",BSL,,1380,,,/rɪˈgeɪn/,v.
+1443,steam,3,B1,"1,2",BSL,,1286,,,/stim/,n.
+1444,explosive,4,B2,"2,3",BSL,,1402,,,/ɪkˈsploʊsɪv/,"adj., n."
+1445,competency,4,BSL-B2,"2,3",BSL,,1145,,,/ˈkɑmpətɪnsi/,
+1446,amortize,4,BSL-B2,"2,3",BSL,,1025,,,/ˈæmərˌtaɪz/,
+1447,bitter,3,B1,"1,2",BSL,,1122,,,/ˈbɪtər/,adj.
+1448,dissolution,4,BSL-B2,"2,3",BSL,,1148,,,/ˌdɪsəˈluʃən/,
+1449,openly,4,B2,"2,3",BSL,,1357,,,/ˈoʊpənli/,adv.
+1450,scatter,3,B1,"1,2",BSL,,1545,,,/ˈskætər/,v.
+1451,adequately,4,B2,"2,3",BSL,,1505,,,/ˈædəkwɪtli/,adv.
+1452,disastrous,3,B1,"1,2",BSL,,1416,,,/dɪˈzæstrəs/,adj.
+1453,greenhouse,3,B1,"1,2",BSL,,1355,,,/ˈgrinˌhaʊs/,n.
+1454,awkward,3,B1,"1,2",BSL,,1154,,,/ˈɔkwərd/,adj.
+1455,congressional,4,BSL-B2,"2,3",BSL,,972,,,/kənˈgrɛʃənəl/,
+1456,pin,3.5,B1/B2,2,BSL,,1496,,,/pɪn/,"n., v."
+1457,scratch,3.5,B1/B2,2,BSL,,1538,,,/skræʧ/,"n., v."
+1458,ideology,4,B2,"2,3",BSL,,1354,,,/ˌaɪdiˈɑləʤi/,n.
+1459,maximization,4,BSL-B2,"2,3",BSL,,1142,,,/ˌmæksɪmɪˈzeɪʃən/,
+1460,realization,4,B2,"2,3",BSL,,1534,,,/ˈriləˈzeɪʃən/,n.
+1461,testimony,4,B2,"2,3",BSL,,1508,,,/ˈtɛstɪˌmoʊni/,n.
+1462,bounce,3.5,B1/B2,2,BSL,,1472,,,/baʊns/,"n., v."
+1463,dioxide,3,B1,"1,2",BSL,,1490,,,/daɪˈɑkˌsaɪd/,n.
+1464,exile,4,B2,"2,3",BSL,,766,,,/ˈɛkˌsaɪl/,n.
+1465,reinforcement,4,B2,"2,3",BSL,,1273,,,/ˌriɪnˈfɔrsmənt/,n.
+1466,enlargement,4,BSL-B2,"2,3",BSL,,1125,,,/ˌɛnˈlɑrʤmənt/,
+1467,prosper,4,B2,"2,3",BSL,,1506,,,/ˈprɑspər/,v.
+1468,laser,4,B2,"2,3",BSL,,1462,,,/ˈleɪzər/,n.
+1469,newcomer,3,B1,"1,2",BSL,,1367,,,/ˈnuˌkəmər/,n.
+1470,disguise,4,B2,"2,3",BSL,,1567,,,/dɪsˈgaɪz/,"n., v."
+1471,unify,3,B1,"1,2",BSL,,1636,,,/ˈjunəˌfaɪ/,v.
+1472,sheer,3,B1,"1,2",BSL,,1532,,,/ʃɪr/,adj.
+1473,persistent,4,B2,"2,3",BSL,,1672,,,/pərˈsɪstənt/,adj.
+1474,conceal,4,B2,"2,3",BSL,,1614,,,/kənˈsil/,v.
+1475,predictor,4,B2,"2,3",BSL,,1236,,,/prɪˈdɪktər/,n.
+1476,republic,3,B1,"1,2",BSL,,1129,,,/riˈpəblɪk/,n.
+1477,unrelated,3,B1,"1,2",BSL,,1616,,,/ˌənrɪˈleɪtɪd/,adj.
+1478,explode,4,B2,"2,3",BSL,,1493,,,/ɪkˈsploʊd/,v.
+1479,null,4,BSL-B2,"2,3",BSL,,958,,,/nəl/,
+1480,ounce,4,B2,"2,3",BSL,,1583,,,/aʊns/,n.
+1481,info,4,BSL-B2,"2,3",BSL,,671,,,/ˈɪnfoʊ/,
+1482,patch,4,B2,"2,3",BSL,,1542,,,/pæʧ/,n.
+1483,enrich,3,B1,"1,2",BSL,,1478,,,/ɪnˈrɪʧ/,v.
+1484,offensive,3,B1,"1,2",BSL,,1554,,,/əˈfɛnsɪv/,adj.
+1485,severely,3,B1,"1,2",BSL,,1702,,,/səˈvɪrli/,adv.
+1486,crush,3,B1,"1,2",BSL,,1291,,,/krəʃ/,n.
+1487,triumph,3,B1,"1,2",BSL,,1078,,,/traɪəmf/,n.
+1488,uranium,4,BSL-B2,"2,3",BSL,,949,,,/jərˈeɪniəm/,
+1489,misunderstand,4,B2,"2,3",BSL,,1711,,,/ˌmɪsəndərˈstænd/,v.
+1490,bullet,3,B1,"1,2",BSL,,1559,,,/ˈbʊlət/,n.
+1491,cooperative,4,B2,"2,3",BSL,,1510,,,/koʊˈɑpərˌeɪtɪv/,adj.
+1492,doom,4,B2,"2,3",BSL,,1451,,,/dum/,n.
+1493,incorrect,3,B1,"1,2",BSL,,1601,,,/ˌɪnkərˈɛkt/,adj.
+1494,vaccine,4,B2,"2,3",BSL,,1158,,,/ˌvækˈsin/,n.
+1495,dash,4,B2,"2,3",BSL,,1639,,,/dæʃ/,"n., v."
+1496,geography,3,B1,"1,2",BSL,,1725,,,/ʤiˈɑgrəfi/,n.
+1497,citizenship,3,B1,"1,2",BSL,,1579,,,/ˈsɪtɪzənˌʃɪp/,n.
+1498,conservation,3,B1,"1,2",BSL,,1562,,,/ˌkɑnsərˈveɪʃən/,n.
+1499,bureaucrat,4,BSL-B2,"2,3",BSL,,1143,,,/ˈbjʊrəˌkræt/,
+1500,pit,3,B1,"1,2",BSL,,1540,,,/pɪt/,n.
+1501,endless,3,B1,"1,2",BSL,,1674,,,/ˈɛndləs/,adj.
+1502,encyclopedia,3,B1,"1,2",BSL,,904,,,/ɪnˌsaɪkləˈpidiə/,n.
+1503,proclaim,3,B1,"1,2",BSL,,1465,,,/proʊˈkleɪm/,v.
+1504,worthy,3,B1,"1,2",BSL,,1678,,,/ˈwərði/,adj.
+1505,compulsory,4,B2,"2,3",BSL,,1602,,,/kəmˈpəlsəri/,adj.
+1506,tick,3,B1,"1,2",BSL,,1734,,,/tɪk/,"n., v."
+1507,torture,4,B2,"2,3",BSL,,896,,,/ˈtɔrʧər/,v.
+1508,globally,4,B2,"2,3",BSL,,1631,,,/ˈgloʊbəli/,adv.
+1509,hugely,4,B2,"2,3",BSL,,1240,,,/ˈhjuʤli/,adv.
+1510,correspondent,4,B2,"2,3",BSL,,1450,,,/ˌkɔrəˈspɑndənt/,n.
+1511,diplomacy,4,BSL-B2,"2,3",BSL,,988,,,/dɪˈploʊməsi/,
+1512,quotation,4,B2,"2,3",BSL,,1658,,,/kwoʊˈteɪʃən/,n.
+1513,unexpectedly,3,B1,"1,2",BSL,,1691,,,/ˌənɪkˈspɛktɪdli/,adv.
+1514,helicopter,4,B2,"2,3",BSL,,1332,,,/ˈhɛlɪˌkɑptər/,n.
+1515,testify,4,B2,"2,3",BSL,,1668,,,/ˈtɛstɪˌfaɪ/,v.
+1516,accusation,4,B2,"2,3",BSL,,1373,,,/ˌækjəˈzeɪʃən/,n.
+1517,prejudice,3,B1,"1,2",BSL,,1651,,,/ˈprɛʤədɪs/,n.
+1518,beam,4,B2,"2,3",BSL,,1566,,,/bim/,n.
+1519,catastrophe,4,B2,"2,3",BSL,,1673,,,/kəˈtæstrəfi/,n.
+1520,impair,3,B1,"1,2",BSL,,1666,,,/ˌɪmˈpɛr/,v.
+1521,generalize,4,B2,"2,3",BSL,,1728,,,/ˈʤɛnərəˌlaɪz/,v.
+1522,rage,3,B1,"1,2",BSL,,1452,,,/reɪʤ/,n.
+1523,rightly,4,B2,"2,3",BSL,,1597,,,/ˈraɪtli/,adv.
+1524,ceasefire,4,BSL-B2,"2,3",BSL,,835,,,/ˈsisˈfaɪər/,
+1525,surveillance,4,B2,"2,3",BSL,,1742,,,/sərˈveɪləns/,n.
+1526,prosperous,3,B1,"1,2",BSL,,1625,,,/ˈprɑspərəs/,adj.
+1527,disposition,4,B2,"2,3",BSL,,1709,,,/ˌdɪspəˈzɪʃən/,n.
+1528,tide,3,B1,"1,2",BSL,,1732,,,/taɪd/,n.
+1529,genuinely,4,B2,"2,3",BSL,,1700,,,/ˈʤɛnjuˌaɪnli/,adv.
+1530,carmaker,4,BSL-B2,"2,3",BSL,,1009,,,/ˈkɑrˌmeɪkər/,
+1531,outrage,4,B2,"2,3",BSL,,1314,,,/ˈaʊˌtreɪʤ/,n.
+1532,bomber,4,B2,"2,3",BSL,,1053,,,/ˈbɑmər/,n.
+1533,instinct,4,B2,"2,3",BSL,,1653,,,/ˈɪnstɪŋkt/,n.
+1534,outbreak,4,B2,"2,3",BSL,,1456,,,/ˈaʊtˌbreɪk/,n.
+1535,tuple,4,BSL-B2,"2,3",BSL,,710,,,,
+1536,gloomy,4,B2,"2,3",BSL,,1411,,,/ˈglumi/,adj.
+1537,tribe,4,B2,"2,3",BSL,,1308,,,/traɪb/,n.
+1538,grave,3,B1,"1,2",BSL,,1589,,,/greɪv/,n.
+1539,swell,3,B1,"1,2",BSL,,1676,,,/swɛl/,v.
+1540,populist,4,BSL-B2,"2,3",BSL,,981,,,/ˈpɑpjələst/,
+1541,revival,4,B2,"2,3",BSL,,1644,,,/rɪˈvaɪvəl/,n.
+1542,dictator,4,B2,"2,3",BSL,,1225,,,/ˈdɪkteɪtər/,n.
+1543,colonial,4,B2,"2,3",BSL,,1696,,,/kəˈloʊniəl/,adj.
+1544,blast,4,B2,"2,3",BSL,,1662,,,/blæst/,"n., v."
+1545,dissident,4,B2,"2,3",BSL,,1417,,,/ˈdɪsədɪnt/,n.
+1546,defy,4,B2,"2,3",BSL,,1739,,,/dɪˈfaɪ/,v.
+1547,sympathy,3,B1,"1,2",BSL,,1611,,,/ˈsɪmpəθi/,n.
+1548,militia,4,BSL-B2,"2,3",BSL,,861,,,/mɪˈlɪʃə/,
+1549,bully,4,B2,"2,3",BSL,,1671,,,/ˈbʊli/,v.
+1550,rape,4,B2,"2,3",BSL,,1555,,,/reɪp/,"n., v."
+1551,grim,4,B2,"2,3",BSL,,1703,,,/grɪm/,adj.
+1552,protester,4,BSL-B2,"2,3",BSL,,1137,,,/ˈproʊˌtɛstər/,
+1553,vow,4,B2,"2,3",BSL,,1503,,,/vaʊ/,n.
+1554,obituary,4,B2,"2,3",BSL,,1210,,,/oʊˈbɪʧuˌɛri/,n.
+1555,repertoire,4,B2,"2,3",BSL,,719,,,/ˈrɛpərtˌwɑr/,n.
+1556,will,4,B2,"2,3",NGSL,,,28,Y,/wɪl/,n.
+1557,mean,3,A2/B2,"1,2",NGSL,,,95,Y,/min/,"adj., n."
+1558,place,3,B1,"1,2",NGSL,,,114,Y,/pleɪs/,"n., v."
+1559,leave,3,B1,"1,2",NGSL,,,126,Y,/liv/,"n., v."
+1560,part,3,A2/B2,"1,2",NGSL,,,130,Y,/pɑrt/,"n., v."
+1561,next,3,A2/B2,"1,2",NGSL,,,151,,/nɛkst/,adv.
+1562,book,3,B1,"1,2",NGSL,,,171,Y,/bʊk/,"n., v."
+1563,since,3,A2/B1/B2,"1,2",NGSL,,,191,,/sɪns/,adv.
+1564,state,3,A2/B2,"1,2",NGSL,,,199,Y,/steɪt/,"adj., n."
+1565,issue,3,A2/B2,"1,2",NGSL,,,218,Y,/ˈɪʃu/,"n., v."
+1566,service,3,B1,"1,2",NGSL,,,223,Y,/ˈsərvɪs/,"n., v."
+1567,though,3,A2/B2,"1,2",NGSL,,,227,,/ðoʊ/,adv.
+1568,plan,3,B1,"1,2",NGSL,,,232,Y,/plæn/,"n., v."
+1569,far,3,A2/B2,"1,2",NGSL,,,245,,/fɑr/,"adj., adv."
+1570,room,3,B1,"1,2",NGSL,,,254,Y,/rum/,"n., v."
+1571,level,3,A2/B1/B2,"1,2",NGSL,,,262,,/ˈlɛvəl/,"adj., n."
+1572,able,3,B1,"1,2",NGSL,,,271,,/ˈeɪbəl/,adj.
+1573,line,4,B2,"2,3",NGSL,,,274,Y,/laɪn/,"n., v."
+1574,present,3.5,B1/B2,2,NGSL,,,275,Y,/ˈprɛzənt/,"adj., n."
+1575,least,3,A2/B1/B2,"1,2",NGSL,,,281,,/list/,adv.
+1576,term,3,B1,"1,2",NGSL,,,280,Y,/tərm/,n.
+1577,process,3.5,B1/B2,2,NGSL,,,286,Y,/ˈprɔˌsɛs/,"n., v."
+1578,concern,3,A2/B2,"1,2",NGSL,,,303,,/kənˈsərn/,"n., v."
+1579,rate,3,A2/B2,"1,2",NGSL,,,312,Y,/reɪt/,"n., v."
+1580,sort,3.5,B1/B2,2,NGSL,,,316,,/sɔrt/,"n., v."
+1581,cause,3,A2/B2,"1,2",NGSL,,,319,,/kɔz/,"n., v."
+1582,test,4,B2,"2,3",NGSL,,,332,Y,/tɛst/,"n., v."
+1583,value,3,A2/B2,"1,2",NGSL,,,342,Y,/ˈvælju/,"n., v."
+1584,force,3,A2/B2,"1,2",NGSL,,,346,,/fɔrs/,"n., v."
+1585,stay,3,B1,"1,2",NGSL,,,345,Y,/steɪ/,"n., v."
+1586,development,3,B1,"1,2",NGSL,,,363,,/dɪˈvɛləpmənt/,n.
+1587,top,3,B1,"1,2",NGSL,,,375,Y,/tɔp/,"adj., n."
+1588,involve,3,B1,"1,2",NGSL,,,379,,/ˌɪnˈvɑlv/,v.
+1589,type,3,B1,"1,2",NGSL,,,389,Y,/taɪp/,"n., v."
+1590,sound,3,A2/B2,"1,2",NGSL,,,390,Y,/saʊnd/,"adj., n."
+1591,policy,3,B1,"1,2",NGSL,,,399,Y,/ˈpɑləsi/,n.
+1592,require,3,B1,"1,2",NGSL,,,402,,/ˌrikˈwaɪər/,v.
+1593,general,3,B1,"1,2",NGSL,,,404,,/ˈʤɛnərəl/,"adj., n."
+1594,individual,3.5,B1/B2,2,NGSL,,,409,,/ˌɪndəˈvɪʤəwəl/,"adj., n."
+1595,sense,3,A2/B2,"1,2",NGSL,,,412,,/sɛns/,"n., v."
+1596,rule,4,B2,"2,3",NGSL,,,415,Y,/rul/,"n., v."
+1597,research,3,A2/B2,"1,2",NGSL,,,423,,/ˈrisərʧ/,"n., v."
+1598,major,3,A2/B2,"1,2",NGSL,,,438,Y,/ˈmeɪʤər/,"adj., n."
+1599,sometimes,3,B1,"1,2",NGSL,,,444,,/ˈsəmˌtaɪmz/,adv.
+1600,condition,3.5,A2/C1,2,NGSL,,,445,,/kənˈdɪʃən/,"n., v."
+1601,decision,3,B1,"1,2",NGSL,,,449,,/dɪˈsɪʒən/,n.
+1602,main,3,B1,"1,2",NGSL,,,453,,/meɪn/,adj.
+1603,available,3,B1,"1,2",NGSL,,,459,,/əˈveɪləbəl/,adj.
+1604,rise,3,B1,"1,2",NGSL,,,462,Y,/raɪz/,"n., v."
+1605,community,4,B2,"2,3",NGSL,,,465,,/kəmˈjunɪti/,n.
+1606,particular,4,B2,"2,3",NGSL,,,467,,/ˌpɑˈtɪkjələr/,adj.
+1607,economic,3,B1,"1,2",NGSL,,,493,,/ˌɛkəˈnɑmɪk/,adj.
+1608,approach,3.5,B1/B2,2,NGSL,,,495,,/əˈproʊʧ/,"n., v."
+1609,charge,3,B1,"1,2",NGSL,,,498,Y,/ʧɑrʤ/,"n., v."
+1610,relationship,3,B1,"1,2",NGSL,,,502,,/riˈleɪʃənˌʃɪp/,n.
+1611,sign,3,B1,"1,2",NGSL,,,500,Y,/saɪn/,"n., v."
+1612,amount,3,B1,"1,2",NGSL,,,507,,/əˈmaʊnt/,n.
+1613,organization,3,B1,"1,2",NGSL,,,512,,/ˌɔrgənəˈzeɪʃən/,n.
+1614,regard,3.5,B1/B2,2,NGSL,,,511,Y,/rɪˈgɑrd/,"n., v."
+1615,range,3,A2/B2,"1,2",NGSL,,,516,Y,/reɪnʤ/,"n., v."
+1616,project,4,B2,"2,3",NGSL,,,518,Y,/ˈprɑʤɛkt/,"n., v."
+1617,round,3,A2/B1/B2,"1,2",NGSL,,,519,Y,/raʊnd/,"adj., adv."
+1618,list,4,B2,"2,3",NGSL,,,523,Y,/lɪst/,"n., v."
+1619,fund,3,B1,"1,2",NGSL,,,527,Y,/fənd/,"n., v."
+1620,rest,3,B1,"1,2",NGSL,,,528,Y,/rɛst/,"n., v."
+1621,industry,3,B1,"1,2",NGSL,,,530,,/ˈɪndəstri/,n.
+1622,measure,3,B1,"1,2",NGSL,,,532,Y,/ˈmɛʒər/,"n., v."
+1623,security,3,B1,"1,2",NGSL,,,541,,/sɪˈkjʊrəti/,n.
+1624,benefit,3.5,B1/B2,2,NGSL,,,543,,/ˈbɛnəfɪt/,"n., v."
+1625,risk,3.5,B1/B2,2,NGSL,,,545,,/rɪsk/,"n., v."
+1626,trade,3,A2/B2,"1,2",NGSL,,,544,Y,/treɪd/,"n., v."
+1627,standard,3.5,B1/B2,2,NGSL,,,547,Y,/ˈstændərd/,"adj., n."
+1628,percent,3,B1,"1,2",NGSL,,,549,,/pərˈsɛnt/,n.
+1629,data,4,B2,"2,3",NGSL,,,556,,/ˈdætə/,n.
+1630,address,3,B1,"1,2",NGSL,,,558,Y,/ˈæˌdrɛs/,"n., v."
+1631,total,3,B1,"1,2",NGSL,,,569,Y,/ˈtoʊtəl/,"adj., n."
+1632,demand,3,B1,"1,2",NGSL,,,570,,/dɪˈmænd/,"n., v."
+1633,limit,3,B1,"1,2",NGSL,,,572,,/ˈlɪmət/,"n., v."
+1634,foot,3,B1,"1,2",NGSL,,,576,,/fʊt/,n.
+1635,reduce,3,B1,"1,2",NGSL,,,584,,/rɪˈdus/,v.
+1636,current,3,B1,"1,2",NGSL,,,590,Y,/ˈkɑrənt/,adj.
+1637,fine,3.5,B1/B2,2,NGSL,,,597,Y,/faɪn/,"adj., adv."
+1638,former,3,B1,"1,2",NGSL,,,599,,/ˈfɔrmər/,adj.
+1639,particularly,3,B1,"1,2",NGSL,,,601,,/ˌpɑrˈtɪkjələrli/,adv.
+1640,voice,3.5,A2/C1,2,NGSL,,,607,Y,/vɔɪs/,"n., v."
+1641,president,3,B1,"1,2",NGSL,,,612,,/ˈprɛzɪdənt/,n.
+1642,suppose,3,B1,"1,2",NGSL,,,610,,/səˈpoʊz/,v.
+1643,store,4,B2,"2,3",NGSL,,,617,Y,/stɔr/,"n., v."
+1644,employee,4,B2,"2,3",NGSL,,,624,,/ɪmˈplɔɪi/,n.
+1645,cell,3,B1,"1,2",NGSL,,,629,,/sɛl/,n.
+1646,firm,4,B1/C1,"2,3",NGSL,,,628,Y,/fərm/,"adj., n."
+1647,factor,4,B2,"2,3",NGSL,,,636,,/ˈfæktər/,n.
+1648,feature,3,A2/B2,"1,2",NGSL,,,635,Y,/ˈfiʧər/,"n., v."
+1649,affect,3,B1,"1,2",NGSL,,,639,,/əˈfɛkt/,v.
+1650,relate,3,B1,"1,2",NGSL,,,642,,/rɪˈleɪt/,v.
+1651,financial,3,B1,"1,2",NGSL,,,644,,/ˌfaɪˈnænʃəl/,adj.
+1652,official,3,A2/B2,"1,2",NGSL,,,643,,/əˈfɪʃəl/,"adj., n."
+1653,pause,3,B1,"1,2",NGSL,,,649,,/pɔz/,"n., v."
+1654,contain,3,B1,"1,2",NGSL,,,663,,/kənˈteɪn/,v.
+1655,nature,3.5,A2/C1,2,NGSL,,,666,,/ˈneɪʧər/,n.
+1656,press,3,B1,"1,2",NGSL,,,674,Y,/prɛs/,"n., v."
+1657,region,3,B1,"1,2",NGSL,,,677,,/ˈriʤən/,n.
+1658,growth,3,B1,"1,2",NGSL,,,678,,/groʊθ/,n.
+1659,influence,3,A2/B2,"1,2",NGSL,,,680,,/ˈɪnfluəns/,"n., v."
+1660,respect,3,B1,"1,2",NGSL,,,681,,/rɪˈspɛkt/,"n., v."
+1661,various,3,B1,"1,2",NGSL,,,682,,/ˈvɛriəs/,adj.
+1662,thus,3,B1,"1,2",NGSL,,,684,,/ðəs/,adv.
+1663,medium,3,B1,"1,2",NGSL,,,689,,/ˈmidiəm/,"adj., n."
+1664,management,3,B1,"1,2",NGSL,,,692,,/ˈmænɪʤmənt/,n.
+1665,economy,3,B1,"1,2",NGSL,,,699,,/ɪˈkɑnəmi/,n.
+1666,fit,3.5,A2/B1/B2/C1,2,NGSL,,,700,,/fɪt/,"adj., n."
+1667,determine,3,B1,"1,2",NGSL,,,708,,/dɪˈtərmən/,v.
+1668,environment,4,B2,"2,3",NGSL,,,712,,/ɪnˈvaɪrənmənt/,n.
+1669,comment,3.5,B1/B2,2,NGSL,,,716,,/ˈkɑmɛnt/,"n., v."
+1670,occur,3,B1,"1,2",NGSL,,,718,,/əˈkər/,v.
+1671,series,3,B1,"1,2",NGSL,,,723,,/ˈsɪriz/,n.
+1672,lack,3,A2/B2,"1,2",NGSL,,,729,,/læk/,"n., v."
+1673,review,4,B2,"2,3",NGSL,,,730,Y,/ˌrivˈju/,"n., v."
+1674,race,3,B1,"1,2",NGSL,,,732,,/reɪs/,"n., v."
+1675,recognize,3,B1,"1,2",NGSL,,,733,,/ˈrɛkəgˌnaɪz/,v.
+1676,department,3,B1,"1,2",NGSL,,,736,,/dɪˈpɑrtmənt/,n.
+1677,gain,3,B1,"1,2",NGSL,,,737,,/geɪn/,"n., v."
+1678,board,3,B1,"1,2",NGSL,,,741,Y,/bɔrd/,"n., v."
+1679,prove,3,B1,"1,2",NGSL,,,748,,/pruv/,v.
+1680,season,3,B1,"1,2",NGSL,,,750,,/ˈsizən/,n.
+1681,stuff,3,A2/B2,"1,2",NGSL,,,752,,/stəf/,"n., v."
+1682,analysis,3,B1,"1,2",NGSL,,,756,,/æˈnælɪsɪs/,n.
+1683,election,3,B1,"1,2",NGSL,,,757,,/ɪˈlɛkʃən/,n.
+1684,challenge,3,A2/B2,"1,2",NGSL,,,766,,/ˈʧælənʤ/,"n., v."
+1685,link,3,B1,"1,2",NGSL,,,770,,/lɪŋk/,"n., v."
+1686,mile,3,B1,"1,2",NGSL,,,777,,/maɪl/,n.
+1687,agreement,3,B1,"1,2",NGSL,,,785,,/əˈgrimənt/,n.
+1688,tax,3,B1,"1,2",NGSL,,,787,Y,/tæks/,n.
+1689,aim,3.5,B1/B2,2,NGSL,,,794,,/eɪm/,"n., v."
+1690,fear,3,A2/B2,"1,2",NGSL,,,793,,/fɪr/,"n., v."
+1691,serious,3,B1,"1,2",NGSL,,,796,,/ˈsɪriəs/,adj.
+1692,access,3.5,B1/B2,2,NGSL,,,802,,/ˈækˌsɛs/,"n., v."
+1693,movement,3,B1,"1,2",NGSL,,,803,,/ˈmuvmənt/,n.
+1694,treat,3.5,B1/B2,2,NGSL,,,804,Y,/trit/,"n., v."
+1695,identify,4,B2,"2,3",NGSL,,,805,,/aɪˈdɛntəˌfaɪ/,v.
+1696,loss,3,B1,"1,2",NGSL,,,806,,/lɔs/,n.
+1697,treatment,3,B1,"1,2",NGSL,,,811,,/ˈtritmənt/,n.
+1698,conference,4,B2,"2,3",NGSL,,,812,,/ˈkɑnfərəns/,n.
+1699,supply,3.5,B1/B2,2,NGSL,,,814,Y,/səˈplaɪ/,"n., v."
+1700,worth,3,B1,"1,2",NGSL,,,816,Y,/wərθ/,adj.
+1701,attend,3,B1,"1,2",NGSL,,,820,Y,/əˈtɛnd/,v.
+1702,investment,4,B2,"2,3",NGSL,,,822,,/ˌɪnˈvɛstmənt/,n.
+1703,score,3,B1,"1,2",NGSL,,,823,,/skɔr/,"n., v."
+1704,trip,4,B2,"2,3",NGSL,,,825,Y,/trɪp/,"n., v."
+1705,energy,4,B2,"2,3",NGSL,,,831,,/ˈɛnərʤi/,n.
+1706,potential,3.5,B1/B2,2,NGSL,,,830,,/pəˈtɛnʃəl/,"adj., n."
+1707,relation,3,B1,"1,2",NGSL,,,833,,/riˈleɪʃən/,n.
+1708,file,4,B2,"2,3",NGSL,,,835,Y,/faɪl/,"n., v."
+1709,touch,3,B1,"1,2",NGSL,,,834,Y,/təʧ/,"n., v."
+1710,suffer,3,B1,"1,2",NGSL,,,838,,/ˈsəfər/,v.
+1711,advance,3.5,B1/B2,2,NGSL,,,844,Y,/ədˈvæns/,"n., v."
+1712,deep,3,A2/B2,"1,2",NGSL,,,840,,/dip/,"adj., adv."
+1713,tend,3,B1,"1,2",NGSL,,,843,,/tɛnd/,v.
+1714,generally,3,B1,"1,2",NGSL,,,848,,/ˈʤɛnərəli/,adv.
+1715,network,3,B1,"1,2",NGSL,,,847,,/ˈnɛtˌwərk/,n.
+1716,operation,3,B1,"1,2",NGSL,,,849,,/ˌɑpərˈeɪʃən/,n.
+1717,match,3,B1,"1,2",NGSL,,,850,Y,/mæʧ/,"n., v."
+1718,associate,3,B1,"1,2",NGSL,,,857,,/əˈsoʊʃiˌeɪt/,v.
+1719,option,3,B1,"1,2",NGSL,,,860,,/ˈɔpʃən/,n.
+1720,positive,3,B1,"1,2",NGSL,,,859,,/ˈpɑzətɪv/,adj.
+1721,huge,3,B1,"1,2",NGSL,,,862,,/juʤ/,adj.
+1722,instance,3,B1,"1,2",NGSL,,,864,,/ˈɪnstəns/,n.
+1723,assume,3,B1,"1,2",NGSL,,,870,,/əˈsum/,v.
+1724,doubt,3,A2/B2,"1,2",NGSL,,,874,,/daʊt/,"n., v."
+1725,propose,3,B1,"1,2",NGSL,,,877,,/prəˈpoʊz/,v.
+1726,theory,3,B1,"1,2",NGSL,,,876,,/ˈθɪri/,n.
+1727,reference,4,B2,"2,3",NGSL,,,878,,/ˈrɛfərəns/,n.
+1728,document,3,B1,"1,2",NGSL,,,882,,/ˈdɑkjəmɛnt/,n.
+1729,pattern,3,B1,"1,2",NGSL,,,883,,/ˈpætərn/,n.
+1730,application,3,B1,"1,2",NGSL,,,884,,/ˌæpləˈkeɪʃən/,n.
+1731,obviously,3,B1,"1,2",NGSL,,,886,,/ˈɑbviəsli/,adv.
+1732,unclear,3,B1,"1,2",NGSL,,,887,,/ənˈklɪr/,adj.
+1733,central,3,B1,"1,2",NGSL,,,891,,/ˈsɛntrəl/,adj.
+1734,separate,3,A2/B2,"1,2",NGSL,,,890,,/ˈsɛpərˌeɪt/,"adj., v."
+1735,career,3,B1,"1,2",NGSL,,,892,,/kərɪr/,n.
+1736,profit,4,B2,"2,3",NGSL,,,900,Y,/ˈprɑfɪt/,n.
+1737,protect,3,B1,"1,2",NGSL,,,903,,/prəˈtɛkt/,v.
+1738,disease,3,B1,"1,2",NGSL,,,906,,/dɪˈziz/,n.
+1739,resource,3,B1,"1,2",NGSL,,,904,,/ˈrisɔrs/,n.
+1740,balance,3.5,B1/B2,2,NGSL,,,907,Y,/ˈbæləns/,"n., v."
+1741,basis,3,B1,"1,2",NGSL,,,909,,/ˈbeɪsɪs/,n.
+1742,damage,3,B1,"1,2",NGSL,,,908,,/ˈdæmɪʤ/,"n., v."
+1743,income,3,B1,"1,2",NGSL,,,920,,/ˈɪnˌkəm/,n.
+1744,previous,3,B1,"1,2",NGSL,,,922,,/ˈpriviəs/,adj.
+1745,property,3,B1,"1,2",NGSL,,,921,Y,/ˈprɑpərti/,n.
+1746,define,3,B1,"1,2",NGSL,,,930,,/dɪˈfaɪn/,v.
+1747,conclusion,3,B1,"1,2",NGSL,,,931,,/kənˈkluʒən/,n.
+1748,professional,3,A2/B2,"1,2",NGSL,,,936,,/prəˈfɛʃənəl/,"adj., n."
+1749,maintain,3,B1,"1,2",NGSL,,,943,,/meɪnˈteɪn/,v.
+1750,object,3.5,B1/B2,2,NGSL,,,942,Y,/ˈɑbʤɛkt/,"n., v."
+1751,extend,3,B1,"1,2",NGSL,,,950,,/ɪkˈstɛnd/,v.
+1752,possibility,3,B1,"1,2",NGSL,,,951,,/ˌpɑsəˈbɪləˌti/,n.
+1753,facility,3,B1,"1,2",NGSL,,,953,Y,/fəˈsɪlɪti/,n.
+1754,variety,3,B1,"1,2",NGSL,,,954,,/vərˈaɪəti/,n.
+1755,screen,3,A2/B2,"1,2",NGSL,,,957,Y,/skrin/,"n., v."
+1756,completely,3,B1,"1,2",NGSL,,,960,,/kəmˈplitli/,adv.
+1757,track,3,A2/B2,"1,2",NGSL,,,958,Y,/træk/,"n., v."
+1758,female,3,A2/B2,"1,2",NGSL,,,961,,/ˈfiˌmeɪl/,"adj., n."
+1759,responsibility,3,B1,"1,2",NGSL,,,962,,/riˌspɑnsəˈbɪləti/,n.
+1760,original,3,A2/B2,"1,2",NGSL,,,963,,/ərˈɪʤənəl/,"adj., n."
+1761,rock,3,A2/B2,"1,2",NGSL,,,965,,/rɑk/,"n., v."
+1762,agency,4,A2/C2,"2,3",NGSL,,,970,,/ˈeɪʤənsi/,n.
+1763,candidate,4,B2,"2,3",NGSL,,,977,,/ˈkænədɪt/,n.
+1764,legal,3,B1,"1,2",NGSL,,,979,,/ˈligəl/,adj.
+1765,proposal,3,B1,"1,2",NGSL,,,980,,/prəˈpoʊzəl/,n.
+1766,version,4,B2,"2,3",NGSL,,,981,,/ˈvərʒən/,n.
+1767,pound,3.5,B1/B2,2,NGSL,,,984,,/paʊnd/,"n., v."
+1768,immediately,3,B1,"1,2",NGSL,,,988,,/ˌɪˈmiˌdiətli/,adv.
+1769,estimate,3.5,B1/B2,2,NGSL,,,999,,/ˈɛstəˌmeɪt/,"n., v."
+1770,suddenly,3,B1,"1,2",NGSL,,,997,,/ˈsədənli/,adv.
+1771,purchase,4,B2,"2,3",NGSL,,,1002,,/ˈpərʧəs/,"n., v."
+1772,announce,3,B1,"1,2",NGSL,,,1004,,/əˈnaʊns/,v.
+1773,independent,3,B1,"1,2",NGSL,,,1006,,/ˌɪndɪˈpɛndənt/,adj.
+1774,majority,3,B1,"1,2",NGSL,,,1009,,/məˈʤɔrəti/,n.
+1775,recommend,3,B1,"1,2",NGSL,,,1007,,/ˌrɛkəˈmɛnd/,v.
+1776,stick,3.5,B1/B2,2,NGSL,,,1010,,/stɪk/,"n., v."
+1777,budget,3,A2/B2,"1,2",NGSL,,,1016,,/ˈbəʤɪt/,"adj., n."
+1778,content,3.5,B1/B2,2,NGSL,,,1025,,/ˈkɑntɛnt/,"adj., n."
+1779,mix,3,A2/B2,"1,2",NGSL,,,1029,,/mɪks/,"n., v."
+1780,effective,3,B1,"1,2",NGSL,,,1031,,/ˈifɛktɪv/,adj.
+1781,element,3,B1,"1,2",NGSL,,,1030,,/ˈɛləmənt/,n.
+1782,beat,3.5,B1/B2,2,NGSL,,,1035,,/bit/,"n., v."
+1783,aware,3,B1,"1,2",NGSL,,,1039,,/əˈwɛr/,adj.
+1784,stress,3.5,B1/B2,2,NGSL,,,1044,,/strɛs/,"n., v."
+1785,trial,4,B2,"2,3",NGSL,,,1043,Y,/traɪəl/,n.
+1786,administration,3,B1,"1,2",NGSL,,,1046,,/ædˌmɪnɪˈstreɪʃən/,n.
+1787,complex,3,B1,"1,2",NGSL,,,1047,,/ˈkɑmplɛks/,adj.
+1788,directly,3,B1,"1,2",NGSL,,,1051,,/dɪˈrɛkli/,adv.
+1789,conduct,3.5,B1/B2,2,NGSL,,,1054,Y,/ˈkɑndəkt/,"n., v."
+1790,equipment,3,B1,"1,2",NGSL,,,1055,,/ɪkˈwɪpmənt/,n.
+1791,otherwise,3,B1,"1,2",NGSL,,,1056,,/ˈəðərˌwaɪz/,adv.
+1792,remove,3,B1,"1,2",NGSL,,,1053,Y,/riˈmuv/,v.
+1793,executive,4,B2,"2,3",NGSL,,,1059,,/ɪgˈzɛkjətɪv/,"adj., n."
+1794,sex,3,B1,"1,2",NGSL,,,1063,,/sɛks/,n.
+1795,connection,3,B1,"1,2",NGSL,,,1066,,/kəˈnɛkʃən/,n.
+1796,deliver,3,B1,"1,2",NGSL,,,1064,Y,/dɪˈlɪvər/,v.
+1797,primary,4,B2,"2,3",NGSL,,,1067,,/ˈpraɪˌmɛri/,adj.
+1798,inform,3,B1,"1,2",NGSL,,,1070,,/ˌɪnˈfɔrm/,v.
+1799,principle,3,B1,"1,2",NGSL,,,1071,,/ˈprɪnsəpəl/,n.
+1800,appeal,3.5,B1/B2,2,NGSL,,,1073,,/əˈpil/,"n., v."
+1801,highly,3,B1,"1,2",NGSL,,,1074,,/ˈhaɪli/,adv.
+1802,trust,3,A2/B2,"1,2",NGSL,,,1075,Y,/trəst/,"n., v."
+1803,flat,3.5,B1/B2,2,NGSL,,,1077,Y,/flæt/,"adj., adv."
+1804,absolutely,3,B1,"1,2",NGSL,,,1078,,/ˌæbsəˈlutli/,adv.
+1805,flow,3,B1,"1,2",NGSL,,,1079,,/floʊ/,"n., v."
+1806,responsible,3,B1,"1,2",NGSL,,,1082,,/riˈspɑnsəbəl/,adj.
+1807,hang,3.5,B1/B2,2,NGSL,,,1085,,/hæŋ/,"n., v."
+1808,alternative,3,B1,"1,2",NGSL,,,1090,,/ɔlˈtərnətɪv/,"adj., n."
+1809,relative,3,B1,"1,2",NGSL,,,1088,,/ˈrɛlətɪv/,"adj., n."
+1810,ship,3,B1,"1,2",NGSL,,,1093,Y,/ʃɪp/,"n., v."
+1811,double,3,A2/B2,"1,2",NGSL,,,1096,,/ˈdəbəl/,"adj., n."
+1812,observe,3,B1,"1,2",NGSL,,,1098,Y,/əbˈzərv/,v.
+1813,progress,3.5,B1/B2,2,NGSL,,,1101,,/ˈprɑˌgrɛs/,"n., v."
+1814,examine,3,B1,"1,2",NGSL,,,1104,,/ɪgˈzæmɪn/,v.
+1815,lay,3,B1,"1,2",NGSL,,,1105,,/leɪ/,v.
+1816,politics,3,B1,"1,2",NGSL,,,1107,,/ˈpɑləˌtɪks/,n.
+1817,transfer,3.5,B1/B2,2,NGSL,,,1110,Y,/ˈtrænsfər/,"n., v."
+1818,overall,4,B2,"2,3",NGSL,,,1113,,/ˈoʊvərˌɔl/,"adj., adv."
+1819,perfect,3.5,A2/C1,2,NGSL,,,1111,,/ˈpərˌfɪkt/,"adj., v."
+1820,slightly,3,B1,"1,2",NGSL,,,1112,,/sˈlaɪtli/,adv.
+1821,intend,3,B1,"1,2",NGSL,,,1114,,/ˌɪnˈtɛnd/,v.
+1822,respond,3,B1,"1,2",NGSL,,,1116,,/rɪˈspɑnd/,v.
+1823,user,4,B2,"2,3",NGSL,,,1115,,/ˈjuzər/,n.
+1824,federal,4,B2,"2,3",NGSL,,,1123,,/ˈfɛdərəl/,adj.
+1825,percentage,4,B2,"2,3",NGSL,,,1125,,/pərˈsɛnɪʤ/,n.
+1826,status,3,B1,"1,2",NGSL,,,1127,Y,/ˈstætəs/,n.
+1827,decade,4,B2,"2,3",NGSL,,,1130,,/ˈdɛkeɪd/,n.
+1828,decline,3.5,B1/B2,2,NGSL,,,1129,,/dɪˈklaɪn/,"n., v."
+1829,launch,4,B1/C1,"2,3",NGSL,,,1131,Y,/lɔnʧ/,"v., n."
+1830,consumer,3,B1,"1,2",NGSL,,,1133,,/kənˈsumər/,n.
+1831,warn,3,B1,"1,2",NGSL,,,1132,,/wɔrn/,v.
+1832,institution,4,B2,"2,3",NGSL,,,1137,,/ˌɪnstɪˈtuʃən/,n.
+1833,spot,4,B2,"2,3",NGSL,,,1138,Y,/spɑt/,"n., v."
+1834,eventually,3,B1,"1,2",NGSL,,,1140,,/ɪˈvɛnʧəwəli/,adv.
+1835,distance,3,B1,"1,2",NGSL,,,1145,,/ˈdɪstəns/,n.
+1836,grant,3,B1,"1,2",NGSL,,,1147,Y,/grænt/,"n., v."
+1837,guide,3,B1,"1,2",NGSL,,,1146,,/gaɪd/,"n., v."
+1838,pain,3,B1,"1,2",NGSL,,,1150,,/peɪn/,n.
+1839,sector,4,B2,"2,3",NGSL,,,1151,,/ˈsɛktər/,n.
+1840,ensure,3,B1,"1,2",NGSL,,,1153,,/ɪnˈʃʊr/,v.
+1841,chief,3.5,B1/B2,2,NGSL,,,1155,,/ʧif/,"adj., n."
+1842,expert,3,A2/B2,"1,2",NGSL,,,1157,,/ˈɛkspərt/,"adj., n."
+1843,surface,3,B1,"1,2",NGSL,,,1161,,/ˈsərfəs/,n.
+1844,edge,3,B1,"1,2",NGSL,,,1164,,/ɛʤ/,n.
+1845,lift,3,B1,"1,2",NGSL,,,1167,,/lɪft/,"n., v."
+1846,global,3,B1,"1,2",NGSL,,,1170,,/ˈgloʊbəl/,adj.
+1847,procedure,4,B2,"2,3",NGSL,,,1168,,/prəˈsiʤər/,n.
+1848,struggle,3.5,B1/B2,2,NGSL,,,1171,,/ˈstrəgəl/,"n., v."
+1849,advertise,3,B1,"1,2",NGSL,,,1172,,/ˈædvərˌtaɪz/,v.
+1850,select,3.5,B1/B2,2,NGSL,,,1173,,/səˈlɛkt/,"adj., v."
+1851,surround,3,B1,"1,2",NGSL,,,1174,,/səraʊnd/,v.
+1852,extent,3,B1,"1,2",NGSL,,,1175,,/ɪkˈstɛnt/,n.
+1853,annual,3,B1,"1,2",NGSL,,,1177,,/ˈænjuəl/,adj.
+1854,reality,3,B1,"1,2",NGSL,,,1181,,/ˌriˈæləˌti/,n.
+1855,roll,3,A2/B2,"1,2",NGSL,,,1180,,/roʊl/,"n., v."
+1856,photograph,3,A2/B2,"1,2",NGSL,,,1182,,/ˈfoʊtəˌgræf/,"n., v."
+1857,artist,3,B1,"1,2",NGSL,,,1183,,/ˈɑrtɪst/,n.
+1858,conflict,3,B1,"1,2",NGSL,,,1184,,/ˈkɑnflɪkt/,n.
+1859,entire,3,B1,"1,2",NGSL,,,1185,,/ɪnˈtaɪər/,adj.
+1860,presence,3,B1,"1,2",NGSL,,,1186,,/ˈprɛzəns/,n.
+1861,category,3,B1,"1,2",NGSL,,,1192,,/ˈkætəˌgɔri/,n.
+1862,defense,3,B1,"1,2",NGSL,,,1194,,/dɪˈfɛns/,n.
+1863,shift,3.5,B1/B2,2,NGSL,,,1190,Y,/ʃɪft/,"n., v."
+1864,nuclear,3,B1,"1,2",NGSL,,,1198,,/ˈnukliər/,adj.
+1865,spread,3,A2/B2,"1,2",NGSL,,,1197,Y,/sprɛd/,"n., v."
+1866,introduction,3,B1,"1,2",NGSL,,,1203,,/ˌɪntrəˈdəkʃən/,n.
+1867,requirement,3,B1,"1,2",NGSL,,,1204,,/rɪkˈwaɪrmənt/,n.
+1868,confirm,3,B1,"1,2",NGSL,,,1206,,/kənˈfərm/,v.
+1869,refuse,3,B1,"1,2",NGSL,,,1209,,/ˈrɛfˌjuz/,"n., v."
+1870,concept,3,B1,"1,2",NGSL,,,1213,,/ˈkɑnsɛpt/,n.
+1871,emerge,3,B1,"1,2",NGSL,,,1211,,/ˈimərʤ/,v.
+1872,transport,3.5,B1/B2,2,NGSL,,,1210,,/ˈtrænspɔrt/,"n., v."
+1873,neither,4,B2,"2,3",NGSL,,,1216,,/ˈniðər/,adv.
+1874,reform,4,B2,"2,3",NGSL,,,1215,,/rɪˈfɔrm/,n.
+1875,technique,3,B1,"1,2",NGSL,,,1224,,/tɛkˈnik/,n.
+1876,improvement,3,B1,"1,2",NGSL,,,1226,,/ˌɪmˈpruvmənt/,n.
+1877,circumstance,4,B2,"2,3",NGSL,,,1229,,/ˈsərkəmˌstæns/,n.
+1878,reaction,4,B2,"2,3",NGSL,,,1231,,/riˈækʃən/,n.
+1879,mass,3.5,B1/B2,2,NGSL,,,1236,,/mæs/,"adj., n."
+1880,contribute,3,B1,"1,2",NGSL,,,1238,,/kənˈtrɪbjut/,v.
+1881,failure,3,B1,"1,2",NGSL,,,1239,,/ˈfeɪljər/,n.
+1882,schedule,3,A2/B2,"1,2",NGSL,,,1240,Y,/ˈskɛʤʊl/,"n., v."
+1883,adopt,3,B1,"1,2",NGSL,,,1243,,/əˈdɑpt/,v.
+1884,combine,3,B1,"1,2",NGSL,,,1244,,/ˈkɑmbaɪn/,v.
+1885,waste,3,B1,"1,2",NGSL,,,1246,,/weɪst/,"adj., n."
+1886,colleague,4,B2,"2,3",NGSL,,,1251,,/ˈkɑlig/,n.
+1887,marriage,3,B1,"1,2",NGSL,,,1248,,/ˈmɛrɪʤ/,n.
+1888,equal,3.5,B1/B2,2,NGSL,,,1254,,/ˈikwəl/,"adj., n."
+1889,plus,3,A2/B1/B2,"1,2",NGSL,,,1256,,/pləs/,n.
+1890,commercial,3.5,B1/B2,2,NGSL,,,1260,,/kəˈmərʃəl/,"adj., n."
+1891,duty,3,B1,"1,2",NGSL,,,1262,Y,/ˈduti/,n.
+1892,connect,3,B1,"1,2",NGSL,,,1264,,/kəˈnɛkt/,v.
+1893,cultural,3,B1,"1,2",NGSL,,,1265,,/ˈkəlʧərəl/,adj.
+1894,arrange,3,B1,"1,2",NGSL,,,1266,,/əreɪnʤ/,v.
+1895,scheme,4,B2,"2,3",NGSL,,,1267,,/skim/,n.
+1896,payment,4,B2,"2,3",NGSL,,,1268,,/ˈpeɪmənt/,n.
+1897,contribution,3,B1,"1,2",NGSL,,,1273,,/ˌkɑntrəˈbjuʃən/,n.
+1898,demonstrate,3,B1,"1,2",NGSL,,,1272,,/ˈdɛmənˌstreɪt/,v.
+1899,initial,3.5,B1/B2,2,NGSL,,,1282,,/ˌɪˈnɪʃəl/,"adj., n."
+1900,trend,3,B1,"1,2",NGSL,,,1281,,/trɛnd/,n.
+1901,union,3,B1,"1,2",NGSL,,,1279,,/ˈjunjən/,n.
+1902,critical,3,B1,"1,2",NGSL,,,1285,,/ˈkrɪtɪkəl/,adj.
+1903,currently,3,B1,"1,2",NGSL,,,1293,,/ˈkərəntli/,adv.
+1904,desire,3.5,B1/B2,2,NGSL,,,1291,,/dɪˈzaɪər/,"n., v."
+1905,essential,3,B1,"1,2",NGSL,,,1290,,/ɛˈsɛnʃəl/,adj.
+1906,promote,3,B1,"1,2",NGSL,,,1292,Y,/prəˈmoʊt/,v.
+1907,employ,4,B2,"2,3",NGSL,,,1294,,/ɪmˈplɔɪ/,v.
+1908,attract,3,B1,"1,2",NGSL,,,1298,,/əˈtrækt/,v.
+1909,engage,3,B1,"1,2",NGSL,,,1299,,/ɪnˈgeɪʤ/,v.
+1910,crisis,3,B1,"1,2",NGSL,,,1302,,/ˈkraɪsəs/,n.
+1911,aid,3,B1,"1,2",NGSL,,,1305,,/eɪd/,"n., v."
+1912,settle,3,B1,"1,2",NGSL,,,1303,Y,/ˈsɛtəl/,v.
+1913,safety,3,B1,"1,2",NGSL,,,1311,,/ˈseɪfti/,n.
+1914,insurance,3,B1,"1,2",NGSL,,,1314,,/ˌɪnˈʃʊrəns/,n.
+1915,length,3,B1,"1,2",NGSL,,,1317,,/lɛŋθ/,n.
+1916,investigation,3,B1,"1,2",NGSL,,,1318,,/ˌɪnˌvɛstəˈgeɪʃən/,n.
+1917,package,3,B1,"1,2",NGSL,,,1319,,/ˈpækɪʤ/,n.
+1918,commit,3,B1,"1,2",NGSL,,,1322,,/kəˈmɪt/,v.
+1919,expand,3,B1,"1,2",NGSL,,,1321,,/ɪkˈspænd/,v.
+1920,obvious,3,B1,"1,2",NGSL,,,1323,,/ˈɑbviəs/,adj.
+1921,weapon,3,B1,"1,2",NGSL,,,1325,,/ˈwɛpən/,n.
+1922,district,3,B1,"1,2",NGSL,,,1329,,/ˈdɪstrɪkt/,n.
+1923,relatively,3,B1,"1,2",NGSL,,,1326,,/ˈrɛlətɪvli/,adv.
+1924,broad,3,B1,"1,2",NGSL,,,1330,,/brɔd/,adj.
+1925,tire,3,B1,"1,2",NGSL,,,1331,,/taɪər/,v.
+1926,spirit,3,B1,"1,2",NGSL,,,1333,,/ˈspɪrɪt/,n.
+1927,actual,4,B2,"2,3",NGSL,,,1335,,/ˈækʧəwəl/,adj.
+1928,battle,3,B1,"1,2",NGSL,,,1337,,/ˈbætəl/,n.
+1929,consideration,3,B1,"1,2",NGSL,,,1344,,/kənˌsɪdərˈeɪʃən/,n.
+1930,experiment,3.5,B1/B2,2,NGSL,,,1343,,/ɪkˈspɛrəmənt/,"n., v."
+1931,enable,3,B1,"1,2",NGSL,,,1352,,/ɪˈneɪbəl/,v.
+1932,revenue,4,B2,"2,3",NGSL,,,1351,,/ˈrɛvəˌnu/,n.
+1933,threat,3,B1,"1,2",NGSL,,,1348,,/θrɛt/,n.
+1934,active,3,B1,"1,2",NGSL,,,1354,,/ˈæktɪv/,adj.
+1935,conclude,3,B1,"1,2",NGSL,,,1355,,/kənˈklud/,v.
+1936,cancer,3,B1,"1,2",NGSL,,,1357,,/ˈkænsər/,n.
+1937,convince,3,B1,"1,2",NGSL,,,1358,,/kənˈvɪns/,v.
+1938,religious,3,B1,"1,2",NGSL,,,1356,,/rɪˈlɪʤəs/,adj.
+1939,vary,3,B1,"1,2",NGSL,,,1359,,/ˈvɛri/,v.
+1940,environmental,3,B1,"1,2",NGSL,,,1360,,/ɪnˌvaɪrənˈmɛnəl/,adj.
+1941,invest,3,B1,"1,2",NGSL,,,1366,,/ˌɪnˈvɛst/,v.
+1942,location,3,B1,"1,2",NGSL,,,1365,,/loʊˈkeɪʃən/,n.
+1943,proceed,3,B1,"1,2",NGSL,,,1367,,/pərˈsid/,v.
+1944,volume,3,B1,"1,2",NGSL,,,1364,Y,/ˈvɑljum/,n.
+1945,finance,3.5,B1/B2,2,NGSL,,,1379,,/ˈfaɪˌnæns/,"n., v."
+1946,monitor,3,B1,"1,2",NGSL,,,1377,Y,/ˈmɑnətər/,"n., v."
+1947,shock,3,A2/B2,"1,2",NGSL,,,1383,,/ʃɑk/,"n., v."
+1948,recall,4,B1/C1,"2,3",NGSL,,,1388,,/ˈriˌkɔl/,"v., n."
+1949,manufacture,4,B2,"2,3",NGSL,,,1392,,/ˌmænjəˈfækʧər/,"n., v."
+1950,cycle,3,B1,"1,2",NGSL,,,1394,,/ˈsaɪkəl/,"n., v."
+1951,totally,3,B1,"1,2",NGSL,,,1396,,/ˈtoʊtəli/,adv.
+1952,construction,3,B1,"1,2",NGSL,,,1400,,/kənˈstrəkʃən/,n.
+1953,moreover,3,B1,"1,2",NGSL,,,1403,,/mɔˈroʊvər/,adv.
+1954,objective,3.5,B1/B2,2,NGSL,,,1402,,/əˈbʤɛktɪv/,"adj., n."
+1955,historical,3,B1,"1,2",NGSL,,,1405,,/hɪˈstɔrɪkəl/,adj.
+1956,vehicle,3,B1,"1,2",NGSL,,,1408,,/ˈviɪkəl/,n.
+1957,route,4,B2,"2,3",NGSL,,,1410,Y,/rut/,n.
+1958,bind,4,B2,"2,3",NGSL,,,1411,,/baɪnd/,v.
+1959,taste,3,B1,"1,2",NGSL,,,1413,,/teɪst/,"n., v."
+1960,army,3,B1,"1,2",NGSL,,,1418,,/ˈɑrmi/,n.
+1961,bomb,3,B1,"1,2",NGSL,,,1417,,/bɔm/,"n., v."
+1962,decrease,3,B1,"1,2",NGSL,,,1420,,/ˈdiˌkris/,"n., v."
+1963,council,3,B1,"1,2",NGSL,,,1422,,/ˈkaʊnsəl/,n.
+1964,normally,3,B1,"1,2",NGSL,,,1424,,/ˈnɔrməli/,adv.
+1965,generate,3,B1,"1,2",NGSL,,,1426,,/ˈʤɛnərˌeɪt/,v.
+1966,delivery,3,B1,"1,2",NGSL,,,1428,,/dɪˈlɪvəri/,n.
+1967,deny,3,B1,"1,2",NGSL,,,1429,,/dɪˈnaɪ/,v.
+1968,quote,4,B2,"2,3",NGSL,,,1433,Y,/kwoʊt/,"n., v."
+1969,minister,4,B2,"2,3",NGSL,,,1437,,/ˈmɪnɪstər/,n.
+1970,violence,3,B1,"1,2",NGSL,,,1436,,/ˈvaɪələns/,n.
+1971,occasion,3,B1,"1,2",NGSL,,,1444,,/əˈkeɪʒən/,"n., v."
+1972,ignore,3,B1,"1,2",NGSL,,,1446,,/ˌɪgˈnɔr/,v.
+1973,civil,3,B1,"1,2",NGSL,,,1449,,/ˈsɪvəl/,adj.
+1974,locate,3,B1,"1,2",NGSL,,,1450,,/ˈloʊˌkeɪt/,v.
+1975,belief,3,B1,"1,2",NGSL,,,1456,,/bɪˈlif/,n.
+1976,domestic,4,B2,"2,3",NGSL,,,1454,,/dəˈmɛstɪk/,adj.
+1977,load,3,A2/B2,"1,2",NGSL,,,1455,Y,/loʊd/,"n., v."
+1978,troop,4,B2,"2,3",NGSL,,,1457,,/trup/,n.
+1979,arrangement,3,B1,"1,2",NGSL,,,1460,,/ərˈeɪnʤmənt/,n.
+1980,technical,4,B2,"2,3",NGSL,,,1458,,/ˈtɛknɪkəl/,adj.
+1981,prison,3,B1,"1,2",NGSL,,,1462,,/ˈprɪzən/,n.
+1982,skin,3,B1,"1,2",NGSL,,,1461,,/skɪn/,n.
+1983,switch,3,B1,"1,2",NGSL,,,1463,Y,/swɪʧ/,"n., v."
+1984,acquire,3,B1,"1,2",NGSL,,,1464,,/əkˈwaɪər/,v.
+1985,corporate,4,B2,"2,3",NGSL,,,1465,,/ˈkɔrpərət/,adj.
+1986,participate,3,B1,"1,2",NGSL,,,1468,,/pɑrˈtɪsəˌpeɪt/,v.
+1987,tough,4,B2,"2,3",NGSL,,,1469,,/təf/,adj.
+1988,capacity,3,B1,"1,2",NGSL,,,1472,,/kəˈpæsɪti/,n.
+1989,representative,3,B1,"1,2",NGSL,,,1471,,/ˌrɛprɪˈzɛnətɪv/,n.
+1990,assessment,4,B2,"2,3",NGSL,,,1475,,/əˈsɛsmənt/,n.
+1991,border,3,B1,"1,2",NGSL,,,1473,,/ˈbɔrdər/,n.
+1992,ad,3,B1,"1,2",NGSL,,,1478,,/æd/,n.
+1993,regulation,3,B1,"1,2",NGSL,,,1481,,/ˌrɛgjəˈleɪʃən/,n.
+1994,studio,3,B1,"1,2",NGSL,,,1483,,/ˈstudiˌoʊ/,n.
+1995,component,4,B2,"2,3",NGSL,,,1487,,/kəmˈpoʊnənt/,n.
+1996,afford,3,B1,"1,2",NGSL,,,1488,,/əˈfɔrd/,v.
+1997,suspect,3.5,B1/B2,2,NGSL,,,1490,,/ˈsəˌspɛkt/,"n., v."
+1998,confidence,3,B1,"1,2",NGSL,,,1493,,/ˈkɑnfədɛns/,n.
+1999,arrest,3,B1,"1,2",NGSL,,,1498,,/ərˈɛst/,"n., v."
+2000,industrial,3,B1,"1,2",NGSL,,,1494,,/ˌɪnˈdəstriəl/,adj.
+2001,perspective,4,B2,"2,3",NGSL,,,1496,,/pərˈspɛktɪv/,n.
+2002,assess,4,B2,"2,3",NGSL,,,1499,,/əˈsɛs/,v.
+2003,register,3,B1,"1,2",NGSL,,,1500,Y,/ˈrɛʤɪstər/,"n., v."
+2004,signal,4,B1/C1,"2,3",NGSL,,,1502,,/ˈsɪgnəl/,"n., v."
+2005,finger,3,B1,"1,2",NGSL,,,1503,,/ˈfɪŋgər/,n.
+2006,relevant,4,B2,"2,3",NGSL,,,1504,,/ˈrɛləvənt/,adj.
+2007,leadership,3,B1,"1,2",NGSL,,,1506,,/ˈlidərˌʃɪp/,n.
+2008,necessarily,4,B2,"2,3",NGSL,,,1509,,/ˌnɛsəˈsɛrəli/,adv.
+2009,bond,3,B1,"1,2",NGSL,,,1513,,/bɑnd/,n.
+2010,frame,3,A2/B2,"1,2",NGSL,,,1511,,/freɪm/,"n., v."
+2011,hire,3,B1,"1,2",NGSL,,,1514,,/haɪər/,v.
+2012,internal,3,B1,"1,2",NGSL,,,1517,,/ˌɪnˈtərnəl/,adj.
+2013,literature,3,B1,"1,2",NGSL,,,1519,,/ˈlɪtərəʧər/,n.
+2014,victim,3,B1,"1,2",NGSL,,,1520,,/ˈvɪktɪm/,n.
+2015,division,4,B2,"2,3",NGSL,,,1522,,/dɪˈvɪʒən/,n.
+2016,threaten,4,B2,"2,3",NGSL,,,1521,,/θˈrɛtən/,v.
+2017,amaze,4,B2,"2,3",NGSL,,,1524,,/əˈmeɪz/,v.
+2018,device,3,B1,"1,2",NGSL,,,1525,,/dɪˈvaɪs/,n.
+2019,label,4,B2,"2,3",NGSL,,,1528,,/ˈleɪbəl/,n.
+2020,channel,3,B1,"1,2",NGSL,,,1532,,/ˈʧænəl/,n.
+2021,expense,3,B1,"1,2",NGSL,,,1531,,/ɪkˈspɛns/,n.
+2022,investigate,4,B2,"2,3",NGSL,,,1533,,/ˌɪnˈvɛstəˌgeɪt/,v.
+2023,recommendation,4,B2,"2,3",NGSL,,,1534,,/ˌrɛkəmənˈdeɪʃən/,n.
+2024,friendly,4,B2,"2,3",NGSL,,,1538,,/ˈfrɛndli/,adj.
+2025,provision,4,B2,"2,3",NGSL,,,1540,,/prəˈvɪʒən/,n.
+2026,rank,3,B1,"1,2",NGSL,,,1535,,/ræŋk/,n.
+2027,resident,3.5,B1/B2,2,NGSL,,,1539,,/ˈrɛzɪdənt/,"adj., n."
+2028,typical,3,B1,"1,2",NGSL,,,1536,,/ˈtɪpɪkəl/,adj.
+2029,entirely,3,B1,"1,2",NGSL,,,1544,,/ɪnˈtaɪərli/,adv.
+2030,export,4,B2,"2,3",NGSL,,,1543,,/ˈɛkspɔrt/,"n., v."
+2031,moral,3.5,B1/B2,2,NGSL,,,1550,,/ˈmɔrəl/,"adj., n."
+2032,abuse,4,B2,"2,3",NGSL,,,1553,,/əˈbjuz/,n.
+2033,combination,3,B1,"1,2",NGSL,,,1552,,/ˌkɑmbəˈneɪʃən/,n.
+2034,insist,3,B1,"1,2",NGSL,,,1551,,/ˌɪnˈsɪst/,v.
+2035,definitely,3,B1,"1,2",NGSL,,,1557,,/ˈdɛfənətli/,adv.
+2036,master,4,B2,"2,3",NGSL,,,1556,,/ˈmæstər/,n.
+2037,nevertheless,3,B1,"1,2",NGSL,,,1560,,/ˌnɛvərðəˈlɛs/,adv.
+2038,principal,3,A2/B2,"1,2",NGSL,,,1555,,/ˈprɪnsəpəl/,"adj., n."
+2039,session,3,B1,"1,2",NGSL,,,1558,,/ˈsɛʃən/,n.
+2040,largely,3,B1,"1,2",NGSL,,,1564,,/ˈlɑrʤli/,adv.
+2041,previously,4,B2,"2,3",NGSL,,,1562,,/ˈpriviəsli/,adv.
+2042,protection,3,B1,"1,2",NGSL,,,1563,,/prəˈtɛkʃən/,n.
+2043,wed,4,B2,"2,3",NGSL,,,1565,,/wɛd/,v.
+2044,guarantee,3.5,B1/B2,2,NGSL,,,1570,,/ˌgɛrənˈti/,"n., v."
+2045,reasonable,3,B1,"1,2",NGSL,,,1569,,/ˈrizənəbəl/,adj.
+2046,till,3.33,A2/B1/C1,2,NGSL,,,1571,,/tɪl/,n.
+2047,judgment,3,B1,"1,2",NGSL,,,1573,,/ˈʤəʤmənt/,n.
+2048,odd,4,B2,"2,3",NGSL,,,1574,,/ɑd/,adj.
+2049,theme,4,B2,"2,3",NGSL,,,1572,,/θim/,n.
+2050,approve,3,B1,"1,2",NGSL,,,1575,,/əˈpruv/,v.
+2051,definition,3,B1,"1,2",NGSL,,,1577,,/ˌdɛfəˈnɪʃən/,n.
+2052,loan,4,B2,"2,3",NGSL,,,1576,,/loʊn/,n.
+2053,elect,4,B2,"2,3",NGSL,,,1578,,/ɪˈlɛkt/,v.
+2054,atmosphere,3,B1,"1,2",NGSL,,,1579,,/ˈætməsˌfɪr/,n.
+2055,characteristic,3.5,B1/B2,2,NGSL,,,1582,,/ˌkɛrɪktərˈɪstɪk/,"adj., n."
+2056,comparison,3,B1,"1,2",NGSL,,,1581,,/kəmˈpɛrəsən/,n.
+2057,narrow,3,B1,"1,2",NGSL,,,1585,,/ˈnɛroʊ/,adj.
+2058,rely,3,B1,"1,2",NGSL,,,1584,,/rɪˈlaɪ/,v.
+2059,identity,3,B1,"1,2",NGSL,,,1587,,/aɪˈdɛntəˌti/,n.
+2060,succeed,4,A2/C2,"2,3",NGSL,,,1586,,/səkˈsid/,v.
+2061,permit,3,B1,"1,2",NGSL,,,1589,Y,/ˈpərˌmɪt/,v.
+2062,unique,3,B1,"1,2",NGSL,,,1594,,/juˈnik/,adj.
+2063,investor,4,B2,"2,3",NGSL,,,1597,,/ˌɪnˈvɛstər/,n.
+2064,practical,3,B1,"1,2",NGSL,,,1598,,/ˈpræktɪkəl/,adj.
+2065,employment,3,B1,"1,2",NGSL,,,1607,,/ɪmˈplɔɪmənt/,n.
+2066,expectation,4,B2,"2,3",NGSL,,,1606,,/ˌɛkspɛkˈteɪʃən/,n.
+2067,fuel,3,B1,"1,2",NGSL,,,1605,,/fjuəl/,n.
+2068,sexual,4,B2,"2,3",NGSL,,,1609,,/ˈsɛkʃuəl/,adj.
+2069,breath,3,B1,"1,2",NGSL,,,1611,,/brɛθ/,n.
+2070,increasingly,3,B1,"1,2",NGSL,,,1612,,/ˌɪnˈkrisɪŋgli/,adv.
+2071,import,4,B2,"2,3",NGSL,,,1613,,/ˌɪmˈpɔrt/,v.
+2072,engine,3,B1,"1,2",NGSL,,,1617,,/ˈɪnʤən/,n.
+2073,sheet,3,B1,"1,2",NGSL,,,1616,,/ʃit/,n.
+2074,conservative,3,B1,"1,2",NGSL,,,1620,,/kənˈsərvətɪv/,adj.
+2075,notion,3,B1,"1,2",NGSL,,,1619,,/ˈnoʊʃən/,n.
+2076,debt,3,B1,"1,2",NGSL,,,1624,,/dɛt/,n.
+2077,opposition,3,B1,"1,2",NGSL,,,1622,,/ˌɑpəˈzɪʃən/,n.
+2078,relief,4,B2,"2,3",NGSL,,,1623,,/rɪˈlif/,n.
+2079,honor,3,A2/B2,"1,2",NGSL,,,1625,,/ˈɑnər/,"n., v."
+2080,arise,3,B1,"1,2",NGSL,,,1629,,/əraɪz/,v.
+2081,outcome,4,B2,"2,3",NGSL,,,1626,,/ˈaʊtˌkəm/,n.
+2082,musical,3,A2/B2,"1,2",NGSL,,,1630,,/mˈjuzɪkəl/,"adj., n."
+2083,recover,3,B1,"1,2",NGSL,,,1631,,/rɪˈkəvər/,v.
+2084,stretch,3,B1,"1,2",NGSL,,,1633,,/strɛʧ/,v.
+2085,declare,3,B1,"1,2",NGSL,,,1634,,/dɪˈklɛr/,v.
+2086,tiny,3,B1,"1,2",NGSL,,,1636,,/ˈtaɪni/,adj.
+2087,analyze,3,B1,"1,2",NGSL,,,1641,,/ˈænəˌlaɪz/,v.
+2088,mail,3,B1,"1,2",NGSL,,,1643,Y,/meɪl/,"n., v."
+2089,witness,3.5,B1/B2,2,NGSL,,,1642,,/ˈwɪtnəs/,"n., v."
+2090,researcher,3,B1,"1,2",NGSL,,,1645,,/ˈrisərʧər/,n.
+2091,ordinary,3,B1,"1,2",NGSL,,,1646,,/ˈɔrdəˌnɛri/,adj.
+2092,mental,3,B1,"1,2",NGSL,,,1649,,/ˈmɛntəl/,adj.
+2093,selection,3,B1,"1,2",NGSL,,,1647,,/səˈlɛkʃən/,n.
+2094,participant,3,B1,"1,2",NGSL,,,1650,,/pɑrˈtɪsəpənt/,n.
+2095,specifically,4,B2,"2,3",NGSL,,,1653,,/spəˈsɪfɪkli/,adv.
+2096,vision,3,B1,"1,2",NGSL,,,1651,,/ˈvɪʒən/,n.
+2097,capture,3,B1,"1,2",NGSL,,,1658,,/ˈkæpʧər/,"n., v."
+2098,entry,3,B1,"1,2",NGSL,,,1655,,/ˈɛntri/,n.
+2099,fellow,3.5,B1/B2,2,NGSL,,,1656,,/ˈfɛloʊ/,"adj., n."
+2100,discount,3,B1,"1,2",NGSL,,,1660,Y,/ˈdɪskaʊnt/,n.
+2101,peak,4,B2,"2,3",NGSL,,,1661,,/pik/,n.
+2102,tip,3,A2/B2,"1,2",NGSL,,,1659,,/tɪp/,"n., v."
+2103,proportion,3,B1,"1,2",NGSL,,,1663,,/prəˈpɔrʃən/,n.
+2104,constant,4,B2,"2,3",NGSL,,,1668,,/ˈkɑnstənt/,adj.
+2105,significantly,4,B2,"2,3",NGSL,,,1669,,/sɪgˈnɪfɪkəntli/,adv.
+2106,considerable,3,B1,"1,2",NGSL,,,1671,,/kənˈsɪdərəbəl/,adj.
+2107,instruction,3,B1,"1,2",NGSL,,,1672,,/ˌɪnˈstrəkʃən/,n.
+2108,folk,3,B1,"1,2",NGSL,,,1675,,/foʊk/,n.
+2109,guard,3,A2/B2,"1,2",NGSL,,,1677,,/gɑrd/,"n., v."
+2110,surely,3,B1,"1,2",NGSL,,,1676,,/ˈʃʊrli/,adv.
+2111,somewhat,4,B2,"2,3",NGSL,,,1679,,/ˈsəmˈwət/,adv.
+2112,compete,3,B1,"1,2",NGSL,,,1683,,/kəmˈpit/,v.
+2113,joint,3.5,B1/B2,2,NGSL,,,1682,,/ʤɔɪnt/,"adj., n."
+2114,presentation,3,B1,"1,2",NGSL,,,1681,,/ˌprɛzənˈteɪʃən/,n.
+2115,faith,4,B2,"2,3",NGSL,,,1686,,/feɪθ/,n.
+2116,reduction,3,B1,"1,2",NGSL,,,1687,,/rɪˈdəkʃən/,n.
+2117,reserve,3,B1,"1,2",NGSL,,,1688,Y,/rɪˈzərv/,"n., v."
+2118,bore,3,B1,"1,2",NGSL,,,1690,,/bɔr/,v.
+2119,mission,3,B1,"1,2",NGSL,,,1691,,/ˈmɪʃən/,n.
+2120,neighborhood,3,B1,"1,2",NGSL,,,1694,,/ˈneɪbərˌhʊd/,n.
+2121,somehow,3,B1,"1,2",NGSL,,,1692,,/ˈsəmˌhaʊ/,adv.
+2122,tone,3.5,A2/C1,2,NGSL,,,1693,,/toʊn/,"n., v."
+2123,justice,3,B1,"1,2",NGSL,,,1696,,/ˈʤəstɪs/,n.
+2124,employer,4,B2,"2,3",NGSL,,,1702,,/ɪmˈplɔɪər/,n.
+2125,formal,3,B1,"1,2",NGSL,,,1700,,/ˈfɔrməl/,adj.
+2126,religion,3,B1,"1,2",NGSL,,,1701,,/rɪˈlɪʤən/,n.
+2127,latter,3,A2/B2,"1,2",NGSL,,,1704,,/ˈlætər/,"adj., adv."
+2128,reject,3,B1,"1,2",NGSL,,,1703,,/ˈriʤɛkt/,v.
+2129,ban,4,B2,"2,3",NGSL,,,1706,,/bæn/,"n., v."
+2130,index,4,B2,"2,3",NGSL,,,1709,,/ˈɪndɛks/,n.
+2131,protest,3.5,B1/B2,2,NGSL,,,1708,,/ˈproʊˌtɛst/,"n., v."
+2132,frequently,3,B1,"1,2",NGSL,,,1711,,/ˈfrikwɛntli/,adv.
+2133,command,3,B1,"1,2",NGSL,,,1714,,/kəˈmænd/,n.
+2134,electronic,3,B1,"1,2",NGSL,,,1722,,/ˌɪˌlɛkˈtrɑnɪk/,adj.
+2135,impression,3,B1,"1,2",NGSL,,,1717,,/ˌɪmˈprɛʃən/,n.
+2136,unable,3,B1,"1,2",NGSL,,,1718,,/əˈneɪbəl/,adj.
+2137,impose,4,B2,"2,3",NGSL,,,1723,,/ˌɪmˈpoʊz/,v.
+2138,criminal,3.5,B1/B2,2,NGSL,,,1724,,/ˈkrɪmənəl/,"adj., n."
+2139,properly,3,B1,"1,2",NGSL,,,1726,,/ˈprɑpərli/,adv.
+2140,closely,3,B1,"1,2",NGSL,,,1731,,/ˈkloʊsli/,adv.
+2141,multiple,4,B2,"2,3",NGSL,,,1732,,/ˈməltəpəl/,adj.
+2142,legislation,4,B2,"2,3",NGSL,,,1735,,/ˌlɛʤəsˈleɪʃən/,n.
+2143,yield,4,B2,"2,3",NGSL,,,1733,Y,/jild/,v.
+2144,county,3,B1,"1,2",NGSL,,,1736,,/ˈkaʊnti/,n.
+2145,unlike,3,A2/B2,"1,2",NGSL,,,1737,,/ənˈlaɪk/,adj.
+2146,chart,3.5,A2/C1,2,NGSL,,,1741,,/ʧɑrt/,"n., v."
+2147,implement,4,B2,"2,3",NGSL,,,1740,,/ˈɪmpləmənt/,"n., v."
+2148,attach,3,B1,"1,2",NGSL,,,1742,,/əˈtæʧ/,v.
+2149,hell,4,B2,"2,3",NGSL,,,1743,,/hɛl/,n.
+2150,acknowledge,3,B1,"1,2",NGSL,,,1747,,/ækˈnɑlɪʤ/,v.
+2151,household,3,B1,"1,2",NGSL,,,1746,,/ˈhaʊsˌhoʊld/,n.
+2152,reward,3.5,B1/B2,2,NGSL,,,1748,,/rɪˈwɔrd/,"n., v."
+2153,academic,3,B1,"1,2",NGSL,,,1751,,/ˌækəˈdɛmɪk/,adj.
+2154,voter,4,B2,"2,3",NGSL,,,1752,,/ˈvoʊtər/,n.
+2155,accuse,3,B1,"1,2",NGSL,,,1755,,/əˈkjuz/,v.
+2156,furthermore,3,B1,"1,2",NGSL,,,1754,,/ˈfərðərˌmɔr/,adv.
+2157,meanwhile,3,B1,"1,2",NGSL,,,1753,,/ˈminˌwaɪl/,adv.
+2158,absence,3,B1,"1,2",NGSL,,,1758,,/ˈæbsəns/,n.
+2159,wage,4,B2,"2,3",NGSL,,,1757,Y,/weɪʤ/,n.
+2160,construct,3,B1,"1,2",NGSL,,,1759,,/ˈkɑnstrəkt/,v.
+2161,intention,3,B1,"1,2",NGSL,,,1764,,/ˌɪnˈtɛnʧən/,n.
+2162,professor,3,B1,"1,2",NGSL,,,1762,,/prəˈfɛsər/,n.
+2163,rare,3,B1,"1,2",NGSL,,,1763,,/rɛr/,adj.
+2164,remark,3.5,B1/B2,2,NGSL,,,1760,,/rɪˈmɑrk/,"n., v."
+2165,dozen,3,B1,"1,2",NGSL,,,1765,,/ˈdəzən/,n.
+2166,gap,3,B1,"1,2",NGSL,,,1767,,/gæp/,n.
+2167,settlement,3,B1,"1,2",NGSL,,,1766,,/ˈsɛtəlmənt/,n.
+2168,estate,4,B2,"2,3",NGSL,,,1771,,/ɛˈsteɪt/,n.
+2169,minimum,3,B1,"1,2",NGSL,,,1769,,/ˈmɪnəməm/,"adj., n."
+2170,northern,3,B1,"1,2",NGSL,,,1770,,/ˈnɔrðərn/,adj.
+2171,equally,3,B1,"1,2",NGSL,,,1772,,/ˈikwəli/,adv.
+2172,expose,3,B1,"1,2",NGSL,,,1773,,/ɪkˈspoʊz/,v.
+2173,critic,3,B1,"1,2",NGSL,,,1778,,/ˈkrɪtɪk/,n.
+2174,resolve,3,B1,"1,2",NGSL,,,1777,,/riˈzɑlv/,v.
+2175,victory,3,B1,"1,2",NGSL,,,1776,,/ˈvɪktəri/,n.
+2176,emotion,3,B1,"1,2",NGSL,,,1783,,/ˈiˌmoʊʃən/,n.
+2177,permanent,3,B1,"1,2",NGSL,,,1782,,/ˈpərmɑˌnɛnt/,adj.
+2178,enemy,3,B1,"1,2",NGSL,,,1787,,/ˈɛnəmi/,n.
+2179,urge,3.5,B1/B2,2,NGSL,,,1786,,/ərʤ/,"n., v."
+2180,appoint,3,B1,"1,2",NGSL,,,1788,,/əˈpɔɪnt/,v.
+2181,prior,4,B2,"2,3",NGSL,,,1792,,/praɪər/,adj.
+2182,priority,4,B2,"2,3",NGSL,,,1793,,/praɪˈɔrəti/,n.
+2183,phrase,3,B1,"1,2",NGSL,,,1795,,/freɪz/,n.
+2184,stable,3,B1,"1,2",NGSL,,,1797,,/ˈsteɪbəl/,adj.
+2185,merely,3,B1,"1,2",NGSL,,,1798,,/ˈmɪrli/,adv.
+2186,resolution,4,B2,"2,3",NGSL,,,1799,,/ˌrɛzəˈluʃən/,n.
+2187,injury,3,B1,"1,2",NGSL,,,1801,,/ˈɪnʤəri/,n.
+2188,producer,3,B1,"1,2",NGSL,,,1804,,/prəˈdusər/,n.
+2189,regional,3,B1,"1,2",NGSL,,,1805,,/ˈriʤənəl/,adj.
+2190,vast,3,B1,"1,2",NGSL,,,1802,,/væst/,adj.
+2191,accompany,3,B1,"1,2",NGSL,,,1811,,/əˈkəmpəni/,v.
+2192,draft,4,B2,"2,3",NGSL,,,1809,Y,/dræft/,n.
+2193,immediate,3,B1,"1,2",NGSL,,,1806,,/ˌɪˈmiˌdiət/,adj.
+2194,incident,3,B1,"1,2",NGSL,,,1807,,/ˈɪnsədənt/,n.
+2195,slip,3,B1,"1,2",NGSL,,,1810,,/slɪp/,"n., v."
+2196,politician,3,B1,"1,2",NGSL,,,1812,,/ˌpɑləˈtɪʃən/,n.
+2197,salary,4,B2,"2,3",NGSL,,,1816,,/ˈsæləri/,n.
+2198,illustrate,4,B2,"2,3",NGSL,,,1817,,/ˈɪləˌstreɪt/,v.
+2199,imply,4,B2,"2,3",NGSL,,,1818,,/ˌɪmˈplaɪ/,v.
+2200,liberal,4,B2,"2,3",NGSL,,,1821,,/ˈlɪˌbərəl/,adj.
+2201,temporary,3,B1,"1,2",NGSL,,,1820,,/ˈtɛmpərˌɛri/,adj.
+2202,qualify,3,B1,"1,2",NGSL,,,1823,,/kˈwɑləˌfaɪ/,v.
+2203,competitive,3,B1,"1,2",NGSL,,,1824,,/kəmˈpɛtɪtɪv/,adj.
+2204,core,4,B2,"2,3",NGSL,,,1830,,/kɔr/,n.
+2205,disk,3,B1,"1,2",NGSL,,,1829,,/dɪsk/,n.
+2206,emotional,3,B1,"1,2",NGSL,,,1831,,/ˈiˌmoʊʃənəl/,adj.
+2207,aircraft,4,B2,"2,3",NGSL,,,1832,,/ˈɛrˌkræft/,n.
+2208,existence,3,B1,"1,2",NGSL,,,1835,,/ɪgˈzɪstəns/,n.
+2209,panel,4,B2,"2,3",NGSL,,,1837,Y,/ˈpænəl/,n.
+2210,prime,4,B2,"2,3",NGSL,,,1838,,/praɪm/,adj.
+2211,emphasize,3,B1,"1,2",NGSL,,,1840,,/ˈɛmfəˌsaɪz/,v.
+2212,maximum,3,B1,"1,2",NGSL,,,1841,,/ˈmæksəməm/,"adj., n."
+2213,effectively,4,B2,"2,3",NGSL,,,1842,,/ˈifɛktɪvli/,adv.
+2214,initiative,4,B2,"2,3",NGSL,,,1845,,/ˌɪˈnɪʃətɪv/,n.
+2215,sharp,3.5,B1/B2,2,NGSL,,,1846,,/ʃɑrp/,"adj., adv."
+2216,motion,4,B2,"2,3",NGSL,,,1848,,/ˈmoʊʃən/,n.
+2217,complicate,3,B1,"1,2",NGSL,,,1851,,/ˈkɑmpləˌkeɪt/,v.
+2218,disappoint,3,B1,"1,2",NGSL,,,1853,,/ˌdɪsəˈpɔɪnt/,v.
+2219,discipline,4,B2,"2,3",NGSL,,,1852,,/ˈdɪsəplən/,n.
+2220,assumption,4,B2,"2,3",NGSL,,,1855,,/əˈsəmpʃən/,n.
+2221,extreme,3,B1,"1,2",NGSL,,,1857,,/ɪkˈstrim/,adj.
+2222,forth,3,B1,"1,2",NGSL,,,1860,,/fɔrθ/,adv.
+2223,reputation,3,B1,"1,2",NGSL,,,1859,,/ˌrɛpjəˈteɪʃən/,n.
+2224,negotiation,3,B1,"1,2",NGSL,,,1861,,/nɪˌgoʊʃiˈeɪʃən/,n.
+2225,crash,3,B1,"1,2",NGSL,,,1867,,/kræʃ/,"n., v."
+2226,democracy,3,B1,"1,2",NGSL,,,1864,,/dɪˈmɑkrəsi/,n.
+2227,observation,3,B1,"1,2",NGSL,,,1868,,/ˌɑbzərˈveɪʃən/,n.
+2228,concentration,3,B1,"1,2",NGSL,,,1870,,/ˌkɑnsənˈtreɪʃən/,n.
+2229,implication,4,B2,"2,3",NGSL,,,1871,,/ˌɪmpləˈkeɪʃən/,n.
+2230,defend,3,B1,"1,2",NGSL,,,1874,,/dɪˈfɛnd/,v.
+2231,deserve,3,B1,"1,2",NGSL,,,1872,,/dɪˈzərv/,v.
+2232,classic,3,A2/B2,"1,2",NGSL,,,1875,,/ˈklæsɪk/,"adj., n."
+2233,collapse,3.5,B1/B2,2,NGSL,,,1879,,/kəˈlæps/,"n., v."
+2234,interaction,3,B1,"1,2",NGSL,,,1877,,/ˌɪnərˈækʃən/,n.
+2235,fundamental,4,B2,"2,3",NGSL,,,1881,,/ˌfəndəˈmɛnəl/,adj.
+2236,soul,3,B1,"1,2",NGSL,,,1884,,/soʊl/,n.
+2237,capable,3,B1,"1,2",NGSL,,,1885,,/ˈkeɪpəbəl/,adj.
+2238,defeat,3.5,B1/B2,2,NGSL,,,1886,,/dɪˈfit/,"n., v."
+2239,enhance,4,B2,"2,3",NGSL,,,1889,,/ɛnˈhæns/,v.
+2240,presidential,4,B2,"2,3",NGSL,,,1887,,/ˌprɛzɪˈdɛnʃəl/,adj.
+2241,proud,3,B1,"1,2",NGSL,,,1890,,/praʊd/,adj.
+2242,distinguish,3,B1,"1,2",NGSL,,,1893,,/dɪˈstɪŋgwɪʃ/,v.
+2243,substantial,3,B1,"1,2",NGSL,,,1894,,/səbˈstænʃəl/,adj.
+2244,breast,3,B1,"1,2",NGSL,,,1900,,/brɛst/,n.
+2245,manufacturer,4,B2,"2,3",NGSL,,,1896,,/ˌmænjəˈfækʧərər/,n.
+2246,nearby,3,B1,"1,2",NGSL,,,1895,,/ˈnɪrˈbaɪ/,"adj., adv."
+2247,personally,3,B1,"1,2",NGSL,,,1899,,/ˈpərsənəli/,adv.
+2248,slide,3,A2/B2,"1,2",NGSL,,,1897,,/slaɪd/,"n., v."
+2249,valuable,3,B1,"1,2",NGSL,,,1898,,/ˈvæljəbəl/,adj.
+2250,accommodation,4,B2,"2,3",NGSL,,,1903,,/əˌkɑməˈdeɪʃən/,n.
+2251,approximately,3,B1,"1,2",NGSL,,,1902,,/əˈprɑksəmətli/,adv.
+2252,climate,3,B1,"1,2",NGSL,,,1906,,/ˈklaɪmɪt/,n.
+2253,cope,4,B2,"2,3",NGSL,,,1901,,/koʊp/,v.
+2254,highlight,3.5,B1/B2,2,NGSL,,,1904,,/ˈhaɪˌlaɪt/,"n., v."
+2255,corporation,4,B2,"2,3",NGSL,,,1909,,/ˌkɔrpərˈeɪʃən/,n.
+2256,exception,4,B2,"2,3",NGSL,,,1908,,/ɪkˈsɛpʃən/,n.
+2257,chip,4,B2,"2,3",NGSL,,,1910,,/ʧɪp/,n.
+2258,encounter,3.5,B1/B2,2,NGSL,,,1912,,/ɪnˈkaʊnər/,"n., v."
+2259,massive,3,B1,"1,2",NGSL,,,1923,,/ˈmæsɪv/,adj.
+2260,output,4,B2,"2,3",NGSL,,,1921,,/ˈaʊtˌpʊt/,n.
+2261,southern,3,B1,"1,2",NGSL,,,1920,,/ˈsəðərn/,adj.
+2262,urban,4,B2,"2,3",NGSL,,,1918,,/ˈərbən/,adj.
+2263,calculate,3,B1,"1,2",NGSL,,,1925,,/ˈkælkjəˌleɪt/,v.
+2264,install,3,B1,"1,2",NGSL,,,1924,,/ˌɪnˈstɔl/,v.
+2265,mathematics,3,B1,"1,2",NGSL,,,1927,,/ˌmæθəˈmætɪks/,n.
+2266,upper,3,B1,"1,2",NGSL,,,1928,,/ˈəpər/,adj.
+2267,creation,4,B2,"2,3",NGSL,,,1929,,/kriˈeɪʃən/,n.
+2268,occupy,3,B1,"1,2",NGSL,,,1930,,/ˈɑkjəˌpaɪ/,v.
+2269,outline,3.5,B1/B2,2,NGSL,,,1931,,/ˈaʊˌtlaɪn/,"n., v."
+2270,sufficient,3,B1,"1,2",NGSL,,,1932,,/səˈfɪʃənt/,adj.
+2271,update,3.5,B1/B2,2,NGSL,,,1933,,/ˈəpˌdeɪt/,"n., v."
+2272,illness,3,B1,"1,2",NGSL,,,1938,,/ˈɪlnəs/,n.
+2273,journalist,3,B1,"1,2",NGSL,,,1939,,/ˈʤərnəlɪst/,n.
+2274,preserve,3,B1,"1,2",NGSL,,,1935,,/prɪˈzərv/,v.
+2275,split,3,A2/B1/B2,"1,2",NGSL,,,1936,,/splɪt/,"adj., n."
+2276,swing,4,B2,"2,3",NGSL,,,1937,,/swɪŋ/,"n., v."
+2277,consistent,4,B2,"2,3",NGSL,,,1942,,/kənˈsɪstənt/,adj.
+2278,aside,3,B1,"1,2",NGSL,,,1944,,/əˈsaɪd/,adv.
+2279,originally,4,B2,"2,3",NGSL,,,1943,,/ərˈɪʤənəli/,adv.
+2280,comfort,3,B1,"1,2",NGSL,,,1945,,/ˈkəmfərt/,n.
+2281,secondly,4,B2,"2,3",NGSL,,,1946,,/ˈsɛkəndli/,adv.
+2282,gene,3,B1,"1,2",NGSL,,,1948,,/ʤin/,n.
+2283,plot,4,B2,"2,3",NGSL,,,1951,,/plɑt/,n.
+2284,prospect,4,B2,"2,3",NGSL,,,1949,,/ˈprɑspɛkt/,n.
+2285,severe,3,B1,"1,2",NGSL,,,1947,,/səˈvɪr/,adj.
+2286,integrate,4,B2,"2,3",NGSL,,,1955,,/ˈɪnəˌgreɪt/,v.
+2287,primarily,3,B1,"1,2",NGSL,,,1954,,/praɪˈmɛrəli/,adv.
+2288,bet,3,B1,"1,2",NGSL,,,1958,,/bɛt/,v.
+2289,convention,4,B2,"2,3",NGSL,,,1957,,/kənˈvɛnʃən/,n.
+2290,criticism,4,B2,"2,3",NGSL,,,1956,,/ˈkrɪtɪˌsɪzəm/,n.
+2291,retain,3,B1,"1,2",NGSL,,,1959,,/rɪˈteɪn/,v.
+2292,sequence,3,B1,"1,2",NGSL,,,1960,,/ˈsikwəns/,n.
+2293,plain,3,B1,"1,2",NGSL,,,1961,,/pleɪn/,adj.
+2294,abandon,3,B1,"1,2",NGSL,,,1965,,/əˈbændən/,v.
+2295,calm,3,B1,"1,2",NGSL,,,1964,,/kɑm/,adj.
+2296,examination,3,B1,"1,2",NGSL,,,1966,,/ɪgˌzæməˈneɪʃən/,n.
+2297,rural,4,B2,"2,3",NGSL,,,1963,,/ˈrʊrəl/,adj.
+2298,volunteer,3.5,B1/B2,2,NGSL,,,1962,,/ˌvɑlənˈtɪr/,"n., v."
+2299,rapidly,3,B1,"1,2",NGSL,,,1968,,/ˈræpədli/,adv.
+2300,delight,3.5,B1/B2,2,NGSL,,,1971,,/dɪˈlaɪt/,"n., v."
+2301,efficient,3,B1,"1,2",NGSL,,,1969,,/ɪˈfɪʃənt/,adj.
+2302,revolution,4,B2,"2,3",NGSL,,,1970,,/ˌrɛvəˈluʃən/,n.
+2303,dramatic,3,B1,"1,2",NGSL,,,1975,,/drəˈmætɪk/,adj.
+2304,lean,3.5,B1/B2,2,NGSL,,,1974,,/lin/,"adj., v."
+2305,differ,3,B1,"1,2",NGSL,,,1976,,/ˈdɪfər/,v.
+2306,crucial,4,B2,"2,3",NGSL,,,1983,,/ˈkruʃəl/,adj.
+2307,derive,3,B1,"1,2",NGSL,,,1982,,/dəraɪv/,v.
+2308,distribute,3,B1,"1,2",NGSL,,,1980,,/dɪˈstrɪbjut/,v.
+2309,intellectual,4,B2,"2,3",NGSL,,,1981,,/ˌɪnəˈlɛkʧuəl/,"adj., n."
+2310,crop,3,B1,"1,2",NGSL,,,1986,,/krɑp/,n.
+2311,interpretation,4,B2,"2,3",NGSL,,,1989,,/ˌɪnˌtərprɪˈteɪʃən/,n.
+2312,minority,3,B1,"1,2",NGSL,,,1987,,/məˈnɔrəti/,n.
+2313,origin,3,B1,"1,2",NGSL,,,1988,,/ˈɔrəʤən/,n.
+2314,unemployment,3,B1,"1,2",NGSL,,,1984,,/ˌənɪmˈplɔɪmənt/,n.
+2315,educate,3,B1,"1,2",NGSL,,,1993,,/ˈɛʤəˌkeɪt/,v.
+2316,gentleman,3,B1,"1,2",NGSL,,,1990,,/ˈʤɛnəlmən/,n.
+2317,landscape,3.5,A2/C1,2,NGSL,,,1992,,/ˈlænˌskeɪp/,"n., v."
+2318,exhibit,4,B2,"2,3",NGSL,,,1996,,/ɪgˈzɪbɪt/,v.
+2319,minor,3,B1,"1,2",NGSL,,,1997,,/ˈmaɪnər/,adj.
+2320,achievement,3,B1,"1,2",NGSL,,,2001,,/əˈʧivmənt/,n.
+2321,hunt,3,B1,"1,2",NGSL,,,1998,,/hənt/,"n., v."
+2322,negotiate,3,B1,"1,2",NGSL,,,2002,,/nɪˈgoʊʃiˌeɪt/,v.
+2323,dominate,4,B2,"2,3",NGSL,,,2003,,/ˈdɑməˌneɪt/,v.
+2324,acquisition,4,B2,"2,3",NGSL,,,2010,,/ˌækwəˈzɪʃən/,n.
+2325,peer,4,B2,"2,3",NGSL,,,2007,,/pɪr/,n.
+2326,pension,4,B2,"2,3",NGSL,,,2008,,/ˈpɛnʃən/,n.
+2327,prize,3,B1,"1,2",NGSL,,,2005,,/praɪz/,n.
+2328,supplier,4,B2,"2,3",NGSL,,,2004,,/səˈplaɪər/,n.
+2329,typically,3,B1,"1,2",NGSL,,,2006,,/ˈtɪpɪkəli/,adv.
+2330,wing,4,B1/C1,"2,3",NGSL,,,2009,,/wɪŋ/,n.
+2331,assistance,3,B1,"1,2",NGSL,,,2015,,/əˈsɪstəns/,n.
+2332,electricity,3,B1,"1,2",NGSL,,,2014,,/ɪˌlɛkˈtrɪsəti/,n.
+2333,laughter,3,B1,"1,2",NGSL,,,2011,,/ˈlæftər/,n.
+2334,recognition,4,B2,"2,3",NGSL,,,2013,,/ˌrɛkɪgˈnɪʃən/,n.
+2335,retirement,4,B2,"2,3",NGSL,,,2017,,/rɪˈtaɪərmənt/,n.
+2336,ultimately,4,B2,"2,3",NGSL,,,2020,,/ˈəltəmətli/,adv.
+2337,variation,4,B2,"2,3",NGSL,,,2019,,/ˌvɛriˈeɪʃən/,n.
+2338,layer,3,B1,"1,2",NGSL,,,2024,,/leɪər/,n.
+2339,proof,3,B1,"1,2",NGSL,,,2021,,/pruf/,n.
+2340,soil,3.5,B1/B2,2,NGSL,,,2022,,/sɔɪl/,"n., v."
+2341,upset,3,A2/B2,"1,2",NGSL,,,2025,,/ˈəpˌsɛt/,"adj., v."
+2342,dispute,4,B2,"2,3",NGSL,,,2029,,/dɪˈspjut/,n.
+2343,preparation,3,B1,"1,2",NGSL,,,2028,,/ˌprɛpərˈeɪʃən/,n.
+2344,agenda,3,B1,"1,2",NGSL,,,2030,,/əˈʤɛndə/,n.
+2345,edition,3,B1,"1,2",NGSL,,,2032,,/ɪˈdɪʃən/,n.
+2346,emphasis,3,B1,"1,2",NGSL,,,2031,,/ˈɛmfəsɪs/,n.
+2347,honest,3,B1,"1,2",NGSL,,,2035,,/ˈɑnəst/,adj.
+2348,retail,3,B1,"1,2",NGSL,,,2037,,/ˈriˌteɪl/,n.
+2349,undertake,4,B2,"2,3",NGSL,,,2036,,/ˈəndərˌteɪk/,v.
+2350,unlikely,3,B1,"1,2",NGSL,,,2039,,/ənˈlaɪkli/,adj.
+2351,wire,3.5,B1/B2,2,NGSL,,,2038,Y,/waɪər/,"n., v."
+2352,gay,3,B1,"1,2",NGSL,,,2040,,/geɪ/,adj.
+2353,publication,4,B2,"2,3",NGSL,,,2041,,/ˌpəblɪˈkeɪʃən/,n.
+2354,slight,3.5,B1/B2,2,NGSL,,,2042,,/slaɪt/,"adj., n."
+2355,restrict,3,B1,"1,2",NGSL,,,2046,,/riˈstrɪkt/,v.
+2356,inch,3,A2/B2,"1,2",NGSL,,,2048,,/ɪnʧ/,"n., v."
+2357,trace,3.5,B1/B2,2,NGSL,,,2047,,/treɪs/,"n., v."
+2358,enterprise,4,B2,"2,3",NGSL,,,2051,,/ˈɛnərˌpraɪz/,n.
+2359,owe,3,B1,"1,2",NGSL,,,2053,,/oʊ/,v.
+2360,solid,3,B1,"1,2",NGSL,,,2050,,/ˈsɑləd/,adj.
+2361,governor,3,B1,"1,2",NGSL,,,2054,,/ˈgəvərnər/,n.
+2362,arrival,3,B1,"1,2",NGSL,,,2058,,/ərˈaɪvəl/,n.
+2363,pitch,4,B2,"2,3",NGSL,,,2057,,/pɪʧ/,"n., v."
+2364,port,3,B1,"1,2",NGSL,,,2056,,/pɔrt/,n.
+2365,contemporary,4,B2,"2,3",NGSL,,,2059,,/kənˈtɛmpərˌɛri/,adj.
+2366,ease,4,B2,"2,3",NGSL,,,2061,,/iz/,"n., v."
+2367,assure,4,B2,"2,3",NGSL,,,2064,,/əˈʃʊr/,v.
+2368,profile,4,B2,"2,3",NGSL,,,2065,,/ˈproʊˌfaɪl/,n.
+2369,specialist,3,B1,"1,2",NGSL,,,2063,,/ˈspɛʃəlɪst/,n.
+2370,crack,4,B2,"2,3",NGSL,,,2068,,/kræk/,"n., v."
+2371,numerous,3,B1,"1,2",NGSL,,,2069,,/ˈnumərəs/,adj.
+2372,submit,4,B2,"2,3",NGSL,,,2070,,/səbˈmɪt/,v.
+2373,symptom,3,B1,"1,2",NGSL,,,2071,,/ˈsɪmptəm/,n.
+2374,era,3,B1,"1,2",NGSL,,,2073,,/ˈɪrə/,n.
+2375,virtually,4,B2,"2,3",NGSL,,,2072,,/ˈvərʧuəli/,adv.
+2376,tension,3,B1,"1,2",NGSL,,,2075,,/ˈtɛnʃən/,n.
+2377,cable,4,B2,"2,3",NGSL,,,2076,,/ˈkeɪbəl/,n.
+2378,input,4,B2,"2,3",NGSL,,,2079,,/ˈɪnˌpʊt/,n.
+2379,sensitive,4,B2,"2,3",NGSL,,,2077,,/ˈsɛnsɪtɪv/,adj.
+2380,eliminate,3,B1,"1,2",NGSL,,,2082,,/ɪˈlɪməˌneɪt/,v.
+2381,prisoner,3,B1,"1,2",NGSL,,,2081,,/ˈprɪzənər/,n.
+2382,recruit,4,B2,"2,3",NGSL,,,2087,,/rɪˈkrut/,v.
+2383,secondary,4,B2,"2,3",NGSL,,,2085,,/ˈsɛkənˌdɛri/,adj.
+2384,welfare,4,B2,"2,3",NGSL,,,2086,,/ˈwɛlˌfɛr/,n.
+2385,exclude,4,B2,"2,3",NGSL,,,2088,,/ɪkˈsklud/,v.
+2386,persuade,3,B1,"1,2",NGSL,,,2091,,/pərsˈweɪd/,v.
+2387,grand,4,B2,"2,3",NGSL,,,2093,,/grænd/,adj.
+2388,inspire,3,B1,"1,2",NGSL,,,2092,,/ˌɪnˈspaɪr/,v.
+2389,crew,4,B2,"2,3",NGSL,,,2095,,/kru/,n.
+2390,phenomenon,3,B1,"1,2",NGSL,,,2096,,/fəˈnɑməˌnɑn/,n.
+2391,pupil,4,B1/C1,"2,3",NGSL,,,2097,,/ˈpjupəl/,n.
+2392,assist,3,B1,"1,2",NGSL,,,2099,,/əˈsɪst/,v.
+2393,restore,3,B1,"1,2",NGSL,,,2100,,/rɪˈstɔr/,v.
+2394,alter,4,B2,"2,3",NGSL,,,2102,,/ˈɔltər/,v.
+2395,formula,3,B1,"1,2",NGSL,,,2101,,/ˈfɔrmjələ/,n.
+2396,perceive,4,B2,"2,3",NGSL,,,2103,,/pərˈsiv/,v.
+2397,routine,3,B1,"1,2",NGSL,,,2104,,/ruˈtin/,n.
+2398,stare,3,B1,"1,2",NGSL,,,2106,,/stɛr/,v.
+2399,convert,4,B2,"2,3",NGSL,,,2110,,/ˈkɑnvərt/,v.
+2400,steady,3,B1,"1,2",NGSL,,,2111,,/ˈstɛdi/,adj.
+2401,supporter,3,B1,"1,2",NGSL,,,2109,,/səˈpɔrtər/,n.
+2402,disaster,3,B1,"1,2",NGSL,,,2117,,/dɪˈzæstər/,n.
+2403,pace,4,B1/C1,"2,3",NGSL,,,2118,,/peɪs/,"n., v."
+2404,sail,4,B2,"2,3",NGSL,,,2116,,/seɪl/,v.
+2405,devote,4,B2,"2,3",NGSL,,,2120,,/dɪˈvoʊt/,v.
+2406,fascinate,3,B1,"1,2",NGSL,,,2124,,/ˈfæsəˌneɪt/,v.
+2407,justify,4,B2,"2,3",NGSL,,,2122,,/ˈʤəstəˌfaɪ/,v.
+2408,vital,4,B2,"2,3",NGSL,,,2123,,/ˈvaɪtəl/,adj.
+2409,external,4,B2,"2,3",NGSL,,,2125,,/ɪkˈstərnəl/,adj.
+2410,spare,4,B2,"2,3",NGSL,,,2126,Y,/spɛr/,"adj., v."
+2411,whenever,3,B1,"1,2",NGSL,,,2127,,/wɛˈnɛvər/,adv.
+2412,depression,3,B1,"1,2",NGSL,,,2128,,/dɪˈprɛʃən/,n.
+2413,distinction,3,B1,"1,2",NGSL,,,2132,,/dɪˈstɪŋkʃən/,n.
+2414,guilty,3,B1,"1,2",NGSL,,,2129,,/ˈgɪlti/,adj.
+2415,satisfaction,3,B1,"1,2",NGSL,,,2133,,/ˌsætɪsˈfækʃən/,n.
+2416,obligation,4,B2,"2,3",NGSL,,,2137,,/ˌɑbləˈgeɪʃən/,n.
+2417,sweep,4,B2,"2,3",NGSL,,,2136,,/swip/,v.
+2418,evaluate,4,B2,"2,3",NGSL,,,2139,,/ɪˈvæljuˌeɪt/,v.
+2419,anger,3,B1,"1,2",NGSL,,,2140,,/ˈæŋgər/,n.
+2420,perception,4,B2,"2,3",NGSL,,,2142,,/pərˈsɛpʃən/,n.
+2421,pub,3,B1,"1,2",NGSL,,,2141,,/pəb/,n.
+2422,currency,3,B1,"1,2",NGSL,,,2144,,/ˈkərənsi/,n.
+2423,database,4,B2,"2,3",NGSL,,,2145,,/ˈdætəˌbeɪs/,n.
+2424,initially,3,B1,"1,2",NGSL,,,2146,,/ˌɪˈnɪʃəli/,adv.
+2425,naturally,3,B1,"1,2",NGSL,,,2143,,/ˈnæʧərəli/,adv.
+2426,rarely,3,B1,"1,2",NGSL,,,2149,,/ˈrɛrli/,adv.
+2427,stream,3,B1,"1,2",NGSL,,,2148,,/strim/,"n., v."
+2428,territory,4,B2,"2,3",NGSL,,,2147,,/ˈtɛrɪˌtɔri/,n.
+2429,apparent,3,B1,"1,2",NGSL,,,2151,,/əˈpɛrənt/,adj.
+2430,height,3,B1,"1,2",NGSL,,,2150,,/haɪt/,n.
+2431,western,4,B2,"2,3",NGSL,,,2152,,/ˈwɛstərn/,adj.
+2432,constantly,3,B1,"1,2",NGSL,,,2154,,/ˈkɑnstəntli/,adv.
+2433,expansion,4,B2,"2,3",NGSL,,,2153,,/ɪkˈspænʧən/,n.
+2434,muscle,3,B1,"1,2",NGSL,,,2155,,/ˈməsəl/,n.
+2435,scare,3,B1,"1,2",NGSL,,,2156,,/skɛr/,v.
+2436,disorder,4,B2,"2,3",NGSL,,,2165,,/dɪˈsɔrdər/,n.
+2437,withdraw,4,B2,"2,3",NGSL,,,2163,,/wɪθˈdrɔ/,v.
+2438,demonstration,3,B1,"1,2",NGSL,,,2169,,/ˌdɛmənˈstreɪʃən/,n.
+2439,analyst,4,B2,"2,3",NGSL,,,2170,,/ˈænəlɪst/,n.
+2440,platform,3,B1,"1,2",NGSL,,,2171,,/ˈplætˌfɔrm/,n.
+2441,steel,3,B1,"1,2",NGSL,,,2172,,/stil/,n.
+2442,transform,3,B1,"1,2",NGSL,,,2174,,/ˈtrænsfɔrm/,v.
+2443,designer,3.5,B1/B2,2,NGSL,,,2178,,/dɪˈzaɪnər/,"adj., n."
+2444,foundation,3,B1,"1,2",NGSL,,,2177,,/faʊnˈdeɪʃən/,n.
+2445,restriction,4,B2,"2,3",NGSL,,,2176,,/riˈstrɪkʃən/,n.
+2446,strain,3.5,B1/B2,2,NGSL,,,2179,,/streɪn/,"n., v."
+2447,wound,3.5,B1/B2,2,NGSL,,,2175,,/wund/,"n., v."
+2448,trail,3.5,B1/B2,2,NGSL,,,2183,,/treɪl/,"n., v."
+2449,extension,4,B2,"2,3",NGSL,,,2186,,/ɪkˈstɛnʃən/,n.
+2450,tank,3,B1,"1,2",NGSL,,,2189,,/tæŋk/,n.
+2451,evil,4,B2,"2,3",NGSL,,,2190,,/ˈivəl/,"adj., n."
+2452,invitation,3,B1,"1,2",NGSL,,,2194,,/ˌɪnvɪˈteɪʃən/,n.
+2453,remarkable,3,B1,"1,2",NGSL,,,2191,,/rɪˈmɑrkəbəl/,adj.
+2454,transition,4,B2,"2,3",NGSL,,,2195,,/trænˈzɪʃən/,n.
+2455,tune,3.5,A2/C1,2,NGSL,,,2192,,/tun/,"n., v."
+2456,adviser,3,B1,"1,2",NGSL,,,2201,,/ædˈvaɪzər/,n.
+2457,bid,4,B2,"2,3",NGSL,,,2197,,/bɪd/,v.
+2458,breed,3.5,B1/B2,2,NGSL,,,2198,,/brid/,"n., v."
+2459,extraordinary,3,B1,"1,2",NGSL,,,2199,,/ˌɛkstrəˈɔrdəˌnɛri/,adj.
+2460,stem,3,B1,"1,2",NGSL,,,2202,,/stɛm/,v.
+2461,reverse,4,B2,"2,3",NGSL,,,2203,,/rɪˈvərs/,v.
+2462,agricultural,3,B1,"1,2",NGSL,,,2212,,/ˌægrɪˈkəlʧərəl/,adj.
+2463,alcohol,3,B1,"1,2",NGSL,,,2214,,/ˈælkəˌhɑl/,n.
+2464,competitor,3,B1,"1,2",NGSL,,,2213,,/kəmˈpɛtɪtər/,n.
+2465,van,3,B1,"1,2",NGSL,,,2217,,/væn/,n.
+2466,curve,3,B1,"1,2",NGSL,,,2220,,/kərv/,n.
+2467,overcome,3,B1,"1,2",NGSL,,,2222,,/ˈoʊvərˌkəm/,v.
+2468,depth,3,B1,"1,2",NGSL,,,2224,,/dɛpθ/,n.
+2469,giant,3,B1,"1,2",NGSL,,,2227,,/ʤaɪənt/,adj.
+2470,log,3,B1,"1,2",NGSL,,,2226,,/lɔg/,n.
+2471,extensive,4,B2,"2,3",NGSL,,,2231,,/ɪkˈstɛnsɪv/,adj.
+2472,god,4,B2,"2,3",NGSL,,,2228,,/gɑd/,n.
+2473,portion,4,B2,"2,3",NGSL,,,2229,,/ˈpɔrʃən/,n.
+2474,substance,4,B2,"2,3",NGSL,,,2230,,/ˈsəbstəns/,n.
+2475,interpret,4,B2,"2,3",NGSL,,,2232,,/ˌɪnˈtərprət/,v.
+2476,consult,4,B2,"2,3",NGSL,,,2237,,/kənˈsəlt/,v.
+2477,harm,3,A2/B2,"1,2",NGSL,,,2236,,/hɑrm/,"n., v."
+2478,strip,3.5,B1/B2,2,NGSL,,,2240,,/strɪp/,"n., v."
+2479,vice,3,B1,"1,2",NGSL,,,2245,,/vaɪs/,adj.
+2480,behave,3,B1,"1,2",NGSL,,,2248,,/bɪˈheɪv/,v.
+2481,dimension,4,B2,"2,3",NGSL,,,2250,,/dɪˈmɛnʃən/,n.
+2482,loud,3,B1,"1,2",NGSL,,,2249,,/laʊd/,"adj., adv."
+2483,radical,4,B2,"2,3",NGSL,,,2246,,/ˈrædɪkəl/,n.
+2484,similarly,3,B1,"1,2",NGSL,,,2247,,/ˈsɪmələrli/,adv.
+2485,infection,3,B1,"1,2",NGSL,,,2252,,/ˌɪnˈfɛkʃən/,n.
+2486,efficiency,3,B1,"1,2",NGSL,,,2254,,/ɪˈfɪʃənsi/,n.
+2487,resort,4,B1/C1,"2,3",NGSL,,,2258,,/rɪˈzɔrt/,"n., v."
+2488,blind,3,B1,"1,2",NGSL,,,2263,,/blaɪnd/,adj.
+2489,broadcast,3.5,B1/B2,2,NGSL,,,2260,,/ˈbrɔdˌkæst/,"n., v."
+2490,iron,3,B1,"1,2",NGSL,,,2259,,/aɪərn/,"n., v."
+2491,membership,3,B1,"1,2",NGSL,,,2261,,/ˈmɛmbərˌʃɪp/,n.
+2492,bend,3,A2/B2,"1,2",NGSL,,,2268,,/bɛnd/,"n., v."
+2493,bloody,4,B2,"2,3",NGSL,,,2265,,/ˈblədi/,"adj., adv."
+2494,pure,3,B1,"1,2",NGSL,,,2264,,/pjʊr/,adj.
+2495,quantity,3,B1,"1,2",NGSL,,,2267,,/kˈwɑntəti/,n.
+2496,briefly,3,B1,"1,2",NGSL,,,2270,,/ˈbrifli/,adv.
+2497,mature,4,B2,"2,3",NGSL,,,2269,,/məˈʧʊr/,adj.
+2498,sustain,4,B2,"2,3",NGSL,,,2273,,/səˈsteɪn/,v.
+2499,poverty,3,B1,"1,2",NGSL,,,2275,,/ˈpɑvərti/,n.
+2500,newly,3,B1,"1,2",NGSL,,,2278,,/ˈnuli/,adv.
+2501,sponsor,3.5,B1/B2,2,NGSL,,,2281,,/ˈspɑnsər/,"n., v."
+2502,boot,3,B1,"1,2",NGSL,,,2282,,/but/,n.
+2503,accurate,3,B1,"1,2",NGSL,,,2283,,/ˈækjərət/,adj.
+2504,burden,3.5,B1/B2,2,NGSL,,,2286,,/ˈbərdən/,"n., v."
+2505,dealer,3,B1,"1,2",NGSL,,,2284,,/ˈdilər/,n.
+2506,desert,3.5,A2/C1,2,NGSL,,,2287,,/ˈdɛzərt/,"n., v."
+2507,mate,4,B2,"2,3",NGSL,,,2288,,/meɪt/,n.
+2508,occasionally,3,B1,"1,2",NGSL,,,2289,,/ɔˈkeɪʒənəˌli/,adv.
+2509,discovery,3,B1,"1,2",NGSL,,,2292,,/ˌdɪˈskəvri/,n.
+2510,resistance,4,B2,"2,3",NGSL,,,2293,,/rɪˈzɪstəns/,n.
+2511,frequency,3,B1,"1,2",NGSL,,,2295,,/ˈfrikwənsi/,n.
+2512,philosophy,3,B1,"1,2",NGSL,,,2298,,/fəˈlɑsəfi/,n.
+2513,tap,3,A2/B2,"1,2",NGSL,,,2297,,/tæp/,"n., v."
+2514,attribute,4,B2,"2,3",NGSL,,,2300,,/əˈtrɪˌbjut/,"n., v."
+2515,approval,3,B1,"1,2",NGSL,,,2302,,/əˈpruvəl/,n.
+2516,entitle,4,B2,"2,3",NGSL,,,2304,,/ɪnˈtaɪtəl/,v.
+2517,grab,3,B1,"1,2",NGSL,,,2303,,/græb/,v.
+2518,involvement,4,B2,"2,3",NGSL,,,2306,,/ˌɪnˈvɑlvmənt/,n.
+2519,conventional,4,B2,"2,3",NGSL,,,2308,,/kənˈvɛnʃənəl/,adj.
+2520,digital,3,B1,"1,2",NGSL,,,2309,,/ˈdɪʤɪtəl/,adj.
+2521,translate,3,B1,"1,2",NGSL,,,2310,,/trænzˈleɪt/,v.
+2522,deposit,3.5,B1/B2,2,NGSL,,,2313,Y,/dɪˈpɑzət/,"n., v."
+2523,edit,4,B2,"2,3",NGSL,,,2311,,/ˈɛdət/,"n., v."
+2524,formation,4,B2,"2,3",NGSL,,,2312,,/fɔrˈmeɪʃən/,n.
+2525,overseas,3,A2/B2,"1,2",NGSL,,,2315,,/ˈoʊvərˈsiz/,"adj., adv."
+2526,establishment,3,B1,"1,2",NGSL,,,2317,,/ɪˈstæblɪʃmənt/,n.
+2527,rough,3,B1,"1,2",NGSL,,,2319,,/rəf/,adj.
+2528,recovery,3,B1,"1,2",NGSL,,,2321,,/rɪˈkəvəri/,n.
+2529,seal,4,B2,"2,3",NGSL,,,2322,Y,/sil/,n.
+2530,characterize,3,B1,"1,2",NGSL,,,2325,,/ˈkɛrɪktərˌaɪz/,v.
+2531,specify,4,B2,"2,3",NGSL,,,2326,,/ˈspɛsəˌfaɪ/,v.
+2532,spin,4,B2,"2,3",NGSL,,,2328,,/spɪn/,v.
+2533,infant,4,B2,"2,3",NGSL,,,2330,,/ˈɪnfənt/,n.
+2534,operator,4,B2,"2,3",NGSL,,,2329,,/ˈɑpərˌeɪtər/,n.
+2535,anticipate,4,B2,"2,3",NGSL,,,2335,,/ænˈtɪsəˌpeɪt/,v.
+2536,dependent,4,B1/C1,"2,3",NGSL,,,2336,,/dɪˈpɛndənt/,"adj., n."
+2537,drag,3,B1,"1,2",NGSL,,,2332,,/dræg/,v.
+2538,mount,3.5,B1/B2,2,NGSL,,,2333,,/maʊnt/,"n., v."
+2539,specialize,3,B1,"1,2",NGSL,,,2337,,/ˈspɛʃəˌlaɪz/,v.
+2540,wrap,3,B1,"1,2",NGSL,,,2334,,/ræp/,"n., v."
+2541,angle,4,B1/C1,"2,3",NGSL,,,2338,,/ˈæŋgəl/,"n., v."
+2542,anxiety,3,B1,"1,2",NGSL,,,2340,,/æŋˈzaɪəti/,n.
+2543,detect,4,B2,"2,3",NGSL,,,2345,,/dɪˈtɛkt/,v.
+2544,offense,4,B2,"2,3",NGSL,,,2344,,/əˈfɛns/,n.
+2545,precisely,4,B2,"2,3",NGSL,,,2342,,/prɪˈsaɪsli/,adv.
+2546,rival,4,B2,"2,3",NGSL,,,2343,,/ˈraɪvəl/,n.
+2547,virus,3,B1,"1,2",NGSL,,,2341,,/ˈvaɪrəs/,n.
+2548,moderate,3,B1,"1,2",NGSL,,,2348,,/ˈmɑdərˌeɪt/,adj.
+2549,significance,3,B1,"1,2",NGSL,,,2351,,/sɪgˈnɪfɪkəns/,n.
+2550,surgery,3,B1,"1,2",NGSL,,,2349,,/ˈsərʤəri/,n.
+2551,adequate,4,B2,"2,3",NGSL,,,2358,,/ˈædəkˌweɪt/,adj.
+2552,charity,3,B1,"1,2",NGSL,,,2354,,/ˈʧɛrɪti/,n.
+2553,constitute,3,B1,"1,2",NGSL,,,2357,,/ˈkɑnstəˌtut/,v.
+2554,consultant,4,B2,"2,3",NGSL,,,2359,,/kənˈsəltənt/,n.
+2555,historian,3,B1,"1,2",NGSL,,,2360,,/hɪˈstɔriən/,n.
+2556,universal,4,B2,"2,3",NGSL,,,2355,,/ˌjunəˈvərsəl/,adj.
+2557,stupid,3,B1,"1,2",NGSL,,,2363,,/ˈstupɪd/,adj.
+2558,visual,3,B1,"1,2",NGSL,,,2362,,/ˈvɪʒəwəl/,adj.
+2559,keen,4,B2,"2,3",NGSL,,,2364,,/kin/,adj.
+2560,ethnic,4,B2,"2,3",NGSL,,,2365,,/ˈɛθnɪk/,adj.
+2561,twin,3,B1,"1,2",NGSL,,,2366,,/twɪn/,n.
+2562,adapt,3,B1,"1,2",NGSL,,,2372,,/əˈdæpt/,v.
+2563,eastern,3,B1,"1,2",NGSL,,,2368,,/ˈistərn/,adj.
+2564,forecast,3,B1,"1,2",NGSL,,,2369,,/ˈfɔrˌkæst/,n.
+2565,segment,4,B2,"2,3",NGSL,,,2370,,/ˌsɛgˈmɛnt/,n.
+2566,sand,3,B1,"1,2",NGSL,,,2373,,/sænd/,n.
+2567,charm,3,B1,"1,2",NGSL,,,2376,,/ʧɑrm/,n.
+2568,prompt,4,B2,"2,3",NGSL,,,2375,,/prɑmpt/,"adj., n."
+2569,react,3,B1,"1,2",NGSL,,,2377,,/riækt/,v.
+2570,compound,3,B1,"1,2",NGSL,,,2380,,/ˈkɑmpaʊnd/,n.
+2571,lecture,3,B1,"1,2",NGSL,,,2378,,/ˈlɛkʧər/,n.
+2572,rescue,3,B1,"1,2",NGSL,,,2381,,/ˈrɛskju/,"n., v."
+2573,mess,3.5,B1/B2,2,NGSL,,,2382,,/mɛs/,"n., v."
+2574,preference,3,B1,"1,2",NGSL,,,2383,,/ˈprɛfərəns/,n.
+2575,comprehensive,4,B2,"2,3",NGSL,,,2384,,/ˌkɑmpriˈhɛnsɪv/,adj.
+2576,incentive,4,B2,"2,3",NGSL,,,2385,,/ˌɪnˈsɛnɪv/,n.
+2577,dialog,3,B1,"1,2",NGSL,,,2387,,/ˈdaɪəlɔg/,n.
+2578,league,3,B1,"1,2",NGSL,,,2386,,/lig/,n.
+2579,cancel,3,B1,"1,2",NGSL,,,2390,,/ˈkænsəl/,v.
+2580,dismiss,4,B2,"2,3",NGSL,,,2392,,/dɪsˈmɪs/,v.
+2581,margin,4,B2,"2,3",NGSL,,,2393,,/ˈmɑrʤən/,n.
+2582,rapid,3,B1,"1,2",NGSL,,,2389,,/ˈræpɪd/,adj.
+2583,regret,3,A2/B2,"1,2",NGSL,,,2391,,/rɪˈgrɛt/,"n., v."
+2584,opponent,4,B2,"2,3",NGSL,,,2395,,/əˈpoʊnənt/,n.
+2585,absolute,4,B1/C1,"2,3",NGSL,,,2398,,/ˈæbsəˌlut/,"adj., n."
+2586,barrier,4,B2,"2,3",NGSL,,,2402,,/ˈbɛriər/,n.
+2587,capability,4,B2,"2,3",NGSL,,,2397,,/ˌkeɪpəˈbɪləti/,n.
+2588,correspond,4,B2,"2,3",NGSL,,,2399,,/ˌkɔrəˈspɑnd/,v.
+2589,dare,3,B1,"1,2",NGSL,,,2401,,/dɛr/,v.
+2590,resist,3,B1,"1,2",NGSL,,,2396,,/rɪˈzɪst/,v.
+2591,stroke,4,B2,"2,3",NGSL,,,2400,,/stroʊk/,"n., v."
+2592,rid,3,B1,"1,2",NGSL,,,2403,,/rɪd/,v.
+2593,divorce,4,B2,"2,3",NGSL,,,2404,,/dɪˈvɔrs/,"n., v."
+2594,frequent,3,B1,"1,2",NGSL,,,2409,,/ˈfrikˌwɛnt/,adj.
+2595,tendency,3,B1,"1,2",NGSL,,,2408,,/ˈtɛndənsi/,n.
+2596,counter,3.5,B1/B2,2,NGSL,,,2412,,/ˈkaʊntər/,"n., v."
+2597,motor,3,B1,"1,2",NGSL,,,2410,,/ˈmoʊtər/,n.
+2598,possess,3,B1,"1,2",NGSL,,,2413,,/pəˈzɛs/,v.
+2599,survival,3,B1,"1,2",NGSL,,,2411,,/sərˈvaɪvəl/,n.
+2600,visible,3,B1,"1,2",NGSL,,,2419,,/ˈvɪzəbəl/,adj.
+2601,impressive,3,B1,"1,2",NGSL,,,2421,,/ˌɪmˈprɛsɪv/,adj.
+2602,awareness,3,B1,"1,2",NGSL,,,2423,,/əˈwɛrnəs/,n.
+2603,coal,3,B1,"1,2",NGSL,,,2430,,/koʊl/,n.
+2604,evolution,4,B2,"2,3",NGSL,,,2422,,/ˌɛvəˈluʃən/,n.
+2605,journal,3,B1,"1,2",NGSL,,,2429,,/ˈʤərnəl/,n.
+2606,measurement,3,B1,"1,2",NGSL,,,2431,,/ˈmɛʒərmənt/,n.
+2607,wealthy,4,B2,"2,3",NGSL,,,2426,,/ˈwɛlθi/,adj.
+2608,burst,4,B1/C1,"2,3",NGSL,,,2436,,/bərst/,"v., n."
+2609,buyer,3,B1,"1,2",NGSL,,,2438,,/baɪər/,n.
+2610,illustration,4,B2,"2,3",NGSL,,,2435,,/ˌɪləˈstreɪʃən/,n.
+2611,mutual,3,B1,"1,2",NGSL,,,2439,,/mˈjuʧuəl/,adj.
+2612,privilege,4,B2,"2,3",NGSL,,,2437,,/ˈprɪvɪlɪʤ/,n.
+2613,rail,3,B1,"1,2",NGSL,,,2440,,/reɪl/,n.
+2614,motivate,3,B1,"1,2",NGSL,,,2441,,/ˈmoʊtəˌveɪt/,v.
+2615,laboratory,3,B1,"1,2",NGSL,,,2442,,/ˈlæbrəˌtɔri/,n.
+2616,mortgage,4,B2,"2,3",NGSL,,,2443,,/ˈmɔrgɪʤ/,n.
+2617,passion,3,B1,"1,2",NGSL,,,2445,,/ˈpæʃən/,n.
+2618,promotion,3,B1,"1,2",NGSL,,,2444,,/pərˈmoʊʃən/,n.
+2619,champion,3,B1,"1,2",NGSL,,,2446,,/ˈʧæmpiən/,n.
+2620,fulfill,4,B2,"2,3",NGSL,,,2447,,/fʊlˈfɪl/,v.
+2621,dedicate,3,B1,"1,2",NGSL,,,2449,,/ˈdɛdəˌkeɪt/,v.
+2622,province,4,B2,"2,3",NGSL,,,2452,,/ˈprɑvɪns/,n.
+2623,accomplish,3,B1,"1,2",NGSL,,,2456,,/əˈkɑmplɪʃ/,v.
+2624,announcement,3,B1,"1,2",NGSL,,,2458,,/əˈnaʊnsmɛnt/,n.
+2625,compromise,3.5,B1/B2,2,NGSL,,,2455,,/ˈkɑmprəˌmaɪz/,"n., v."
+2626,evaluation,4,B2,"2,3",NGSL,,,2454,,/ɪˌvæljuˈeɪʃən/,n.
+2627,weakness,3,B1,"1,2",NGSL,,,2457,,/ˈwiknəs/,n.
+2628,glance,3,B1,"1,2",NGSL,,,2460,,/glæns/,"n., v."
+2629,aggressive,3,B1,"1,2",NGSL,,,2467,,/əˈgrɛsɪv/,adj.
+2630,embarrass,3,B1,"1,2",NGSL,,,2464,,/ɪmˈbɛrəs/,v.
+2631,genetic,3,B1,"1,2",NGSL,,,2466,,/ʤəˈnɛtɪk/,adj.
+2632,format,3,B1,"1,2",NGSL,,,2469,,/ˈfɔrˌmæt/,"n., v."
+2633,govern,3,B1,"1,2",NGSL,,,2471,,/ˈgəvərn/,v.
+2634,literary,3,B1,"1,2",NGSL,,,2470,,/ˈlɪtərˌɛri/,adj.
+2635,embrace,4,B2,"2,3",NGSL,,,2472,,/ɪmˈbreɪs/,n.
+2636,praise,3.5,B1/B2,2,NGSL,,,2473,,/preɪz/,"n., v."
+2637,silent,3,B1,"1,2",NGSL,,,2474,,/ˈsaɪlənt/,adj.
+2638,classical,3,B1,"1,2",NGSL,,,2480,,/ˈklæsɪkəl/,adj.
+2639,compensation,4,B2,"2,3",NGSL,,,2479,,/ˌkɑmpənˈseɪʃən/,n.
+2640,publisher,3,B1,"1,2",NGSL,,,2476,,/ˈpəblɪʃər/,n.
+2641,pump,3,B1,"1,2",NGSL,,,2475,,/pəmp/,n.
+2642,flash,3.5,B1/B2,2,NGSL,,,2485,,/flæʃ/,"adj., n."
+2643,modify,3,B1,"1,2",NGSL,,,2484,,/ˈmɑdəˌfaɪ/,v.
+2644,equation,4,B2,"2,3",NGSL,,,2489,,/ɪkˈweɪʒən/,n.
+2645,gesture,3,B1,"1,2",NGSL,,,2490,,/ˈʤɛsʧər/,n.
+2646,literally,4,B2,"2,3",NGSL,,,2488,,/ˈlɪtərəli/,adv.
+2647,profession,3,B1,"1,2",NGSL,,,2487,,/prəˈfɛʃən/,n.
+2648,assign,3,B1,"1,2",NGSL,,,2493,,/əˈsaɪn/,v.
+2649,entertain,3,B1,"1,2",NGSL,,,2491,,/ˌɛnərˈteɪn/,v.
+2650,historic,3,B1,"1,2",NGSL,,,2495,,/hɪˈstɔrɪk/,adj.
+2651,inflation,4,B2,"2,3",NGSL,,,2494,,/ˌɪnˈfleɪʃən/,n.
+2652,personnel,4,B2,"2,3",NGSL,,,2501,,/ˌpərsəˈnɛl/,n.
+2653,therapy,4,B2,"2,3",NGSL,,,2498,,/ˈθɛrəpi/,n.
+2654,twist,3,B1,"1,2",NGSL,,,2500,,/twɪst/,"n., v."
+2655,throat,4,B2,"2,3",NGSL,,,2504,,/θroʊt/,n.
+2656,insight,3,B1,"1,2",NGSL,,,2505,,/ˈɪnˌsaɪt/,n.
+2657,tackle,4,B2,"2,3",NGSL,,,2506,,/ˈtækəl/,v.
+2658,exceed,4,B2,"2,3",NGSL,,,2508,,/ɪkˈsid/,v.
+2659,gear,4,B2,"2,3",NGSL,,,2513,,/gɪr/,n.
+2660,poet,3,B1,"1,2",NGSL,,,2515,,/poʊət/,n.
+2661,pregnant,3,B1,"1,2",NGSL,,,2511,,/ˈprɛgnənt/,adj.
+2662,reliable,3,B1,"1,2",NGSL,,,2512,,/rɪˈlaɪəbəl/,adj.
+2663,ceremony,3,B1,"1,2",NGSL,,,2517,,/ˈsɛrəˌmoʊni/,n.
+2664,mixture,4,B2,"2,3",NGSL,,,2520,,/ˈmɪksʧər/,n.
+2665,automatically,3.5,A2/C1,2,NGSL,,,2521,,/ˌɔtəˈmætɪkli/,adv.
+2666,dramatically,4,B2,"2,3",NGSL,,,2524,,/drəˈmætɪkəli/,adv.
+2667,partnership,4,B2,"2,3",NGSL,,,2527,,/ˈpɑrtnərˌʃɪp/,n.
+2668,psychological,3,B1,"1,2",NGSL,,,2523,,/ˌsaɪkəˈlɑʤɪkəl/,adj.
+2669,scholar,3,B1,"1,2",NGSL,,,2522,,/ˈskɑlər/,n.
+2670,stake,4,B2,"2,3",NGSL,,,2525,,/steɪk/,n.
+2671,clause,4,B2,"2,3",NGSL,,,2529,,/klɔz/,n.
+2672,participation,4,B2,"2,3",NGSL,,,2528,,/pɑrˌtɪsəˈpeɪʃən/,n.
+2673,penalty,4,B2,"2,3",NGSL,,,2530,,/ˈpɛnəlti/,n.
+2674,poetry,3,B1,"1,2",NGSL,,,2533,,/ˈpoʊətri/,n.
+2675,clothing,4,B2,"2,3",NGSL,,,2535,,/ˈkloʊðɪŋ/,n.
+2676,evolve,4,B2,"2,3",NGSL,,,2536,,/ɪˈvɑlv/,v.
+2677,boost,4,B2,"2,3",NGSL,,,2539,,/bust/,"n., v."
+2678,curious,3,B1,"1,2",NGSL,,,2543,,/ˈkjʊriəs/,adj.
+2679,possession,3,B1,"1,2",NGSL,,,2541,,/pəˈzɛʃən/,n.
+2680,tail,4,B2,"2,3",NGSL,,,2540,,/teɪl/,n.
+2681,boom,3,B1,"1,2",NGSL,,,2545,,/bum/,n.
+2682,tale,3,B1,"1,2",NGSL,,,2546,,/teɪl/,n.
+2683,democratic,3,B1,"1,2",NGSL,,,2547,,/ˌdɛməˈkrætɪk/,adj.
+2684,consequently,3,B1,"1,2",NGSL,,,2549,,/ˈkɑnsəkˌwɛntli/,adv.
+2685,maintenance,3,B1,"1,2",NGSL,,,2548,,/ˈmeɪntənəns/,n.
+2686,pot,3,B1,"1,2",NGSL,,,2550,,/pɑt/,n.
+2687,bin,3,B1,"1,2",NGSL,,,2556,,/bɪn/,n.
+2688,fold,3,B1,"1,2",NGSL,,,2555,,/foʊld/,"n., v."
+2689,strengthen,3,B1,"1,2",NGSL,,,2552,,/ˈstrɛŋθən/,v.
+2690,undergo,3,B1,"1,2",NGSL,,,2557,,/ˌəndərˈgoʊ/,v.
+2691,potentially,4,B2,"2,3",NGSL,,,2558,,/pəˈtɛnʃəli/,adv.
+2692,pretend,3,A2/B2,"1,2",NGSL,,,2560,,/priˈtɛnd/,"adj., v."
+2693,scope,3,B1,"1,2",NGSL,,,2559,,/skoʊp/,n.
+2694,intense,3,B1,"1,2",NGSL,,,2564,,/ˌɪnˈtɛns/,adj.
+2695,craft,4,B1/C1,"2,3",NGSL,,,2567,,/kræft/,"n., v."
+2696,inquiry,3,B1,"1,2",NGSL,,,2565,,/ˌɪnkˈwaɪˌri/,n.
+2697,resign,4,B2,"2,3",NGSL,,,2566,,/rɪˈzaɪn/,v.
+2698,concrete,4,B2,"2,3",NGSL,,,2569,,/ˈkɑnkrit/,"adj., n."
+2699,shell,3,A2/B2,"1,2",NGSL,,,2570,,/ʃɛl/,"n., v."
+2700,damn,4,B2,"2,3",NGSL,,,2571,,/dæm/,"adj., adv."
+2701,humor,3,B1,"1,2",NGSL,,,2573,,/ˈhjumər/,n.
+2702,limitation,3,B1,"1,2",NGSL,,,2574,,/ˌlɪmɪˈteɪʃən/,n.
+2703,compose,3,B1,"1,2",NGSL,,,2579,,/kəmˈpoʊz/,v.
+2704,jail,3,B1,"1,2",NGSL,,,2580,,/ʤeɪl/,n.
+2705,neglect,4,B2,"2,3",NGSL,,,2578,,/nɪˈglɛkt/,n.
+2706,stability,4,B2,"2,3",NGSL,,,2576,,/stəˈbɪlɪti/,n.
+2707,carbon,4,B2,"2,3",NGSL,,,2583,,/ˈkɑrbən/,n.
+2708,regulate,4,B2,"2,3",NGSL,,,2584,,/ˈrɛgjəˌleɪt/,v.
+2709,shelter,3,B1,"1,2",NGSL,,,2581,,/ˈʃɛltər/,n.
+2710,trigger,3,B1,"1,2",NGSL,,,2586,,/ˈtrɪgər/,n.
+2711,destruction,3,B1,"1,2",NGSL,,,2588,,/dɪˈstrəkʃən/,n.
+2712,pipe,3,B1,"1,2",NGSL,,,2587,,/paɪp/,n.
+2713,rear,4,B2,"2,3",NGSL,,,2596,,/rɪr/,adj.
+2714,whisper,3.5,B1/B2,2,NGSL,,,2595,,/ˈwɪspər/,"n., v."
+2715,airline,3,B1,"1,2",NGSL,,,2602,,/ˈɛˌrlaɪn/,n.
+2716,bless,3,B1,"1,2",NGSL,,,2601,,/blɛs/,v.
+2717,presumably,4,B2,"2,3",NGSL,,,2600,,/prɪˈzuməbli/,adv.
+2718,species,4,B2,"2,3",NGSL,,,2598,,/ˈspiʃiz/,n.
+2719,cooperation,4,B2,"2,3",NGSL,,,2606,,/kˌwɔpərˈeɪʃən/,n.
+2720,jury,4,B2,"2,3",NGSL,,,2605,,/ˈʤʊri/,n.
+2721,composition,3,B1,"1,2",NGSL,,,2608,,/ˌkɑmpəˈzɪʃən/,n.
+2722,regardless,4,B2,"2,3",NGSL,,,2610,,/rəˈgɑrdləs/,adv.
+2723,bunch,3,B1,"1,2",NGSL,,,2612,,/bənʧ/,n.
+2724,scan,3.5,B1/B2,2,NGSL,,,2611,,/skæn/,"n., v."
+2725,hopefully,3,B1,"1,2",NGSL,,,2615,,/ˈhoʊpfəli/,adv.
+2726,racial,3,B1,"1,2",NGSL,,,2613,,/ˈreɪʃəl/,adj.
+2727,trick,3,A2/B2,"1,2",NGSL,,,2617,,/trɪk/,"n., v."
+2728,stimulate,4,B2,"2,3",NGSL,,,2621,,/ˈstɪmjəˌleɪt/,v.
+2729,narrative,3,B1,"1,2",NGSL,,,2624,,/ˈnɛrətɪv/,adj.
+2730,tissue,3,B1,"1,2",NGSL,,,2625,,/ˈtɪʃu/,n.
+2731,barely,3,B1,"1,2",NGSL,,,2626,,/ˈbɛrli/,adv.
+2732,tourism,3,B1,"1,2",NGSL,,,2628,,/ˈtʊˌrɪzəm/,n.
+2733,hesitate,3,B1,"1,2",NGSL,,,2631,,/ˈhɛzəˌteɪt/,v.
+2734,motivation,3,B1,"1,2",NGSL,,,2633,,/ˌmoʊtəˈveɪʃən/,n.
+2735,firmly,3,B1,"1,2",NGSL,,,2635,,/ˈfərmli/,adv.
+2736,interior,4,B2,"2,3",NGSL,,,2636,,/ˌɪnˈtɪriər/,n.
+2737,nowhere,3,B1,"1,2",NGSL,,,2638,,/ˈnoʊˌwɛr/,adv.
+2738,excess,3,B1,"1,2",NGSL,,,2643,,/ˈɛkˌsɛs/,n.
+2739,immigrant,4,B2,"2,3",NGSL,,,2642,,/ˈɪməgrənt/,n.
+2740,servant,4,B2,"2,3",NGSL,,,2641,,/ˈsərvənt/,n.
+2741,extract,4,B2,"2,3",NGSL,,,2647,,/ˈɛkˌstrækt/,"n., v."
+2742,surprisingly,3,B1,"1,2",NGSL,,,2646,,/səˈpraɪzɪŋli/,adv.
+2743,catalog,4,B2,"2,3",NGSL,,,2651,,/ˈkætəlɔg/,n.
+2744,continuous,3,B1,"1,2",NGSL,,,2652,,/kənˈtɪnjuəs/,adj.
+2745,stamp,3,A2/B2,"1,2",NGSL,,,2654,Y,/stæmp/,"n., v."
+2746,guideline,4,B2,"2,3",NGSL,,,2655,,/ˈgaɪˌdlaɪn/,n.
+2747,biological,4,B2,"2,3",NGSL,,,2658,,/ˌbaɪəˈlɑʤɪkəl/,adj.
+2748,consume,3,B1,"1,2",NGSL,,,2659,,/kənˈsum/,v.
+2749,luxury,3.5,B1/B2,2,NGSL,,,2660,,/ˈləgʒəri/,"adj., n."
+2750,firstly,4,B2,"2,3",NGSL,,,2665,,/ˈfərstli/,adv.
+2751,attraction,3,B1,"1,2",NGSL,,,2670,,/əˈtrækʃən/,n.
+2752,ocean,3,B1,"1,2",NGSL,,,2671,,/ˈoʊʃən/,n.
+2753,nerve,4,B2,"2,3",NGSL,,,2676,,/nərv/,n.
+2754,reflection,3,B1,"1,2",NGSL,,,2675,,/rɪˈflɛkʃən/,n.
+2755,veteran,4,B2,"2,3",NGSL,,,2674,,/ˈvɛtərən/,n.
+2756,altogether,3,B1,"1,2",NGSL,,,2678,,/ˌɔltəˈgɛðər/,adv.
+2757,determination,3,B1,"1,2",NGSL,,,2677,,/dɪˌtərməˈneɪʃən/,n.
+2758,carpet,3,B1,"1,2",NGSL,,,2680,,/ˈkɑrpət/,n.
+2759,confusion,3,B1,"1,2",NGSL,,,2682,,/kənfˈjuʒən/,n.
+2760,logic,3,B1,"1,2",NGSL,,,2684,,/ˈlɑʤɪk/,n.
+2761,controversial,3,B1,"1,2",NGSL,,,2685,,/ˌkɑntrəˈvərʃəl/,adj.
+2762,hint,4,B2,"2,3",NGSL,,,2689,,/hɪnt/,n.
+2763,revise,3,B1,"1,2",NGSL,,,2688,,/rɪˈvaɪz/,v.
+2764,hook,4,B2,"2,3",NGSL,,,2690,,/hʊk/,"n., v."
+2765,liquid,3,B1,"1,2",NGSL,,,2692,,/ˈlɪkwɪd/,"adj., n."
+2766,panic,3,A2/B2,"1,2",NGSL,,,2693,,/ˈpænɪk/,"n., v."
+2767,slope,3,B1,"1,2",NGSL,,,2696,,/sloʊp/,n.
+2768,genuine,4,B2,"2,3",NGSL,,,2698,,/ˈʤɛnjuˌaɪn/,adj.
+2769,vessel,3,B1,"1,2",NGSL,,,2699,,/ˈvɛsəl/,n.
+2770,reckon,4,B2,"2,3",NGSL,,,2701,,/ˈrɛkən/,v.
+2771,harbor,4,B1/C1,"2,3",NGSL,,,2704,,/ˈhɑrbər/,"n., v."
+2772,transportation,3,B1,"1,2",NGSL,,,2703,,/ˌtrænspərˈteɪʃən/,n.
+2773,chase,3.5,B1/B2,2,NGSL,,,2706,,/ʧeɪs/,"n., v."
+2774,comedy,3,B1,"1,2",NGSL,,,2705,,/ˈkɑmədi/,n.
+2775,horrible,3,B1,"1,2",NGSL,,,2709,,/ˈhɔrəbəl/,adj.
+2776,storage,3,B1,"1,2",NGSL,,,2707,,/ˈstɔrɪʤ/,n.
+2777,universe,3,B1,"1,2",NGSL,,,2708,,/ˈjunəˌvərs/,n.
+2778,innocent,3,B1,"1,2",NGSL,,,2714,,/ˈɪnəsənt/,adj.
+2779,substitute,3.5,B1/B2,2,NGSL,,,2715,,/ˈsəbstəˌtut/,"n., v."
+2780,supplement,4,B2,"2,3",NGSL,,,2716,,/ˌsəpləˈmɛnt/,n.
+2781,adjustment,4,B2,"2,3",NGSL,,,2717,,/əˈʤəstmənt/,n.
+2782,filter,3,B1,"1,2",NGSL,,,2719,,/ˈfɪltər/,n.
+2783,flexible,4,B2,"2,3",NGSL,,,2720,,/ˈflɛksəbəl/,adj.
+2784,reasonably,4,B2,"2,3",NGSL,,,2718,,/ˈrizənəbli/,adv.
+2785,abstract,3,B1,"1,2",NGSL,,,2721,,/ˈæbˌstrækt/,adj.
+2786,tent,3,B1,"1,2",NGSL,,,2722,,/tɛnt/,n.
+2787,distant,3,B1,"1,2",NGSL,,,2724,,/ˈdɪstənt/,adj.
+2788,grain,4,B2,"2,3",NGSL,,,2727,,/greɪn/,n.
+2789,leap,3.5,B1/B2,2,NGSL,,,2730,,/lip/,"n., v."
+2790,summarize,3,B1,"1,2",NGSL,,,2729,,/ˈsəmərˌaɪz/,v.
+2791,probability,3,B1,"1,2",NGSL,,,2732,,/ˌprɑbəˈbɪləˌti/,n.
+2792,snap,4,B2,"2,3",NGSL,,,2731,,/snæp/,v.
+2793,swear,3,B1,"1,2",NGSL,,,2735,,/swɛr/,v.
+2794,uncertainty,3,B1,"1,2",NGSL,,,2734,,/ənˈsərtənti/,n.
+2795,refugee,4,B2,"2,3",NGSL,,,2736,,/ˈrɛfjuʤi/,n.
+2796,monthly,3,B1,"1,2",NGSL,,,2738,,/ˈmənθli/,"adj., adv."
+2797,stir,3,B1,"1,2",NGSL,,,2740,,/stər/,v.
+2798,excitement,3,B1,"1,2",NGSL,,,2741,,/ɪkˈsaɪtmənt/,n.
+2799,sigh,3.5,B1/B2,2,NGSL,,,2742,,/saɪ/,"n., v."
+2800,slice,3,A2/B2,"1,2",NGSL,,,2746,,/slaɪs/,"n., v."
+2801,empire,3,B1,"1,2",NGSL,,,2748,,/ˈɛmpaɪər/,n.
+2802,attendance,4,B2,"2,3",NGSL,,,2751,,/əˈtɛndəns/,n.
+2803,qualification,4,B2,"2,3",NGSL,,,2753,,/kˌwɑləfəˈkeɪʃən/,n.
+2804,suspend,4,B2,"2,3",NGSL,,,2754,,/səˈspɛnd/,v.
+2805,functional,4,B2,"2,3",NGSL,,,2755,,/ˈfəŋkʃənəl/,adj.
+2806,pale,3,B1,"1,2",NGSL,,,2757,,/peɪl/,adj.
+2807,stain,4,B2,"2,3",NGSL,,,2758,,/steɪn/,"n., v."
+2808,organic,3,B1,"1,2",NGSL,,,2760,,/ɔrˈgænɪk/,adj.
+2809,tongue,3,B1,"1,2",NGSL,,,2761,,/təŋ/,n.
+2810,server,3,B1,"1,2",NGSL,,,2762,,/ˈsərvər/,n.
+2811,unite,3,B1,"1,2",NGSL,,,2767,,/ˈjuˌnaɪt/,v.
+2812,gently,4,B2,"2,3",NGSL,,,2768,,/ˈʤɛntli/,adv.
+2813,compute,4,B2,"2,3",NGSL,,,2769,,/kəmˈpjut/,v.
+2814,wipe,4,B2,"2,3",NGSL,,,2770,,/waɪp/,v.
+2815,weird,3,B1,"1,2",NGSL,,,2771,,/wɪrd/,adj.
+2816,gaze,4,B2,"2,3",NGSL,,,2772,,/geɪz/,n.
+2817,cough,3.5,B1/B2,2,NGSL,,,2774,,/kɔf/,"n., v."
+2818,fade,3,B1,"1,2",NGSL,,,2773,,/feɪd/,v.
+2819,curtain,3,B1,"1,2",NGSL,,,2778,,/ˈkərtən/,n.
+2820,mayor,3,B1,"1,2",NGSL,,,2779,,/meɪər/,n.
+2821,darkness,3,B1,"1,2",NGSL,,,2780,,/ˈdɑrknəs/,n.
+2822,tournament,3,B1,"1,2",NGSL,,,2782,,/ˈtʊrnəmənt/,n.
+2823,fragment,3,B1,"1,2",NGSL,,,2784,,/ˈfrægmənt/,n.
+2824,registration,3,B1,"1,2",NGSL,,,2783,,/ˌrɛʤɪˈstreɪʃən/,n.
+2825,listener,4,B2,"2,3",NGSL,,,2785,,/ˈlɪsənər/,n.
+2826,immigration,3,B1,"1,2",NGSL,,,2786,,/ˌɪməˈgreɪʃən/,n.
+2827,tender,4,B2,"2,3",NGSL,,,2787,Y,/ˈtɛndər/,adj.
+2828,attachment,3,B1,"1,2",NGSL,,,2794,,/əˈtæʧmənt/,n.
+2829,holder,4,B2,"2,3",NGSL,,,2795,,/ˈhoʊldər/,n.
+2830,solar,4,B2,"2,3",NGSL,,,2796,,/ˈsoʊlər/,adj.
+2831,grin,4,B2,"2,3",NGSL,,,2797,,/grɪn/,n.
+2832,fortunate,3,B1,"1,2",NGSL,,,2800,,/ˈfɔrʧənət/,adj.
+2833,hunger,3,B1,"1,2",NGSL,,,2804,,/ˈhəŋgər/,n.
+2834,ashamed,3,B1,"1,2",NGSL,,,2806,,/əˈʃeɪmd/,adj.
+2835,found,4,B2,"2,3",NGSL,,,2807,,/faʊnd/,v.
+2836,blog,3,B1,"1,2",NGSL,,,2808,,/blɔg/,n.
+2837,thirst,3.5,B1/B2,2,NGSL,,,2809,,/θərst/,"n., v."

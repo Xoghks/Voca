@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 Extract/input/horaeng_g3/
 Extract/output/stages/enriched_cache.jsonl
+Extract/output/toeic_stages/enriched_cache.jsonl
+Extract/output/toeic_stages/decks/
