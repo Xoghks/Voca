@@ -23,7 +23,7 @@
     <link rel="icon" type="image/png" sizes="512x512" href="./icon-512.png" />
     <link rel="apple-touch-icon" sizes="192x192" href="./icon-192.png" />
     <link rel="apple-touch-icon" sizes="512x512" href="./icon-512.png" />
-    <link rel="stylesheet" href="style.css?v=35" />
+    <link rel="stylesheet" href="style.css?v=36" />
     <link rel="manifest" href="./manifest.json" />
   </head>
   <body>
@@ -549,31 +549,6 @@
           <div id="menuSlotAppActions" class="menu-slot menu-slot-actions"></div>
         </div>
 
-        <div class="menu-section menu-section-mobile-only">
-          <button
-            type="button"
-            id="mobileInfoEntryBtn"
-            class="info-entry-btn"
-            aria-label="앱 정보 및 오픈소스 라이선스 열기"
-          >
-            <span class="info-entry-label">정보 · 라이선스</span>
-            <svg
-              class="cloud-entry-chevron"
-              viewBox="0 0 24 24"
-              width="14"
-              height="14"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2.2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <polyline points="9 18 15 12 9 6" />
-            </svg>
-          </button>
-        </div>
-
         <!-- 정보 · 라이선스 하위 페이지 -->
         <div class="menu-section menu-section-info">
           <div class="info-card">
@@ -627,6 +602,17 @@
           스와이프: 왼쪽 <strong>애매함</strong> · 아래 <strong>모름</strong> ·
           오른쪽 <strong>알겠음</strong>
         </p>
+
+        <div class="menu-footer-meta menu-section-mobile-only">
+          <button
+            type="button"
+            id="mobileInfoEntryBtn"
+            class="info-footer-link"
+            aria-label="앱 정보 및 오픈소스 라이선스 열기"
+          >
+            정보 · 라이선스
+          </button>
+        </div>
       </div>
     </aside>
 
