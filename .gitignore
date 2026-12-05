@@ -4,3 +4,5 @@ Extract/input/horaeng_g3/
 Extract/output/stages/enriched_cache.jsonl
 Extract/output/toeic_stages/enriched_cache.jsonl
 Extract/output/toeic_stages/decks/
+Extract/tts_models/
+Extract/output/tts_samples/

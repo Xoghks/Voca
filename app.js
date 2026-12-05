@@ -811,15 +811,29 @@
     }
   }
 
-  function speakText(text, triggerButton = null) {
-    if (!text) return;
+  let activeWordAudio = null;
+
+  function stopWordAudio() {
+    if (activeWordAudio) {
+      try {
+        activeWordAudio.pause();
+        activeWordAudio.currentTime = 0;
+      } catch (_) {
+        // Ignore media stop errors
+      }
+      activeWordAudio = null;
+    }
+    if ("speechSynthesis" in window) {
+      window.speechSynthesis.cancel();
+    }
+  }
+
+  function speakWithWebSpeech(text, triggerButton = null) {
     if (!("speechSynthesis" in window)) {
+      clearSpeakingIndicator();
       showToast("이 브라우저는 음성 발음 재생을 지원하지 않습니다.", "error");
       return;
     }
-
-    window.speechSynthesis.cancel();
-    clearSpeakingIndicator();
 
     if (!preferredVoice) {
       loadPreferredVoice();
@@ -843,6 +857,48 @@
     utterance.onerror = () => clearSpeakingIndicator();
 
     window.speechSynthesis.speak(utterance);
+  }
+
+  function speakText(text, triggerButton = null) {
+    if (!text) return;
+
+    stopWordAudio();
+    clearSpeakingIndicator();
+
+    const slug = String(text)
+      .trim()
+      .toLowerCase()
+      .replace(/[^a-z0-9-]/g, "_");
+    const audioUrl = `./audio/words/${slug}.mp3`;
+
+    if (triggerButton) {
+      activeAudioBtn = triggerButton;
+      triggerButton.classList.add("is-speaking");
+    }
+
+    const audio = new Audio(audioUrl);
+    activeWordAudio = audio;
+    let fallbackTriggered = false;
+
+    const triggerFallback = () => {
+      if (fallbackTriggered || activeWordAudio !== audio) return;
+      fallbackTriggered = true;
+      activeWordAudio = null;
+      speakWithWebSpeech(text, triggerButton);
+    };
+
+    audio.addEventListener("ended", () => {
+      if (activeWordAudio === audio) {
+        activeWordAudio = null;
+        clearSpeakingIndicator();
+      }
+    });
+    audio.addEventListener("error", triggerFallback);
+
+    const playPromise = audio.play();
+    if (playPromise && typeof playPromise.catch === "function") {
+      playPromise.catch(triggerFallback);
+    }
   }
 
   if ("speechSynthesis" in window) {
@@ -4810,11 +4866,13 @@
       if (word) speakText(word.word, dom.pronounceBtn);
     });
 
-    dom.pronounceExampleBtn.addEventListener("click", (e) => {
-      e.stopPropagation();
-      const word = getCurrentWord();
-      if (word) speakText(word.example, dom.pronounceExampleBtn);
-    });
+    if (dom.pronounceExampleBtn) {
+      dom.pronounceExampleBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const word = getCurrentWord();
+        if (word) speakText(word.example, dom.pronounceExampleBtn);
+      });
+    }
 
     dom.bookmarkBtn.addEventListener("click", (e) => {
       e.stopPropagation();
