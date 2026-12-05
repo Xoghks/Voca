@@ -2,7 +2,7 @@ window.VOCAB_DECKS = window.VOCAB_DECKS || [];
 
 window.VOCAB_DECKS.push({
   "key": "suneung_lv4",
-  "title": "수능 4단계 (1등급 · 킬러·고난도)",
+  "title": "수능 Lv.4",
   "words": [
     {
       "id": 1,

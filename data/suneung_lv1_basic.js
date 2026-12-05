@@ -2,7 +2,7 @@ window.VOCAB_DECKS = window.VOCAB_DECKS || [];
 
 window.VOCAB_DECKS.push({
   "key": "suneung_lv1",
-  "title": "수능 1단계 (4~5등급 · 기초 필수)",
+  "title": "수능 Lv.1",
   "words": [
     {
       "id": 1,
