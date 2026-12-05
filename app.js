@@ -340,7 +340,7 @@
       theme: getSystemDefaultTheme(),
       selectedDeck: getDefaultDeckKey(),
       hideMeanings: false,
-      randomOrder: false,
+      randomOrder: true,
       randomSeed: null,
       deckSteps: {},
       updatedAt: null,
@@ -429,7 +429,8 @@
       state.selectedDeck = raw.selectedDeck;
     }
     state.hideMeanings = Boolean(raw.hideMeanings);
-    state.randomOrder = Boolean(raw.randomOrder);
+    state.randomOrder =
+      typeof raw.randomOrder === "boolean" ? raw.randomOrder : true;
     if (
       raw.randomSeed !== undefined &&
       raw.randomSeed !== null &&
@@ -1926,9 +1927,6 @@
       } else if (session.streamFilter === "bookmarked") {
         parts.push("★ 북마크");
       }
-      if (isRandomOrder) {
-        parts.push("랜덤");
-      }
 
       if (parts.length > 0) {
         dom.mobileFilterTag.textContent = parts.join(" ");
@@ -1973,7 +1971,9 @@
       totalWords > 0 ? Math.round((masteredCount / totalWords) * 100) : 0;
     const todayPassed = getTodayCountForDeck(session.activeDeck);
 
-    dom.statTodayCount.textContent = `+${todayPassed}`;
+    if (dom.statTodayCount) {
+      dom.statTodayCount.textContent = `+${todayPassed}`;
+    }
     if (dom.paceChip) {
       dom.paceChip.textContent = `오늘 +${todayPassed}`;
       dom.paceChip.classList.toggle("has-pace", todayPassed > 0);
@@ -1990,7 +1990,9 @@
       dom.headerMasteryBar.style.width = `${masteryPercent}%`;
     }
     dom.statMasteryTrack.setAttribute("aria-valuenow", String(masteryPercent));
-    dom.statWrongCount.textContent = String(wrongArchiveCount);
+    if (dom.statWrongCount) {
+      dom.statWrongCount.textContent = String(wrongArchiveCount);
+    }
 
     // Update segmented tab badges
     const updateBadge = (el, count) => {
