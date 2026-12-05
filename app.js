@@ -352,6 +352,7 @@
       randomOrder: true,
       randomSeed: null,
       deckSteps: {},
+      savedQueues: {},
       updatedAt: null,
       todayStats: {
         date: getLocalDateKey(),
@@ -468,6 +469,7 @@
     }
 
     state.deckSteps = sanitizeDeckSteps(raw.deckSteps);
+    state.savedQueues = sanitizeSavedQueues(raw.savedQueues);
 
     if (
       raw.words &&
@@ -488,6 +490,30 @@
       explicitUpdated || inferLegacyUpdatedAt(state.words, state.todayStats);
 
     return state;
+  }
+
+  function sanitizeSavedQueues(rawQueues) {
+    const clean = {};
+    if (!rawQueues || typeof rawQueues !== "object" || Array.isArray(rawQueues)) {
+      return clean;
+    }
+    for (const [key, entry] of Object.entries(rawQueues)) {
+      if (!key || !entry || typeof entry !== "object") continue;
+      const queue = Array.isArray(entry.queue)
+        ? entry.queue.filter((id) => typeof id === "string" && id.length > 0)
+        : [];
+      if (queue.length === 0) continue;
+      const rawIdx = Number(entry.currentIndex);
+      const currentIndex =
+        Number.isFinite(rawIdx) && rawIdx >= 0
+          ? Math.min(Math.floor(rawIdx), queue.length - 1)
+          : 0;
+      const passedInStream = Array.isArray(entry.passedInStream)
+        ? entry.passedInStream.filter((id) => typeof id === "string" && id.length > 0)
+        : [];
+      clean[key] = { queue, currentIndex, passedInStream };
+    }
+    return clean;
   }
 
   function sanitizeDeckSteps(rawSteps) {
@@ -1384,13 +1410,82 @@
     session.isAnimating = false;
   }
 
+  function getQueueSnapshotKey() {
+    const scope =
+      session.activeTab === "wrong-study" ? session.wrongStudyScope : "all";
+    return `${session.activeDeck}|${session.activeTab}|${session.streamFilter}|${scope}`;
+  }
+
+  function saveActiveQueueSnapshot(persistNow = true) {
+    if (session.activeTab === "wrong-archive") return;
+    if (
+      !persistedState.savedQueues ||
+      typeof persistedState.savedQueues !== "object"
+    ) {
+      persistedState.savedQueues = {};
+    }
+    const key = getQueueSnapshotKey();
+    if (session.queue.length > 0) {
+      persistedState.savedQueues[key] = {
+        queue: [...session.queue],
+        currentIndex: Math.max(
+          0,
+          Math.min(session.currentIndex, session.queue.length - 1),
+        ),
+        passedInStream: Array.from(session.passedInStream),
+      };
+    } else {
+      delete persistedState.savedQueues[key];
+    }
+    if (persistNow) {
+      savePersistedState({ markUpdated: false, syncCloud: false });
+    }
+  }
+
+  function tryRestoreSessionQueue() {
+    if (session.activeTab === "wrong-archive") return false;
+    const savedMap = persistedState.savedQueues;
+    if (!savedMap || typeof savedMap !== "object") return false;
+    const snap = savedMap[getQueueSnapshotKey()];
+    if (!snap || !Array.isArray(snap.queue) || snap.queue.length === 0) {
+      return false;
+    }
+
+    const deckWordIds = new Set(getActiveDeckWords().map((w) => w.id));
+    const validQueue = snap.queue.filter(
+      (id) => WORD_MAP.has(id) && deckWordIds.has(id),
+    );
+    if (validQueue.length === 0) return false;
+
+    session.queue = validQueue;
+    session.currentIndex = Math.max(
+      0,
+      Math.min(Math.floor(Number(snap.currentIndex) || 0), validQueue.length - 1),
+    );
+    session.passedInStream = new Set(
+      (Array.isArray(snap.passedInStream) ? snap.passedInStream : []).filter(
+        (id) => deckWordIds.has(id),
+      ),
+    );
+    session.isFlipped = false;
+    return true;
+  }
+
   function buildSessionQueue(options = {}) {
     const {
       preserveCurrentWordId = null,
       shuffle = false,
       preservePassed = false,
+      restoreSaved = false,
     } = options;
     cancelPendingFlyOut();
+
+    if (restoreSaved && !shuffle && preserveCurrentWordId === null) {
+      if (tryRestoreSessionQueue()) {
+        return;
+      }
+    }
+
     if (!preservePassed) {
       session.passedInStream.clear();
     }
@@ -1413,6 +1508,8 @@
     } else {
       session.currentIndex = 0;
     }
+
+    saveActiveQueueSnapshot(true);
   }
 
   function startMasteredFreeReview() {
@@ -2131,9 +2228,8 @@
   }
 
   function renderMobileHeaderStatus() {
-    if (!dom.mobileStatusPill || !dom.mobileProgressText) return;
+    if (!dom.mobileStatusPill) return;
 
-    const todayPassed = getTodayCountForDeck(session.activeDeck);
     const isDeckFiltered = session.activeDeck !== "all";
     const isModeFiltered = session.streamFilter !== "smart-mix";
     const isRandomOrder = Boolean(persistedState.randomOrder);
@@ -2144,15 +2240,14 @@
     const isFiltered = isMenuFiltered || isFocusScope;
 
     dom.mobileStatusPill.classList.toggle("has-filter", isFiltered);
-    dom.mobileStatusPill.classList.toggle(
-      "has-pace",
-      session.activeTab !== "wrong-archive" && todayPassed > 0,
-    );
+    dom.mobileStatusPill.classList.remove("has-pace");
 
     if (dom.mobileFilterTag) {
       const parts = [];
       if (isDeckFiltered) {
         parts.push(getActiveDeckTitle());
+      } else {
+        parts.push("전체 단어");
       }
       if (isFocusScope) {
         parts.push("집중 암기");
@@ -2165,24 +2260,12 @@
         parts.push("★ 북마크");
       }
 
-      if (parts.length > 0) {
-        dom.mobileFilterTag.textContent = parts.join(" ");
-        dom.mobileFilterTag.hidden = false;
-      } else {
-        dom.mobileFilterTag.textContent = "";
-        dom.mobileFilterTag.hidden = true;
-      }
+      dom.mobileFilterTag.textContent = parts.join(" · ");
+      dom.mobileFilterTag.hidden = false;
     }
 
     if (dom.mobileMenuDot) {
       dom.mobileMenuDot.hidden = true;
-    }
-
-    if (session.activeTab === "wrong-archive") {
-      const count = getArchiveFilteredWords().length;
-      dom.mobileProgressText.textContent = `오답 ${count}단어`;
-    } else {
-      dom.mobileProgressText.textContent = `오늘 +${todayPassed}`;
     }
   }
 
@@ -2783,6 +2866,7 @@
         }
       }
 
+      saveActiveQueueSnapshot(true);
       clearSwipeClasses();
       resetCardFlipInstant();
       session.isAnimating = false;
@@ -2890,9 +2974,6 @@
 
     savePersistedState();
     renderStats();
-    if (rating === 3) {
-      triggerPaceBump();
-    }
 
     const flyDirection =
       options.flyDirection ||
@@ -3026,7 +3107,7 @@
     resetCardFlipInstant();
 
     if (session.activeTab !== "wrong-archive") {
-      buildSessionQueue();
+      buildSessionQueue({ restoreSaved: true });
     }
 
     renderAll({ animateEnter: session.activeTab !== "wrong-archive" });
@@ -3041,12 +3122,13 @@
       return;
     }
 
+    saveActiveQueueSnapshot(true);
     session.activeTab = nextTab;
     clearSwipeClasses();
     resetCardFlipInstant();
 
     if (nextTab !== "wrong-archive") {
-      buildSessionQueue();
+      buildSessionQueue({ restoreSaved: true });
     }
 
     renderAll({ animateEnter: nextTab !== "wrong-archive" });
@@ -3617,7 +3699,7 @@
     resetCardFlipInstant();
     renderDeckSelector();
     renderStreamFilterOptions();
-    buildSessionQueue();
+    buildSessionQueue({ restoreSaved: true });
     renderAll({ animateEnter: session.activeTab !== "wrong-archive" });
   }
 
@@ -4706,6 +4788,16 @@
 
     // Global keyboard shortcuts
     window.addEventListener("keydown", handleKeyDown);
+
+    // 앱 이탈 시 현재 큐 상태 안전 저장
+    window.addEventListener("pagehide", () => {
+      saveActiveQueueSnapshot(true);
+    });
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "hidden") {
+        saveActiveQueueSnapshot(true);
+      }
+    });
   }
 
   function init() {
@@ -4727,7 +4819,7 @@
     syncResponsiveMenuPlacement(mobileMediaQuery.matches);
     dom.hideMeaningToggle.checked = persistedState.hideMeanings;
 
-    buildSessionQueue();
+    buildSessionQueue({ restoreSaved: true });
     bindEvents();
     renderAll({ animateEnter: true });
     initSupabaseSync();
