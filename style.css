@@ -838,6 +838,7 @@ kbd {
 }
 
 .menu-section-mobile-only,
+.menu-section-info,
 .menu-gesture-tip {
   display: none;
 }
@@ -3140,9 +3141,99 @@ kbd {
 
   .mobile-menu.is-decks-only .menu-section-mobile-only:not(.menu-section-decks),
   .mobile-menu.is-decks-only .menu-section-cloud,
+  .mobile-menu.is-decks-only .menu-section-info,
   .mobile-menu.is-decks-only .menu-gesture-tip,
   .mobile-menu.is-decks-only .menu-section-decks .menu-section-label {
     display: none;
+  }
+
+  .mobile-menu.is-info-page .menu-section-mobile-only,
+  .mobile-menu.is-info-page .menu-section-cloud,
+  .mobile-menu.is-info-page .menu-gesture-tip {
+    display: none;
+  }
+
+  .mobile-menu.is-info-page .menu-section-info {
+    display: flex;
+    gap: 10px;
+    animation: menuSubpageIn 0.22s var(--ease-apple);
+  }
+
+  .info-entry-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 9px 12px;
+    border-radius: 12px;
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-hairline);
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+
+  .info-entry-btn:active {
+    transform: scale(0.985);
+  }
+
+  .info-card {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 12px;
+    border-radius: 14px;
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-hairline);
+  }
+
+  .info-card-title {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--text-primary);
+  }
+
+  .info-card-text {
+    font-size: 0.74rem;
+    line-height: 1.5;
+    color: var(--text-secondary);
+  }
+
+  .info-license-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .info-license-list li {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    font-size: 0.72rem;
+    color: var(--text-secondary);
+  }
+
+  .info-license-list strong {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+
+  .info-danger-btn {
+    margin-top: 4px;
+    height: 36px;
+    padding: 0 12px;
+    border-radius: 10px;
+    background: var(--accent-red-soft);
+    color: var(--accent-red);
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-align: center;
+  }
+
+  .info-danger-btn:active {
+    transform: scale(0.98);
   }
 
   .mobile-menu.is-cloud-page .menu-section-cloud {

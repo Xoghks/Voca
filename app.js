@@ -171,6 +171,8 @@
     mobileMenuTitle: document.getElementById("mobileMenuTitle"),
     mobileMenuCloseBtn: document.getElementById("mobileMenuCloseBtn"),
     mobileCloudEntryBtn: document.getElementById("mobileCloudEntryBtn"),
+    mobileInfoEntryBtn: document.getElementById("mobileInfoEntryBtn"),
+    deleteAccountDataBtn: document.getElementById("deleteAccountDataBtn"),
     mobileCloudEntrySub: document.getElementById("mobileCloudEntrySub"),
     mobileCloudEntryBadge: document.getElementById("mobileCloudEntryBadge"),
     mobileCloudEntryBadgeText: document.getElementById(
@@ -1663,6 +1665,8 @@
     }
     if (session.menuView === "cloud") {
       dom.mobileMenuTitle.textContent = "클라우드 계정 동기화";
+    } else if (session.menuView === "info") {
+      dom.mobileMenuTitle.textContent = "정보 · 라이선스";
     } else if (session.menuView === "decks") {
       dom.mobileMenuTitle.textContent = "단어장 선택";
     } else {
@@ -1672,19 +1676,23 @@
 
   function setMobileMenuView(nextView = "main") {
     const isCloudPage = Boolean(session.isMobileLayout && nextView === "cloud");
+    const isInfoPage = Boolean(session.isMobileLayout && nextView === "info");
     const isDecksOnly = Boolean(session.isMobileLayout && nextView === "decks");
     session.menuView = isCloudPage
       ? "cloud"
-      : isDecksOnly
-        ? "decks"
-        : "main";
+      : isInfoPage
+        ? "info"
+        : isDecksOnly
+          ? "decks"
+          : "main";
 
     if (dom.mobileMenu) {
       dom.mobileMenu.classList.toggle("is-cloud-page", isCloudPage);
+      dom.mobileMenu.classList.toggle("is-info-page", isInfoPage);
       dom.mobileMenu.classList.toggle("is-decks-only", isDecksOnly);
     }
     if (dom.mobileMenuBackBtn) {
-      dom.mobileMenuBackBtn.hidden = !isCloudPage;
+      dom.mobileMenuBackBtn.hidden = !(isCloudPage || isInfoPage);
     }
     if (dom.mobileMenuBody) {
       dom.mobileMenuBody.scrollTop = 0;
@@ -4672,6 +4680,54 @@
     if (dom.mobileCloudEntryBtn) {
       dom.mobileCloudEntryBtn.addEventListener("click", () => {
         setMobileMenuView("cloud");
+      });
+    }
+    if (dom.mobileInfoEntryBtn) {
+      dom.mobileInfoEntryBtn.addEventListener("click", () => {
+        setMobileMenuView("info");
+      });
+    }
+    if (dom.deleteAccountDataBtn) {
+      dom.deleteAccountDataBtn.addEventListener("click", async () => {
+        const hasCloudUser = Boolean(cloud.client && cloud.user);
+        const msg = hasCloudUser
+          ? "클라우드에 저장된 학습 데이터와 이 기기의 모든 기록을 삭제하고 로그아웃할까요?"
+          : "이 기기에 저장된 모든 학습 기록을 삭제할까요?";
+        if (!window.confirm(msg)) return;
+
+        if (hasCloudUser) {
+          try {
+            await cloud.client
+              .from(CLOUD_PROGRESS_TABLE)
+              .delete()
+              .eq("user_id", cloud.user.id);
+          } catch (_) {
+            // Best-effort cloud progress deletion
+          }
+          try {
+            await cloud.client.rpc("delete_user");
+          } catch (_) {
+            // Optional RPC if configured in Supabase
+          }
+          try {
+            await cloud.client.auth.signOut();
+          } catch (_) {
+            // Ignore signOut errors if user was already deleted
+          }
+        }
+
+        const preservedTheme = persistedState.theme;
+        persistedState = createDefaultState();
+        persistedState.theme = preservedTheme;
+        savePersistedState({ markUpdated: false, syncCloud: false });
+        rebuildRandomOrderMap();
+        syncRandomOrderUI();
+        renderDeckSelector();
+        renderStreamFilterOptions();
+        buildSessionQueue();
+        renderAll({ animateEnter: true });
+        closeMobileMenu();
+        showToast("계정 및 학습 데이터를 삭제했습니다.", "success");
       });
     }
 

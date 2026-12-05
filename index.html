@@ -23,7 +23,7 @@
     <link rel="icon" type="image/png" sizes="512x512" href="./icon-512.png" />
     <link rel="apple-touch-icon" sizes="192x192" href="./icon-192.png" />
     <link rel="apple-touch-icon" sizes="512x512" href="./icon-512.png" />
-    <link rel="stylesheet" href="style.css?v=32" />
+    <link rel="stylesheet" href="style.css?v=35" />
     <link rel="manifest" href="./manifest.json" />
   </head>
   <body>
@@ -547,6 +547,80 @@
         <div class="menu-section menu-section-mobile-only">
           <span class="menu-section-label">화면 · 데이터</span>
           <div id="menuSlotAppActions" class="menu-slot menu-slot-actions"></div>
+        </div>
+
+        <div class="menu-section menu-section-mobile-only">
+          <button
+            type="button"
+            id="mobileInfoEntryBtn"
+            class="info-entry-btn"
+            aria-label="앱 정보 및 오픈소스 라이선스 열기"
+          >
+            <span class="info-entry-label">정보 · 라이선스</span>
+            <svg
+              class="cloud-entry-chevron"
+              viewBox="0 0 24 24"
+              width="14"
+              height="14"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- 정보 · 라이선스 하위 페이지 -->
+        <div class="menu-section menu-section-info">
+          <div class="info-card">
+            <h3 class="info-card-title">상표권 안내</h3>
+            <p class="info-card-text">
+              TOEIC® is a registered trademark of Educational Testing Service
+              (ETS). This application is an independent study tool and is not
+              affiliated with, endorsed, or approved by ETS.
+            </p>
+          </div>
+
+          <div class="info-card">
+            <h3 class="info-card-title">데이터 출처 및 라이선스</h3>
+            <ul class="info-license-list">
+              <li>
+                <strong>NGSL / TSL / BSL / NAWL 1.2</strong>
+                <span>Browne, C., Culligan, B., &amp; Phillips, J. · CC BY-SA 4.0</span>
+              </li>
+              <li>
+                <strong>CEFR-J Wordlist 1.5</strong>
+                <span>Yukio Tono, Tokyo University of Foreign Studies (Tono Lab)</span>
+              </li>
+              <li>
+                <strong>Octanove Vocabulary Profile C1/C2 1.0</strong>
+                <span>Octanove Labs · CC BY-SA 4.0</span>
+              </li>
+              <li>
+                <strong>CMU Pronouncing Dictionary</strong>
+                <span>Carnegie Mellon University · BSD 2-Clause</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="info-card">
+            <h3 class="info-card-title">개인정보 및 데이터 관리</h3>
+            <p class="info-card-text">
+              학습 기록은 기본적으로 기기 내부에 저장되며, 클라우드 동기화
+              사용 시 이메일과 학습 진행률만 저장됩니다.
+            </p>
+            <button
+              type="button"
+              id="deleteAccountDataBtn"
+              class="info-danger-btn"
+            >
+              계정 · 클라우드 데이터 삭제
+            </button>
+          </div>
         </div>
 
         <p class="menu-gesture-tip">
@@ -1162,6 +1236,6 @@
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
 
     <!-- 메인 앱 컨트롤러 (window.VOCAB_DECKS 를 자동 인식) -->
-    <script src="app.js?v=34" defer></script>
+    <script src="app.js?v=35" defer></script>
   </body>
 </html>
