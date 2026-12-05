@@ -58,10 +58,31 @@ def load_all_unique_words() -> list[str]:
     return sorted(words)
 
 
+def _register_windows_cuda_dlls() -> None:
+    if os.name != "nt":
+        return
+    import site
+    paths: list[str] = []
+    for sp in site.getsitepackages() + [site.getusersitepackages()]:
+        nv_root = Path(sp) / "nvidia"
+        if nv_root.is_dir():
+            for bin_dir in nv_root.glob("*/bin"):
+                if bin_dir.is_dir():
+                    s = str(bin_dir)
+                    paths.append(s)
+                    try:
+                        os.add_dll_directory(s)
+                    except OSError:
+                        pass
+    if paths:
+        os.environ["PATH"] = os.pathsep.join(paths) + os.pathsep + os.environ.get("PATH", "")
+
+
 def _init_worker(model_path: str, voices_path: str, voice: str, lang: str, speed: float, bitrate: int, out_dir: str) -> None:
     global _WORKER_KOKORO, _WORKER_VOICE, _WORKER_LANG, _WORKER_SPEED, _WORKER_BITRATE, _WORKER_OUT_DIR
     os.environ["OMP_NUM_THREADS"] = "1"
     os.environ["OPENBLAS_NUM_THREADS"] = "1"
+    _register_windows_cuda_dlls()
     from kokoro_onnx import Kokoro
 
     _WORKER_KOKORO = Kokoro(model_path, voices_path)
