@@ -1558,18 +1558,27 @@
       dom.mobileMenuTitle.textContent = "클라우드 계정 동기화";
       return;
     }
-    dom.mobileMenuTitle.textContent =
-      session.menuView === "cloud"
-        ? "클라우드 계정 동기화"
-        : "학습 현황 · 설정";
+    if (session.menuView === "cloud") {
+      dom.mobileMenuTitle.textContent = "클라우드 계정 동기화";
+    } else if (session.menuView === "decks") {
+      dom.mobileMenuTitle.textContent = "단어장 선택";
+    } else {
+      dom.mobileMenuTitle.textContent = "메뉴";
+    }
   }
 
   function setMobileMenuView(nextView = "main") {
     const isCloudPage = Boolean(session.isMobileLayout && nextView === "cloud");
-    session.menuView = isCloudPage ? "cloud" : "main";
+    const isDecksOnly = Boolean(session.isMobileLayout && nextView === "decks");
+    session.menuView = isCloudPage
+      ? "cloud"
+      : isDecksOnly
+        ? "decks"
+        : "main";
 
     if (dom.mobileMenu) {
       dom.mobileMenu.classList.toggle("is-cloud-page", isCloudPage);
+      dom.mobileMenu.classList.toggle("is-decks-only", isDecksOnly);
     }
     if (dom.mobileMenuBackBtn) {
       dom.mobileMenuBackBtn.hidden = !isCloudPage;
@@ -1587,7 +1596,10 @@
       session.menuCloseTimer = null;
     }
 
-    const initialView = options && options.view === "cloud" ? "cloud" : "main";
+    const initialView =
+      options && (options.view === "cloud" || options.view === "decks")
+        ? options.view
+        : "main";
     setMobileMenuView(initialView);
     session.isMenuOpen = true;
     dom.mobileMenu.hidden = false;
@@ -1607,16 +1619,21 @@
       dom.mobileMenuBackdrop.classList.add("is-open");
     }
     if (dom.mobileMenuBtn) {
-      dom.mobileMenuBtn.classList.add("is-open");
-      dom.mobileMenuBtn.setAttribute("aria-expanded", "true");
-      dom.mobileMenuBtn.setAttribute("aria-label", "통계 및 설정 메뉴 닫기");
+      const isFullMenu = session.menuView !== "decks";
+      dom.mobileMenuBtn.classList.toggle("is-open", isFullMenu);
+      dom.mobileMenuBtn.setAttribute("aria-expanded", String(isFullMenu));
+      dom.mobileMenuBtn.setAttribute(
+        "aria-label",
+        isFullMenu ? "메뉴 닫기" : "메뉴 열기",
+      );
     }
     if (dom.cloudMenuBtn) {
       dom.cloudMenuBtn.classList.add("is-open");
       dom.cloudMenuBtn.setAttribute("aria-expanded", "true");
     }
     if (dom.mobileMenuBtnText) {
-      dom.mobileMenuBtnText.textContent = "닫기";
+      dom.mobileMenuBtnText.textContent =
+        session.menuView === "decks" ? "메뉴" : "닫기";
     }
   }
 
@@ -1641,7 +1658,7 @@
     if (dom.mobileMenuBtn) {
       dom.mobileMenuBtn.classList.remove("is-open");
       dom.mobileMenuBtn.setAttribute("aria-expanded", "false");
-      dom.mobileMenuBtn.setAttribute("aria-label", "통계 및 설정 메뉴 열기");
+      dom.mobileMenuBtn.setAttribute("aria-label", "메뉴 열기");
     }
     if (dom.cloudMenuBtn) {
       dom.cloudMenuBtn.classList.remove("is-open");
@@ -1673,10 +1690,18 @@
   }
 
   function toggleMobileMenu() {
-    if (session.isMenuOpen) {
+    if (session.isMenuOpen && session.menuView !== "decks") {
       closeMobileMenu();
     } else {
-      openMobileMenu();
+      openMobileMenu({ view: "main" });
+    }
+  }
+
+  function toggleMobileDeckPicker() {
+    if (session.isMenuOpen && session.menuView === "decks") {
+      closeMobileMenu();
+    } else {
+      openMobileMenu({ view: "decks" });
     }
   }
 
@@ -4414,12 +4439,18 @@
       dom.cloudMenuBtn.addEventListener("click", toggleMobileMenu);
     }
     dom.themeToggleBtn.addEventListener("click", toggleTheme);
-    dom.exportBtn.addEventListener("click", exportBackupJson);
-    dom.importBtn.addEventListener("click", () => dom.importFileInput.click());
-    dom.importFileInput.addEventListener("change", (e) => {
-      const file = e.target.files && e.target.files[0];
-      importBackupJson(file);
-    });
+    if (dom.exportBtn) {
+      dom.exportBtn.addEventListener("click", exportBackupJson);
+    }
+    if (dom.importBtn && dom.importFileInput) {
+      dom.importBtn.addEventListener("click", () => dom.importFileInput.click());
+    }
+    if (dom.importFileInput) {
+      dom.importFileInput.addEventListener("change", (e) => {
+        const file = e.target.files && e.target.files[0];
+        importBackupJson(file);
+      });
+    }
     if (dom.resetAllDataBtn) {
       dom.resetAllDataBtn.addEventListener("click", resetAllAppData);
     }
@@ -4515,7 +4546,7 @@
       dom.mobileMenuBtn.addEventListener("click", toggleMobileMenu);
     }
     if (dom.mobileStatusPill) {
-      dom.mobileStatusPill.addEventListener("click", toggleMobileMenu);
+      dom.mobileStatusPill.addEventListener("click", toggleMobileDeckPicker);
     }
     if (dom.mobileMenuBackdrop) {
       dom.mobileMenuBackdrop.addEventListener("click", closeMobileMenu);

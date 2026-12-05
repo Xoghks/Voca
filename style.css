@@ -3064,6 +3064,13 @@ kbd {
     display: none;
   }
 
+  .mobile-menu.is-decks-only .menu-section-mobile-only:not(.menu-section-decks),
+  .mobile-menu.is-decks-only .menu-section-cloud,
+  .mobile-menu.is-decks-only .menu-gesture-tip,
+  .mobile-menu.is-decks-only .menu-section-decks .menu-section-label {
+    display: none;
+  }
+
   .mobile-menu.is-cloud-page .menu-section-cloud {
     display: flex;
     animation: menuSubpageIn 0.22s var(--ease-apple);
@@ -3238,11 +3245,11 @@ kbd {
     color: var(--accent-green);
   }
 
-  /* Apple Control Center Action Tiles (Theme, Export, Import, Reset) inside Menu */
+  /* Apple Control Center Action Tiles (Theme, Reset) inside Menu */
   .mobile-menu .header-actions {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 7px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
     width: 100%;
   }
 
